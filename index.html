@@ -1,0 +1,1117 @@
+<!doctype html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Shed Assembly Guide</title>
+<style>
+:root{
+  --bg:#f4f1ea; --panel:#ffffff; --ink:#1f1b16; --muted:#6b6258; --line:#e3dccf;
+  --accent:#d9822b; --accent-ink:#ffffff; --chip:#f1ebe0; --tip:#fff6e5; --tipline:#f0c27a;
+  --stage:#dde8f0;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#16140f; --panel:#1f1c17; --ink:#f1ece4; --muted:#b2a796; --line:#38322a;
+    --chip:#2b2620; --tip:#2c2416; --tipline:#7a5a26; --stage:#1c2530;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#16140f; --panel:#1f1c17; --ink:#f1ece4; --muted:#b2a796; --line:#38322a;
+  --chip:#2b2620; --tip:#2c2416; --tipline:#7a5a26; --stage:#1c2530;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+#app{display:grid;height:100vh;height:100dvh;grid-template-columns:minmax(0,1fr) 390px;grid-template-rows:auto minmax(0,1fr)}
+#top{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--panel)}
+#top .brand{font-weight:700;font-size:16px;white-space:nowrap}
+#top .brand small{font-weight:500;color:var(--muted)}
+.tabs{margin-left:auto;display:flex;background:var(--chip);border-radius:999px;padding:3px}
+.tabs button{border:0;background:transparent;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted)}
+.tabs button.on{background:var(--accent);color:var(--accent-ink)}
+#stage{position:relative;overflow:hidden;background:var(--stage);min-height:0}
+#c{display:block;width:100%;height:100%;touch-action:none}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lbl{position:absolute;left:0;top:0;transform:translate(-50%,-100%);background:rgba(255,255,255,.94);color:#1f1b16;
+  border:1px solid #d9822b;border-radius:6px;padding:3px 7px;font-size:12px;line-height:1.25;white-space:nowrap;
+  box-shadow:0 2px 6px rgba(0,0,0,.18);margin-top:-9px}
+.lbl::after{content:"";position:absolute;left:50%;bottom:-7px;width:2px;height:7px;background:#d9822b;transform:translateX(-50%)}
+.lbl.dim{background:#c62828;color:#fff;border-color:#c62828;font-weight:700;margin-top:0;transform:translate(-50%,-50%);padding:2px 6px}
+.lbl.dim::after{display:none}
+.lbl.jl{border-color:#2463b8}
+.lbl.jl::after{background:#2463b8}
+#progress{position:absolute;left:10px;right:10px;top:8px;display:flex;flex-direction:column;gap:5px}
+#bar{height:6px;background:rgba(0,0,0,.12);border-radius:4px;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .4s}
+#dots{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+#dots::-webkit-scrollbar{display:none}
+#dots button{flex:0 0 auto;width:26px;height:26px;border-radius:50%;border:1.5px solid rgba(0,0,0,.25);background:rgba(255,255,255,.85);color:#1f1b16;font-size:12px;font-weight:700;padding:0}
+#dots button.done{background:#f3d6b5;border-color:#d9822b}
+#dots button.cur{background:var(--accent);color:#fff;border-color:var(--accent)}
+#tools{position:absolute;left:10px;top:56px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100% - 20px)}
+#tools button,#nav button{border:1px solid rgba(0,0,0,.18);background:rgba(255,255,255,.92);color:#1f1b16;border-radius:8px;padding:7px 10px;font-size:13px;font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+#tools button.on{background:#1f1b16;color:#fff;border-color:#1f1b16}
+#tools button[hidden]{display:none}
+#nav{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;align-items:center;gap:10px;pointer-events:none}
+#nav>*{pointer-events:auto}
+#nav button{padding:10px 18px;font-size:15px}
+#nav button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+#nav button:disabled{opacity:.4}
+#count{background:rgba(0,0,0,.65);color:#fff;border-radius:999px;padding:5px 12px;font-weight:700;font-size:14px}
+#hint{position:absolute;right:10px;bottom:62px;font-size:11px;color:#2b3a48;background:rgba(255,255,255,.7);padding:3px 7px;border-radius:6px}
+#panel{background:var(--panel);border-left:1px solid var(--line);overflow:auto;padding:16px 18px 40px;-webkit-overflow-scrolling:touch}
+#panel .stepno{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+#panel h2{margin:4px 0 10px;font-size:20px;line-height:1.25}
+#panel h3{margin:16px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+#panel p{margin:0;line-height:1.55;font-size:15px}
+#panel ol,#panel ul{margin:0;padding-left:22px;line-height:1.5;font-size:15px}
+#panel li{margin:4px 0}
+#panel .fast li::marker{content:"🔩 "}
+.tip{margin-top:14px;background:var(--tip);border-left:4px solid var(--tipline);padding:9px 11px;border-radius:6px;font-size:14px;line-height:1.5}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.swatches button{border:2px solid var(--line);border-radius:8px;padding:6px 10px 6px 6px;background:var(--chip);display:flex;align-items:center;gap:6px;font-size:13px}
+.swatches button i{width:22px;height:22px;border-radius:5px;display:inline-block;border:1px solid rgba(0,0,0,.2)}
+.swatches button.on{border-color:var(--accent)}
+.jlist{display:flex;flex-direction:column;gap:6px;margin:8px 0 6px}
+.jlist button{text-align:left;border:1px solid var(--line);background:var(--chip);border-radius:8px;padding:8px 10px;font-size:14px}
+.jlist button.on{border-color:var(--accent);background:var(--accent);color:#fff}
+.jlist button b{display:inline-block;min-width:24px}
+table.cut{border-collapse:collapse;font-size:13px;margin-top:6px}
+table.cut td,table.cut th{border:1px solid var(--line);padding:3px 7px;text-align:right}
+#err{position:absolute;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:15px;color:#1f1b16}
+@media (max-width:820px){
+  #app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 58dvh minmax(0,1fr);grid-template-rows:auto 58vh minmax(0,1fr)}
+  @supports (height:1dvh){ #app{grid-template-rows:auto 58dvh minmax(0,1fr)} }
+  #panel{border-left:0;border-top:1px solid var(--line);padding:14px 14px 40px}
+  #top{padding:6px 10px}
+  #top .brand{font-size:14px}
+  .tabs button{padding:5px 10px;font-size:13px}
+  #tools button{padding:6px 8px;font-size:12px}
+  #nav button{padding:9px 14px;font-size:14px}
+  #hint{display:none}
+  #panel h2{font-size:18px}
+}
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand">Shed Guide <small>4 × 3 m</small></div>
+    <div class="tabs">
+      <button id="tabSteps" class="on">Steps (Qadam)</button>
+      <button id="tabJoints">Joints (Jor)</button>
+    </div>
+  </header>
+  <main id="stage">
+    <canvas id="c"></canvas>
+    <div id="labels"></div>
+    <div id="progress"><div id="bar"><i></i></div><div id="dots"></div></div>
+    <div id="tools">
+      <button id="bDims">📏 Dimensions: off</button>
+      <button id="bExplode">💥 Explode</button>
+      <button id="bReset">🎥 Reset camera</button>
+      <button id="bReplay">▶ Dobara chalao</button>
+      <button id="bDoor" hidden>🚪 Darwaza kholo</button>
+    </div>
+    <div id="nav">
+      <button id="prev">◀ Pichhla</button>
+      <span id="count">1 / 14</span>
+      <button id="next" class="primary">Agla ▶</button>
+    </div>
+    <div id="hint">Ghumao: drag · Zoom: scroll / 2 ungli · Khiskao: right-drag / 2 ungli</div>
+    <div id="err">3D load nahi hua. Internet connection check karo (Three.js CDN se aata hai) aur page dobara kholo.</div>
+  </main>
+  <aside id="panel"></aside>
+</div>
+
+<script>
+  // Agar module (Three.js) load na ho to message dikhao
+  window.__shedOK = false;
+  setTimeout(function(){ if(!window.__shedOK){ document.getElementById('err').style.display='flex'; } }, 9000);
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+/* =====================================================================
+   1. BUNIYADI NAAP (constants) — sab units cm mein
+   X = front wall ke saath (0→400), Y = gehrai (0 aage → 300 peeche), Z = upar
+   ===================================================================== */
+const FT  = 23.8;                       // Floor top (OSB ka upar)
+const SL  = 40 / 294;                   // chhat ka slope (tan)
+const ANG = Math.atan(SL);
+const COS = Math.cos(ANG);
+const DEG = ANG * 180 / Math.PI;        // ≈ 7.75°
+const H   = y => 220 - (y - 6) * SL;    // FT se oonchai, side wall ki top surface
+const PT  = 6 / COS;                    // tirchi plate ki vertical motai
+const RV  = 12 / COS;                   // rafter ki vertical motai
+const OV  = 1.8 / COS;                  // roof OSB ki vertical motai
+const rafBot  = y => FT + H(y);
+const roofBot = y => rafBot(y) + RV;
+const roofTop = y => roofBot(y) + OV;
+const RAF_LEN = 360 / COS;              // ≈ 363.3
+const yS = s => 330 - s * COS;          // chhat par peeche ke kinaare se "s" cm upar
+const f1 = n => (Math.round(n * 10) / 10).toString();
+const fDeg = DEG.toFixed(2);                 // "7.75"
+
+/* =====================================================================
+   2. PARTS DATA — har piece ek row hai (naam, size, position, step)
+   ===================================================================== */
+const PARTS = [];
+function add(p){ p.id = PARTS.length; PARTS.push(p); return p; }
+function box(step, mat, name, x0,x1, y0,y1, z0,z1, o = {}){
+  return add({ step, mat, name, type:'box', min:[x0,y0,z0], max:[x1,y1,z1], ...o });
+}
+function prof(step, mat, name, x0, x1, pts, o = {}){            // Y-Z profile, X mein extrude
+  return add({ step, mat, name, type:'prof', x0, x1, pts, ...o });
+}
+function rbox(step, mat, name, center, size, rot, o = {}){
+  return add({ step, mat, name, type:'rbox', center, size, rot, ...o });
+}
+function line(step, style, pts, o = {}){
+  return add({ step, mat:style, name:'line', type:'line', pts, ...o });
+}
+
+/* ---------- Step 1: zameen par nishaan ---------- */
+{
+  const z = 2;
+  [[0,0],[400,0],[400,300],[0,300]].forEach(([x,y],i)=>
+    box(1,'stake','Khoonti (Pflock)', x-2.5,x+2.5, y-2.5,y+2.5, -10,30,
+      { until:3, layer:0, delay:i*0.12, lab: i===1 ? 'Khoonti (Pflock) 5×5' : null }));
+  line(1,'string', [[0,0,z],[400,0,z],[400,300,z],[0,300,z],[0,0,z]],
+    { until:3, delay:0.5, lab:'String line (Schnur) 400 × 300', labAt:[200,0,z] });
+  line(1,'tri', [[0,0,z+1],[80,0,z+1],[0,60,z+1],[0,0,z+1]],
+    { until:3, dash:[5,3], delay:1.0, lab:'3-4-5: 60 / 80 / 100 cm', labAt:[38,28,z] });
+  line(1,'diag', [[0,0,z+0.5],[400,300,z+0.5]],
+    { until:3, dash:[14,9], delay:1.4, lab:'Diagonal (Diagonale) 500 cm', labAt:[300,225,z] });
+  line(1,'diag', [[400,0,z+0.5],[0,300,z+0.5]],
+    { until:3, dash:[14,9], delay:1.6, lab:'Diagonal 500 cm', labAt:[100,225,z] });
+}
+
+/* ---------- Step 2: bajri + 9 plates ---------- */
+const PX = [20,200,380], PY = [4.5,150,295.5];
+{
+  let k = 0;
+  for (const y of PY) for (const x of PX){
+    box(2,'gravel','Gravel bed (Schotterbett)', x-20,x+20, y-20,y+20, -15,0,
+      { layer:0, delay:k*0.06, noShadow:true, lab: k===1 ? 'Gravel bed (Schotter) 40×40, 15 cm gehra' : null });
+    box(2,'concrete','Plate (Betonplatte)', x-20,x+20, y-20,y+20, 0,5,
+      { layer:1, delay:0.6+k*0.08, lab: k===0 ? 'Plate (Betonplatte) 40×40×5' : null });
+    k++;
+  }
+}
+
+/* ---------- Step 3: skids + bitumen ---------- */
+{
+  let k = 0;
+  for (const y of PY) for (const x of PX){
+    box(3,'bitumen','Bitumen strip (Bitumenbahn)', x-20,x+20, y-6,y+6, 5,5.3,
+      { layer:0, delay:k*0.05, lab: k===0 ? 'Bitumen strip (Bitumenbahn) 0.3 cm' : null });
+    k++;
+  }
+  PY.forEach((y,i)=> box(3,'wood','Skid (Unterbalken)', 0,400, y-4.5,y+4.5, 5,14,
+    { layer:1, long:0, delay:0.6+i*0.2, lab: i===1 ? 'Skid (Unterbalken) 9×9, 400 cm' : null }));
+}
+
+/* ---------- Step 4: floor frame ---------- */
+const JX = [0,47,97,147,197,247,297,347,394];
+{
+  box(4,'wood','Rim (Randbalken)', 0,400, 0,6, 14,22, { long:0, layer:1, lab:'Rim (Randbalken) 6×8, 400 cm' });
+  box(4,'wood','Rim (Randbalken)', 0,400, 294,300, 14,22, { long:0, layer:1, delay:0.15 });
+  JX.forEach((x,i)=> box(4,'wood','Joist (Bodenbalken)', x,x+6, 6,294, 14,22,
+    { long:1, layer:2, delay:0.4+i*0.08, lab: i===2 ? 'Joist (Bodenbalken) 6×8, 288 cm' : null }));
+}
+
+/* ---------- Step 5: floor OSB ---------- */
+{
+  const ys = [0,67.5,135,202.5,270,300];
+  for (let r=0; r<5; r++){
+    const xs = r % 2 === 0 ? [0,250,400] : [0,150,400];
+    const ya = ys[r] + (r>0 ? 0.15 : 0), yb = ys[r+1] - (r<4 ? 0.15 : 0);
+    for (let j=0; j<2; j++){
+      const xa = xs[j] + (j>0 ? 0.15 : 0), xb = xs[j+1] - (j<1 ? 0.15 : 0);
+      const w = Math.round(xs[j+1]-xs[j]), d = f1(ys[r+1]-ys[r]);
+      let lab = null;
+      if (r===0 && j===0) lab = 'OSB 18 mm (OSB-Platte) 250 × 67.5';
+      if (r===1 && j===0) lab = `Kata tukda (Zuschnitt) ${w} × ${d}`;
+      if (r===4 && j===1) lab = 'Aakhri patti 30 cm chaudi';
+      box(5,'osb','Floor OSB 18 mm (Verlegeplatte)', xa,xb, ya,yb, 22,FT, { layer:1, long:0, delay:r*0.3+j*0.12, lab });
+    }
+  }
+}
+
+/* ---------- Step 6: back wall (lying → raised) ---------- */
+const BACK_STUDS  = [3,62.5,125,187.5,250,312.5,375,397];
+const FRONT_STUDS = [3,62.5,125,231,250,312.5,375,397];
+{
+  const G = { grp:'back' };
+  box(6,'wood','Bottom plate (Schwelle)', 0,400, 294,300, FT,FT+6, { ...G, long:0, layer:0, lab:'Bottom plate (Schwelle) 6×6, 400 cm' });
+  BACK_STUDS.forEach((x,i)=> box(6,'wood','Stud (Ständer)', x-3,x+3, 294,300, FT+6,FT+174,
+    { ...G, long:2, layer:1, delay:0.25+i*0.07, lab: i===2 ? 'Stud (Ständer) 6×6, 168 cm' : null }));
+  box(6,'wood','Top plate (Rähm)', 0,400, 294,300, FT+174,FT+180, { ...G, long:0, layer:2, delay:0.9, lab:'Top plate (Rähm) 6×6, 400 cm' });
+}
+
+/* ---------- Step 7: front wall with door frame ---------- */
+{
+  const G = { grp:'front' };
+  box(7,'wood','Bottom plate (Schwelle)', 0,128, 0,6, FT,FT+6, { ...G, long:0, layer:0, lab:'Bottom plate (Schwelle) — darwaze mein kati' });
+  box(7,'wood','Bottom plate (Schwelle)', 228,400, 0,6, FT,FT+6, { ...G, long:0, layer:0 });
+  FRONT_STUDS.forEach((x,i)=> box(7,'wood','Stud (Ständer)', x-3,x+3, 0,6, FT+6,FT+214,
+    { ...G, long:2, layer:1, delay:0.25+i*0.07, lab: i===5 ? 'Stud (Ständer) 6×6, 208 cm' : null }));
+  box(7,'wood','Header (Sturz)', 128,228, 0,6, FT+196,FT+202, { ...G, long:0, layer:1.5, delay:0.9, lab:'Header (Sturz) 6×6, 100 cm' });
+  box(7,'wood','Block (Füllholz)', 172,184, 0,6, FT+202,FT+214, { ...G, long:2, layer:1.8, delay:1.0, lab:'Block (Füllholz) 6×6, 12 cm' });
+  box(7,'wood','Top plate (Rähm)', 0,400, 0,6, FT+214,FT+220, { ...G, long:0, layer:2.2, delay:1.1, lab:'Top plate (Rähm) 6×6, 400 cm' });
+}
+
+/* ---------- Step 8: side walls with sloped top plate ---------- */
+const SIDE_STUDS = [9,62.5,125,187.5,250,291];
+const sideCut = SIDE_STUDS.map(yc => ({ yc, long: H(yc-3)-PT-6, short: H(yc+3)-PT-6 }));
+{
+  for (const [xa,xb,isR] of [[0,6,false],[394,400,true]]){
+    const d0 = isR ? 1.3 : 0;
+    box(8,'wood','Bottom plate (Schwelle)', xa,xb, 6,294, FT,FT+6,
+      { long:1, layer:0, delay:d0, lab: isR ? null : 'Bottom plate (Schwelle) 6×6, 288 cm' });
+    SIDE_STUDS.forEach((yc,i)=> prof(8,'wood','Stud (Ständer)', xa,xb,
+      [[yc-3,FT+6],[yc+3,FT+6],[yc+3,FT+H(yc+3)-PT],[yc-3,FT+H(yc-3)-PT]],
+      { long:2, layer:1, delay:d0+0.25+i*0.08,
+        lab: (!isR && i===2) ? `Stud (Ständer) 6×6, ${f1(sideCut[i].long)} cm, top ${fDeg}°` : null }));
+    prof(8,'wood','Sloped top plate (schräges Rähm)', xa,xb,
+      [[6,FT+H(6)],[294,FT+H(294)],[294,FT+H(294)-PT],[6,FT+H(6)-PT]],
+      { long:1, layer:2, delay:d0+0.85, lab: isR ? null : `Sloped top plate (schräges Rähm) 6×6, ≈${f1(288/COS)} cm` });
+  }
+}
+
+/* ---------- Step 9: rafters + brackets ---------- */
+const RX = [3,62.5,125,187.5,250,312.5,375,397];
+{
+  RX.forEach((xc,i)=> prof(9,'wood','Rafter (Sparren)', xc-3,xc+3,
+    [[-30,rafBot(-30)],[330,rafBot(330)],[330,roofBot(330)],[-30,roofBot(-30)]],
+    { long:1, layer:1, delay:0.1+i*0.12, lab: i===2 ? `Rafter (Sparren) 6×12, ≈${Math.round(RAF_LEN)} cm` : null }));
+  let bi = 0;
+  RX.forEach((xc,i)=>{
+    for (const end of ['F','B']) for (const s of [-1,1]){
+      if ((i===0 && s<0) || (i===RX.length-1 && s>0)) continue;   // bahar wali taraf cladding hai
+      const top = end==='F' ? FT+220 : FT+180;
+      const yA  = end==='F' ? [0.5,5.5] : [294.5,299.5];
+      const yB  = end==='F' ? [6,6.3] : [293.7,294];
+      const xA  = s>0 ? [xc+3,xc+3.3] : [xc-3.3,xc-3];
+      const xB  = s>0 ? [xc+3,xc+9] : [xc-9,xc-3];
+      const o = { layer:0, mat2:'metal', delay:1.2+bi*0.025, tag:'bracket' };
+      box(9,'metal','Bracket (Sparrenpfettenanker)', xA[0],xA[1], yA[0],yA[1], top,top+9,
+        { ...o, lab: (i===2 && end==='F' && s>0) ? 'Bracket (Sparrenpfettenanker)' : null });
+      box(9,'metal','Bracket (Sparrenpfettenanker)', xB[0],xB[1], yB[0],yB[1], top-5.5,top+0.3, o);
+      bi++;
+    }
+  });
+}
+
+/* ---------- Step 10: roof OSB + fascia ---------- */
+{
+  const rows = [[0,125,[0,250,400]],[125,250,[0,187.5,400]],[250,RAF_LEN,[0,250,400]]];
+  rows.forEach(([s0,s1,xs],r)=>{
+    const ya = yS(s0 + (r>0 ? 0.15 : 0)), yb = yS(s1 - (r<2 ? 0.15 : 0));
+    for (let j=0; j<xs.length-1; j++){
+      const xa = xs[j] + (j>0 ? 0.15 : 0), xb = xs[j+1] - (j<xs.length-2 ? 0.15 : 0);
+      prof(10,'osb','Roof OSB 18 mm (Dachschalung)', xa,xb,
+        [[yb,roofBot(yb)],[ya,roofBot(ya)],[ya,roofTop(ya)],[yb,roofTop(yb)]],
+        { layer:1, long:0, delay:r*0.35+j*0.12, lab: (r===1 && j===1) ? 'Roof OSB 18 mm (Dachschalung) 250 × 125' : null });
+    }
+  });
+  const F = { long:0, tag:'fascia', paint:'trim' };
+  box(10,'wood','Fascia (Stirnbrett)', -2.2,402.2, -32.2,-30, roofTop(-30)-14,roofTop(-30),
+    { ...F, ex:[0,-30,0], delay:1.3, lab:'Fascia (Stirnbrett) 2.2 × 14' });
+  box(10,'wood','Fascia (Stirnbrett)', -2.2,402.2, 330,332.2, roofTop(330)-14,roofTop(330),
+    { ...F, ex:[0,30,0], delay:1.4 });
+  [[-2.2,0,-30],[400,402.2,30]].forEach(([xa,xb,dx])=> prof(10,'wood','Fascia (Stirnbrett)', xa,xb,
+    [[-30,roofTop(-30)-14/COS],[330,roofTop(330)-14/COS],[330,roofTop(330)],[-30,roofTop(-30)]],
+    { ...F, long:1, ex:[dx,0,0], delay:1.5 }));
+}
+
+/* ---------- Step 11: bitumen strips (neeche se upar) ---------- */
+const NB = 4, BWID = 100, BOVL = 10, BOH = 3;      // 4 pattiyan, 10 cm overlap, 3 cm drip
+const bStrip = i => { const s0 = -BOH + i*(BWID-BOVL); return [s0, s0+BWID]; };
+{
+  for (let i=0; i<NB; i++){
+    const [s0,s1] = bStrip(i), ya = yS(s0), yb = yS(s1);
+    const lift = 0.05 + i*0.35, t = 0.35;
+    prof(11,'bitumen','Bitumen strip (Bitumen-Dachbahn)', -3,403,
+      [[yb,roofTop(yb)+lift],[ya,roofTop(ya)+lift],[ya,roofTop(ya)+lift+t],[yb,roofTop(yb)+lift+t]],
+      { layer:1+i, long:0, delay:i*1.1, dropDur:0.9, tag:'bit'+i, lab:`Patti ${i+1} (Bahn ${i+1}) — 100 cm` });
+  }
+}
+
+/* ---------- Step 12: wall cladding OSB 12 mm ---------- */
+{
+  const C = { tag:'clad', paint:'wall', layer:1 };
+  const FXr = [[-1.2,124.85],[125.15,249.85],[250.15,374.85],[375.15,401.2]];
+  FXr.forEach(([a,b],i)=>{
+    const o = { ...C, ex:[0,-30,0], long:2, delay:i*0.2 };
+    if (i===1){
+      box(12,'osb12','Wall OSB 12 mm (Wandplatte)', a,128, -1.2,0, FT-10,FT+220, o);
+      box(12,'osb12','Wall OSB 12 mm (Wandplatte)', 228,b, -1.2,0, FT-10,FT+220, o);
+      box(12,'osb12','Wall OSB 12 mm (Wandplatte)', 128,228, -1.2,0, FT+196,FT+220, { ...o, lab:'Door cut-out (Türausschnitt) 100 × 196' });
+      box(12,'osb12','Wall OSB 12 mm (Wandplatte)', 128,228, -1.2,0, FT-10,FT, o);
+    } else {
+      box(12,'osb12','Wall OSB 12 mm (Wandplatte)', a,b, -1.2,0, FT-10,FT+220,
+        { ...o, lab: i===0 ? 'OSB 12 mm (Wandplatte) 125 cm chaudi' : null });
+    }
+  });
+  FXr.forEach(([a,b],i)=> box(12,'osb12','Wall OSB 12 mm (Wandplatte)', a,b, 300,301.2, FT-10,FT+180,
+    { ...C, ex:[0,30,0], long:2, delay:0.9+i*0.15 }));
+  const SYr = [[0,124.85],[125.15,249.85],[250.15,300]];
+  [[-1.2,0,-30,0],[400,401.2,30,0.5]].forEach(([xa,xb,dx,dd])=> SYr.forEach(([a,b],i)=>
+    prof(12,'osb12','Wall OSB 12 mm (Wandplatte)', xa,xb, [[a,FT-10],[b,FT-10],[b,FT+H(b)],[a,FT+H(a)]],
+      { ...C, ex:[dx,0,0], long:2, delay:1.6+dd+i*0.15,
+        lab: (dx<0 && i===1) ? 'Side OSB — upar se tircha kata' : null })));
+}
+
+/* ---------- Step 13: door + Z-brace + hinges ---------- */
+const DOOR_PIVOT = [128.5, -1.45, 0];
+const HINGE_Z = [FT+20, FT+98, FT+176];
+{
+  box(13,'osb12','Door (Tür) — OSB 12 mm', 129,227, -1.2,0, FT+3,FT+193,
+    { grp:'door', paint:'wall', tag:'doorboard', long:2, layer:0, ex:[0,0,0], lab:'Door (Tür) 98 × 190' });
+  const B = { grp:'door', layer:1, ex:[0,22,0], long:0, paint:'trim' };
+  box(13,'wood','Z-brace rail (Querriegel)', 133,223, 0,2.2, FT+15,FT+25, { ...B, delay:0.5, lab:'Z-brace rail (Querriegel) 2.2 × 10' });
+  box(13,'wood','Z-brace rail (Querriegel)', 133,223, 0,2.2, FT+171,FT+181, { ...B, delay:0.65 });
+  const d0 = [137,FT+25], d1 = [219,FT+171];
+  rbox(13,'wood','Z-brace diagonal (Strebe)', [(d0[0]+d1[0])/2, 1.1, (d0[1]+d1[1])/2],
+    [Math.hypot(d1[0]-d0[0], d1[1]-d0[1]), 2.2, 10], [0, -Math.atan2(d1[1]-d0[1], d1[0]-d0[0]), 0],
+    { ...B, delay:0.85, lab:'Diagonal (Strebe): hinge side neeche → upar' });
+  HINGE_Z.forEach((z,i)=>{
+    box(13,'hinge','Strap hinge (Ladenband)', 128,170, -1.75,-1.2, z-2,z+2,
+      { grp:'door', layer:0, ex:[0,-16,0], delay:1.1+i*0.2, lab: i===0 ? 'Strap hinge (Ladenband) 40 cm' : null });
+    box(13,'hinge','Pintle (Kloben)', 119,128.2, -1.75,-1.2, z-3,z+3,
+      { layer:0, ex:[0,-16,0], delay:1.1+i*0.2, lab: i===2 ? 'Kloben (pintle)' : null });
+  });
+}
+
+/* =====================================================================
+   3. STEP TEXT (Roman Urdu) + camera + dimensions
+   ===================================================================== */
+const P11 = (s, off, x=-8) => { const y = yS(s); return [x, y, roofTop(y)+off]; };
+const STEPS = [
+ { t:'Zameen par nishaan (Abstecken)',
+   kya:'Shed ki jagah par 400 × 300 cm ka bahar wala khaka (outline) khoontiyon (Pflöcke) aur dori (Schnur) se banao.',
+   kyun:'Yeh poore shed ki buniyaad hai. Agar kone theek 90° ke na hon to farsh, deewarein aur chhat kuch bhi seedha fit nahi hoga. Ghalti abhi theek karna muft hai — baad mein bahut mehenga.',
+   how:['Pehla kona (aage-baayen) chuno aur khoonti gaado. Aage ki line par 400 cm naap kar doosri khoonti gaado aur dori baandho.',
+        '3-4-5 qaida: kone se ek line par 80 cm aur doosri par 60 cm nishaan lagao. Dono nishaanon ke beech theek 100 cm ho to kona 90° hai (narangi dashed tikon).',
+        'Side par 300 cm naap kar baqi do kone lagao aur khaka dori se band karo.',
+        'Dono diagonal (Diagonale) naapo — dono theek 500 cm hone chahiye (neeli dashed lines). Farq ho to khoontiyan khiskao jab tak dono barabar na hon.'],
+   fast:['Koi screw nahi','4–8 khoontiyan (Holzpflöcke)','Dori (Maurerschnur), measuring tape (Maßband) 5 m+, hathoda (Hammer)'],
+   tip:'300-400-500 bhi 3-4-5 hi hai (×100). Isi liye poore shed ka diagonal theek 500 cm aata hai!',
+   cam:[[-200,-430,520],[200,150,0]],
+   dims:()=>[[[0,-40,2],[400,-40,2],'400 cm',[0,1,0]], [[-40,0,2],[-40,300,2],'300 cm',[1,0,0]]] },
+
+ { t:'Foundation (Fundament): bajri + 9 plates',
+   kya:'9 jagah 40 × 40 cm aur 15 cm gehre gaddhe khodo, unhein bajri (Schotter) se bharo aur upar 40 × 40 × 5 cm ki concrete plates (Betonplatten) rakho.',
+   kyun:'Lakdi ko zameen ki nami se door rakhna zaroori hai warna woh sad jaati hai. Bajri paani ko neeche nikaal deti hai, aur plates shed ka wazan mazboot zameen par phailati hain.',
+   how:['Dori se 9 markaz (centres) mark karo: X = 20, 200, 380 aur Y = 4.5, 150, 295.5 cm.',
+        'Har jagah 40 × 40 cm, 15 cm gehra gaddha khodo.',
+        'Bajri bharo aur Stampfer (tamper) se khoob dabao — 5 cm ki teh, phir dabao, phir agli teh.',
+        'Plate rakho aur rubber hathode (Gummihammer) se thok kar level karo. Saari 9 plates ka top bilkul ek oonchai (Z = 5 cm) par ho — lambi seedhi lakdi (Richtlatte) + Wasserwaage se check karo.'],
+   fast:['Koi screw nahi','≈ 0.22 m³ bajri (Schotter 0/32)','9× Betonplatte 40 × 40 × 5','Spaten (spade), Stampfer, Wasserwaage, Gummihammer'],
+   tip:'Plates ka level sab se zaroori hai: yahan ki 1 cm ghalti chhat tak 1 cm ki ghalti ban jaati hai.',
+   cam:[[-120,-260,230],[200,150,-5]],
+   dims:()=>[[[20,-40,5],[200,-40,5],'180 cm',[0,1,0]], [[0,-28,5],[40,-28,5],'40 cm',[0,1,0]],
+             [[-30,4.5,-15],[-30,4.5,0],'15 cm',[1,0,0]], [[-30,40,0],[-30,40,5],'5 cm',[1,0,0]]] },
+
+ { t:'Skids (Unterbalken) + bitumen patti',
+   kya:'Har plate par kaali bitumen patti (Bitumenbahn) rakho, aur us ke upar 3 mote kanthölzer — 9 × 9 cm, 400 cm lambe, X ki taraf.',
+   kyun:'Skids farsh ka saara wazan plates par baant-te hain. Bitumen patti concrete ki nami ko lakdi tak chadhne se rokti hai — jaise joote ke andar plastic ki teh.',
+   how:['Bitumen se 9 tukde 40 × 12 cm kaato aur har plate ke beech mein rakho.',
+        'Skids rakho: markaz Y = 4.5, 150 aur 295.5 cm. Bahar wale skids ka bahar ka kinaara Y = 0 aur Y = 300 par.',
+        'Teeno skids parallel aur ek level par hon — Richtlatte aadi rakh kar check karo.',
+        'Phir se dono diagonal naapo: 500 cm.'],
+   fast:['Is step mein screw nahi — skids apne wazan se tikte hain','9× bitumen patti 40 × 12','Lakdi: KDI (kesseldruckimprägniert = pressure-treated)'],
+   tip:'"Explode" dabao — skids upar uthenge aur neeche ki kaali patti saaf nazar aayegi.',
+   cam:[[-130,-280,250],[200,150,5]],
+   dims:()=>[[[0,-30,14],[400,-30,14],'400 cm',[0,1,0]], [[-22,-10,5],[-22,-10,14],'9 cm',[1,0,0]]] },
+
+ { t:'Farsh ka dhaancha (Bodenrahmen)',
+   kya:'2 rims 400 cm (aage aur peeche) aur 9 joists 288 cm (beech mein) se 400 × 300 ka frame banao, Z = 14 se 22 cm.',
+   kyun:'Joists OSB ko neeche se sahara dete hain. Takreeban har 50 cm par ek joist — is se zyada faasla ho to chalne par farsh lachakta hai.',
+   how:['Dono rims skids ke upar rakho: aage Y 0–6, peeche Y 294–300.',
+        'Joists ke left kinaare mark karo: X = 0, 47, 97, 147, 197, 247, 297, 347, 394.',
+        'Har joist rims ke beech fit karo; rim ke bahar se 2 screws joist ke end mein (pehle 4 mm pilot hole).',
+        'Diagonal check karo (500 cm), phir frame ko skids se angle brackets se baandho.'],
+   fast:['36× Holzschraube 5 × 120 mm (2 har joist end par)','≈ 12× Winkelverbinder (angle bracket) 70 mm + Ankernagel/Schraube 4 × 40'],
+   tip:'Joist "Joints" mode mein Joint 2 aur 3 dekho — screws andar kaise jaate hain, x-ray mein.',
+   cam:[[-150,-300,320],[200,150,15]],
+   dims:()=>[[[100,-25,22],[150,-25,22],'50 cm',[0,1,0]], [[425,6,22],[425,294,22],'288 cm',[1,0,0]], [[-22,-10,14],[-22,-10,22],'8 cm',[1,0,0]]] },
+
+ { t:'Farsh ka OSB (18 mm)',
+   kya:'18 mm OSB boards (250 × 67.5 cm) frame par lambai mein X ki taraf bichhao; har doosri line ke jor shift (staggered).',
+   kyun:'Staggered jor ka matlab koi bhi lambi kamzor line nahi banti. Har board ka chhota kinaara hamesha kisi joist ke beech mein khatam ho — warna kinaara hawa mein latakta hai.',
+   how:['Line 1: poora board 0–250, phir tukda 250–400 (150 cm). Jor X = 250 wale joist ke beech par.',
+        'Line 2: pehle 150 cm ka tukda (0–150), phir poora board 150–400. Jor X = 150 wale joist par.',
+        'Isi tarah line 3 aur 4. Aakhri line sirf 30 cm chaudi — board lambai mein kaat lo.',
+        'Screws: kinaaron par har 15 cm, beech ke joists par har 30 cm, kinaare se 1 cm andar.',
+        'Ab farsh ka top FT = 23.8 cm hai — aage ki saari oonchaiyan isi se naapi jaati hain.'],
+   fast:['≈ 250× Spanplattenschraube 4.5 × 50 mm','Optional: Holzleim (wood glue) tongue & groove (Nut/Feder) mein'],
+   cam:[[-150,-320,380],[200,150,20]],
+   dims:()=>[[[0,-20,FT],[250,-20,FT],'250 cm',[0,1,0]], [[-20,0,FT],[-20,67.5,FT],'67.5 cm',[1,0,0]], [[-45,-25,0],[-45,-25,FT],'FT 23.8 cm',[1,0,0]]] },
+
+ { t:'Pichhli deewar (Rückwand) — 180 cm',
+   kya:'Pichhli deewar ka frame farsh par leta kar banao: bottom plate, 8 studs (168 cm), top plate. Phir use utha kar peeche ke kinaare par khada karo.',
+   kyun:'Farsh par banana aasaan aur seedha hai — screws upar se aaraam se lagte hain. Peeche ki deewar neechi (180 cm) hai kyunke chhat peeche ki taraf jhukti hai, taake baarish ka paani peeche gire.',
+   how:['Dono plates (400 cm) saath rakh kar stud ke markaz mark karo: 3, 62.5, 125, 187.5, 250, 312.5, 375, 397.',
+        '8 studs (168 cm) plates ke beech rakho; har end par plate ke through 2 screws.',
+        'Frame ke dono diagonal barabar karo (square).',
+        'Do log deewar uthao (animation dekho) aur bottom plate ko Y 294–300 par rakho.',
+        'Bottom plate ko farsh mein screw karo (har ≈ 50 cm) aur aarzi tirchi patti (Hilfsstrebe) se seedha khada rakho.'],
+   fast:['32× Holzschraube 5 × 100 (studs ↔ plates)','8× Holzschraube 6 × 120 (bottom plate ↔ farsh)','1–2 aarzi brace (koi bhi patti)'],
+   tip:'Akele mat uthao — deewar bhari hai aur hawa se gir sakti hai.',
+   cam:[[-170,-250,360],[200,220,90]],
+   dims:()=>[[[-20,312,FT],[-20,312,FT+180],'180 cm',[1,0,0]], [[62.5,312,FT+192],[125,312,FT+192],'62.5 cm',[0,0,1]]] },
+
+ { t:'Aage ki deewar (Vorderwand) + darwaza — 220 cm',
+   kya:'220 cm oonchi front wall banao jis mein 100 cm chauda aur 196 cm ooncha darwaze ka khula hissa ho. Phir khada karo.',
+   kyun:'Header (Sturz) darwaze ke upar ka wazan side studs tak pahunchata hai. Block (Füllholz) header aur top plate ke beech ki khaali jagah bharta hai. Darwaze mein bottom plate kaat di jaati hai taake thokar na lage.',
+   how:['Plates par mark karo: studs 3, 62.5, 125, 231, 250, 312.5, 375, 397 aur door opening X 128–228.',
+        '8 studs (208 cm) lagao. Darwaze ke dono taraf wale studs 125 aur 231 par hain.',
+        'Header (100 cm) ko FT se 196–202 cm par studs ke beech screw karo; 12 cm ka block X = 178 par header ke upar.',
+        'Bottom plate ko abhi poora rehne do; deewar khadi karke screw karne ke baad 128–228 wala hissa aari se kaato — is tarah frame seedha rehta hai.',
+        'Khada karo, Y 0–6 par rakho, farsh mein screw karo aur aarzi brace lagao.'],
+   fast:['36× Holzschraube 5 × 100','4× Holzschraube 5 × 120 (stud ke through header mein)','2× 5 × 100 (top plate → block)','8× Holzschraube 6 × 120 (bottom plate ↔ farsh)'],
+   tip:'Zyada mazbooti chahiye? Header ke neeche dono taraf ek extra chhota stud (jack stud / Zwischenständer) lagao — phir header screws par nahi, lakdi par tikta hai.',
+   cam:[[520,-430,330],[200,60,110]],
+   dims:()=>[[[-20,-20,FT],[-20,-20,FT+220],'220 cm',[1,0,0]], [[128,-22,FT+100],[228,-22,FT+100],'100 cm',[0,0,1]], [[240,-22,FT],[240,-22,FT+196],'196 cm',[1,0,0]]] },
+
+ { t:'Side ki deewarein (Seitenwände) — tirchi top plate',
+   kya:'Dono side walls (288 cm lambi) front aur back wall ke beech fit karo. Inki top plate tirchi hai: aage 220 cm, peeche 180 cm.',
+   kyun:`Yahi dhalwaan (≈ ${fDeg}°) chhat ko jhukaao deti hai. Isi liye har stud ki lambai alag hai aur upar se ≈ 8° par kata hota hai, taake tirchi plate poori tarah baithe.`,
+   how:['Bottom plate (288 cm) front aur back wall ke beech: X 0–6 (baayen) aur 394–400 (daayen).',
+        'Studs Y = 9, 62.5, 125, 187.5, 250, 291 par. Kaatne ki lambai neeche table mein hai.',
+        `Har stud ka top Kappsäge (miter saw) se ${fDeg}° par kaato — lamba kinaara aage (darwaze) ki taraf.`,
+        `Tirchi top plate (≈ ${f1(288/COS)} cm) studs ke upar screw karo — iska upar ka kinaara H(y) = 220 − (y − 6) · 40/294 follow karta hai.`,
+        'Side wall ko front aur back ke kone wale studs se 3 screws se joro. Ab aarzi braces hata sakte ho.'],
+   extra:()=>`<h3>Stud kaatne ki lambai (Zuschnitt)</h3><table class="cut"><tr><th>Y markaz</th><th>Lamba kinaara</th><th>Chhota kinaara</th></tr>${
+     sideCut.map(s=>`<tr><td>${s.yc}</td><td>${f1(s.long)} cm</td><td>${f1(s.short)} cm</td></tr>`).join('')}</table>`,
+   fast:['≈ 28× Holzschraube 5 × 100 (har wall)','6× Holzschraube 6 × 120 (kone, har wall)','4× Holzschraube 6 × 120 (bottom plate ↔ farsh, har wall)'],
+   cam:[[-330,-160,330],[150,150,120]],
+   dims:()=>[[[-22,6,FT],[-22,6,FT+220],'220 cm',[0,1,0]], [[-22,294,FT],[-22,294,FT+180],'180 cm',[0,1,0]], [[-22,6,FT-6],[-22,294,FT-6],'288 cm',[0,0,1]]] },
+
+ { t:'Rafters (Dachsparren) + metal brackets',
+   kya:`8 rafters (6 × 12 cm, ≈ ${Math.round(RAF_LEN)} cm) studs ke theek upar rakho — aage aur peeche 30 cm bahar latakte hue (overhang).`,
+   kyun:'Rafters chhat ka dhaancha hain — OSB aur bitumen in par tikte hain. Overhang baarish ka paani deewaron se door girata hai. Metal brackets (Sparrenpfettenanker) toofan mein chhat ko udne se rokte hain.',
+   how:[`Rafters 365 cm kaato; dono siron ko ${fDeg}° par seedha (vertical) kaato taake fascia baad mein seedha lage.`,
+        'Top plates par markaz mark karo: 3, 62.5, 125, 187.5, 250, 312.5, 375, 397 (studs ke theek upar).',
+        'Pehle dono kinaare wale rafters lagao, un ke beech dori taano, phir baqi rafters dori ke hisaab se.',
+        'Har rafter ke dono taraf, aage aur peeche, ek Sparrenpfettenanker; har bracket mein Ankernägel.'],
+   fast:['28× Sparrenpfettenanker (kinaare wale 2 rafters par sirf andar ki taraf, kyunke bahar cladding aati hai)','≈ 280× Ankernagel 4 × 40 (Kammnagel)'],
+   cam:[[-260,-380,560],[200,150,220]],
+   dims:()=>[[[-15,-30,rafBot(-30)-10],[-15,0,rafBot(-30)-10],'30 cm',[0,0,1]],
+             [[-15,-30,roofBot(-30)+14],[-15,330,roofBot(330)+14],`≈ ${f1(RAF_LEN)} cm · ${fDeg}°`,[0,0,1]]] },
+
+ { t:'Chhat ka OSB (Dachschalung) + Stirnbretter',
+   kya:'Rafters ke upar 18 mm OSB, aur chhat ke chaaron kinaaron par fascia boards (Stirnbretter) 2.2 × 14 cm.',
+   kyun:'OSB bitumen ke liye saaf aur mazboot sataah (surface) banata hai. Fascia rafters ke kate hue siron ko baarish aur dhoop se bachata hai aur chhat ko saaf kinaara deta hai.',
+   how:['Neeche (peeche) se shuru: pehli line 250 + 150 cm boards; jor hamesha kisi rafter ke beech par.',
+        'Doosri line ke jor shift karo (187.5 wale rafter par), teesri phir pehli jaisi; boards ke beech 2–3 mm gap.',
+        'Har board rafters mein screw karo: kinaaron par har 15 cm, beech mein har 30 cm.',
+        'Fascia: aage aur peeche lambe boards, sides par tirchi. Upar ka kinaara OSB ke barabar; aage/peeche wale boards side walon ke siron ko dhakte hain.'],
+   fast:['≈ 200× Spanplattenschraube 4.5 × 50','≈ 30× Edelstahl (stainless) Schraube 4 × 50 (fascia)'],
+   cam:[[-260,-420,520],[200,150,220]],
+   dims:()=>[[[-10,-32.2,roofTop(-30)-14],[-10,-32.2,roofTop(-30)],'14 cm',[1,0,0]], [P11(0,4,-6),P11(125,4,-6),'125 cm',[0,0,1]]] },
+
+ { t:'Bitumen pattiyan (Bitumen-Dachbahn) — neeche se upar',
+   kya:'100 cm chaudi kaali bitumen pattiyan X ki taraf bichhao — sab se neeche (peeche) wale kinaare se shuru karke upar ki taraf.',
+   kyun:'Har nayi patti pichhli patti ke upar 10 cm chadhti hai — bilkul khaprail (Dachziegel) ya machhli ke chhilkon ki tarah. Is tarah paani hamesha upar wali patti se neeche wali par behta hai, jor ke andar nahi. Upar se shuru karoge to paani jor mein ghus jayega!',
+   how:['Patti 1: peeche ke kinaare par, 3 cm fascia se bahar latakti hui (drip).',
+        'Upar wale kinaare par har 10 cm par Dachpappstift (chaude sar wali keel) — yeh keelein agli patti ke neeche chhup jaati hain.',
+        'Patti 2: patti 1 par 10 cm chadha kar; overlap mein Kaltkleber (bitumen gond).',
+        'Isi tarah patti 3 aur 4. Aakhri patti aage ke kinaare par fascia ke upar mod kar keelein lagao.',
+        'Side ke kinaaron par bhi patti fascia par mod kar keelein lagao.'],
+   fast:['≈ 250× Dachpappstift 2.8 × 20 (galvanised, chauda sar)','1 dabba Bitumen-Kaltkleber','4× patti 100 × ≈ 406 cm'],
+   tip:`Dhyan (correction): chhat ki dhalwaan wali lambai ≈ ${f1(RAF_LEN)} cm hai. 100 cm pattiyan 10 cm overlap ke saath: 4 pattiyan = 370 cm — kaafi hain. 5 pattiyan sirf tab chahiye jab overlap ≈ 30 cm rakho. Is liye yahan 4 dikhayi hain.`,
+   cam:[[-220,720,640],[200,170,225]],
+   dims:()=>[[P11(-3,4),P11(97,4),'100 cm',[0,0,1]], [P11(87,8,-20),P11(97,8,-20),'10 cm overlap',[0,0,1]]] },
+
+ { t:'Deewaron ka OSB (12 mm) + darwaze ka cut',
+   kya:'Saari deewaron ke bahar 12 mm OSB boards (125 cm chaude) khade (vertical) lagao; darwaze ki jagah kaat do.',
+   kyun:'Cladding deewar ko baarish aur hawa se bachati hai aur frame ko sakht karti hai — tircha hilne (racking) se rokti hai. 3 mm gap is liye ke OSB nami mein phoolta hai.',
+   how:['Board ka neeche ka kinaara FT se 10 cm neeche — yeh floor rim ko dhakta hai, paani andar nahi jaata.',
+        'Har jor kisi stud ke beech mein (X = 125, 250, 375): dono boards ko 3 cm lakdi milti hai; beech mein 3 mm gap (spacer).',
+        'Screws: kinaaron par har 15 cm, beech wale studs par har 30 cm, kinaare se 1 cm andar.',
+        'Darwaze wala board: opening (100 × 196) ko Stichsäge / Handkreissäge se saaf kaato — yeh tukda darwaza banega, sambhal ke rakho!',
+        'Side walls ke boards ka upar ka kinaara tirchi top plate ke saath kaato.'],
+   fast:['≈ 350× Spanplattenschraube 4 × 40','3 mm spacer (jaise 3 mm plywood ka tukda)'],
+   tip:'Kone par aage/peeche wale boards 1.2 cm bahar nikalte hain aur side boards ka kinaara dhak lete hain.',
+   cam:[[-320,-440,300],[200,150,120]],
+   dims:()=>[[[-1.2,-15,FT+232],[124.85,-15,FT+232],'125 cm',[0,0,1]], [[-18,-5,FT-10],[-18,-5,FT],'10 cm',[1,0,0]], [[128,-15,FT+100],[228,-15,FT+100],'100 cm',[0,0,1]]] },
+
+ { t:'Darwaza (Tür): Z-brace + 3 hinges',
+   kya:'Kata hua OSB tukda (98 × 190) darwaza banega: andar ki taraf Z-brace lagao aur left side par 3 strap hinges (Ladenband) se latkao.',
+   kyun:'Akela OSB tukda waqt ke saath latak (sag) jaata hai. Z-brace use sakht banata hai: diagonal hinge wali taraf neeche se doosri taraf upar jaata hai — is tarah darwaze ka wazan diagonal ko dabata (compression) hai aur kona neeche nahi girta.',
+   how:['Andar ki taraf 2 horizontal boards (Querriegel) 2.2 × 10 cm: upar aur neeche, kinaare se ≈ 12 cm.',
+        'Diagonal (Strebe): hinge wale neeche kone se opposite upar kone tak. Ulta lagaya to kaam nahi karega!',
+        'Braces ko gond + 4 × 30 screws se andar se joro (screws OSB ke paar na niklein).',
+        '3 strap hinges bahar ki taraf, horizontal boards ki oonchai par; Schlossschrauben (carriage bolts) poore darwaze ke paar.',
+        'Kloben (pintle) stud 125 mein; darwaze ke chaaron taraf ≈ 1 cm gap. Daayen taraf latch (Riegel).'],
+   fast:['3× Ladenband 400 mm + 3× Kloben','9× Schlossschraube M6 × 50 + washer + nut','≈ 24× Schraube 4 × 30 (brace)','6× Schraube 5 × 60 (Kloben)'],
+   tip:'"🚪" button se darwaza khol/band karo — andar ka Z-brace dekho.',
+   cam:[[430,-380,210],[135,-50,105]],
+   dims:()=>[[[129,-25,FT+205],[227,-25,FT+205],'98 cm',[0,0,1]], [[112,-25,FT+3],[112,-25,FT+193],'190 cm',[1,0,0]]] },
+
+ { t:'Mubarak ho! Shed tayyar (Fertig) + rang',
+   kya:'Shed tayyar hai! Ab bahar ke OSB par mausam-proof rang (Wetterschutzfarbe) karo. Neeche rang chuno.',
+   kyun:'OSB nami se phoolta aur kharab hota hai. Achha rang (2 coat) isko saalon tak bachata hai. OSB ke kinaare sab se kamzor hain — paani wahin se andar jaata hai.',
+   how:['Kharab jagah halki si sand karo aur dhool saaf karo.',
+        'Primer (Grundierung) ka ek coat.',
+        'Pehle saare kinaare (edges) aur jor rango, phir poori sataah — 2 coat.',
+        'Fascia aur darwaze ke frame ko alag rang (jaise safed) se.',
+        'Saal mein ek baar chhat aur rang check karo.'],
+   fast:['≈ 5 L Wetterschutzfarbe (OSB ke liye)','1–2 L primer','Brush + roller'],
+   paint:true,
+   cam:[[-300,-480,330],[200,150,120]],
+   dims:()=>[[[0,-60,0],[400,-60,0],'400 cm',[0,1,0]], [[440,0,0],[440,300,0],'300 cm',[1,0,0]],
+             [[-60,-32,0],[-60,-32,roofTop(-30)],`${f1(roofTop(-30))} cm`,[1,0,0]]] },
+];
+
+const PAINTS = [
+  { n:'Schwedenrot (laal)', c:0x9a2f22 }, { n:'Anthrazit (grey)', c:0x464b50 },
+  { n:'Salbei (hara)', c:0x7f9573 }, { n:'Nordic Blau', c:0x4b6d8c }, { n:'Bina rang (OSB)', c:null },
+];
+
+/* =====================================================================
+   4. JOINTS — zoomed close-ups
+   ===================================================================== */
+const sc = (p, dir, len, d=0.5) => ({ p, dir, len, d });
+const JOINTS = [
+ { t:'Plate + bitumen + skid', upTo:4, target:[20,4.5,7], off:[-60,-70,38], r:28,
+   kya:'Concrete plate ke upar kaali bitumen patti, aur us ke upar skid (Unterbalken). Lakdi kahin bhi concrete ko nahi chhooti.',
+   how:['Plate bilkul level ho (Wasserwaage).','Bitumen patti skid se chaudi (12 cm) kaato — har taraf 1.5 cm bahar dikhe.','Skid ko patti ke upar rakho — screw zaroori nahi, wazan kaafi hai.','Tez hawa wali jagah: angle bracket + Betonschraube se plate se baandh do.'],
+   fast:['Zaroori nahi','Optional: 2× Winkelverbinder + Betonschraube 7.5 × 60'], screws:[] },
+ { t:'Joist ↔ Rim (Balken-Stoß)', upTo:4, target:[100,3,18], off:[-28,-40,22], r:16, xray:['rim'],
+   kya:'Rim ke bahar se 2 lambe screws seedhe joist ke sire (end) mein jaate hain (peela = screw, x-ray view).',
+   how:['Joist ko rim se dabao; dono ka upar ka kinaara flush (barabar).','Pehle 4 mm pilot hole (Vorbohren) — lakdi nahi phatti.','2× screw 5 × 120: ek 16 cm, ek 20 cm oonchai par.','Har joist par yahi — aage aur peeche dono rims par.'],
+   fast:['2× Holzschraube 5 × 120 (Teilgewinde) har jor','Optional: Balkenschuh (joist hanger) 60 × 80'],
+   screws:[sc([100,-0.1,16],[0,1,0],12), sc([100,-0.1,20],[0,1,0],12)] },
+ { t:'Frame ↔ skid (Winkelverbinder)', upTo:4, target:[103,150,15], off:[55,-55,30], r:14,
+   kya:'Ek metal angle bracket (Winkelverbinder) joist ki side aur skid ke upar — frame ko skids se baandhta hai taake hawa mein na khiske.',
+   how:['Bracket ko joist aur skid ke kone mein dabao.','Upar wali leg: 2–3 screws joist mein.','Neeche wali leg: 2 screws skid mein.','Har joist ke beech wale skid par ek bracket kaafi hai.'],
+   fast:['1× Winkelverbinder 70 mm','4–5× Ankernagel / Schraube 4 × 40'],
+   extras:[[103,103.3,146,154,14,21],[103,110,146,154,14,14.3]],
+   screws:[sc([103.3,148,17.5],[-1,0,0],4,0.4), sc([103.3,152,17.5],[-1,0,0],4,0.4), sc([103.3,150,20],[-1,0,0],4,0.4),
+           sc([107,148,14.3],[0,0,-1],4,0.4), sc([107,152,14.3],[0,0,-1],4,0.4)] },
+ { t:'Stud ↔ bottom plate (Ständer auf Schwelle)', upTo:6, target:[62.5,297,FT+5], off:[45,-60,28], r:14, xray:['plate'],
+   kya:'Har stud plate ke neeche se 2 screws se joda jaata hai (deewar leti hui thi, is liye neeche se aasaan tha). Plate phir farsh mein screw hoti hai.',
+   how:['Stud ko plate par mark ki hui line par rakho.','Plate ke neeche se 2× 5 × 100 stud ke sire mein.','Deewar khadi karne ke baad plate ko 6 × 120 se farsh/rim mein (har 50 cm).'],
+   fast:['2× Holzschraube 5 × 100 har stud end','Plate ↔ farsh: 6 × 120 har ≈ 50 cm'],
+   screws:[sc([61,297,FT-0.1],[0,0,1],10), sc([64,297,FT-0.1],[0,0,1],10), sc([90,297,FT+6],[0,0,-1],12,0.6)] },
+ { t:'Kona: front ↔ side wall (Ecke)', upTo:8, target:[3,6,FT+110], off:[120,150,110], r:120, xray:["sidestud"],
+   kya:'Side wall ka pehla stud (Y 6–12) front wall ke kone wale stud (Y 0–6) se seedha lagta hai aur 3 screws se joda jaata hai.',
+   how:['Dono walls ke upar ke kinaare aur bahar ka kinaara barabar karo.','Clamp (Zwinge) se dabao.','3× screw 6 × 120 — neeche, beech, upar.'],
+   fast:['3× Holzschraube 6 × 120 har kona'],
+   screws:[sc([3,12.1,FT+30],[0,-1,0],12,0.6), sc([3,12.1,FT+100],[0,-1,0],12,0.6), sc([3,12.1,FT+170],[0,-1,0],12,0.6)] },
+ { t:'Darwaze ka header (Sturz) + block', upTo:8, target:[178,3,FT+205], off:[35,85,-5], r:58,
+   kya:'Header (100 cm) dono door studs ke beech, aur us ke upar 12 cm block top plate tak. Screws studs ke through header ke siron mein.',
+   how:['Header ko FT se 196 cm par mark karo, Wasserwaage se seedha.','Har taraf stud ke through 2× 5 × 120 header mein.','Block ko top plate ke upar se 2× 5 × 100 se.','Mazbooti ke liye: dono taraf jack stud (Zwischenständer) header ke neeche.'],
+   fast:['4× Holzschraube 5 × 120','2× Holzschraube 5 × 100'],
+   screws:[sc([121.9,3,FT+198],[1,0,0],12), sc([121.9,3,FT+200.5],[1,0,0],12), sc([234.1,3,FT+198],[-1,0,0],12), sc([234.1,3,FT+200.5],[-1,0,0],12),
+           sc([175,3,FT+220.1],[0,0,-1],10), sc([181,3,FT+220.1],[0,0,-1],10)] },
+ { t:'Tirchi top plate ↔ stud (8° cut)', upTo:8, target:[3,125,FT+H(125)-6], off:[70,-55,18], r:14,
+   kya:`Stud ka top ${fDeg}° par kata hai, is liye tirchi plate us par poori tarah baithti hai — koi khaali jagah nahi.`,
+   how:[`Kappsäge ko ${fDeg}° par set karo.`,'Lamba kinaara aage (darwaze) ki taraf rakho.','Plate ke upar se 2× 5 × 100 stud mein.'],
+   fast:['2× Holzschraube 5 × 100 har stud'],
+   screws:[sc([3,123.5,FT+H(123.5)+0.1],[0,0,-1],11), sc([3,126.5,FT+H(126.5)+0.1],[0,0,-1],11)] },
+ { t:'Rafter ↔ top plate (Sparrenpfettenanker)', upTo:9, target:[127,5,FT+219], off:[40,48,-22], r:12,
+   kya:'L-shape metal bracket: ek leg rafter ki side par, doosri leg top plate ke andar wale chehre par. Chhat ko hawa mein udne se rokta hai.',
+   how:['Bracket ko rafter aur plate ke kone mein dabao.','Har leg ke har sooraakh (hole) mein ek Ankernagel.','Rafter ke dono taraf ek-ek bracket (kinaare wale rafters par sirf andar).'],
+   fast:['2× Sparrenpfettenanker har jagah','≈ 10× Ankernagel 4 × 40 har bracket'],
+   screws:[sc([128.4,2,FT+223],[-1,0,0],4,0.4), sc([128.4,4,FT+223],[-1,0,0],4,0.4), sc([128.4,2,FT+226.5],[-1,0,0],4,0.4), sc([128.4,4,FT+226.5],[-1,0,0],4,0.4),
+           sc([131,6.4,FT+218],[0,-1,0],4,0.4), sc([134,6.4,FT+218],[0,-1,0],4,0.4), sc([131,6.4,FT+215.5],[0,-1,0],4,0.4), sc([134,6.4,FT+215.5],[0,-1,0],4,0.4)] },
+ { t:'Chhat ka kinaara: OSB + fascia', upTo:10, target:[3,-28,roofTop(-30)-6], off:[-55,-50,14], r:16,
+   kya:'Roof OSB rafters par screw hota hai; fascia (Stirnbrett) rafters ke kate hue siron par — upar ka kinaara OSB ke barabar.',
+   how:['OSB screws 4.5 × 50 har 15 cm kinaare par.','Fascia ko rafter ke sire mein 2× 4 × 50 (stainless).','Kone par aage wala fascia side wale ka sira dhakta hai.'],
+   fast:['Spanplattenschraube 4.5 × 50','Edelstahl Schraube 4 × 50'],
+   screws:[sc([3,-24,roofTop(-24)+0.1],[0,0,-1],5), sc([3,-10,roofTop(-10)+0.1],[0,0,-1],5), sc([62.5,-24,roofTop(-24)+0.1],[0,0,-1],5),
+           sc([3,-32.3,roofTop(-30)-4],[0,1,0],5), sc([3,-32.3,roofTop(-30)-9],[0,1,0],5)] },
+ { t:'Bitumen overlap (Überlappung 10 cm)', upTo:11, target:[200,yS(92),roofTop(yS(92))], off:[-30,90,55], r:40, xray:['bit1'],
+   kya:'Patti 2 patti 1 ke upar 10 cm chadhti hai. Patti 1 ki keelein (nails) isi overlap mein hain — is liye patti 2 ke neeche chhup jaati hain aur paani unhein nahi chhoo sakta.',
+   how:['Patti 1 ke upar wale kinaare se 5 cm neeche, har 10 cm par keel.','Overlap mein Kaltkleber lagao.','Patti 2 rakho aur dabao — 10 cm overlap.'],
+   fast:['Dachpappstift 2.8 × 20 har 10 cm','Bitumen-Kaltkleber'],
+   screws:[180,190,200,210,220].map(x=>{ const y=yS(92); return sc([x,y,roofTop(y)+0.5],[0,0,-1],2.2,0.35); }) },
+ { t:'OSB jor stud par (3 mm Fuge)', upTo:12, target:[125,-1,FT+120], off:[-18,-75,22], r:30, xray:['clad'],
+   kya:'Do OSB boards ka jor stud ke theek beech mein: har board ko 3 cm lakdi milti hai, aur beech mein 3 mm gap.',
+   how:['3 mm spacer jor mein rakho.','Screws kinaare se 1 cm andar, har 15 cm.','Gap ko khula rehne do — rang karte waqt kinaare bhi rango.'],
+   fast:['Spanplattenschraube 4 × 40 har 15 cm'],
+   screws:[75,90,105,120,135,150,165].flatMap(z=>[sc([123.6,-1.3,FT+z],[0,1,0],4,0.4), sc([126.4,-1.3,FT+z],[0,1,0],4,0.4)]) },
+ { t:'Darwaza: Z-brace + Ladenband', upTo:13, target:[148,0,FT+40], off:[-30,-80,28], r:32, xray:['doorboard'],
+   kya:'Hinge ka strap bahar se, darwaza (OSB) beech mein, Querriegel andar — teeno carriage bolts se ek saath kase hue. Diagonal neeche hinge side se shuru hota hai.',
+   how:['Bolt ke liye 6 mm sooraakh teeno teh ke paar.','Bahar se Schlossschraube M6 × 50, andar washer + nut.','Kloben ko 5 × 60 se stud 125 mein.'],
+   fast:['3× Schlossschraube M6 × 50 har hinge','2× Schraube 5 × 60 har Kloben','Schraube 4 × 30 (brace ↔ OSB)'],
+   screws:[sc([140,-1.8,FT+20],[0,1,0],4.8,0.6), sc([152,-1.8,FT+20],[0,1,0],4.8,0.6), sc([164,-1.8,FT+20],[0,1,0],4.8,0.6),
+           sc([123,-1.8,FT+18.5],[0,1,0],6), sc([123,-1.8,FT+21.5],[0,1,0],6),
+           sc([180,2.25,FT+17],[0,-1,0],3,0.4), sc([200,2.25,FT+23],[0,-1,0],3,0.4), sc([150,2.25,FT+53],[0,-1,0],3,0.4)] },
+];
+
+/* =====================================================================
+   5. THREE.JS SETUP
+   ===================================================================== */
+const stage = document.getElementById('stage');
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias:true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xdbe7f1);
+const camera = new THREE.PerspectiveCamera(42, 1, 2, 20000);
+camera.up.set(0,0,1);
+camera.position.set(-200,-430,520);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true;
+controls.dampingFactor = 0.08;
+controls.maxPolarAngle = Math.PI * 0.62;
+controls.minDistance = 15; controls.maxDistance = 3000;
+controls.target.set(200,150,0);
+
+const hemi = new THREE.HemisphereLight(0xffffff, 0x8a7a62, 1.35); hemi.position.set(0,0,1); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xffffff, 2.1);
+sun.position.set(-250,-450,750); sun.target.position.set(200,150,0);
+sun.castShadow = true; sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera, { left:-450, right:450, top:450, bottom:-450, near:10, far:2500 });
+sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.6;
+scene.add(sun, sun.target);
+
+/* ---------- procedural textures ---------- */
+function rng(seed){ return function(){ seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function canvasTex(w,h,draw,rep){
+  const c = document.createElement('canvas'); c.width=w; c.height=h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep[0], rep[1]);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+const TEX = {
+  wood: canvasTex(256,256,(g,w,h)=>{ const r=rng(3); g.fillStyle='#ddb27c'; g.fillRect(0,0,w,h);
+    for(let i=0;i<70;i++){ const y=r()*h, a=0.08+r()*0.22; g.strokeStyle=`rgba(${110+r()*40|0},${60+r()*25|0},25,${a})`; g.lineWidth=0.6+r()*2.2;
+      g.beginPath(); g.moveTo(0,y); for(let x=0;x<=w;x+=16) g.lineTo(x, y+Math.sin(x/40+i)*2.2*r()); g.stroke(); } }, [1/140,1/28]),
+  osb: canvasTex(512,512,(g,w,h)=>{ const r=rng(7); g.fillStyle='#d3ac72'; g.fillRect(0,0,w,h);
+    for(let i=0;i<1100;i++){ g.save(); g.translate(r()*w,r()*h); g.rotate(r()*Math.PI);
+      const l=40+r()*30; g.fillStyle=`hsla(${30+r()*12},${40+r()*25}%,${42+r()*32}%,0.75)`; g.fillRect(-l/2,-5,l,6+r()*8); g.restore(); } }, [1/90,1/90]),
+  paint: canvasTex(512,512,(g,w,h)=>{ const r=rng(7); g.fillStyle='#f4f4f4'; g.fillRect(0,0,w,h);
+    for(let i=0;i<900;i++){ g.save(); g.translate(r()*w,r()*h); g.rotate(r()*Math.PI);
+      const l=40+r()*30; g.fillStyle=`rgba(0,0,0,${0.02+r()*0.05})`; g.fillRect(-l/2,-5,l,6+r()*8); g.restore(); } }, [1/90,1/90]),
+  concrete: canvasTex(256,256,(g,w,h)=>{ const r=rng(11); g.fillStyle='#aeaca7'; g.fillRect(0,0,w,h);
+    for(let i=0;i<2500;i++){ g.fillStyle=`rgba(${r()<.5?0:255},${r()<.5?0:255},${r()<.5?0:255},0.06)`; g.fillRect(r()*w,r()*h,2,2);} }, [1/40,1/40]),
+  gravel: canvasTex(256,256,(g,w,h)=>{ const r=rng(5); g.fillStyle='#8e8a82'; g.fillRect(0,0,w,h);
+    for(let i=0;i<500;i++){ const c=110+r()*110|0; g.fillStyle=`rgb(${c},${c-4},${c-10})`; g.beginPath(); g.ellipse(r()*w,r()*h,3+r()*7,2+r()*5,r()*3,0,7); g.fill(); } }, [1/25,1/25]),
+  grass: canvasTex(256,256,(g,w,h)=>{ const r=rng(9); g.fillStyle='#86ac64'; g.fillRect(0,0,w,h);
+    for(let i=0;i<3000;i++){ g.fillStyle=`rgba(${40+r()*60|0},${100+r()*60|0},${30+r()*30|0},0.35)`; g.fillRect(r()*w,r()*h,1.5,4);} }, [1/150,1/150]),
+};
+
+/* ---------- materials (kind × state) ---------- */
+const BASE = {
+  wood:{ map:'wood', rough:0.8 }, stake:{ map:'wood', color:0xc59a62 },
+  osb:{ map:'osb', rough:0.85 }, osb12:{ map:'osb', rough:0.85, color:0xf3e6d2 },
+  concrete:{ map:'concrete', rough:0.95 }, gravel:{ map:'gravel', rough:1, transparent:true, opacity:0.72 },
+  bitumen:{ color:0x2a2a2e, rough:0.9, dark:true }, metal:{ color:0xc3c8ce, rough:0.45, metal:0.25 },
+  hinge:{ color:0x2c2c2c, rough:0.45, metal:0.6, dark:true },
+  string:{ basic:0xffcf00 }, diag:{ basic:0x1565ff }, tri:{ basic:0xff5a00 },
+  jmetal:{ color:0xc3c8ce, rough:0.45, metal:0.25 },
+};
+const matCache = new Map();
+const S = { mode:'steps', step:1, joint:0, dims:false, explode:false, explodeT:0, stepStart:0,
+            doorOpen:false, doorAng:0, paint:PAINTS[0].c };
+function getMat(kind, st, paintMode){
+  const pk = st==='paint' ? (paintMode==='trim' ? 'trim' : String(S.paint)) : '';
+  const key = kind+'|'+st+'|'+pk;
+  if (matCache.has(key)) return matCache.get(key);
+  const b = BASE[kind]; let m;
+  if (b.basic!==undefined){
+    m = new THREE.MeshBasicMaterial({ color:b.basic });
+    if (st==='old'){ m.transparent=true; m.opacity=0.45; }
+  } else {
+    m = new THREE.MeshStandardMaterial({ color:b.color ?? 0xffffff, map:b.map ? TEX[b.map] : null,
+      roughness:b.rough ?? 0.85, metalness:b.metal ?? 0 });
+    if (b.transparent){ m.transparent=true; m.opacity=b.opacity; m.depthWrite=false; }
+    if (st==='new'){ m.emissive.setHex(b.dark ? 0x1c1206 : 0x6a3800); }
+    else if (st==='old'){ m.color.multiplyScalar(b.dark ? 0.8 : 0.5); m.emissive.setHex(b.dark ? 0x3a3a38 : 0x6a6762); if (b.transparent) m.opacity=0.45; }
+    else if (st==='ghost'){ m.transparent=true; m.opacity=0.1; m.depthWrite=false; }
+    else if (st==='xray'){ m.transparent=true; m.opacity=0.32; m.depthWrite=false; }
+    else if (st==='paint'){
+      if (paintMode==='trim'){ m.map=TEX.paint; m.color.setHex(0xf2efe8); }
+      else if (S.paint!==null){ m.map=TEX.paint; m.color.setHex(S.paint); }
+    }
+  }
+  matCache.set(key, m); return m;
+}
+const EDGE = {
+  normal:new THREE.LineBasicMaterial({ color:0x2a1d10, transparent:true, opacity:0.38 }),
+  new:new THREE.LineBasicMaterial({ color:0x5a2e00, transparent:true, opacity:0.55 }),
+  old:new THREE.LineBasicMaterial({ color:0x2a1d10, transparent:true, opacity:0.16 }),
+  ghost:new THREE.LineBasicMaterial({ color:0x2a1d10, transparent:true, opacity:0.07, depthWrite:false }),
+  xray:new THREE.LineBasicMaterial({ color:0x2a1d10, transparent:true, opacity:0.3, depthWrite:false }),
+};
+EDGE.paint = EDGE.normal;
+
+/* ---------- ground: grass with a see-through soil patch ---------- */
+{
+  const outer = new THREE.Shape([new THREE.Vector2(-3000,-3000),new THREE.Vector2(3400,-3000),new THREE.Vector2(3400,3300),new THREE.Vector2(-3000,3300)]);
+  outer.holes.push(new THREE.Path([new THREE.Vector2(-60,-60),new THREE.Vector2(-60,360),new THREE.Vector2(460,360),new THREE.Vector2(460,-60)]));
+  const grass = new THREE.Mesh(new THREE.ShapeGeometry(outer), new THREE.MeshStandardMaterial({ map:TEX.grass, roughness:1 }));
+  grass.receiveShadow = true; scene.add(grass);
+  const soil = new THREE.Mesh(new THREE.PlaneGeometry(520,420), new THREE.MeshStandardMaterial({ color:0x9b7a55, roughness:1, transparent:true, opacity:0.55, depthWrite:false }));
+  soil.position.set(200,150,0); soil.receiveShadow = true; soil.renderOrder = 2; scene.add(soil);
+}
+
+/* ---------- geometry helpers ---------- */
+function cmUV(geo, long){
+  const pos = geo.attributes.position, nor = geo.attributes.normal, n = pos.count, uv = new Float32Array(n*2);
+  for (let i=0;i<n;i++){
+    const ax=Math.abs(nor.getX(i)), ay=Math.abs(nor.getY(i)), az=Math.abs(nor.getZ(i));
+    let a = ax>=ay && ax>=az ? [1,2] : (ay>=az ? [0,2] : [0,1]);
+    if (long!=null && a[1]===long) a=[a[1],a[0]];
+    const p=[pos.getX(i),pos.getY(i),pos.getZ(i)];
+    uv[i*2]=p[a[0]]; uv[i*2+1]=p[a[1]];
+  }
+  geo.setAttribute('uv', new THREE.BufferAttribute(uv,2));
+}
+const X_AXIS = new THREE.Vector3(1,0,0);
+function segment(a, b, t, mat){
+  const A=new THREE.Vector3(...a), B=new THREE.Vector3(...b), d=B.clone().sub(A), len=d.length();
+  const m = new THREE.Mesh(new THREE.BoxGeometry(len,t,t), mat);
+  m.position.copy(A).add(B).multiplyScalar(0.5);
+  m.quaternion.setFromUnitVectors(X_AXIS, d.normalize());
+  return m;
+}
+
+const model = new THREE.Group(); scene.add(model);
+const GROUPS = {
+  back:  { pivot:[0,294,FT], axis:'x', lying: Math.PI/2,  step:6 },
+  front: { pivot:[0,6,FT],   axis:'x', lying:-Math.PI/2,  step:7 },
+  door:  { pivot:DOOR_PIVOT, axis:'z', lying:0,           step:13 },
+};
+for (const k in GROUPS){ const g=GROUPS[k]; g.obj=new THREE.Group(); g.obj.position.set(...g.pivot); model.add(g.obj); g.dropEnd=0; }
+
+const DROP = new THREE.Vector3(0,0,90);
+for (const p of PARTS){
+  let obj, anchor = new THREE.Vector3();
+  if (p.type==='line'){
+    obj = new THREE.Group();
+    const mat = getMat(p.mat,'new');
+    for (let i=0;i<p.pts.length-1;i++){
+      const a=p.pts[i], b=p.pts[i+1];
+      if (!p.dash){ obj.add(segment(a,b,2.2,mat)); continue; }
+      const A=new THREE.Vector3(...a), B=new THREE.Vector3(...b), L=A.distanceTo(B), [dl,gl]=p.dash;
+      for (let s=0;s<L;s+=dl+gl){ const e=Math.min(L,s+dl);
+        obj.add(segment(A.clone().lerp(B,s/L).toArray(), A.clone().lerp(B,e/L).toArray(), 2.2, mat)); }
+    }
+    anchor.set(...p.labAt);
+    p.base = new THREE.Vector3();
+  } else {
+    let geo;
+    if (p.type==='box'){
+      const s=[0,1,2].map(i=>p.max[i]-p.min[i]);
+      geo = new THREE.BoxGeometry(...s);
+      p.base = new THREE.Vector3(...[0,1,2].map(i=>(p.max[i]+p.min[i])/2));
+      anchor.set(0,0,s[2]/2);
+    } else if (p.type==='rbox'){
+      geo = new THREE.BoxGeometry(...p.size);
+      p.base = new THREE.Vector3(...p.center);
+    } else {
+      const sh = new THREE.Shape(p.pts.map(([y,z])=>new THREE.Vector2(y,z)));
+      geo = new THREE.ExtrudeGeometry(sh, { depth:p.x1-p.x0, bevelEnabled:false });
+      geo.applyMatrix4(new THREE.Matrix4().set(0,0,1,p.x0, 1,0,0,0, 0,1,0,0, 0,0,0,1));
+      geo.computeBoundingBox();
+      const bb = geo.boundingBox; anchor.set((bb.min.x+bb.max.x)/2,(bb.min.y+bb.max.y)/2,bb.max.z);
+      p.base = new THREE.Vector3();
+    }
+    cmUV(geo, p.long);
+    obj = new THREE.Mesh(geo, getMat(p.mat,'normal'));
+    if (p.rot) obj.rotation.set(...p.rot);
+    obj.castShadow = !p.noShadow; obj.receiveShadow = true;
+    const edges = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 25), EDGE.normal);
+    edges.raycast = ()=>{}; obj.add(edges); obj.userData.edges = edges;
+    if (p.type==='box' && p.long===undefined) {}
+  }
+  const parent = p.grp ? GROUPS[p.grp].obj : model;
+  if (p.grp) p.base.sub(new THREE.Vector3(...GROUPS[p.grp].pivot));
+  obj.position.copy(p.base);
+  parent.add(obj);
+  p.obj = obj; p.anchor = anchor;
+  p.exLocal = p.ex ? new THREE.Vector3(...p.ex) : new THREE.Vector3(0,0,(p.layer ?? 1)*28);
+  // girne ki direction (group ke leti hui position ke hisaab se)
+  const g = p.grp ? GROUPS[p.grp] : null;
+  p.dropLocal = DROP.clone();
+  if (g && g.lying){ const q=new THREE.Quaternion().setFromAxisAngle(X_AXIS, g.lying).invert(); p.dropLocal.applyQuaternion(q); }
+  p.dropDur = p.dropDur ?? 0.65; p.delay = p.delay ?? 0;
+  if (g) g.dropEnd = Math.max(g.dropEnd, p.delay + p.dropDur);
+}
+// world bounding boxes (sab kuch khada, darwaza band)
+model.updateMatrixWorld(true);
+for (const p of PARTS) p.wbox = new THREE.Box3().setFromObject(p.obj);
+
+/* ---------- joint-only extras + screws ---------- */
+const jointLayer = new THREE.Group(); scene.add(jointLayer);
+const screwMat = new THREE.MeshStandardMaterial({ color:0xf2c230, metalness:0.6, roughness:0.3, emissive:0x5a4300, depthTest:false, transparent:true, opacity:0.95 });
+const Y_AXIS = new THREE.Vector3(0,1,0);
+function makeScrew(s){
+  const g = new THREE.Group(), dir = new THREE.Vector3(...s.dir).normalize(), r = Math.max(s.d*0.8, 0.42);
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(r, r*0.5, s.len, 12), screwMat);
+  body.position.copy(new THREE.Vector3(...s.p)).addScaledVector(dir, s.len/2);
+  body.quaternion.setFromUnitVectors(Y_AXIS, dir);
+  const head = new THREE.Mesh(new THREE.CylinderGeometry(r*2.1, r*2.1, 0.45, 16), screwMat);
+  head.position.copy(new THREE.Vector3(...s.p)).addScaledVector(dir, 0.2);
+  head.quaternion.copy(body.quaternion);
+  body.renderOrder = head.renderOrder = 50;
+  g.add(body, head); return g;
+}
+
+/* ---------- dimension lines ---------- */
+const dimLayer = new THREE.Group(); scene.add(dimLayer);
+const dimMat = new THREE.MeshBasicMaterial({ color:0xc62828, depthTest:false, transparent:true });
+function buildDims(list){
+  dimLayer.clear(); const labs=[];
+  for (const [a,b,text,n] of list){
+    const N = new THREE.Vector3(...(n||[0,0,1])).multiplyScalar(5);
+    const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b);
+    const parts = [segment(a,b,0.9,dimMat),
+      segment(A.clone().sub(N).toArray(), A.clone().add(N).toArray(), 0.9, dimMat),
+      segment(B.clone().sub(N).toArray(), B.clone().add(N).toArray(), 0.9, dimMat)];
+    parts.forEach(m=>{ m.renderOrder=60; dimLayer.add(m); });
+    labs.push({ text, cls:'dim', world:A.clone().add(B).multiplyScalar(0.5) });
+  }
+  return labs;
+}
+
+/* =====================================================================
+   6. STATE → SCENE
+   ===================================================================== */
+const labelsEl = document.getElementById('labels');
+let LABELS = [];
+function setLabels(items){
+  labelsEl.innerHTML=''; LABELS = items.map(it=>{ const d=document.createElement('div'); d.className='lbl '+(it.cls||''); d.textContent=it.text; labelsEl.appendChild(d); return { ...it, el:d }; });
+}
+function setPartState(p, st){
+  if (p.type==='line'){ const m=getMat(p.mat, st==='old'?'old':'new'); p.obj.children.forEach(c=>c.material=m); return; }
+  p.obj.material = getMat(p.mat, st, p.paint);
+  p.obj.userData.edges.material = EDGE[st] || EDGE.normal;
+  p.obj.castShadow = !p.noShadow && st!=='ghost' && st!=='xray';
+}
+function applyState(){
+  const labs = [];
+  jointLayer.clear();
+  if (S.mode==='steps'){
+    const N=S.step, last = N===STEPS.length;
+    for (const p of PARTS){
+      p.show = p.step<=N && (p.until==null || N<=p.until);
+      p.isNew = p.step===N;
+      setPartState(p, last ? (p.paint ? 'paint' : 'normal') : (p.isNew ? 'new' : 'old'));
+      if (p.isNew && p.lab) labs.push({ part:p, text:p.lab });
+    }
+    if (S.dims) labs.push(...buildDims(STEPS[N-1].dims())); else dimLayer.clear();
+  } else {
+    dimLayer.clear();
+    const J = JOINTS[S.joint], T = new THREE.Vector3(...J.target);
+    const near = new THREE.Box3(T.clone().subScalar(J.r*0.55), T.clone().addScalar(J.r*0.55));
+    const seen = new Set();
+    for (const p of PARTS){
+      p.isNew = false;
+      p.show = p.step<=J.upTo && (p.until==null || J.upTo<=p.until) && p.type!=='line';
+      if (!p.show) continue;
+      const focus = p.wbox.distanceToPoint(T) <= J.r;
+      const xr = focus && J.xray && J.xray.some(t => p.tag===t || (t==='rim' && p.name.startsWith('Rim')) || (t==='plate' && p.name.startsWith('Bottom plate'))
+        || (t==='sidestud' && p.step===8 && p.name.startsWith('Stud') && p.wbox.min.y<7 && p.wbox.max.x<7));
+      setPartState(p, focus ? (xr ? 'xray' : 'normal') : 'ghost');
+      if (focus && !seen.has(p.name)){
+        const ib = p.wbox.clone().intersect(near);
+        if (!ib.isEmpty()){ seen.add(p.name); labs.push({ text:p.name, cls:'jl', world:ib.getCenter(new THREE.Vector3()) }); }
+      }
+    }
+    (J.extras||[]).forEach(([x0,x1,y0,y1,z0,z1])=>{
+      const m = new THREE.Mesh(new THREE.BoxGeometry(x1-x0,y1-y0,z1-z0), getMat('jmetal','normal'));
+      m.position.set((x0+x1)/2,(y0+y1)/2,(z0+z1)/2); m.castShadow=true; jointLayer.add(m);
+    });
+    if (J.extras) labs.push({ text:'Winkelverbinder (angle bracket)', cls:'jl', world:new THREE.Vector3(106,154,21) });
+    J.screws.forEach(s=> jointLayer.add(makeScrew(s)));
+    if (J.screws.length) labs.push({ text:'Screw (Schraube) — x-ray', cls:'jl', world:new THREE.Vector3(...J.screws[0].p) });
+  }
+  setLabels(labs.slice(0, 8));
+}
+
+/* ---------- camera fly ---------- */
+let fly = null;
+function flyTo(pos, target, dur=1.1){
+  const T = new THREE.Vector3(...target), P = new THREE.Vector3(...pos);
+  const asp = camera.aspect, k = asp < 1 ? Math.min(2.3, 1.08/Math.pow(asp,1.2)) : (asp < 1.3 ? 1.15 : 1);
+  P.sub(T).multiplyScalar(k).add(T);
+  fly = { p0:camera.position.clone(), t0:controls.target.clone(), p1:P, t1:T, start:performance.now()/1000, dur };
+}
+controls.addEventListener('start', ()=>{ fly = null; });
+function viewCam(){
+  if (S.mode==='steps'){ const c=STEPS[S.step-1].cam; flyTo(c[0],c[1]); }
+  else { const J=JOINTS[S.joint]; flyTo(J.target.map((v,i)=>v+J.off[i]), J.target); }
+}
+
+/* =====================================================================
+   7. UI
+   ===================================================================== */
+const $ = id => document.getElementById(id);
+const panel = $('panel');
+const dotsEl = $('dots');
+STEPS.forEach((s,i)=>{ const b=document.createElement('button'); b.textContent=i+1; b.title=s.t; b.onclick=()=>goStep(i+1); dotsEl.appendChild(b); });
+
+function esc(s){ return s; }
+function renderPanel(){
+  if (S.mode==='steps'){
+    const st = STEPS[S.step-1];
+    let h = `<div class="stepno">Qadam ${S.step} / ${STEPS.length}</div><h2>${st.t}</h2>
+      <h3>Kya karna hai</h3><p>${st.kya}</p>
+      <h3>Kyun</h3><p>${st.kyun}</p>
+      <h3>Kaise karna hai</h3><ol>${st.how.map(x=>`<li>${x}</li>`).join('')}</ol>
+      ${st.extra ? st.extra() : ''}
+      <h3>Screws / saamaan (Befestigung)</h3><ul class="fast">${st.fast.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+    if (st.paint){
+      h += `<h3>Rang chuno (Farbe)</h3><div class="swatches">${PAINTS.map((p,i)=>
+        `<button data-paint="${i}" class="${p.c===S.paint?'on':''}"><i style="background:${p.c===null?'#d3ac72':'#'+p.c.toString(16).padStart(6,'0')}"></i>${p.n}</button>`).join('')}</div>`;
+    }
+    if (st.tip) h += `<div class="tip">💡 ${st.tip}</div>`;
+    if (S.step < STEPS.length) h += `<div class="legend"><span><i style="background:#f0b35c"></i>Naya (is step mein)</span><span><i style="background:#c9c3ba"></i>Pehle se laga hua</span><span><i style="background:#c62828"></i>Naap (Dimensions)</span></div>`;
+    panel.innerHTML = h;
+    panel.querySelectorAll('[data-paint]').forEach(b=> b.onclick=()=>{ S.paint = PAINTS[+b.dataset.paint].c; applyState(); renderPanel(); });
+  } else {
+    const J = JOINTS[S.joint];
+    panel.innerHTML = `<div class="stepno">Joint ${S.joint+1} / ${JOINTS.length} · Close-up</div><h2>${J.t}</h2>
+      <p>${J.kya}</p>
+      <h3>Kaise jodna hai</h3><ol>${J.how.map(x=>`<li>${x}</li>`).join('')}</ol>
+      <h3>Screws / saamaan</h3><ul class="fast">${J.fast.map(x=>`<li>${x}</li>`).join('')}</ul>
+      <div class="tip">💡 Peele (yellow) screws x-ray mein dikhaye gaye hain — lakdi ke andar bhi nazar aate hain. Asli zindagi mein woh lakdi ke andar chhupe hote hain.</div>
+      <h3>Saare joints</h3>
+      <div class="jlist">${JOINTS.map((j,i)=>`<button data-j="${i}" class="${i===S.joint?'on':''}"><b>${i+1}.</b> ${j.t}</button>`).join('')}</div>`;
+    panel.querySelectorAll('[data-j]').forEach(b=> b.onclick=()=>goJoint(+b.dataset.j));
+  }
+  panel.scrollTop = 0;
+}
+function renderChrome(){
+  const steps = S.mode==='steps';
+  $('tabSteps').classList.toggle('on', steps); $('tabJoints').classList.toggle('on', !steps);
+  $('progress').style.display = steps ? '' : 'none';
+  $('bDims').hidden = !steps; $('bExplode').hidden = !steps; $('bReplay').hidden = !steps;
+  const sm = window.matchMedia('(max-width:820px)').matches;
+  $('bDims').textContent = (sm ? '📏 Naap: ' : '📏 Dimensions: ') + (S.dims ? 'on' : 'off'); $('bDims').classList.toggle('on', S.dims);
+  $('bReset').textContent = sm ? '🎥 Reset' : '🎥 Reset camera';
+  $('bReplay').textContent = sm ? '▶ Dobara' : '▶ Dobara chalao';
+  $('bExplode').classList.toggle('on', S.explode);
+  $('bDoor').hidden = !(steps && S.step>=13);
+  $('bDoor').textContent = sm ? '🚪 Darwaza' : (S.doorOpen ? '🚪 Darwaza band karo' : '🚪 Darwaza kholo');
+  $('tools').style.top = steps ? '56px' : '10px';
+  const n = steps ? STEPS.length : JOINTS.length, i = steps ? S.step : S.joint+1;
+  $('count').textContent = `${i} / ${n}`;
+  $('prev').disabled = i<=1; $('next').disabled = i>=n;
+  $('bar').firstElementChild.style.width = (S.step/STEPS.length*100)+'%';
+  [...dotsEl.children].forEach((b,k)=>{ b.classList.toggle('cur', k+1===S.step); b.classList.toggle('done', k+1<S.step); });
+  const cur = dotsEl.children[S.step-1]; if (cur && steps) cur.scrollIntoView({ block:'nearest', inline:'center' });
+}
+function goStep(n){
+  S.mode='steps'; S.step=Math.max(1,Math.min(STEPS.length,n));
+  S.stepStart = performance.now()/1000; S.explode=false;
+  S.doorOpen = S.step===13;
+  applyState(); renderPanel(); renderChrome(); viewCam();
+}
+function goJoint(i){
+  S.mode='joints'; S.joint=Math.max(0,Math.min(JOINTS.length-1,i)); S.explode=false; S.doorOpen=false;
+  applyState(); renderPanel(); renderChrome(); viewCam();
+}
+$('prev').onclick = ()=> S.mode==='steps' ? goStep(S.step-1) : goJoint(S.joint-1);
+$('next').onclick = ()=> S.mode==='steps' ? goStep(S.step+1) : goJoint(S.joint+1);
+$('tabSteps').onclick = ()=> goStep(S.step);
+$('tabJoints').onclick = ()=> goJoint(S.joint);
+$('bDims').onclick = ()=>{ S.dims=!S.dims; applyState(); renderChrome(); };
+$('bExplode').onclick = ()=>{ S.explode=!S.explode; renderChrome(); };
+$('bReset').onclick = viewCam;
+$('bReplay').onclick = ()=>{ S.stepStart=performance.now()/1000; S.explode=false; S.doorOpen = S.step===13; renderChrome(); };
+$('bDoor').onclick = ()=>{ S.doorOpen=!S.doorOpen; S.stepStart -= 10; renderChrome(); };
+window.addEventListener('keydown', e=>{ if (e.key==='ArrowRight') $('next').click(); if (e.key==='ArrowLeft') $('prev').click(); });
+
+/* =====================================================================
+   8. ANIMATION LOOP
+   ===================================================================== */
+const easeOut = t => 1-Math.pow(1-t,3);
+const easeIO  = t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2;
+const c01 = t => Math.max(0,Math.min(1,t));
+const tmp = new THREE.Vector3();
+
+function resize(){
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w/h; camera.updateProjectionMatrix();
+}
+new ResizeObserver(()=>{ resize(); renderChrome(); }).observe(stage); resize();
+
+function frame(){
+  const now = performance.now()/1000, el = now - S.stepStart, steps = S.mode==='steps';
+  // camera fly
+  if (fly){
+    const t = c01((now-fly.start)/fly.dur), e = easeIO(t);
+    camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.t0, fly.t1, e);
+    if (t>=1) fly=null;
+  }
+  controls.update();
+  S.explodeT += ((S.explode && steps ? 1 : 0) - S.explodeT) * 0.12;
+
+  // walls: leti hui → khadi
+  for (const k of ['back','front']){
+    const g = GROUPS[k]; let ang = 0;
+    if (steps && S.step===g.step){ const t = c01((el - g.dropEnd - 0.5)/1.8); ang = g.lying * (1-easeIO(t)); }
+    g.obj.rotation.x = ang;
+  }
+  // door
+  let dTarget = S.doorOpen && steps ? -110*Math.PI/180 : 0;
+  if (steps && S.step===13 && el < GROUPS.door.dropEnd + 0.6) dTarget = 0;
+  S.doorAng += (dTarget - S.doorAng) * 0.06;
+  GROUPS.door.obj.rotation.z = S.doorAng;
+
+  // parts
+  for (const p of PARTS){
+    if (!p.show){ p.obj.visible=false; continue; }
+    let drop = 0, vis = true;
+    if (steps && p.isNew){
+      const t = (el - p.delay)/p.dropDur;
+      if (t < 0) vis = false; else drop = 1 - easeOut(c01(t));
+    }
+    p.obj.visible = vis;
+    p.obj.position.copy(p.base).addScaledVector(p.dropLocal, drop);
+    if (p.isNew && S.explodeT>0.001) p.obj.position.addScaledVector(p.exLocal, S.explodeT);
+  }
+
+  renderer.render(scene, camera);
+
+  // labels follow 3D points
+  const w = stage.clientWidth, h = stage.clientHeight;
+  for (const L of LABELS){
+    if (L.part){
+      if (!L.part.obj.visible){ L.el.style.display='none'; continue; }
+      tmp.copy(L.part.anchor); L.part.obj.localToWorld(tmp);
+      if (L.part.type==='line') tmp.copy(L.part.anchor);
+    } else tmp.copy(L.world);
+    tmp.project(camera);
+    if (tmp.z>1 || tmp.x<-1.1 || tmp.x>1.1 || tmp.y<-1.1 || tmp.y>1.1){ L.el.style.display='none'; continue; }
+    L.el.style.display='';
+    L.el.style.left = ((tmp.x+1)/2*w)+'px'; L.el.style.top = ((1-tmp.y)/2*h)+'px';
+  }
+  requestAnimationFrame(frame);
+}
+
+window.__shedOK = true;
+goStep(1);
+camera.position.set(-260,-560,680);
+requestAnimationFrame(frame);
+window.__shed = { S, goStep, goJoint, PARTS };
+</script>
+</body>
+</html>
