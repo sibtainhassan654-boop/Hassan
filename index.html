@@ -247,7 +247,7 @@ const JX = [0,47,97,147,197,247,297,347,394];
       if (r===0 && j===0) lab = 'OSB 18 mm (OSB-Platte) 250 × 67.5';
       if (r===1 && j===0) lab = `Kata tukda (Zuschnitt) ${w} × ${d}`;
       if (r===4 && j===1) lab = 'Aakhri patti 30 cm chaudi';
-      box(5,'osb','Floor OSB 18 mm (Verlegeplatte)', xa,xb, ya,yb, 22,FT, { layer:1, long:0, delay:r*0.3+j*0.12, lab });
+      box(5,'osb','Floor OSB 18 mm (Verlegeplatte)', xa,xb, ya,yb, 22,FT, { layer:1, long:0, tag:'floor', delay:r*0.3+j*0.12, lab });
     }
   }
 }
@@ -326,7 +326,7 @@ const RX = [3,62.5,125,187.5,250,312.5,375,397];
       const xa = xs[j] + (j>0 ? 0.15 : 0), xb = xs[j+1] - (j<xs.length-2 ? 0.15 : 0);
       prof(10,'osb','Roof OSB 18 mm (Dachschalung)', xa,xb,
         [[yb,roofBot(yb)],[ya,roofBot(ya)],[ya,roofTop(ya)],[yb,roofTop(yb)]],
-        { layer:1, long:0, delay:r*0.35+j*0.12, lab: (r===1 && j===1) ? 'Roof OSB 18 mm (Dachschalung) 250 × 125' : null });
+        { layer:1, long:0, tag:'roof', delay:r*0.35+j*0.12, lab: (r===1 && j===1) ? 'Roof OSB 18 mm (Dachschalung) 250 × 125' : null });
     }
   });
   const F = { long:0, tag:'fascia', paint:'trim' };
@@ -398,6 +398,104 @@ const HINGE_Z = [FT+20, FT+98, FT+176];
     box(13,'hinge','Pintle (Kloben)', 119,128.2, -1.75,-1.2, z-3,z+3,
       { layer:0, ex:[0,-16,0], delay:1.1+i*0.2, lab: i===2 ? 'Kloben (pintle)' : null });
   });
+}
+
+/* =====================================================================
+   2b. UPGRADES: insulation (Dämmung), baarish se bachaav, heating
+   Step keys fractional hain (4.5, 13.2 …) taake sahi construction order mein aayein
+   ===================================================================== */
+function geoPart(step, mat, name, make, o = {}){ return add({ step, mat, name, type:'geo', make, ...o }); }
+function cylX(r, len, x0, y, z, half){                    // X ki taraf cylinder (gutter)
+  const g = new THREE.CylinderGeometry(r, r, len, 28, 1, true, half ? Math.PI/2 : 0, half ? Math.PI : Math.PI*2);
+  g.rotateZ(-Math.PI/2); g.translate(x0 + len/2, y, z); return g;
+}
+function cylZ(r, z0, z1, x, y){ const g = new THREE.CylinderGeometry(r, r, z1-z0, 28); g.rotateX(Math.PI/2); g.translate(x, y, (z0+z1)/2); return g; }
+
+/* ---------- 4.5 Farsh ki insulation (joists ke beech, OSB se pehle) ---------- */
+{
+  const bays = []; for (let i=0;i<JX.length-1;i++) bays.push([JX[i]+6, JX[i+1]]);
+  bays.forEach(([a,b],i)=>{
+    box(4.5,'wood','Cleat (Traglatte) 2×3', a,a+2, 6,294, 14,17, { long:1, layer:0, delay:i*0.06, lab: i===1 ? 'Cleat (Traglatte) 2×3 — insulation ka sahara' : null });
+    box(4.5,'wood','Cleat (Traglatte) 2×3', b-2,b, 6,294, 14,17, { long:1, layer:0, delay:i*0.06 });
+    box(4.5,'xps','Floor insulation (Dämmplatte XPS) 5 cm', a+0.1,b-0.1, 6,149.9, 17,22, { layer:1, delay:0.8+i*0.08, tag:'ins',
+      lab: i===3 ? 'Floor insulation (Dämmplatte XPS / PIR) 5 cm' : null });
+    box(4.5,'xps','Floor insulation (Dämmplatte XPS) 5 cm', a+0.1,b-0.1, 150.1,294, 17,22, { layer:1, delay:0.85+i*0.08, tag:'ins' });
+  });
+}
+
+/* ---------- 13.2 Deewaron ki insulation + vapour barrier ---------- */
+const FRONT_BAYS = [[6,59.5],[65.5,122],[234,247],[253,309.5],[315.5,372],[378,394]];
+const BACK_BAYS  = [[6,59.5],[65.5,122],[128,184.5],[190.5,247],[253,309.5],[315.5,372],[378,394]];
+const SIDE_BAYS  = [[12,59.5],[65.5,122],[128,184.5],[190.5,247],[253,288]];
+{
+  const W = { tag:'ins', long:2 };
+  FRONT_BAYS.forEach(([a,b],i)=> box(13.2,'wool','Wall insulation (Mineralwolle) 6 cm', a,b, 0.05,5.95, FT+6,FT+214,
+    { ...W, ex:[0,35,0], delay:i*0.12, lab: i===3 ? 'Mineralwolle / Holzfaser 6 cm (Wanddämmung)' : null }));
+  BACK_BAYS.forEach(([a,b],i)=> box(13.2,'wool','Wall insulation (Mineralwolle) 6 cm', a,b, 294.05,299.95, FT+6,FT+174,
+    { ...W, ex:[0,-35,0], delay:0.4+i*0.12 }));
+  [[0.05,5.95,35],[394.05,399.95,-35]].forEach(([xa,xb,dx],w)=> SIDE_BAYS.forEach(([a,b],i)=>
+    prof(13.2,'wool','Wall insulation (Mineralwolle) 6 cm', xa,xb, [[a,FT+6],[b,FT+6],[b,FT+H(b)-PT],[a,FT+H(a)-PT]],
+      { ...W, ex:[dx,0,0], delay:0.9+w*0.5+i*0.1 })));
+  const F = { tag:'film', delay:2.2, dropDur:0.8 };
+  box(13.2,'film','Vapour barrier (Dampfbremse)', 6,128, 6,6.15, FT,FT+214, { ...F, ex:[0,60,0], lab:'Vapour barrier (Dampfbremse) — andar ki taraf' });
+  box(13.2,'film','Vapour barrier (Dampfbremse)', 228,394, 6,6.15, FT,FT+214, { ...F, ex:[0,60,0] });
+  box(13.2,'film','Vapour barrier (Dampfbremse)', 128,228, 6,6.15, FT+196,FT+214, { ...F, ex:[0,60,0] });
+  box(13.2,'film','Vapour barrier (Dampfbremse)', 6,394, 293.85,294, FT,FT+174, { ...F, ex:[0,-60,0] });
+  [[6,6.15,60],[393.85,394,-60]].forEach(([xa,xb,dx])=> prof(13.2,'film','Vapour barrier (Dampfbremse)', xa,xb,
+    [[6,FT],[294,FT],[294,FT+H(294)-PT],[6,FT+H(6)-PT]], { ...F, ex:[dx,0,0] }));
+}
+
+/* ---------- 13.4 Chhat ki insulation + hawa ka raasta ---------- */
+const RAF_BAYS = [[6,59.5],[65.5,122],[128,184.5],[190.5,247],[253,309.5],[315.5,372],[378,394]];
+{
+  const IT = 10 / COS;                                    // 10 cm insulation, upar 2 cm hawa (Hinterlüftung)
+  RAF_BAYS.forEach(([a,b],i)=> prof(13.4,'wool','Roof insulation (Mineralwolle) 10 cm', a,b,
+    [[6,rafBot(6)],[294,rafBot(294)],[294,rafBot(294)+IT],[6,rafBot(6)+IT]],
+    { tag:'ins', long:1, ex:[0,0,-35], delay:i*0.15, lab: i===3 ? 'Roof insulation 10 cm + upar 2 cm hawa (Hinterlüftung)' : null }));
+  prof(13.4,'film','Vapour barrier (Dampfbremse)', 6,394, [[6,rafBot(6)-0.15],[294,rafBot(294)-0.15],[294,rafBot(294)],[6,rafBot(6)]],
+    { tag:'film', ex:[0,0,-60], delay:1.3, lab:'Vapour barrier (Dampfbremse) — rafters ke neeche' });
+  RAF_BAYS.forEach(([a,b],i)=>{
+    box(13.4,'mesh','Vent mesh (Lüftungsgitter)', a,b, -1.4,-1.2, FT+220,roofBot(-1.3),
+      { tag:'vent', ex:[0,-20,0], delay:1.8+i*0.05, lab: i===3 ? 'Vent mesh (Insektenschutzgitter) — hawa andar' : null });
+    box(13.4,'mesh','Vent mesh (Lüftungsgitter)', a,b, 301.2,301.4, FT+180,roofBot(301.3),
+      { tag:'vent', ex:[0,20,0], delay:2.1+i*0.05, lab: i===3 ? 'Vent mesh — hawa bahar' : null });
+  });
+}
+
+/* ---------- 13.6 Baarish se bachaav: gutter, downpipe, Regentonne, Kiesstreifen ---------- */
+const GUT_Y = 338.5, GUT_Z = roofTop(330) - 3;
+{
+  geoPart(13.6,'pvc','Gutter (Dachrinne)', ()=>cylX(6, 410, -5, GUT_Y, GUT_Z, true),
+    { ex:[0,25,0], double:true, delay:0, lab:'Gutter (Dachrinne) Ø 12 cm — 2–3 mm/m dhalaan' });
+  [-5,405].forEach(x=> geoPart(13.6,'pvc','Gutter end cap', ()=>{ const g=new THREE.CircleGeometry(6,28,-Math.PI/2,Math.PI); g.rotateY(Math.PI/2); g.translate(x,GUT_Y,GUT_Z); return g; },
+    { ex:[0,25,0], double:true, delay:0.2 }));
+  [40,140,240,340].forEach((x,i)=> box(13.6,'hinge','Gutter bracket (Rinnenhalter)', x,x+2, 332.2,345, GUT_Z-6.6,GUT_Z-6,
+    { ex:[0,25,0], delay:0.3+i*0.08, lab: i===1 ? 'Rinnenhalter (gutter bracket)' : null }));
+  [40,140,240,340].forEach((x,i)=> box(13.6,'hinge','Gutter bracket (Rinnenhalter)', x,x+2, 332.2,333, GUT_Z-6.6,GUT_Z+1, { ex:[0,25,0], delay:0.3+i*0.08 }));
+  geoPart(13.6,'pvc','Downpipe (Fallrohr)', ()=>cylZ(4, 92, GUT_Z-5, 397, GUT_Y), { ex:[0,25,0], delay:0.8, lab:'Downpipe (Fallrohr) Ø 8 cm' });
+  geoPart(13.6,'barrel','Rain barrel (Regentonne)', ()=>cylZ(28, 0, 90, 397, 352), { layer:0, delay:1.1, lab:'Rain barrel (Regentonne) ≈ 200 L' });
+  const K = { layer:0, tag:'kies', delay:1.5 };
+  box(13.6,'pebble','Gravel strip (Kiesstreifen) 30 cm', -31,431, -31,-1.2, 0,2.5, { ...K, lab:'Gravel strip (Kiesstreifen) 30 cm — chheente nahi' });
+  box(13.6,'pebble','Gravel strip (Kiesstreifen) 30 cm', -31,431, 301.2,331, 0,2.5, K);
+  box(13.6,'pebble','Gravel strip (Kiesstreifen) 30 cm', -31,-1.2, -1.2,301.2, 0,2.5, K);
+  box(13.6,'pebble','Gravel strip (Kiesstreifen) 30 cm', 401.2,431, -1.2,301.2, 0,2.5, K);
+  box(13.6,'hinge','Door drip (Wetterschenkel)', 129,227, -4.2,-1.2, FT+3,FT+7,
+    { grp:'door', ex:[0,-20,0], delay:1.9, lab:'Wetterschenkel — darwaze ke neeche paani mod deta hai' });
+}
+
+/* ---------- 13.8 Heating + ventilation ---------- */
+{
+  box(13.8,'panel','Infrared heater (Infrarot-Heizpaneel) 60×100', 6.3,8.8, 110,170, FT+100,FT+160,
+    { ex:[30,0,0], delay:0.2, lab:'Infrared panel (Infrarot-Heizung) 450 W' });
+  box(13.8,'panel','Socket (Steckdose, IP44)', 6.3,8.3, 95,103, FT+30,FT+38, { ex:[30,0,0], delay:0.6, lab:'Socket (Steckdose IP44) + FI' });
+  box(13.8,'panel','Cable duct (Kabelkanal)', 6.3,7.8, 98,100, FT+38,FT+130, { ex:[30,0,0], delay:0.7 });
+  box(13.8,'panel','Cable duct (Kabelkanal)', 6.3,7.8, 98,110, FT+128,FT+130, { ex:[30,0,0], delay:0.75 });
+  box(13.8,'panel','Thermostat', 6.3,8.3, 200,208, FT+140,FT+150, { ex:[30,0,0], delay:0.9, lab:'Thermostat (5–15 °C)' });
+  box(13.8,'grille','Vent grille low (Lüftungsgitter)', 315,340, -1.5,-1.2, FT+20,FT+35, { ex:[0,-20,0], delay:1.2, lab:'Lüftungsgitter neeche (taaza hawa andar)' });
+  box(13.8,'grille','Vent grille high (Lüftungsgitter)', 60,85, 301.2,301.5, FT+150,FT+165, { ex:[0,20,0], delay:1.4, lab:'Lüftungsgitter upar (nam hawa bahar)' });
+  box(13.8,'seal','Door seal (Türdichtung)', 128,129, 0,1.2, FT,FT+196, { ex:[0,15,0], delay:1.7 });
+  box(13.8,'seal','Door seal (Türdichtung)', 227,228, 0,1.2, FT,FT+196, { ex:[0,15,0], delay:1.7, lab:'Door seal (Türdichtung, rubber)' });
+  box(13.8,'seal','Door seal (Türdichtung)', 128,228, 0,1.2, FT+195,FT+196, { ex:[0,15,0], delay:1.7 });
 }
 
 /* =====================================================================
@@ -583,6 +681,78 @@ const STEPS = [
              [[-60,-32,0],[-60,-32,roofTop(-30)],`${f1(roofTop(-30))} cm`,[1,0,0]]] },
 ];
 
+/* ---------- Upgrade steps (insulation, baarish, heating) — key se sahi jagah par ---------- */
+STEPS.forEach((s,i)=>{ s.k = i+1; });
+const SEE = ['clad','roof','bit','fascia','door'];
+STEPS.push(
+ { k:4.5, t:'Farsh ki insulation (Bodendämmung)',
+   kya:'Joists ke beech, neeche ki taraf patli pattiyan (Traglatten 2 × 3 cm) lagao aur un par 5 cm insulation boards (XPS / PIR) rakho — floor OSB se PEHLE.',
+   kyun:'Sardi mein sab se zyada thand farsh se aati hai, kyunke shed ke neeche hawa chalti hai. Insulation ek kambal (blanket) ki tarah hai: andar ki garmi andar rehti hai. XPS paani nahi choosta, is liye farsh ke liye sab se behtar hai.',
+   how:['Har joist ki dono side par, bilkul neeche, 2 × 3 cm ki patti screw karo (har 30 cm par ek screw).',
+        'Insulation board ko bay ki chaudai (≈ 41–44 cm) mein kaato — tight fit, taake hawa na guzre.',
+        'Board pattiyon par rakho; upar ka kinaara joist ke barabar (Z = 22 cm).',
+        'Joron aur kinaaron mein gap ho to PU-foam (Bauschaum) se bharo.',
+        'Chuhon (mice) se bachaav: frame ke neeche baarik jaali (Mäusegitter) laga sakte ho.'],
+   fast:['≈ 70× Schraube 4 × 50 (pattiyan)','16× XPS / PIR board 5 cm (≈ 11 m²)','1 can PU-Schaum (Bauschaum)'],
+   tip:'Agar shed sirf auzaar (tools) rakhne ke liye hai aur use garam nahi karna, to insulation wale steps chhod sakte ho.',
+   cam:[[-150,-300,300],[200,150,15]],
+   dims:()=>[[[-20,-10,17],[-20,-10,22],'5 cm',[1,0,0]], [[6,-25,22],[47,-25,22],'41 cm',[0,1,0]]] },
+
+ { k:13.2, t:'Deewaron ki insulation + Dampfbremse',
+   kya:'Andar se studs ke beech 6 cm mineral wool (ya Holzfaser) bharo, phir poori deewar par andar ki taraf vapour barrier film (Dampfbremse) lagao.',
+   kyun:'Insulation sardi mein garmi ko bahar jaane se rokti hai aur garmiyon mein dhoop ki garmi ko andar aane se. Film is liye zaroori hai: andar ki garam, nam hawa agar insulation mein ghus jaaye to thandi OSB par paani ban jaata hai (condensation) — phir phaphoondi (Schimmel) aur sadan. Film hamesha GARAM taraf (andar) lagti hai.',
+   how:['Mineral wool ko bay se 1 cm chauda kaato (Dämmstoffmesser) — halka sa daba kar fit karo, koi gap na rahe.',
+        'Darwaze ki jagah khaali chhodo.',
+        'Dampfbremse film ko studs par staple karo (Tacker); joron par 10 cm overlap aur special tape (Klebeband) se seal.',
+        'Kinaare farsh, chhat aur darwaze ke frame par bhi tape karo — chhota sa sooraakh bhi nami andar le jaata hai.',
+        'Chaho to upar se andar ki boards (OSB / plywood 10–12 mm) lagao — film bhi bachegi aur shelf bhi laga sakoge.'],
+   fast:['≈ 10 m² Mineralwolle 60 mm (WLG 035)','≈ 30 m² Dampfbremse (sd ≥ 2 m) + Klebeband','Tacker (stapler) + 10 mm staples','Dastaane, mask aur chashma — mineral wool se khujli hoti hai!'],
+   tip:'Is step mein bahar ki deewar aur chhat transparent (x-ray) dikhayi gayi hain taake andar ka kaam nazar aaye. Teh ka order "Joints" mode → "Deewar ki teh" mein dekho.',
+   xray:SEE, cam:[[230,720,560],[200,140,90]],
+   dims:()=>[[[100,294,FT+186],[100,300,FT+186],'6 cm',[0,0,1]]] },
+
+ { k:13.4, t:'Chhat ki insulation + hawa ka raasta',
+   kya:'Rafters ke beech 10 cm insulation (upar 2 cm hawa ka raasta khula), rafters ke neeche vapour barrier, aur aage-peeche rafters ke beech jaali (vent mesh).',
+   kyun:'Garam hawa upar jaati hai — insulation ke bina saari garmi chhat se nikal jaati hai. Bitumen + OSB paani bhi rokte hain aur bhaap (vapour) bhi; is liye OSB ke neeche 2 cm hawa ka raasta chahiye, taake jo thodi nami aaye woh aage-peeche ki jaali se bahar nikal jaaye. Jaali keede aur chidiyon ko andar aane se rokti hai.',
+   how:['Rafter ki side par, OSB se 2 cm neeche, patli patti (stop) lagao — insulation is se upar nahi jayegi.',
+        '10 cm mineral wool rafters ke beech dabao (clamp fit).',
+        'Rafters ke neeche Dampfbremse staple + tape; deewar wali film se 10 cm overlap karke tape karo.',
+        'Aage aur peeche, top plate ke upar rafters ke beech ki khaali jagah par insect mesh (Insektenschutzgitter) staple karo — isko band NAHI karna, yahi hawa ka raasta hai.'],
+   fast:['≈ 11 m² Mineralwolle 100 mm','≈ 13 m² Dampfbremse + tape','14× Insektenschutzgitter tukde (Alu)','Tacker + staples'],
+   tip:'Sar ke upar kaam karte waqt chashma aur mask zaroor pehno.',
+   xray:SEE, cam:[[-180,-300,430],[200,150,210]],
+   dims:()=>[[[-10,150,rafBot(150)],[-10,150,rafBot(150)+10/COS],'10 cm',[0,1,0]], [[-10,190,rafBot(190)+10/COS],[-10,190,roofBot(190)],'2 cm hawa',[0,1,0]]] },
+
+ { k:13.6, t:'Baarish se bachaav: gutter, Regentonne, bajri',
+   kya:'Peeche ke neeche wale kinaare par gutter (Dachrinne), kone par downpipe (Fallrohr) aur Regentonne; shed ke chaaron taraf 30 cm bajri ki patti (Kiesstreifen); darwaze ke neeche Wetterschenkel.',
+   kyun:'Chhat ka saara paani (≈ 14 m² chhat!) peeche girta hai. Sirf 1 cm baarish = ≈ 140 litre paani. Gutter ke bina yeh paani deewar ke neeche zameen khod deta hai, aur cheente (splash) OSB ke neeche wale kinaare ko bhigo dete hain. Bajri cheente rokti hai, aur Regentonne se paudon ke liye muft paani milta hai.',
+   how:['Fascia par Rinnenhalter har ≈ 90–100 cm; downpipe ki taraf 2–3 mm per meter dhalaan (dori se check karo).',
+        'Gutter ko halter mein click karo; dono siron par end cap (sealant ke saath).',
+        'Downpipe kone par, deewar se clip karo; neeche Regentonne (overflow ka pipe drain ki taraf).',
+        'Shed ke chaaron taraf 30 cm chaudi, 10 cm gehri patti khodo, Unkrautvlies (weed fleece) bichhao aur bajri bharo.',
+        'Darwaze ke neeche bahar Wetterschenkel screw karo — yeh paani ko darwaze se door mod deta hai.'],
+   fast:['4.1 m Dachrinne Ø 12 + 2 end caps + 4 Rinnenhalter','≈ 1.2 m Fallrohr Ø 8 + clips + 1 Bogen (elbow)','1× Regentonne ≈ 200 L','≈ 0.4 m³ bajri 16/32 + Unkrautvlies','1× Wetterschenkel 1 m + Schraube 4 × 40'],
+   tip:'Baarish se bachaav pehle bhi ho chuka hai: concrete plates + bitumen patti (zameen ki nami), 30 cm overhang, bitumen pattiyan neeche se upar, aur OSB jo FT se 10 cm neeche tak aata hai. Yeh step aakhri hifazat hai.',
+   cam:[[-170,660,330],[260,300,110]],
+   dims:()=>[[[-40,301.2,2.5],[-40,331,2.5],'30 cm',[1,0,0]], [[440,352,0],[440,352,90],'90 cm',[1,0,0]]] },
+
+ { k:13.8, t:'Heating (garmi) + hawa (Lüftung)',
+   kya:'Andar ki deewar par infrared heating panel (≈ 450 W), thermostat aur IP44 socket; aage neeche aur peeche upar hawa ki jaali (Lüftungsgitter); darwaze ke frame par rubber seal.',
+   kyun:'Insulation ke baad thodi si garmi kaafi hai: 12 m² ke insulated shed ke liye ≈ 300–450 W. Infrared panel hawa ko nahi, cheezon ko garam karta hai — dhool nahi udti aur aag ka khatra kam. Jaali zaroori hai: band shed mein nami jama hoti hai. Thandi taaza hawa neeche se andar aati hai aur garam nam hawa upar se bahar jaati hai (chimney effect).',
+   how:['Bijli ki line (zameen mein NYY-J cable, FI-Schutzschalter / RCD ke saath) — yeh kaam sirf certified Elektriker karega!',
+        'Socket IP44 (paani-proof) farsh se ≈ 30 cm upar; cable Kabelkanal mein.',
+        'Heating panel ko stud mein screw karo (yahan Y = 125 wala stud); farsh aur lakdi ki cheezon se kam se kam 10 cm faasla.',
+        'Thermostat: 5–8 °C (pipes/paint ko jamne se bachao) ya kaam ke waqt 15–18 °C.',
+        'Aage neeche aur peeche upar 2 jaali (10 × 25 cm) — inhein kabhi band mat karo. Darwaze ke frame par rubber seal (Türdichtung).'],
+   fast:['1× Infrarot-Heizpaneel 450 W + Thermostat','1× Steckdose IP44 + Kabelkanal','Elektriker: NYY-J 3 × 2.5 + FI-Schutzschalter 30 mA','2× Lüftungsgitter 10 × 25 (insect mesh ke saath)','≈ 6 m Türdichtung (EPDM rubber)'],
+   tip:'⚠️ KABHI gas, petrol ya koyle ka heater band shed mein mat chalao — Kohlenmonoxid (CO) gas ki koi boo nahi hoti aur yeh jaan le leti hai. Bijli ka kaam khud mat karo.',
+   xray:[...SEE,'film','ins','vent'], cam:[[470,95,165],[10,145,120]],
+   dims:()=>[[[10,110,FT+172],[10,170,FT+172],'60 cm',[0,0,1]]] },
+);
+STEPS.sort((a,b)=>a.k-b.k);
+const K = () => STEPS[S.step-1].k;
+const tagIs = (p,t) => (p.tag && p.tag.startsWith(t)) || (t==='door' && p.grp==='door');
+
 const PAINTS = [
   { n:'Schwedenrot (laal)', c:0x9a2f22 }, { n:'Anthrazit (grey)', c:0x464b50 },
   { n:'Salbei (hara)', c:0x7f9573 }, { n:'Nordic Blau', c:0x4b6d8c }, { n:'Bina rang (OSB)', c:null },
@@ -609,6 +779,11 @@ const JOINTS = [
    extras:[[103,103.3,146,154,14,21],[103,110,146,154,14,14.3]],
    screws:[sc([103.3,148,17.5],[-1,0,0],4,0.4), sc([103.3,152,17.5],[-1,0,0],4,0.4), sc([103.3,150,20],[-1,0,0],4,0.4),
            sc([107,148,14.3],[0,0,-1],4,0.4), sc([107,152,14.3],[0,0,-1],4,0.4)] },
+ { t:'Farsh insulation: Traglatte + XPS', upTo:5, target:[50,110,18], off:[50,-60,40], r:14, xray:['floor'],
+   kya:'Joist ki dono taraf neeche patli patti (Traglatte 2 × 3), us par 5 cm XPS board; upar floor OSB (yahan x-ray). Board joist ke beech tight fit hota hai.',
+   how:['Patti joist ki side par, neeche ke kinaare ke barabar.','Har 30 cm par ek screw 4 × 50 patti ke through joist mein.','Board ko 2 mm bada kaato aur daba kar fit karo.'],
+   fast:['Schraube 4 × 50 har 30 cm','XPS / PIR 50 mm'],
+   screws:[sc([45,95,15.5],[1,0,0],5,0.4), sc([45,125,15.5],[1,0,0],5,0.4), sc([55,95,15.5],[-1,0,0],5,0.4), sc([55,125,15.5],[-1,0,0],5,0.4)] },
  { t:'Stud ↔ bottom plate (Ständer auf Schwelle)', upTo:6, target:[62.5,297,FT+5], off:[45,-60,28], r:14, xray:['plate'],
    kya:'Har stud plate ke neeche se 2 screws se joda jaata hai (deewar leti hui thi, is liye neeche se aasaan tha). Plate phir farsh mein screw hoti hai.',
    how:['Stud ko plate par mark ki hui line par rakho.','Plate ke neeche se 2× 5 × 100 stud ke sire mein.','Deewar khadi karne ke baad plate ko 6 × 120 se farsh/rim mein (har 50 cm).'],
@@ -659,6 +834,16 @@ const JOINTS = [
    screws:[sc([140,-1.8,FT+20],[0,1,0],4.8,0.6), sc([152,-1.8,FT+20],[0,1,0],4.8,0.6), sc([164,-1.8,FT+20],[0,1,0],4.8,0.6),
            sc([123,-1.8,FT+18.5],[0,1,0],6), sc([123,-1.8,FT+21.5],[0,1,0],6),
            sc([180,2.25,FT+17],[0,-1,0],3,0.4), sc([200,2.25,FT+23],[0,-1,0],3,0.4), sc([150,2.25,FT+53],[0,-1,0],3,0.4)] },
+ { t:'Deewar ki teh (wall layers)', upTo:13.2, target:[92,296,FT+95], off:[95,-170,60], r:24, xray:['film'],
+   kya:'Andar se bahar: Dampfbremse film → 6 cm mineral wool (studs ke beech) → OSB 12 mm → rang. Qaida: andar (garam taraf) band, bahar (thandi taraf) saans le.',
+   how:['Wool bay mein bina gap ke — kinaare studs se chipke hon.','Film studs par staple, joron par 10 cm overlap + tape.','Bahar OSB par sirf "breathable" (diffusionsoffen) rang.'],
+   fast:['Tacker staples 10 mm har 10–15 cm','Dampfbremse Klebeband'],
+   screws:[sc([65.4,293.8,FT+60],[0,1,0],1.2,0.35), sc([65.4,293.8,FT+75],[0,1,0],1.2,0.35), sc([65.4,293.8,FT+90],[0,1,0],1.2,0.35), sc([65.4,293.8,FT+105],[0,1,0],1.2,0.35)] },
+ { t:'Gutter + downpipe (Dachrinne)', upTo:13.6, target:[352,338,GUT_Z-4], off:[70,80,28], r:30,
+   kya:'Rinnenhalter fascia par screw hote hain; gutter un mein click hota hai aur bitumen ka kinaara gutter ke andar tapakta hai. Kone par downpipe paani Regentonne mein le jaata hai.',
+   how:['Pehla aur aakhri halter lagao, beech mein dori taano (2–3 mm/m dhalaan).','Baqi halter dori ke hisaab se.','End cap + downpipe outlet (Rinnenstutzen) sealant ke saath.'],
+   fast:['2× Schraube 4 × 40 har Rinnenhalter','Sealant (Dichtmasse)'],
+   screws:[sc([341,333.2,GUT_Z-2],[0,-1,0],3.5,0.4), sc([341,333.2,GUT_Z-4.5],[0,-1,0],3.5,0.4)] },
 ];
 
 /* =====================================================================
@@ -713,6 +898,9 @@ const TEX = {
     for(let i=0;i<2500;i++){ g.fillStyle=`rgba(${r()<.5?0:255},${r()<.5?0:255},${r()<.5?0:255},0.06)`; g.fillRect(r()*w,r()*h,2,2);} }, [1/40,1/40]),
   gravel: canvasTex(256,256,(g,w,h)=>{ const r=rng(5); g.fillStyle='#8e8a82'; g.fillRect(0,0,w,h);
     for(let i=0;i<500;i++){ const c=110+r()*110|0; g.fillStyle=`rgb(${c},${c-4},${c-10})`; g.beginPath(); g.ellipse(r()*w,r()*h,3+r()*7,2+r()*5,r()*3,0,7); g.fill(); } }, [1/25,1/25]),
+  wool: canvasTex(256,256,(g,w,h)=>{ const r=rng(13); g.fillStyle='#e9c75a'; g.fillRect(0,0,w,h);
+    for(let i=0;i<1600;i++){ g.strokeStyle=`rgba(${150+r()*80|0},${110+r()*60|0},20,${0.12+r()*0.2})`; g.lineWidth=1+r()*2;
+      const x=r()*w,y=r()*h; g.beginPath(); g.moveTo(x,y); g.quadraticCurveTo(x+r()*20-10,y+r()*20-10,x+r()*30-15,y+r()*30-15); g.stroke(); } }, [1/45,1/45]),
   grass: canvasTex(256,256,(g,w,h)=>{ const r=rng(9); g.fillStyle='#86ac64'; g.fillRect(0,0,w,h);
     for(let i=0;i<3000;i++){ g.fillStyle=`rgba(${40+r()*60|0},${100+r()*60|0},${30+r()*30|0},0.35)`; g.fillRect(r()*w,r()*h,1.5,4);} }, [1/150,1/150]),
 };
@@ -726,6 +914,12 @@ const BASE = {
   hinge:{ color:0x2c2c2c, rough:0.45, metal:0.6, dark:true },
   string:{ basic:0xffcf00 }, diag:{ basic:0x1565ff }, tri:{ basic:0xff5a00 },
   jmetal:{ color:0xc3c8ce, rough:0.45, metal:0.25 },
+  xps:{ color:0x8ec5ea, rough:0.7 }, wool:{ map:'wool', rough:1 },
+  film:{ color:0xcfe3f7, rough:0.3, transparent:true, opacity:0.42 },
+  mesh:{ color:0x3b3f44, rough:0.6, transparent:true, opacity:0.75, dark:true },
+  pvc:{ color:0x9a5a32, rough:0.5, metal:0.15, double:true }, barrel:{ color:0x3f6b3a, rough:0.6 },
+  pebble:{ map:'gravel', rough:1 }, panel:{ color:0xf4f4f2, rough:0.4 },
+  grille:{ color:0x55595e, rough:0.5, metal:0.3, dark:true }, seal:{ color:0x1d1d1d, rough:0.9, dark:true },
 };
 const matCache = new Map();
 const S = { mode:'steps', step:1, joint:0, dims:false, explode:false, explodeT:0, stepStart:0,
@@ -742,10 +936,12 @@ function getMat(kind, st, paintMode){
     m = new THREE.MeshStandardMaterial({ color:b.color ?? 0xffffff, map:b.map ? TEX[b.map] : null,
       roughness:b.rough ?? 0.85, metalness:b.metal ?? 0 });
     if (b.transparent){ m.transparent=true; m.opacity=b.opacity; m.depthWrite=false; }
+    if (b.double) m.side = THREE.DoubleSide;
     if (st==='new'){ m.emissive.setHex(b.dark ? 0x1c1206 : 0x6a3800); }
     else if (st==='old'){ m.color.multiplyScalar(b.dark ? 0.8 : 0.5); m.emissive.setHex(b.dark ? 0x3a3a38 : 0x6a6762); if (b.transparent) m.opacity=0.45; }
     else if (st==='ghost'){ m.transparent=true; m.opacity=0.1; m.depthWrite=false; }
     else if (st==='xray'){ m.transparent=true; m.opacity=0.32; m.depthWrite=false; }
+    else if (st==='see'){ m.transparent=true; m.opacity=0.13; m.depthWrite=false; }
     else if (st==='paint'){
       if (paintMode==='trim'){ m.map=TEX.paint; m.color.setHex(0xf2efe8); }
       else if (S.paint!==null){ m.map=TEX.paint; m.color.setHex(S.paint); }
@@ -760,7 +956,7 @@ const EDGE = {
   ghost:new THREE.LineBasicMaterial({ color:0x2a1d10, transparent:true, opacity:0.07, depthWrite:false }),
   xray:new THREE.LineBasicMaterial({ color:0x2a1d10, transparent:true, opacity:0.3, depthWrite:false }),
 };
-EDGE.paint = EDGE.normal;
+EDGE.paint = EDGE.normal; EDGE.see = EDGE.ghost;
 
 /* ---------- ground: grass with a see-through soil patch ---------- */
 {
@@ -826,6 +1022,10 @@ for (const p of PARTS){
     } else if (p.type==='rbox'){
       geo = new THREE.BoxGeometry(...p.size);
       p.base = new THREE.Vector3(...p.center);
+    } else if (p.type==='geo'){
+      geo = p.make(); geo.computeVertexNormals(); geo.computeBoundingBox();
+      const bb = geo.boundingBox; anchor.set((bb.min.x+bb.max.x)/2,(bb.min.y+bb.max.y)/2,bb.max.z);
+      p.base = new THREE.Vector3();
     } else {
       const sh = new THREE.Shape(p.pts.map(([y,z])=>new THREE.Vector2(y,z)));
       geo = new THREE.ExtrudeGeometry(sh, { depth:p.x1-p.x0, bevelEnabled:false });
@@ -904,17 +1104,18 @@ function setPartState(p, st){
   if (p.type==='line'){ const m=getMat(p.mat, st==='old'?'old':'new'); p.obj.children.forEach(c=>c.material=m); return; }
   p.obj.material = getMat(p.mat, st, p.paint);
   p.obj.userData.edges.material = EDGE[st] || EDGE.normal;
-  p.obj.castShadow = !p.noShadow && st!=='ghost' && st!=='xray';
+  p.obj.castShadow = !p.noShadow && st!=='ghost' && st!=='xray' && st!=='see';
 }
 function applyState(){
   const labs = [];
   jointLayer.clear();
   if (S.mode==='steps'){
-    const N=S.step, last = N===STEPS.length;
+    const N=K(), last = S.step===STEPS.length, XR = STEPS[S.step-1].xray || [];
     for (const p of PARTS){
       p.show = p.step<=N && (p.until==null || N<=p.until);
       p.isNew = p.step===N;
-      setPartState(p, last ? (p.paint ? 'paint' : 'normal') : (p.isNew ? 'new' : 'old'));
+      const see = !p.isNew && XR.some(t=>tagIs(p,t));
+      setPartState(p, last ? (p.paint ? 'paint' : 'normal') : (p.isNew ? 'new' : (see ? 'see' : 'old')));
       if (p.isNew && p.lab) labs.push({ part:p, text:p.lab });
     }
     if (S.dims) labs.push(...buildDims(STEPS[N-1].dims())); else dimLayer.clear();
@@ -928,7 +1129,7 @@ function applyState(){
       p.show = p.step<=J.upTo && (p.until==null || J.upTo<=p.until) && p.type!=='line';
       if (!p.show) continue;
       const focus = p.wbox.distanceToPoint(T) <= J.r;
-      const xr = focus && J.xray && J.xray.some(t => p.tag===t || (t==='rim' && p.name.startsWith('Rim')) || (t==='plate' && p.name.startsWith('Bottom plate'))
+      const xr = focus && J.xray && J.xray.some(t => tagIs(p,t) || (t==='rim' && p.name.startsWith('Rim')) || (t==='plate' && p.name.startsWith('Bottom plate'))
         || (t==='sidestud' && p.step===8 && p.name.startsWith('Stud') && p.wbox.min.y<7 && p.wbox.max.x<7));
       setPartState(p, focus ? (xr ? 'xray' : 'normal') : 'ghost');
       if (focus && !seen.has(p.name)){
@@ -1010,7 +1211,7 @@ function renderChrome(){
   $('bReset').textContent = sm ? '🎥 Reset' : '🎥 Reset camera';
   $('bReplay').textContent = sm ? '▶ Dobara' : '▶ Dobara chalao';
   $('bExplode').classList.toggle('on', S.explode);
-  $('bDoor').hidden = !(steps && S.step>=13);
+  $('bDoor').hidden = !(steps && K()>=13);
   $('bDoor').textContent = sm ? '🚪 Darwaza' : (S.doorOpen ? '🚪 Darwaza band karo' : '🚪 Darwaza kholo');
   $('tools').style.top = steps ? '56px' : '10px';
   const n = steps ? STEPS.length : JOINTS.length, i = steps ? S.step : S.joint+1;
@@ -1023,7 +1224,7 @@ function renderChrome(){
 function goStep(n){
   S.mode='steps'; S.step=Math.max(1,Math.min(STEPS.length,n));
   S.stepStart = performance.now()/1000; S.explode=false;
-  S.doorOpen = S.step===13;
+  S.doorOpen = K()===13;
   applyState(); renderPanel(); renderChrome(); viewCam();
 }
 function goJoint(i){
@@ -1037,7 +1238,7 @@ $('tabJoints').onclick = ()=> goJoint(S.joint);
 $('bDims').onclick = ()=>{ S.dims=!S.dims; applyState(); renderChrome(); };
 $('bExplode').onclick = ()=>{ S.explode=!S.explode; renderChrome(); };
 $('bReset').onclick = viewCam;
-$('bReplay').onclick = ()=>{ S.stepStart=performance.now()/1000; S.explode=false; S.doorOpen = S.step===13; renderChrome(); };
+$('bReplay').onclick = ()=>{ S.stepStart=performance.now()/1000; S.explode=false; S.doorOpen = K()===13; renderChrome(); };
 $('bDoor').onclick = ()=>{ S.doorOpen=!S.doorOpen; S.stepStart -= 10; renderChrome(); };
 window.addEventListener('keydown', e=>{ if (e.key==='ArrowRight') $('next').click(); if (e.key==='ArrowLeft') $('prev').click(); });
 
@@ -1069,12 +1270,12 @@ function frame(){
   // walls: leti hui → khadi
   for (const k of ['back','front']){
     const g = GROUPS[k]; let ang = 0;
-    if (steps && S.step===g.step){ const t = c01((el - g.dropEnd - 0.5)/1.8); ang = g.lying * (1-easeIO(t)); }
+    if (steps && K()===g.step){ const t = c01((el - g.dropEnd - 0.5)/1.8); ang = g.lying * (1-easeIO(t)); }
     g.obj.rotation.x = ang;
   }
   // door
   let dTarget = S.doorOpen && steps ? -110*Math.PI/180 : 0;
-  if (steps && S.step===13 && el < GROUPS.door.dropEnd + 0.6) dTarget = 0;
+  if (steps && K()===13 && el < GROUPS.door.dropEnd + 0.6) dTarget = 0;
   S.doorAng += (dTarget - S.doorAng) * 0.06;
   GROUPS.door.obj.rotation.z = S.doorAng;
 
