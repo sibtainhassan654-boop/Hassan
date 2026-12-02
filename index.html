@@ -340,7 +340,9 @@ const RX = [3,62.5,125,187.5,250,312.5,375,397];
 }
 
 /* ---------- Step 11: bitumen strips (neeche se upar) ---------- */
-const NB = 4, BWID = 100, BOVL = 10, BOH = 3;      // 4 pattiyan, 10 cm overlap, 3 cm drip
+// 5 pattiyan (spec), barabar faasle par: peeche 3 cm drip, aage ≈ 3.5 cm fascia par
+const NB = 5, BWID = 100, BOH = 3, BCOVER = RAF_LEN + BOH + 3.5;
+const BOVL = BWID - (BCOVER - BWID)/(NB-1);          // ≈ 32.6 cm overlap
 const bStrip = i => { const s0 = -BOH + i*(BWID-BOVL); return [s0, s0+BWID]; };
 {
   for (let i=0; i<NB; i++){
@@ -529,16 +531,16 @@ const STEPS = [
 
  { t:'Bitumen pattiyan (Bitumen-Dachbahn) — neeche se upar',
    kya:'100 cm chaudi kaali bitumen pattiyan X ki taraf bichhao — sab se neeche (peeche) wale kinaare se shuru karke upar ki taraf.',
-   kyun:'Har nayi patti pichhli patti ke upar 10 cm chadhti hai — bilkul khaprail (Dachziegel) ya machhli ke chhilkon ki tarah. Is tarah paani hamesha upar wali patti se neeche wali par behta hai, jor ke andar nahi. Upar se shuru karoge to paani jor mein ghus jayega!',
+   kyun:`Har nayi patti pichhli patti ke upar ≈ ${Math.round(BOVL)} cm chadhti hai — bilkul khaprail (Dachziegel) ya machhli ke chhilkon ki tarah. Is tarah paani hamesha upar wali patti se neeche wali par behta hai, jor ke andar nahi. Upar se shuru karoge to paani jor mein ghus jayega!`,
    how:['Patti 1: peeche ke kinaare par, 3 cm fascia se bahar latakti hui (drip).',
         'Upar wale kinaare par har 10 cm par Dachpappstift (chaude sar wali keel) — yeh keelein agli patti ke neeche chhup jaati hain.',
-        'Patti 2: patti 1 par 10 cm chadha kar; overlap mein Kaltkleber (bitumen gond).',
-        'Isi tarah patti 3 aur 4. Aakhri patti aage ke kinaare par fascia ke upar mod kar keelein lagao.',
+        `Patti 2: patti 1 par ≈ ${Math.round(BOVL)} cm chadha kar (overlap kam se kam 10 cm); overlap mein Kaltkleber (bitumen gond).`,
+        'Isi tarah patti 3, 4 aur 5. Aakhri (5vi) patti aage ke kinaare par fascia ke upar mod kar keelein lagao.',
         'Side ke kinaaron par bhi patti fascia par mod kar keelein lagao.'],
-   fast:['≈ 250× Dachpappstift 2.8 × 20 (galvanised, chauda sar)','1 dabba Bitumen-Kaltkleber','4× patti 100 × ≈ 406 cm'],
-   tip:`Dhyan (correction): chhat ki dhalwaan wali lambai ≈ ${f1(RAF_LEN)} cm hai. 100 cm pattiyan 10 cm overlap ke saath: 4 pattiyan = 370 cm — kaafi hain. 5 pattiyan sirf tab chahiye jab overlap ≈ 30 cm rakho. Is liye yahan 4 dikhayi hain.`,
+   fast:['≈ 250× Dachpappstift 2.8 × 20 (galvanised, chauda sar)','1 dabba Bitumen-Kaltkleber','5× patti 100 × ≈ 406 cm'],
+   tip:`5 pattiyan: chhat ki dhalwaan wali lambai ≈ ${f1(RAF_LEN)} cm hai. 5 pattiyan barabar faasle par bichhao to har overlap ≈ ${Math.round(BOVL)} cm banta hai (10 cm se zyada = aur mehfooz, khaas kar is halki dhalwaan par). Har patti pichhli se ≈ ${f1(BWID-BOVL)} cm upar shuru hoti hai.`,
    cam:[[-220,720,640],[200,170,225]],
-   dims:()=>[[P11(-3,4),P11(97,4),'100 cm',[0,0,1]], [P11(87,8,-20),P11(97,8,-20),'10 cm overlap',[0,0,1]]] },
+   dims:()=>[[P11(-3,4),P11(97,4),'100 cm',[0,0,1]], [P11(bStrip(1)[0],8,-20),P11(bStrip(0)[1],8,-20),`≈ ${Math.round(BOVL)} cm overlap`,[0,0,1]]] },
 
  { t:'Deewaron ka OSB (12 mm) + darwaze ka cut',
    kya:'Saari deewaron ke bahar 12 mm OSB boards (125 cm chaude) khade (vertical) lagao; darwaze ki jagah kaat do.',
@@ -640,9 +642,9 @@ const JOINTS = [
    fast:['Spanplattenschraube 4.5 × 50','Edelstahl Schraube 4 × 50'],
    screws:[sc([3,-24,roofTop(-24)+0.1],[0,0,-1],5), sc([3,-10,roofTop(-10)+0.1],[0,0,-1],5), sc([62.5,-24,roofTop(-24)+0.1],[0,0,-1],5),
            sc([3,-32.3,roofTop(-30)-4],[0,1,0],5), sc([3,-32.3,roofTop(-30)-9],[0,1,0],5)] },
- { t:'Bitumen overlap (Überlappung 10 cm)', upTo:11, target:[200,yS(92),roofTop(yS(92))], off:[-30,90,55], r:40, xray:['bit1'],
-   kya:'Patti 2 patti 1 ke upar 10 cm chadhti hai. Patti 1 ki keelein (nails) isi overlap mein hain — is liye patti 2 ke neeche chhup jaati hain aur paani unhein nahi chhoo sakta.',
-   how:['Patti 1 ke upar wale kinaare se 5 cm neeche, har 10 cm par keel.','Overlap mein Kaltkleber lagao.','Patti 2 rakho aur dabao — 10 cm overlap.'],
+ { t:`Bitumen overlap (Überlappung ≈ ${Math.round(BOVL)} cm)`, upTo:11, target:[200,yS(92),roofTop(yS(92))], off:[-30,90,55], r:40, xray:['bit1'],
+   kya:`Patti 2 patti 1 ke upar ≈ ${Math.round(BOVL)} cm chadhti hai. Patti 1 ki keelein (nails) isi overlap mein hain — is liye patti 2 ke neeche chhup jaati hain aur paani unhein nahi chhoo sakta.`,
+   how:['Patti 1 ke upar wale kinaare se 5 cm neeche, har 10 cm par keel.','Overlap mein Kaltkleber lagao.',`Patti 2 rakho aur dabao — ≈ ${Math.round(BOVL)} cm overlap.`],
    fast:['Dachpappstift 2.8 × 20 har 10 cm','Bitumen-Kaltkleber'],
    screws:[180,190,200,210,220].map(x=>{ const y=yS(92); return sc([x,y,roofTop(y)+0.5],[0,0,-1],2.2,0.35); }) },
  { t:'OSB jor stud par (3 mm Fuge)', upTo:12, target:[125,-1,FT+120], off:[-18,-75,22], r:30, xray:['clad'],
