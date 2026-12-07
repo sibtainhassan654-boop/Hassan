@@ -1,0 +1,143 @@
+// Shared data model: produced by the pipeline (pipeline/), consumed by the video (src/).
+// Everything here is plain JSON so it can be passed as Remotion input props.
+
+export type LngLat = [number, number]; // [longitude, latitude] (GeoJSON order)
+
+export type Language = 'en' | 'de';
+
+export type TourMode =
+  | 'classic'
+  | 'hidden-gems'
+  | 'photography'
+  | 'christmas'
+  | 'budget';
+
+export type TripLength = 'half-day' | 'one-day' | 'two-day';
+
+export interface SourceRef {
+  label: string; // e.g. "Wikipedia (en): Weiden in der Oberpfalz"
+  url: string;
+  retrieved: string; // ISO date
+}
+
+export interface PhotoCredit {
+  /** Path relative to /public, e.g. "episodes/weiden/photos/03.jpg" */
+  file: string;
+  title: string; // Commons file title, e.g. "File:Weiden Rathaus.jpg"
+  artist: string; // plain text, HTML stripped
+  license: string; // short name, e.g. "CC BY-SA 4.0"
+  licenseUrl?: string;
+  sourceUrl: string; // Commons file description page
+  attributionRequired: boolean;
+  width: number;
+  height: number;
+}
+
+export type EntryStatus = 'free' | 'paid' | 'unknown';
+
+export interface EntryInfo {
+  status: EntryStatus;
+  /** Human text, e.g. "€4 adults" – only when verified. */
+  price?: string;
+  /** Numeric adult price in EUR used for the budget (verified only). */
+  priceEur?: number;
+  note?: string;
+  source?: SourceRef;
+}
+
+export interface Stop {
+  id: string;
+  /** 0 = start (railway station); 1..n = attractions/food */
+  number: number;
+  kind: 'start' | 'sight' | 'food' | 'end';
+  name: string;
+  localName?: string;
+  coord: LngLat;
+  /** Short category label, e.g. "Town Hall · 1545" */
+  category: string;
+  fact?: string;
+  factSource?: SourceRef;
+  visitMinutes: number;
+  entry?: EntryInfo;
+  openingHours?: string;
+  openingHoursSource?: SourceRef;
+  photo?: PhotoCredit;
+  photoSpot?: boolean;
+  photoTip?: string;
+  osm?: {type: string; id: number};
+  wikidata?: string;
+  /** Day number for two-day itineraries */
+  day?: number;
+}
+
+export interface Leg {
+  from: number; // index into stops[]
+  to: number;
+  coords: LngLat[];
+  distanceM: number;
+  durationS: number;
+  provider: string;
+}
+
+export interface Totals {
+  stops: number;
+  distanceM: number;
+  walkMinutes: number;
+  visitMinutes: number;
+  tripMinutes: number;
+  entryFeesEur: number;
+  /** Count of stops whose fee could not be verified */
+  unverifiedFees: number;
+  foodEstimateEur?: [number, number];
+}
+
+export interface EpisodeStrings {
+  hook: string;
+  title: string;
+  subtitle: string;
+  cta: string;
+  start: string;
+  stop: string;
+  walked: string;
+  minutes: string;
+  free: string;
+  paid: string;
+  unknownEntry: string;
+  visit: string;
+  summaryTitle: string;
+  totalStops: string;
+  totalDistance: string;
+  walkingTime: string;
+  tripDuration: string;
+  budget: string;
+  photoSpots: string;
+  routeOverview: string;
+  day: string;
+  feesNote: string;
+  foodNote: string;
+}
+
+export interface EpisodeData {
+  slug: string;
+  city: string;
+  cityLocal: string;
+  region: string;
+  language: Language;
+  mode: TourMode;
+  length: TripLength;
+  center: LngLat;
+  bbox: [number, number, number, number]; // w,s,e,n of route
+  /** Path relative to /public of the local tile pyramid ({z}/{x}/{y}.pbf appended) */
+  tilesPath: string;
+  tilesMaxZoom: number;
+  glyphsPath: string;
+  stops: Stop[];
+  legs: Leg[];
+  totals: Totals;
+  strings: EpisodeStrings;
+  attribution: {map: string; routing: string; photos: string};
+  /** Target duration in seconds (60–90). */
+  targetSeconds: number;
+  generatedAt: string;
+  narration?: {file: string; segments: {startFrame: number; text: string}[]};
+}

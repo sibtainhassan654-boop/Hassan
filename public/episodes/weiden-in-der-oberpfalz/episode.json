@@ -1,0 +1,1056 @@
+{
+ "slug": "weiden-in-der-oberpfalz",
+ "city": "Weiden",
+ "cityLocal": "Weiden in der Oberpfalz",
+ "region": "Upper Palatinate · Bavaria",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  12.1631636,
+  49.6752749
+ ],
+ "bbox": [
+  12.153888,
+  49.670422,
+  12.1674959,
+  49.679309
+ ],
+ "tilesPath": "episodes/weiden-in-der-oberpfalz/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q75349257",
+   "number": 0,
+   "kind": "start",
+   "name": "Weiden (Oberpf)",
+   "coord": [
+    12.1539802,
+    49.6704625
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 13924098
+   }
+  },
+  {
+   "id": "Q41302281",
+   "number": 1,
+   "kind": "sight",
+   "name": "Oberes Tor",
+   "localName": "Oberes Tor",
+   "coord": [
+    12.1616341,
+    49.6749174
+   ],
+   "category": "Upper Town Gate",
+   "fact": "The western gateway to the old town – rebuilt in 1911, modelled on the medieval gate that stood here before.",
+   "factSource": {
+    "label": "Wikipedia (de): Oberes Tor (Weiden in der Oberpfalz)",
+    "url": "https://de.wikipedia.org/wiki/Oberes_Tor_(Weiden_in_der_Oberpfalz)",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 10,
+   "entry": {
+    "status": "free",
+    "note": "Public outdoor space"
+   },
+   "photoSpot": true,
+   "photoTip": "Shoot from Hinterm Zwinger towards the gate arch.",
+   "osm": {
+    "type": "node",
+    "id": 2736088819
+   },
+   "wikidata": "Q41302281",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/01.jpg",
+    "title": "File:Weiden in der Oberpfalz Oberes Tor 897.jpg",
+    "artist": "GFreihalter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weiden_in_der_Oberpfalz_Oberes_Tor_897.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 853
+   }
+  },
+  {
+   "id": "Q41302414",
+   "number": 2,
+   "kind": "sight",
+   "name": "St. Michael",
+   "localName": "Sankt Michael",
+   "coord": [
+    12.1622659,
+    49.6753368
+   ],
+   "category": "Gothic Church · Max Reger",
+   "fact": "Shared by Catholics and Protestants until 1899 – and famous as the church where composer Max Reger played.",
+   "factSource": {
+    "label": "Wikipedia (en): St. Michael, Weiden",
+    "url": "https://en.wikipedia.org/wiki/St._Michael,_Weiden",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 144073110
+   },
+   "wikidata": "Q41302414",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/02.jpg",
+    "title": "File:Weiden in der Oberpfalz St. Michael 900.jpg",
+    "artist": "GFreihalter",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weiden_in_der_Oberpfalz_St._Michael_900.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1920
+   }
+  },
+  {
+   "id": "Q41302294",
+   "number": 3,
+   "kind": "sight",
+   "name": "Altes Rathaus",
+   "localName": "Altes Rathaus",
+   "coord": [
+    12.1637329,
+    49.6755334
+   ],
+   "category": "Old Town Hall · 1539–1543",
+   "fact": "Built in the early Renaissance between 1539 and 1543, the Old Town Hall is the landmark of Weiden.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Weiden in der Oberpfalz)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Weiden_in_der_Oberpfalz)",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "photoTip": "The long market square frames the town hall in the middle.",
+   "osm": {
+    "type": "way",
+    "id": 153820954
+   },
+   "wikidata": "Q41302294",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/03.jpg",
+    "title": "File:Weiden i.d.OPf. Oberer Markt 1 Rathaus Denis Apel 3.JPG",
+    "artist": "Denis Apel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weiden_i.d.OPf._Oberer_Markt_1_Rathaus_Denis_Apel_3.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q41302287",
+   "number": 4,
+   "kind": "sight",
+   "name": "Unteres Tor",
+   "localName": "Unteres Tor",
+   "coord": [
+    12.1655862,
+    49.6767926
+   ],
+   "category": "Lower Town Gate · 1635",
+   "fact": "A town gate stood here from around 1350 – the gate you see today was rebuilt in 1635.",
+   "factSource": {
+    "label": "Wikipedia (de): Unteres Tor (Weiden in der Oberpfalz)",
+    "url": "https://de.wikipedia.org/wiki/Unteres_Tor_(Weiden_in_der_Oberpfalz)",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 10,
+   "entry": {
+    "status": "free",
+    "note": "Public outdoor space"
+   },
+   "photoSpot": true,
+   "osm": {
+    "type": "node",
+    "id": 2736084936
+   },
+   "wikidata": "Q41302287",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/04.jpg",
+    "title": "File:Weiden in der Oberpfalz, Unteres Tor-003.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weiden_in_der_Oberpfalz,_Unteres_Tor-003.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 848
+   }
+  },
+  {
+   "id": "Q41302506",
+   "number": 5,
+   "kind": "sight",
+   "name": "St. Sebastian",
+   "localName": "Sankt Sebastian",
+   "coord": [
+    12.1674959,
+    49.6792491
+   ],
+   "category": "Baroque Church · 1691–1693",
+   "fact": "A church first stood here in 1486; destroyed and rebuilt several times, today's Baroque church dates from 1691–1693.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Sebastian (Weiden in der Oberpfalz)",
+    "url": "https://de.wikipedia.org/wiki/St._Sebastian_(Weiden_in_der_Oberpfalz)",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 153820949
+   },
+   "wikidata": "Q41302506",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/05.jpg",
+    "title": "File:St.Sebastian-Weiden.jpg",
+    "artist": "Weidener Glockenfreund",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St.Sebastian-Weiden.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q41302283",
+   "number": 6,
+   "kind": "sight",
+   "name": "Flurerturm",
+   "localName": "Flurerturm Weiden in der Oberpfalz",
+   "coord": [
+    12.1640381,
+    49.678771
+   ],
+   "category": "Round Tower · Town Walls",
+   "fact": "This round tower with its conical roof is the last surviving piece of Weiden's outer town wall.",
+   "factSource": {
+    "label": "Wikipedia (de): Flurerturm Weiden in der Oberpfalz",
+    "url": "https://de.wikipedia.org/wiki/Flurerturm_Weiden_in_der_Oberpfalz",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 5,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q41302283",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/06.jpg",
+    "title": "File:Weiden in der Oberpfalz, Flurerturm-001.jpg",
+    "artist": "Tilman2007",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weiden_in_der_Oberpfalz,_Flurerturm-001.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1933
+   }
+  },
+  {
+   "id": "Q1667774",
+   "number": 7,
+   "kind": "sight",
+   "name": "International Ceramics Museum",
+   "localName": "Internationales Keramik-Museum Weiden",
+   "coord": [
+    12.1642212,
+    49.6782566
+   ],
+   "category": "Museum · Waldsassener Kasten",
+   "fact": "Porcelain and ceramics museum (a branch of Die Neue Sammlung, founded 1990) inside the Baroque Waldsassener Kasten of 1739–1742.",
+   "factSource": {
+    "label": "Wikipedia (de): Internationales Keramik-Museum Weiden; Waldsassener Kasten",
+    "url": "https://de.wikipedia.org/wiki/Internationales_Keramik-Museum_Weiden",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 60,
+   "entry": {
+    "status": "paid",
+    "price": "€4",
+    "priceEur": 4,
+    "note": "Adults €4, reduced €3, pupils €2, children free (third-party listing – confirm before visiting)",
+    "source": {
+     "label": "WhichMuseum – admission prices",
+     "url": "https://whichmuseum.com/museum/internationales-keramik-museum-weiden-in-der-oberpfalz-31820/tickets-prices",
+     "retrieved": "2026-12-07"
+    }
+   },
+   "openingHours": "Tu-Su 11:00-17:00",
+   "openingHoursSource": {
+    "label": "Museen in Bayern / WhichMuseum",
+    "url": "https://museen-in-bayern.de/en/museums/museum-details/internationales-keramik-museum",
+    "retrieved": "2026-12-07"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "node",
+    "id": 1576562055
+   },
+   "wikidata": "Q1667774",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/07.jpg",
+    "title": "File:Waldsassener Kasten - Weiden 001.jpg",
+    "artist": "DALIBRI",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldsassener_Kasten_-_Weiden_001.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 853
+   }
+  },
+  {
+   "id": "Q1427953",
+   "number": 8,
+   "kind": "sight",
+   "name": "St. Josef",
+   "localName": "Sankt Josef",
+   "coord": [
+    12.1617258,
+    49.6771292
+   ],
+   "category": "Art Nouveau Church · 1899–1901",
+   "fact": "Built in just 18 months – one of the largest and most important Art Nouveau churches in Bavaria.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Josef (Weiden in der Oberpfalz)",
+    "url": "https://de.wikipedia.org/wiki/St._Josef_(Weiden_in_der_Oberpfalz)",
+    "retrieved": "2026-12-07"
+   },
+   "visitMinutes": 20,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 144073108
+   },
+   "wikidata": "Q1427953",
+   "photo": {
+    "file": "episodes/weiden-in-der-oberpfalz/photos/08.jpg",
+    "title": "File:Weiden in der Oberpfalz St.Josef Aussenansicht.jpg",
+    "artist": "crazy.wen at de.wikipedia",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weiden_in_der_Oberpfalz_St.Josef_Aussenansicht.jpg",
+    "attributionRequired": false,
+    "width": 1280,
+    "height": 960
+   }
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     12.1539802,
+     49.6704625
+    ],
+    [
+     12.153923,
+     49.670472
+    ],
+    [
+     12.153888,
+     49.670475
+    ],
+    [
+     12.153891,
+     49.67049
+    ],
+    [
+     12.1539,
+     49.670539
+    ],
+    [
+     12.153904,
+     49.670556
+    ],
+    [
+     12.154128,
+     49.670539
+    ],
+    [
+     12.154125,
+     49.670522
+    ],
+    [
+     12.154115,
+     49.670471
+    ],
+    [
+     12.154113,
+     49.670461
+    ],
+    [
+     12.154184,
+     49.670455
+    ],
+    [
+     12.154419,
+     49.670436
+    ],
+    [
+     12.154437,
+     49.670435
+    ],
+    [
+     12.154447,
+     49.670434
+    ],
+    [
+     12.154595,
+     49.670422
+    ],
+    [
+     12.15462,
+     49.670548
+    ],
+    [
+     12.154635,
+     49.670619
+    ],
+    [
+     12.15478,
+     49.670608
+    ],
+    [
+     12.154854,
+     49.670602
+    ],
+    [
+     12.154918,
+     49.670597
+    ],
+    [
+     12.155262,
+     49.670571
+    ],
+    [
+     12.155422,
+     49.670549
+    ],
+    [
+     12.155543,
+     49.671011
+    ],
+    [
+     12.155622,
+     49.671332
+    ],
+    [
+     12.155755,
+     49.671871
+    ],
+    [
+     12.155844,
+     49.672239
+    ],
+    [
+     12.155879,
+     49.672377
+    ],
+    [
+     12.156023,
+     49.672365
+    ],
+    [
+     12.156032,
+     49.672434
+    ],
+    [
+     12.156001,
+     49.672465
+    ],
+    [
+     12.156092,
+     49.67279
+    ],
+    [
+     12.156674,
+     49.673013
+    ],
+    [
+     12.157122,
+     49.67322
+    ],
+    [
+     12.157205,
+     49.673283
+    ],
+    [
+     12.157419,
+     49.673696
+    ],
+    [
+     12.157596,
+     49.673772
+    ],
+    [
+     12.158469,
+     49.674126
+    ],
+    [
+     12.158498,
+     49.674138
+    ],
+    [
+     12.159198,
+     49.674414
+    ],
+    [
+     12.159107,
+     49.674691
+    ],
+    [
+     12.159053,
+     49.674789
+    ],
+    [
+     12.159708,
+     49.674857
+    ],
+    [
+     12.16032,
+     49.674925
+    ],
+    [
+     12.160572,
+     49.674912
+    ],
+    [
+     12.160974,
+     49.674877
+    ],
+    [
+     12.161161,
+     49.674873
+    ],
+    [
+     12.16159,
+     49.674905
+    ],
+    [
+     12.161635,
+     49.674907
+    ],
+    [
+     12.1616341,
+     49.6749174
+    ]
+   ],
+   "distanceM": 943.3,
+   "durationS": 679.2,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     12.1616341,
+     49.6749174
+    ],
+    [
+     12.161635,
+     49.674907
+    ],
+    [
+     12.16167,
+     49.674909
+    ],
+    [
+     12.161666,
+     49.674953
+    ],
+    [
+     12.161835,
+     49.674979
+    ],
+    [
+     12.161797,
+     49.675052
+    ],
+    [
+     12.161914,
+     49.675087
+    ],
+    [
+     12.162033,
+     49.675159
+    ],
+    [
+     12.162316,
+     49.675204
+    ],
+    [
+     12.1622659,
+     49.6753368
+    ]
+   ],
+   "distanceM": 70.4,
+   "durationS": 50.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     12.1622659,
+     49.6753368
+    ],
+    [
+     12.162316,
+     49.675204
+    ],
+    [
+     12.162794,
+     49.67528
+    ],
+    [
+     12.162802,
+     49.675267
+    ],
+    [
+     12.163066,
+     49.675356
+    ],
+    [
+     12.163252,
+     49.675438
+    ],
+    [
+     12.163345,
+     49.675347
+    ],
+    [
+     12.163521,
+     49.675426
+    ],
+    [
+     12.163665,
+     49.675499
+    ],
+    [
+     12.163733,
+     49.675533
+    ],
+    [
+     12.1637329,
+     49.6755334
+    ]
+   ],
+   "distanceM": 121.5,
+   "durationS": 87.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     12.1637329,
+     49.6755334
+    ],
+    [
+     12.163733,
+     49.675533
+    ],
+    [
+     12.163665,
+     49.675499
+    ],
+    [
+     12.16359,
+     49.675561
+    ],
+    [
+     12.163632,
+     49.675582
+    ],
+    [
+     12.163603,
+     49.675621
+    ],
+    [
+     12.163571,
+     49.675664
+    ],
+    [
+     12.16375,
+     49.67574
+    ],
+    [
+     12.163902,
+     49.675809
+    ],
+    [
+     12.164176,
+     49.675993
+    ],
+    [
+     12.164178,
+     49.67601
+    ],
+    [
+     12.164181,
+     49.676034
+    ],
+    [
+     12.164343,
+     49.676138
+    ],
+    [
+     12.164444,
+     49.676224
+    ],
+    [
+     12.164531,
+     49.676326
+    ],
+    [
+     12.164747,
+     49.67648
+    ],
+    [
+     12.165028,
+     49.676651
+    ],
+    [
+     12.165471,
+     49.676863
+    ],
+    [
+     12.165557,
+     49.676777
+    ],
+    [
+     12.165588,
+     49.676791
+    ],
+    [
+     12.1655862,
+     49.6767926
+    ]
+   ],
+   "distanceM": 236.7,
+   "durationS": 170.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     12.1655862,
+     49.6767926
+    ],
+    [
+     12.165588,
+     49.676791
+    ],
+    [
+     12.165656,
+     49.676822
+    ],
+    [
+     12.165743,
+     49.676855
+    ],
+    [
+     12.16587,
+     49.67692
+    ],
+    [
+     12.166064,
+     49.677029
+    ],
+    [
+     12.166137,
+     49.677065
+    ],
+    [
+     12.166111,
+     49.677099
+    ],
+    [
+     12.166125,
+     49.677123
+    ],
+    [
+     12.166158,
+     49.677137
+    ],
+    [
+     12.166215,
+     49.677129
+    ],
+    [
+     12.166301,
+     49.677192
+    ],
+    [
+     12.16673,
+     49.677647
+    ],
+    [
+     12.166864,
+     49.677821
+    ],
+    [
+     12.166954,
+     49.678012
+    ],
+    [
+     12.166977,
+     49.678121
+    ],
+    [
+     12.166967,
+     49.678182
+    ],
+    [
+     12.166936,
+     49.678345
+    ],
+    [
+     12.166958,
+     49.678472
+    ],
+    [
+     12.167159,
+     49.678889
+    ],
+    [
+     12.167219,
+     49.679105
+    ],
+    [
+     12.167219,
+     49.679197
+    ],
+    [
+     12.167301,
+     49.679309
+    ],
+    [
+     12.1674959,
+     49.6792491
+    ]
+   ],
+   "distanceM": 325.1,
+   "durationS": 234.1,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     12.1674959,
+     49.6792491
+    ],
+    [
+     12.167301,
+     49.679309
+    ],
+    [
+     12.167219,
+     49.679197
+    ],
+    [
+     12.167022,
+     49.679003
+    ],
+    [
+     12.166558,
+     49.678445
+    ],
+    [
+     12.165561,
+     49.678745
+    ],
+    [
+     12.165092,
+     49.678875
+    ],
+    [
+     12.164503,
+     49.678932
+    ],
+    [
+     12.16409,
+     49.678902
+    ],
+    [
+     12.164099,
+     49.678861
+    ],
+    [
+     12.16414,
+     49.678833
+    ],
+    [
+     12.1640381,
+     49.678771
+    ]
+   ],
+   "distanceM": 307.6,
+   "durationS": 221.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     12.1640381,
+     49.678771
+    ],
+    [
+     12.16414,
+     49.678833
+    ],
+    [
+     12.164242,
+     49.678762
+    ],
+    [
+     12.164225,
+     49.678707
+    ],
+    [
+     12.16419,
+     49.678674
+    ],
+    [
+     12.164425,
+     49.678312
+    ],
+    [
+     12.1642212,
+     49.6782566
+    ]
+   ],
+   "distanceM": 65.1,
+   "durationS": 46.9,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     12.1642212,
+     49.6782566
+    ],
+    [
+     12.164425,
+     49.678312
+    ],
+    [
+     12.164522,
+     49.678161
+    ],
+    [
+     12.163696,
+     49.677957
+    ],
+    [
+     12.162479,
+     49.677696
+    ],
+    [
+     12.161919,
+     49.677561
+    ],
+    [
+     12.161804,
+     49.677507
+    ],
+    [
+     12.161995,
+     49.677199
+    ],
+    [
+     12.1617258,
+     49.6771292
+    ]
+   ],
+   "distanceM": 264.2,
+   "durationS": 190.2,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 2333.8999999999996,
+  "walkMinutes": 28,
+  "visitMinutes": 145,
+  "tripMinutes": 233,
+  "entryFeesEur": 4,
+  "unverifiedFees": 5,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "Only have one day in Weiden? Follow this route.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Weiden in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-07T22:37:28.589Z"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "germany-travel-video-gen",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Automated 9:16 travel-route videos for German cities, towns and villages (Remotion + MapLibre + OSM + Wikimedia).",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx pipeline/cli.ts",
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/playfair-display": "^5.3.1",
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "@turf/turf": "^7.5.1",
+    "commander": "^15.1.0",
+    "maplibre-gl": "^5.24.1",
+    "p-limit": "^7.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "undici": "^8.14.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "displayName": "Weiden",
+  "region": "Upper Palatinate · Bavaria",
+  "notes": [
+    "Curated overrides for the pilot episode. Every fact below is translated/condensed from the cited Wikipedia article (retrieved 2026-12-07).",
+    "Stadtmuseum excluded: no verifiable admission/opening info found. Herz Jesu excluded: outside the old town and no notable fact in sources."
+  ],
+  "exclude": [
+    "Q1332257",
+    "Q76629732",
+    "Q41302491",
+    "Q83371896"
+  ],
+  "include": [
+    "Q41302281",
+    "Q41302414",
+    "Q41302294",
+    "Q1427953",
+    "Q1667774",
+    "Q41302283",
+    "Q41302287",
+    "Q41302506"
+  ],
+  "stops": {
+    "Q41302281": {
+      "name": "Oberes Tor",
+      "category": "Upper Town Gate",
+      "fact": "The western gateway to the old town – rebuilt in 1911, modelled on the medieval gate that stood here before.",
+      "factSource": {
+        "label": "Wikipedia (de): Oberes Tor (Weiden in der Oberpfalz)",
+        "url": "https://de.wikipedia.org/wiki/Oberes_Tor_(Weiden_in_der_Oberpfalz)",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 10,
+      "photoSpot": true,
+      "photoTip": "Shoot from Hinterm Zwinger towards the gate arch.",
+      "photo": "File:Weiden i.d.OPf. Hinterm Zwinger 2, Oberes Tor, Denis Apel 5.JPG"
+    },
+    "Q41302414": {
+      "name": "St. Michael",
+      "category": "Gothic Church · Max Reger",
+      "fact": "Shared by Catholics and Protestants until 1899 – and famous as the church where composer Max Reger played.",
+      "factSource": {
+        "label": "Wikipedia (en): St. Michael, Weiden",
+        "url": "https://en.wikipedia.org/wiki/St._Michael,_Weiden",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 15,
+      "photo": "File:Weiden in der Oberpfalz St. Michael 900.jpg"
+    },
+    "Q41302294": {
+      "name": "Altes Rathaus",
+      "category": "Old Town Hall · 1539–1543",
+      "fact": "Built in the early Renaissance between 1539 and 1543, the Old Town Hall is the landmark of Weiden.",
+      "factSource": {
+        "label": "Wikipedia (de): Altes Rathaus (Weiden in der Oberpfalz)",
+        "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Weiden_in_der_Oberpfalz)",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 15,
+      "photoSpot": true,
+      "photoTip": "The long market square frames the town hall in the middle."
+    },
+    "Q1427953": {
+      "name": "St. Josef",
+      "category": "Art Nouveau Church · 1899–1901",
+      "fact": "Built in just 18 months – one of the largest and most important Art Nouveau churches in Bavaria.",
+      "factSource": {
+        "label": "Wikipedia (de): St. Josef (Weiden in der Oberpfalz)",
+        "url": "https://de.wikipedia.org/wiki/St._Josef_(Weiden_in_der_Oberpfalz)",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 20,
+      "photo": "File:Weiden in der Oberpfalz St.Josef Aussenansicht.jpg"
+    },
+    "Q1667774": {
+      "name": "International Ceramics Museum",
+      "category": "Museum · Waldsassener Kasten",
+      "fact": "Porcelain and ceramics museum (a branch of Die Neue Sammlung, founded 1990) inside the Baroque Waldsassener Kasten of 1739–1742.",
+      "factSource": {
+        "label": "Wikipedia (de): Internationales Keramik-Museum Weiden; Waldsassener Kasten",
+        "url": "https://de.wikipedia.org/wiki/Internationales_Keramik-Museum_Weiden",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 60,
+      "entry": {
+        "status": "paid",
+        "price": "€4",
+        "priceEur": 4,
+        "note": "Adults €4, reduced €3, pupils €2, children free (third-party listing – confirm before visiting)",
+        "source": {
+          "label": "WhichMuseum – admission prices",
+          "url": "https://whichmuseum.com/museum/internationales-keramik-museum-weiden-in-der-oberpfalz-31820/tickets-prices",
+          "retrieved": "2026-12-07"
+        }
+      },
+      "openingHours": "Tu-Su 11:00-17:00",
+      "openingHoursSource": {
+        "label": "Museen in Bayern / WhichMuseum",
+        "url": "https://museen-in-bayern.de/en/museums/museum-details/internationales-keramik-museum",
+        "retrieved": "2026-12-07"
+      },
+      "photo": "File:Waldsassener Kasten - Weiden 001.jpg"
+    },
+    "Q41302283": {
+      "name": "Flurerturm",
+      "category": "Round Tower · Town Walls",
+      "fact": "This round tower with its conical roof is the last surviving piece of Weiden's outer town wall.",
+      "factSource": {
+        "label": "Wikipedia (de): Flurerturm Weiden in der Oberpfalz",
+        "url": "https://de.wikipedia.org/wiki/Flurerturm_Weiden_in_der_Oberpfalz",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 5,
+      "photoSpot": true
+    },
+    "Q41302287": {
+      "name": "Unteres Tor",
+      "category": "Lower Town Gate · 1635",
+      "fact": "A town gate stood here from around 1350 – the gate you see today was rebuilt in 1635.",
+      "factSource": {
+        "label": "Wikipedia (de): Unteres Tor (Weiden in der Oberpfalz)",
+        "url": "https://de.wikipedia.org/wiki/Unteres_Tor_(Weiden_in_der_Oberpfalz)",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 10,
+      "photoSpot": true
+    },
+    "Q41302506": {
+      "name": "St. Sebastian",
+      "category": "Baroque Church · 1691–1693",
+      "fact": "A church first stood here in 1486; destroyed and rebuilt several times, today's Baroque church dates from 1691–1693.",
+      "factSource": {
+        "label": "Wikipedia (de): St. Sebastian (Weiden in der Oberpfalz)",
+        "url": "https://de.wikipedia.org/wiki/St._Sebastian_(Weiden_in_der_Oberpfalz)",
+        "retrieved": "2026-12-07"
+      },
+      "visitMinutes": 10
+    }
+  },
+  "foodEstimateEur": {
+    "half-day": [
+      10,
+      20
+    ],
+    "one-day": [
+      20,
+      35
+    ],
+    "two-day": [
+      45,
+      75
+    ]
+  }
+}

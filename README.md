@@ -1,1 +1,116 @@
-# Hassan
+# Germany Travel Video Generator
+
+Automated **9:16 (1080×1920, 30 fps, 60–90 s) travel-route videos** for cities, towns and villages in Germany.
+One command researches a town, builds a walking itinerary from the main railway station, routes it on real streets,
+fetches licence-checked photos and renders a cinematic 3D map video with Remotion + MapLibre.
+
+```bash
+npm install
+npm run generate -- --city "Nürnberg"
+```
+
+## Commands
+
+```bash
+npm run generate -- --city "Weiden in der Oberpfalz"            # one-day route, English, ~75 s
+npm run generate -- --city "Bamberg" --half-day                   # half-day (5 stops)
+npm run generate -- --city "Regensburg" --two-day --duration 90   # two-day (11 stops)
+npm run generate -- --city "Nürnberg" --christmas                 # Christmas markets
+npm run generate -- --city "Görlitz" --hidden-gems
+npm run generate -- --city "Rothenburg ob der Tauber" --photography
+npm run generate -- --city "Leipzig" --budget
+npm run generate -- --city "Passau" --lang de                     # German version
+npm run generate -- --city "Weiden in der Oberpfalz" --preview    # half-res preview + QA frames
+npm run generate -- --city "Weiden in der Oberpfalz" --no-render  # research + assets only
+npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + Piper TTS narration
+npm run studio                                                    # open Remotion Studio
+```
+
+| Option | Values |
+|---|---|
+| `--length` / `--half-day` `--one-day` `--two-day` | itinerary length (default one-day) |
+| `--mode` / `--christmas` `--hidden-gems` `--photography` `--budget` | tour focus (default classic) |
+| `--lang` | `en` (default) or `de` |
+| `--duration` | target seconds, clamped to 60–90 (default 75) |
+| `--preview` | 540×960 preview MP4 + QA still frames |
+| `--frames` | QA still frames only |
+| `--no-render` | stop after research/assets |
+| `--voiceover` | narration track via Piper TTS (`pip install piper-tts`) |
+| `--concurrency` | browser tabs used for rendering (default 2) |
+
+## What gets generated
+
+`output/<episode>/`
+
+| File | Content |
+|---|---|
+| `<episode>.mp4` | final H.264 video, 1080×1920, 30 fps |
+| `thumbnail.jpg` | cover image |
+| `research.json` | full research: candidates + scores, stops, facts with sources, fees, hours, food options, warnings |
+| `route.geojson` | walking legs (LineStrings) + stops (Points) |
+| `itinerary.md` | timed schedule incl. walking, visits, photo stops, optional lunch |
+| `script.md` | narration script with timestamps |
+| `subtitles.srt` / `subtitles.vtt` | subtitles timed to the animation |
+| `caption.txt` / `hashtags.txt` | Instagram caption and hashtags |
+| `ATTRIBUTION.md` | photo authors/licences/source URLs, map + routing attribution, fact sources |
+
+`public/episodes/<episode>/` holds the render inputs (`episode.json`, photos, cached vector tiles).
+
+## How it works
+
+```
+pipeline/
+  cli.ts                  command-line entry point
+  research/osm.ts         Nominatim geocoding + Overpass (with mirrors)
+  research/pois.ts        attraction discovery & ranking (OSM tags + Wikidata notability)
+  research/wikidata.ts    Wikidata items, Wikipedia intros, fact sentence picking
+  research/itinerary.ts   station, stop selection, overrides, facts, fees, order, routing, schedule
+  route/routing.ts        openrouteservice foot-walking (fallback: FOSSGIS OSRM foot)
+  route/optimize.ts       open-path TSP (nearest neighbour + 2-opt) on the walking matrix
+  media/commons.ts        Wikimedia Commons photo search + licence verification + FFmpeg resize
+  map/tiles.ts            caches OpenFreeMap vector tiles & glyphs for offline rendering
+  content/                i18n strings, narration/subtitles/caption/hashtags/attribution, TTS
+  render/render.ts        Remotion bundling + renderMedia/renderStill
+src/                      Remotion video (React + TypeScript)
+  lib/timeline.ts         one timing model shared by video and subtitles
+  lib/camera.ts           deterministic cinematic camera (orbit, follow route, arrive, overview)
+  lib/mapStyle.ts         original "Night Gold" dark 3D map style
+  components/MapScene     MapLibre GL map, route glow line, direction arrows
+  components/Markers      numbered golden pins, walker light
+  components/Overlays     intro hook, HUD counters, photo cards, outro stats, CTA, attribution
+cities/<slug>.json        optional per-city curation (facts with sources, fees, include/exclude)
+```
+
+### Data accuracy rules built into the pipeline
+* Coordinates come only from OpenStreetMap/Wikidata; routes only from a pedestrian router.
+* Facts are quoted/condensed from Wikipedia (or curated with a source URL in `cities/<slug>.json`);
+  if no source exists, the card shows **no** fact and a warning is logged.
+* Years are only shown when Wikidata has year precision.
+* Entry is shown as free/paid only when verified (OSM `fee`/`charge` tags, curated source) or for
+  public outdoor spaces (squares, parks, gates). Otherwise no entry chip is shown.
+* The food budget is labelled as an estimate; entry fees are summed only from verified prices.
+* Photos must be PD/CC0/CC BY/CC BY-SA (NC/ND rejected), ≥1000 px, not in AI-generated/map/logo categories.
+
+### Curating a city
+Automatic research is a starting point. For a polished episode, add `cities/<slug>.json`
+(see `cities/weiden-in-der-oberpfalz.json`) to include/exclude sights, set the order,
+and add facts, entry fees and opening hours **with their source URLs**.
+
+## Services & limits (all free)
+| Service | Use | Notes |
+|---|---|---|
+| Nominatim | geocoding | ≤1 req/s (throttled) |
+| Overpass API | POIs, station, food | mirrors tried in order (`OVERPASS_URLS`) |
+| Wikidata / Wikipedia / Commons | notability, facts, photos | throttled + cached; set `TRAVEL_VIDEO_CONTACT` (email/URL) for better rate limits |
+| openrouteservice (HeiGIT) | walking routes + matrix | free key; API moved to `api.heigit.org/openrouteservice`. Set `ORS_API_KEY` locally |
+| FOSSGIS OSRM foot | routing fallback | keyless |
+| OpenFreeMap | vector tiles + glyphs | cached once per episode |
+
+All HTTP responses are cached in `.cache/http`, so re-running a city costs no API calls.
+
+## Rendering notes
+* WebGL runs through SwiftShader (`--gl=swangle`) so it works on servers without a GPU.
+  On a machine with a GPU, `REMOTION_GL=angle` is much faster.
+* `REMOTION_BROWSER=/path/to/chrome-headless-shell` to use a specific browser.
+* Remotion is free for individuals and companies with ≤3 employees; larger companies need a
+  [Remotion company licence](https://www.remotion.dev/license).

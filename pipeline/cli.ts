@@ -1,0 +1,235 @@
+#!/usr/bin/env tsx
+// npm run generate -- --city "Nürnberg" [--half-day|--one-day|--two-day]
+//   [--christmas|--hidden-gems|--photography|--budget] [--lang en|de]
+//   [--duration 75] [--preview] [--no-render] [--voiceover]
+import * as turf from '@turf/turf';
+import {Command} from 'commander';
+import {copyFileSync, mkdirSync, writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import type {EpisodeData, Language, Stop, TourMode, TripLength} from '../src/types';
+import {buildTimeline, FPS} from '../src/lib/timeline';
+import {attributionMarkdown, caption, hashtags, narrationCues, scriptMarkdown, toSrt, toVtt} from './content/content';
+import {buildStrings} from './content/i18n';
+import {choosePhoto, downloadPhoto} from './media/commons';
+import {cacheGlyphs, cacheTiles, padBbox} from './map/tiles';
+import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
+import {loadOverrides, researchCity, slugify} from './research/itinerary';
+import {synthesizeNarration} from './content/tts';
+
+const program = new Command()
+  .name('generate')
+  .requiredOption('--city <name>', 'German city, town or village, e.g. "Nürnberg"')
+  .option('--length <length>', 'half-day | one-day | two-day', 'one-day')
+  .option('--half-day', 'half-day itinerary')
+  .option('--one-day', 'one-day itinerary')
+  .option('--two-day', 'two-day itinerary')
+  .option('--mode <mode>', 'classic | hidden-gems | photography | christmas | budget', 'classic')
+  .option('--christmas', 'Christmas markets focus')
+  .option('--hidden-gems', 'hidden gems focus')
+  .option('--photography', 'photography tour')
+  .option('--budget', 'budget travel (free sights first)')
+  .option('--lang <lang>', 'en | de', 'en')
+  .option('--duration <seconds>', 'target video length, 60–90 s', '75')
+  .option('--preview', 'render a half-resolution preview MP4 + QA frames instead of the final video')
+  .option('--frames', 'render QA still frames only')
+  .option('--no-render', 'research + assets only, no video render')
+  .option('--voiceover', 'add a TTS narration track (needs Piper, see README)')
+  .option('--concurrency <n>', 'parallel browser tabs for rendering', '2')
+  .parse();
+
+const o = program.opts();
+const length: TripLength = o.halfDay ? 'half-day' : o.twoDay ? 'two-day' : o.oneDay ? 'one-day' : o.length;
+const mode: TourMode = o.christmas ? 'christmas' : o.hiddenGems ? 'hidden-gems' : o.photography ? 'photography' : o.budget ? 'budget' : o.mode;
+const language: Language = o.lang === 'de' ? 'de' : 'en';
+const targetSeconds = Math.min(90, Math.max(60, Number(o.duration) || 75));
+if (!['half-day', 'one-day', 'two-day'].includes(length)) throw new Error(`Unknown --length ${length}`);
+if (!['classic', 'hidden-gems', 'photography', 'christmas', 'budget'].includes(mode)) throw new Error(`Unknown --mode ${mode}`);
+
+const log = (s: string) => console.log(`\x1b[33m▸\x1b[0m ${s}`);
+const ROOT = process.cwd();
+
+async function main() {
+  const t0 = Date.now();
+  const citySlug = slugify(o.city);
+  const episodeId = [citySlug, mode !== 'classic' && mode, length !== 'one-day' && length, language !== 'en' && language].filter(Boolean).join('-');
+  const pubRel = `episodes/${episodeId}`;
+  const pubDir = join(ROOT, 'public', pubRel);
+  const outDir = join(ROOT, 'output', episodeId);
+  mkdirSync(pubDir, {recursive: true});
+  mkdirSync(outDir, {recursive: true});
+  const ov = loadOverrides(citySlug);
+
+  // 1) Research
+  const r = await researchCity({city: o.city, mode, length, language, targetSeconds, log});
+  for (const w of r.warnings) console.warn(`  ⚠ ${w}`);
+
+  // 2) Photos
+  log('Sourcing licence-verified photos from Wikimedia Commons…');
+  mkdirSync(join(pubDir, 'photos'), {recursive: true});
+  for (const s of r.stops) {
+    if (s.kind === 'start') continue;
+    const hints = (s as Stop & {_photo?: any})._photo;
+    let info = null;
+    try {
+      info = await choosePhoto({
+        override: hints?.override,
+        p18: hints?.p18,
+        category: hints?.category,
+        coord: s.coord,
+        nameHints: [s.name, ...(hints?.hints ?? [])].filter(Boolean),
+      });
+      if (info) {
+        const rel = `${pubRel}/photos/${String(s.number).padStart(2, '0')}.jpg`;
+        s.photo = await downloadPhoto(info, join(ROOT, 'public', rel), rel);
+        console.log(`  ✓ ${s.number}. ${s.name}: ${info.title} (${info.license}, ${info.artist.slice(0, 40)})`);
+      }
+    } catch (e) {
+      console.warn(`  ⚠ photo lookup failed for ${s.name}: ${String(e).slice(0, 120)}`);
+      info = null;
+    }
+    if (!s.photo) {
+      r.warnings.push(`No freely licensed photo found for "${s.name}" – card shows no photo.`);
+      console.warn(`  ⚠ no licensed photo for ${s.name}`);
+    }
+    delete (s as Stop & {_photo?: unknown})._photo;
+  }
+
+  // 3) Map tiles + glyphs for offline, deterministic rendering
+  log('Caching OpenFreeMap vector tiles for the route area…');
+  const allCoords = r.legs.flatMap((l) => l.coords);
+  const routeBbox = turf.bbox(turf.lineString(allCoords.length > 1 ? allCoords : [r.centre, r.centre])) as [number, number, number, number];
+  const tiles = await cacheTiles({bbox: padBbox(routeBbox, 1.2), outDir: join(pubDir, 'tiles')});
+  await cacheGlyphs(join(ROOT, 'public', 'map-assets', 'fonts'));
+  console.log(`  ✓ ${tiles.count} tiles (z9–${tiles.maxZoom})`);
+
+  // 4) Totals
+  const sights = r.stops.filter((s) => s.kind !== 'start');
+  const distanceM = r.legs.reduce((a, l) => a + l.distanceM, 0);
+  const walkMinutes = Math.round(r.legs.reduce((a, l) => a + l.durationS, 0) / 60);
+  const visitMinutes = sights.reduce((a, s) => a + s.visitMinutes, 0);
+  const lunch = r.schedule.find((x) => x.kind === 'food')?.minutes ?? 0;
+  const paid = sights.filter((s) => s.entry?.status === 'paid');
+  const foodDefault: Record<TripLength, [number, number]> = {'half-day': [10, 20], 'one-day': [20, 35], 'two-day': [45, 75]};
+
+  const data: EpisodeData = {
+    slug: episodeId,
+    city: r.displayName,
+    cityLocal: r.place.nameLocal,
+    region: r.region,
+    language,
+    mode,
+    length,
+    center: r.centre,
+    bbox: routeBbox,
+    tilesPath: `${pubRel}/tiles`,
+    tilesMaxZoom: tiles.maxZoom,
+    glyphsPath: 'map-assets/fonts',
+    stops: r.stops,
+    legs: r.legs,
+    totals: {
+      stops: sights.length,
+      distanceM,
+      walkMinutes,
+      visitMinutes,
+      tripMinutes: walkMinutes + visitMinutes + lunch,
+      entryFeesEur: paid.reduce((a, s) => a + (s.entry?.priceEur ?? 0), 0),
+      unverifiedFees: sights.filter((s) => s.entry?.status === 'unknown' || (s.entry?.status === 'paid' && s.entry.priceEur === undefined)).length,
+      foodEstimateEur: ov.foodEstimateEur?.[length] ?? foodDefault[length],
+    },
+    strings: buildStrings(language, mode, length, r.displayName),
+    attribution: {
+      map: '© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap',
+      routing: r.routingProvider.includes('openrouteservice') ? 'Routes: openrouteservice' : 'Routes: OSRM/FOSSGIS',
+      photos: 'Photos: Wikimedia Commons',
+    },
+    targetSeconds,
+    generatedAt: new Date().toISOString(),
+  };
+
+  // 5) Content files
+  log('Writing research, route, script, subtitles, caption, hashtags, attribution…');
+  const cues = narrationCues(data);
+  if (o.voiceover) {
+    const nar = await synthesizeNarration(cues, language, join(pubDir, 'narration.wav'), buildTimeline(data).durationInFrames / FPS);
+    if (nar) data.narration = {file: `${pubRel}/narration.wav`, segments: cues.map((c) => ({startFrame: Math.round(c.start * FPS), text: c.text}))};
+  }
+  writeFileSync(join(pubDir, 'episode.json'), JSON.stringify(data, null, 1));
+  const routeGeo = {
+    type: 'FeatureCollection',
+    features: [
+      ...r.legs.map((l, i) => ({
+        type: 'Feature',
+        properties: {leg: i + 1, from: r.stops[l.from].name, to: r.stops[l.to].name, distance_m: Math.round(l.distanceM), duration_s: Math.round(l.durationS), provider: l.provider},
+        geometry: {type: 'LineString', coordinates: l.coords},
+      })),
+      ...r.stops.map((s) => ({type: 'Feature', properties: {number: s.number, name: s.name, kind: s.kind, visit_min: s.visitMinutes}, geometry: {type: 'Point', coordinates: s.coord}})),
+    ],
+  };
+  writeFileSync(join(outDir, 'route.geojson'), JSON.stringify(routeGeo, null, 1));
+  writeFileSync(join(outDir, 'research.json'), JSON.stringify({episode: data, research: {...r, place: r.place}}, null, 1));
+  writeFileSync(join(outDir, 'script.md'), scriptMarkdown(data, cues));
+  writeFileSync(join(outDir, 'subtitles.srt'), toSrt(cues));
+  writeFileSync(join(outDir, 'subtitles.vtt'), toVtt(cues));
+  writeFileSync(join(outDir, 'caption.txt'), caption(data, r));
+  writeFileSync(join(outDir, 'hashtags.txt'), hashtags(data).join(' ') + '\n');
+  writeFileSync(join(outDir, 'ATTRIBUTION.md'), attributionMarkdown(data, r));
+  writeFileSync(
+    join(outDir, 'itinerary.md'),
+    [
+      `# ${data.strings.summaryTitle}`,
+      '',
+      ...r.schedule.map((s) => `- **${s.time}** ${s.text} _(${s.minutes} min)_`),
+      '',
+      `Total: ${data.totals.stops} stops · ${(distanceM / 1000).toFixed(1)} km · ${walkMinutes} min walking · ${data.totals.tripMinutes} min incl. stops.`,
+      ...(r.warnings.length ? ['', '## Warnings', ...r.warnings.map((w) => `- ${w}`)] : []),
+    ].join('\n'),
+  );
+
+  // 6) Render
+  if (o.render === false) {
+    log(`Done (no render). Assets in output/${episodeId}`);
+    return;
+  }
+  log('Rendering thumbnail…');
+  await renderThumbnail(data, join(outDir, 'thumbnail.jpg'));
+  const tl = buildTimeline(data);
+  if (o.frames || o.preview) {
+    const picks = [
+      Math.round(tl.segments[0].end * 0.3),
+      tl.segments[0].end - 5,
+      ...tl.segments.filter((s) => s.kind === 'travel').slice(0, 2).map((s) => Math.round((s.start + s.end) / 2)),
+      ...tl.segments.filter((s) => s.kind === 'card').slice(0, 2).map((s) => s.start + 40),
+      tl.segments.find((s) => s.kind === 'outro-stats')!.start + 60,
+      tl.durationInFrames - 20,
+    ];
+    log(`Rendering ${picks.length} QA frames…`);
+    mkdirSync(join(outDir, 'preview'), {recursive: true});
+    await renderPreviewFrames(data, picks, join(outDir, 'preview'));
+    if (o.frames) return;
+  }
+  const preview = Boolean(o.preview);
+  const file = join(outDir, preview ? 'preview.mp4' : `${episodeId}.mp4`);
+  log(`Rendering ${preview ? 'half-resolution preview' : 'final 1080×1920'} video (${(tl.durationInFrames / FPS).toFixed(1)} s, ${tl.durationInFrames} frames)…`);
+  let last = -1;
+  await renderEpisode({
+    data,
+    outFile: file,
+    scale: preview ? 0.5 : 1,
+    crf: preview ? 26 : 18,
+    concurrency: Number(o.concurrency),
+    onProgress: (p) => {
+      const pct = Math.floor(p * 100);
+      if (pct >= last + 5) {
+        last = pct;
+        process.stdout.write(`  ${pct}%\n`);
+      }
+    },
+  });
+  copyFileSync(join(outDir, 'ATTRIBUTION.md'), join(outDir, 'ATTRIBUTION.md'));
+  log(`Done in ${Math.round((Date.now() - t0) / 1000)} s → ${file}`);
+}
+
+main().catch((e) => {
+  console.error('\n✖', e instanceof Error ? e.stack : e);
+  process.exit(1);
+});

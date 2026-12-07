@@ -1,0 +1,188 @@
+// Original dark "Night Gold" MapLibre style for the OpenMapTiles vector schema
+// (served by OpenFreeMap, data © OpenStreetMap contributors).
+import type {StyleSpecification} from 'maplibre-gl';
+import {theme} from '../theme';
+
+export const buildMapStyle = (opts: {tilesUrl: string; glyphsUrl: string; maxzoom: number}): StyleSpecification => {
+  const c = theme.map;
+  return {
+    version: 8,
+    glyphs: opts.glyphsUrl,
+    sky: {
+      'sky-color': c.sky,
+      'horizon-color': c.horizon,
+      'fog-color': c.background,
+      'sky-horizon-blend': 0.6,
+      'horizon-fog-blend': 0.6,
+      'fog-ground-blend': 0.85,
+      'atmosphere-blend': 0,
+    },
+    light: {anchor: 'map', position: [1.4, 215, 35], color: '#ffe9c4', intensity: 0.5},
+    sources: {
+      omt: {
+        type: 'vector',
+        tiles: [opts.tilesUrl],
+        minzoom: 0,
+        maxzoom: opts.maxzoom,
+        attribution: '© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap',
+      },
+    },
+    layers: [
+      {id: 'bg', type: 'background', paint: {'background-color': c.background}},
+      {
+        id: 'landuse-residential',
+        type: 'fill',
+        source: 'omt',
+        'source-layer': 'landuse',
+        filter: ['in', ['get', 'class'], ['literal', ['residential', 'suburb', 'neighbourhood']]],
+        paint: {'fill-color': c.residential},
+      },
+      {
+        id: 'park',
+        type: 'fill',
+        source: 'omt',
+        'source-layer': 'park',
+        paint: {'fill-color': c.park},
+      },
+      {
+        id: 'landcover-green',
+        type: 'fill',
+        source: 'omt',
+        'source-layer': 'landcover',
+        filter: ['in', ['get', 'class'], ['literal', ['grass', 'wood', 'farmland']]],
+        paint: {'fill-color': c.park, 'fill-opacity': 0.35},
+      },
+      {
+        id: 'landuse-pitch',
+        type: 'fill',
+        source: 'omt',
+        'source-layer': 'landuse',
+        filter: ['in', ['get', 'class'], ['literal', ['pitch', 'cemetery', 'stadium']]],
+        paint: {'fill-color': c.park, 'fill-opacity': 0.7},
+      },
+      {id: 'water', type: 'fill', source: 'omt', 'source-layer': 'water', paint: {'fill-color': c.water}},
+      {
+        id: 'waterway',
+        type: 'line',
+        source: 'omt',
+        'source-layer': 'waterway',
+        paint: {'line-color': c.water, 'line-width': ['interpolate', ['linear'], ['zoom'], 12, 1.5, 17, 6]},
+      },
+      {
+        id: 'rail',
+        type: 'line',
+        source: 'omt',
+        'source-layer': 'transportation',
+        filter: ['==', ['get', 'class'], 'rail'],
+        paint: {
+          'line-color': c.rail,
+          'line-width': ['interpolate', ['linear'], ['zoom'], 12, 1, 17, 3],
+          'line-dasharray': [3, 2],
+        },
+      },
+      {
+        id: 'paths',
+        type: 'line',
+        source: 'omt',
+        'source-layer': 'transportation',
+        filter: ['in', ['get', 'class'], ['literal', ['path', 'track']]],
+        paint: {
+          'line-color': c.path,
+          'line-width': ['interpolate', ['linear'], ['zoom'], 13, 0.6, 18, 3],
+          'line-dasharray': [2, 1.5],
+        },
+      },
+      {
+        id: 'roads-minor-casing',
+        type: 'line',
+        source: 'omt',
+        'source-layer': 'transportation',
+        filter: ['in', ['get', 'class'], ['literal', ['minor', 'service', 'pedestrian', 'tertiary', 'secondary', 'primary', 'trunk', 'motorway']]],
+        layout: {'line-cap': 'round', 'line-join': 'round'},
+        paint: {
+          'line-color': c.roadCasing,
+          'line-width': ['interpolate', ['exponential', 1.6], ['zoom'], 12, 1.5, 15, 6, 18, 34],
+        },
+      },
+      {
+        id: 'roads-minor',
+        type: 'line',
+        source: 'omt',
+        'source-layer': 'transportation',
+        filter: ['in', ['get', 'class'], ['literal', ['minor', 'service', 'pedestrian']]],
+        layout: {'line-cap': 'round', 'line-join': 'round'},
+        paint: {
+          'line-color': c.roadMinor,
+          'line-width': ['interpolate', ['exponential', 1.6], ['zoom'], 12, 0.8, 15, 4, 18, 28],
+        },
+      },
+      {
+        id: 'roads-major',
+        type: 'line',
+        source: 'omt',
+        'source-layer': 'transportation',
+        filter: ['in', ['get', 'class'], ['literal', ['tertiary', 'secondary', 'primary', 'trunk', 'motorway']]],
+        layout: {'line-cap': 'round', 'line-join': 'round'},
+        paint: {
+          'line-color': c.roadMajor,
+          'line-width': ['interpolate', ['exponential', 1.6], ['zoom'], 10, 1, 15, 6, 18, 36],
+        },
+      },
+      {
+        id: 'building-3d',
+        type: 'fill-extrusion',
+        source: 'omt',
+        'source-layer': 'building',
+        minzoom: 13,
+        paint: {
+          'fill-extrusion-color': [
+            'interpolate',
+            ['linear'],
+            ['coalesce', ['get', 'render_height'], 8],
+            0,
+            c.buildingLow,
+            25,
+            c.buildingMid,
+            60,
+            c.buildingHigh,
+          ],
+          'fill-extrusion-height': ['coalesce', ['get', 'render_height'], 8],
+          'fill-extrusion-base': ['coalesce', ['get', 'render_min_height'], 0],
+          'fill-extrusion-opacity': 0.96,
+          'fill-extrusion-vertical-gradient': true,
+        },
+      },
+      {
+        id: 'water-name',
+        type: 'symbol',
+        source: 'omt',
+        'source-layer': 'waterway',
+        minzoom: 14,
+        layout: {
+          'symbol-placement': 'line',
+          'text-field': ['coalesce', ['get', 'name:de'], ['get', 'name']],
+          'text-font': ['Noto Sans Italic'],
+          'text-size': 22,
+          'text-letter-spacing': 0.2,
+        },
+        paint: {'text-color': c.waterLabel, 'text-halo-color': c.background, 'text-halo-width': 2},
+      },
+      {
+        id: 'street-names',
+        type: 'symbol',
+        source: 'omt',
+        'source-layer': 'transportation_name',
+        minzoom: 15,
+        layout: {
+          'symbol-placement': 'line',
+          'text-field': ['coalesce', ['get', 'name:de'], ['get', 'name']],
+          'text-font': ['Noto Sans Regular'],
+          'text-size': ['interpolate', ['linear'], ['zoom'], 15, 17, 18, 24],
+          'text-letter-spacing': 0.04,
+          'symbol-spacing': 420,
+        },
+        paint: {'text-color': c.label, 'text-halo-color': c.background, 'text-halo-width': 2.2},
+      },
+    ],
+  } as StyleSpecification;
+};
