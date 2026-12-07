@@ -15,13 +15,34 @@ export interface Cue {
   start: number; // seconds
   end: number;
   text: string;
+  /** Shorter alternative used by TTS when `text` does not fit the time window. */
+  short?: string;
 }
+
+/** First clause of a fact – short enough to speak while the card is on screen. */
+const firstClause = (f?: string) => {
+  if (!f) return '';
+  const c = f.split(/\s[–—-]\s|;\s/)[0].trim().replace(/[,:]$/, '');
+  return /[.!?]$/.test(c) ? c : c + '.';
+};
+
+/** Make text pleasant to hear (TTS) without changing its meaning. */
+export const speakable = (t: string) =>
+  t
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/\bSt\. /g, 'Saint ')
+    .replace(/(\d+(?:\.\d)?) km\b/g, '$1 kilometres')
+    .replace(/(\d+) min\b/g, '$1 minutes')
+    .replace(/(\d+) h\b/g, '$1 hours')
+    .replace(/€(\d+)/g, '$1 euros')
+    .replace(/(\d{4})–(\d{4})/g, '$1 to $2');
 
 export function narrationCues(data: EpisodeData): Cue[] {
   const de = data.language === 'de';
   const tl = buildTimeline(data);
   const cues: Cue[] = [];
   const sec = (f: number) => f / FPS;
+  const station = data.stops[0].name.replace(/\s*\([^)]*\)/, '');
   for (const seg of tl.segments) {
     const s = sec(seg.start);
     const e = sec(seg.end);
@@ -30,27 +51,17 @@ export function narrationCues(data: EpisodeData): Cue[] {
       cues.push({
         start: s + (e - s) * 0.62,
         end: e,
-        text: de ? `Wir starten am Bahnhof ${data.stops[0].name}.` : `We start at ${data.stops[0].name} station.`,
+        text: de ? `Wir starten am Bahnhof ${station}.` : `We start at ${station} station.`,
       });
     } else if (seg.kind === 'travel') {
+      // one line per stop: from the start of the walk to the end of its card
       const leg = data.legs[seg.leg!];
       const to = data.stops[leg.to];
-      cues.push({
-        start: s + 0.2,
-        end: e,
-        text: de
-          ? `Stopp ${to.number}: ${to.name} – ${Math.max(1, Math.round(leg.durationS / 60))} Minuten zu Fuß.`
-          : `Stop ${to.number}: ${to.name}, a ${Math.max(1, Math.round(leg.durationS / 60))}-minute walk.`,
-      });
-    } else if (seg.kind === 'card') {
-      const st = data.stops[seg.stop!];
-      const extra =
-        st.entry?.status === 'free'
-          ? de ? 'Eintritt frei.' : 'Free to visit.'
-          : st.entry?.status === 'paid'
-            ? de ? `Eintritt: ${st.entry.price ?? 'kostenpflichtig'}.` : `Entry: ${st.entry.price ?? 'paid'}.`
-            : '';
-      cues.push({start: s + 0.3, end: e - 0.2, text: [st.fact, `${de ? 'Plane' : 'Plan'} ${st.visitMinutes} ${de ? 'Minuten ein.' : 'minutes here.'}`, extra].filter(Boolean).join(' ')});
+      const card = tl.segments.find((x) => x.kind === 'card' && x.stop === leg.to)!;
+      const walk = Math.max(1, Math.round(leg.durationS / 60));
+      const head = de ? `Stopp ${to.number}: ${to.name}, ${walk} Minuten zu Fuß.` : `Stop ${to.number}: ${to.name}, ${walk} minute${walk === 1 ? '' : 's'} on foot.`;
+      const clause = firstClause(to.fact);
+      cues.push({start: s + 0.2, end: sec(card.end) - 0.3, text: clause ? `${head} ${clause}` : head, short: head});
     } else if (seg.kind === 'outro-overview') {
       cues.push({start: s + 0.3, end: e, text: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.'});
     } else if (seg.kind === 'outro-stats') {

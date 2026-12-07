@@ -1052,5 +1052,62 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-07T22:37:28.589Z"
+ "generatedAt": "2026-12-07T23:46:52.398Z",
+ "narration": {
+  "file": "episodes/weiden-in-der-oberpfalz/narration.wav",
+  "segments": [
+   {
+    "startFrame": 18,
+    "text": "Only have one day in Weiden? Follow this route."
+   },
+   {
+    "startFrame": 112,
+    "text": "We start at Weiden station."
+   },
+   {
+    "startFrame": 186,
+    "text": "Stop 1: Oberes Tor, 11 minutes on foot. The western gateway to the old town."
+   },
+   {
+    "startFrame": 427,
+    "text": "Stop 2: St. Michael, 1 minute on foot. Shared by Catholics and Protestants until 1899."
+   },
+   {
+    "startFrame": 627,
+    "text": "Stop 3: Altes Rathaus, 1 minute on foot. Built in the early Renaissance between 1539 and 1543, the Old Town Hall is the landmark of Weiden."
+   },
+   {
+    "startFrame": 829,
+    "text": "Stop 4: Unteres Tor, 3 minutes on foot. A town gate stood here from around 1350."
+   },
+   {
+    "startFrame": 1037,
+    "text": "Stop 5: St. Sebastian, 4 minutes on foot. A church first stood here in 1486."
+   },
+   {
+    "startFrame": 1249,
+    "text": "Stop 6: Flurerturm, 4 minutes on foot. This round tower with its conical roof is the last surviving piece of Weiden's outer town wall."
+   },
+   {
+    "startFrame": 1460,
+    "text": "Stop 7: International Ceramics Museum, 1 minute on foot. Porcelain and ceramics museum (a branch of Die Neue Sammlung, founded 1990) inside the Baroque Waldsassener Kasten of 1739–1742."
+   },
+   {
+    "startFrame": 1660,
+    "text": "Stop 8: St. Josef, 3 minutes on foot. Built in just 18 months."
+   },
+   {
+    "startFrame": 1872,
+    "text": "Here is the complete route."
+   },
+   {
+    "startFrame": 1962,
+    "text": "8 stops, 2.3 km on foot, about 28 min of walking and 3 h 53 min in total."
+   },
+   {
+    "startFrame": 2169,
+    "text": "Save this itinerary for your next Germany trip."
+   }
+  ]
+ }
 }

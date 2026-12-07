@@ -6,12 +6,12 @@ import {existsSync, mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {fetchBuffer} from '../lib/http';
 import type {Language} from '../../src/types';
-import type {Cue} from './content';
+import {speakable, type Cue} from './content';
 
 // Voices with licences that permit commercial use (see each MODEL_CARD on Hugging Face).
 const VOICES: Record<Language, {path: string; name: string}> = {
-  en: {path: 'en/en_GB/alan/medium', name: 'en_GB-alan-medium'},
-  de: {path: 'de/de_DE/thorsten/high', name: 'de_DE-thorsten-high'},
+  en: {path: 'en/en_GB/cori/high', name: 'en_GB-cori-high'}, // LibriVox, public domain
+  de: {path: 'de/de_DE/thorsten/high', name: 'de_DE-thorsten-high'}, // CC0
 };
 const HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main';
 
@@ -42,13 +42,18 @@ export async function synthesizeNarration(cues: Cue[], lang: Language, outWav: s
   mkdirSync(tmp, {recursive: true});
   const inputs: string[] = [];
   const filters: string[] = [];
+  const synth = (text: string, file: string) => {
+    const r = spawnSync(cmd[0], [...cmd.slice(1), '--model', model, '--output_file', file], {input: speakable(text)});
+    if (r.status !== 0) throw new Error(`piper failed: ${r.stderr}`);
+    return duration(file);
+  };
   cues.forEach((c, i) => {
     const raw = join(tmp, `c${i}.wav`);
-    const r = spawnSync(cmd[0], [...cmd.slice(1), '--model', model, '--output_file', raw], {input: c.text});
-    if (r.status !== 0) throw new Error(`piper failed: ${r.stderr}`);
-    const d = duration(raw);
     const slot = Math.max(0.5, c.end - c.start);
-    const tempo = Math.min(1.3, Math.max(1, d / slot));
+    let d = synth(c.text, raw);
+    if (d / slot > 1.2 && c.short) d = synth(c.short, raw);
+    const tempo = Math.min(1.2, Math.max(1, d / slot));
+    if (d / tempo > slot + 0.4) console.warn(`  ⚠ narration line ${i} runs ${(d / tempo - slot).toFixed(1)} s over its slot`);
     inputs.push('-i', raw);
     filters.push(`[${i}:a]atempo=${tempo.toFixed(3)},adelay=${Math.round(c.start * 1000)}|${Math.round(c.start * 1000)},apad[a${i}]`);
   });

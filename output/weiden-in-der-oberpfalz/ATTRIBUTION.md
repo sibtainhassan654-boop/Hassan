@@ -1,6 +1,6 @@
 # Sources & attribution – Weiden
 
-Generated 2026-12-07T22:37:28.589Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-07T23:46:52.398Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).

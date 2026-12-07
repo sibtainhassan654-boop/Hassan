@@ -4,3 +4,4 @@ node_modules/
 out/
 output/*/preview/
 public/episodes/*/narration.wav
+output/*/*.chunks/

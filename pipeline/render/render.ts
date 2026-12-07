@@ -1,7 +1,8 @@
 // Programmatic Remotion rendering (video, preview, thumbnail, frame checks).
 import {bundle} from '@remotion/bundler';
 import {renderFrames, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
-import {existsSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {existsSync, mkdirSync, renameSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData} from '../../src/types';
 
@@ -28,29 +29,61 @@ export async function renderEpisode(opts: {
   scale?: number;
   concurrency?: number;
   crf?: number;
+  /** Render in resumable chunks of N frames, joined with FFmpeg (default 300). 0 = single pass. */
+  chunkFrames?: number;
+  /** Absolute path of a narration WAV to mux in with FFmpeg. */
+  audioFile?: string;
   onProgress?: (p: number) => void;
 }) {
   const serveUrl = await getBundle();
-  const inputProps = {data: opts.data};
+  // Narration is muxed afterwards by FFmpeg, so render the picture only.
+  const data = {...opts.data, narration: undefined};
+  const inputProps = {data};
   const composition = await selectComposition({serveUrl, id: 'TravelEpisode', inputProps, browserExecutable, chromiumOptions});
-  await renderMedia({
-    serveUrl,
-    composition,
-    inputProps,
-    codec: 'h264',
-    crf: opts.crf ?? 18,
-    pixelFormat: 'yuv420p',
-    outputLocation: opts.outFile,
-    scale: opts.scale ?? 1,
-    concurrency: opts.concurrency ?? 2,
-    browserExecutable,
-    chromiumOptions,
-    imageFormat: 'jpeg',
-    jpegQuality: 92,
-    timeoutInMilliseconds: 180000,
-    onProgress: ({progress}) => opts.onProgress?.(progress),
-  });
-  return composition.durationInFrames;
+  const total = composition.durationInFrames;
+  const chunk = opts.chunkFrames ?? 300;
+  const ranges: [number, number][] = [];
+  for (let f = 0; f < total; f += chunk || total) ranges.push([f, Math.min(total, f + (chunk || total)) - 1]);
+  const workDir = opts.outFile.replace(/\.mp4$/, '') + '.chunks';
+  mkdirSync(workDir, {recursive: true});
+  const files: string[] = [];
+  for (const [i, [a, b]] of ranges.entries()) {
+    const file = `${workDir}/part-${String(i).padStart(3, '0')}-${a}-${b}.mp4`;
+    files.push(file);
+    if (existsSync(file)) continue; // resume support
+    await renderMedia({
+      serveUrl,
+      composition,
+      inputProps,
+      codec: 'h264',
+      crf: opts.crf ?? 18,
+      pixelFormat: 'yuv420p',
+      outputLocation: file + '.tmp.mp4',
+      frameRange: [a, b],
+      muted: true,
+      scale: opts.scale ?? 1,
+      concurrency: opts.concurrency ?? 2,
+      browserExecutable,
+      chromiumOptions,
+      imageFormat: 'jpeg',
+      jpegQuality: 92,
+      timeoutInMilliseconds: 180000,
+      onProgress: ({progress}) => opts.onProgress?.((a + progress * (b - a + 1)) / total),
+    });
+    renameSync(file + '.tmp.mp4', file);
+  }
+  // Join chunks losslessly and add the narration track
+  const list = `${workDir}/list.txt`;
+  writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
+  const args = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list];
+  if (opts.audioFile && existsSync(opts.audioFile)) {
+    args.push('-i', opts.audioFile, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest');
+  } else {
+    args.push('-c', 'copy');
+  }
+  args.push('-movflags', '+faststart', opts.outFile);
+  execFileSync('ffmpeg', args);
+  return total;
 }
 
 export async function renderThumbnail(data: EpisodeData, outFile: string) {

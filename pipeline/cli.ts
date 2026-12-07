@@ -4,7 +4,7 @@
 //   [--duration 75] [--preview] [--no-render] [--voiceover]
 import * as turf from '@turf/turf';
 import {Command} from 'commander';
-import {copyFileSync, mkdirSync, writeFileSync} from 'node:fs';
+import {mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData, Language, Stop, TourMode, TripLength} from '../src/types';
 import {buildTimeline, FPS} from '../src/lib/timeline';
@@ -217,6 +217,7 @@ async function main() {
     scale: preview ? 0.5 : 1,
     crf: preview ? 26 : 18,
     concurrency: Number(o.concurrency),
+    audioFile: data.narration ? join(ROOT, 'public', data.narration.file) : undefined,
     onProgress: (p) => {
       const pct = Math.floor(p * 100);
       if (pct >= last + 5) {
@@ -225,7 +226,6 @@ async function main() {
       }
     },
   });
-  copyFileSync(join(outDir, 'ATTRIBUTION.md'), join(outDir, 'ATTRIBUTION.md'));
   log(`Done in ${Math.round((Date.now() - t0) / 1000)} s → ${file}`);
 }
 
