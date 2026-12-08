@@ -1,6 +1,6 @@
 # Sources & attribution – Weiden
 
-Generated 2026-12-08T00:49:50.065Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-08T01:46:28.443Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -10,7 +10,7 @@ Generated 2026-12-08T00:49:50.065Z. Mode: classic, length: one-day, language: en
 - Geocoding: [Nominatim](https://nominatim.openstreetmap.org) · POI queries: Overpass API.
 
 ## Narration
-- Synthetic (text-to-speech) voice generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).
+- Synthetic (AI text-to-speech) voice generated offline with [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT), default voice. The audio carries Resemble's inaudible Perth watermark identifying it as AI-generated.
 
 ## Photographs (Wikimedia Commons)
 

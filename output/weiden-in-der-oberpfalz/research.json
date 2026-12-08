@@ -1053,9 +1053,10 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-08T00:49:50.065Z",
+  "generatedAt": "2026-12-08T01:46:28.443Z",
   "narration": {
    "file": "episodes/weiden-in-der-oberpfalz/narration.wav",
+   "engine": "Chatterbox (default voice)",
    "segments": [
     {
      "startFrame": 18,
