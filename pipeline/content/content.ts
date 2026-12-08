@@ -194,9 +194,14 @@ export function attributionMarkdown(data: EpisodeData, r: Research): string {
   out.push('');
   if (data.narration) {
     out.push('## Narration');
-    out.push(data.language === 'en'
-      ? '- Synthetic (text-to-speech) voice generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).'
-      : '- Synthetic (text-to-speech) voice generated offline with [Piper](https://github.com/rhasspy/piper) (MIT), voice "thorsten" (CC0).');
+    const eng = data.narration.engine ?? '';
+    out.push(
+      eng.startsWith('Chatterbox')
+        ? '- Synthetic (AI text-to-speech) voice generated offline with [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT), default voice. The audio carries Resemble\'s inaudible Perth watermark identifying it as AI-generated.'
+        : eng.startsWith('Kokoro')
+          ? `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).`
+          : `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Piper](https://github.com/rhasspy/piper) (MIT).`,
+    );
     out.push('');
   }
   out.push('## Photographs (Wikimedia Commons)');

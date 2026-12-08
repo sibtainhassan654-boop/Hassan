@@ -139,5 +139,5 @@ export interface EpisodeData {
   /** Target duration in seconds (60–90). */
   targetSeconds: number;
   generatedAt: string;
-  narration?: {file: string; segments: {startFrame: number; text: string}[]};
+  narration?: {file: string; engine?: string; segments: {startFrame: number; text: string}[]};
 }

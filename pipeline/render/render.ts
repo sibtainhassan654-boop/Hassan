@@ -2,7 +2,7 @@
 import {bundle} from '@remotion/bundler';
 import {renderFrames, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import {execFileSync} from 'node:child_process';
-import {existsSync, mkdirSync, renameSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, renameSync, statSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData} from '../../src/types';
 import {FPS as FPS_OUT} from '../../src/lib/timeline';
@@ -84,6 +84,12 @@ export async function renderEpisode(opts: {
   }
   args.push('-movflags', '+faststart', opts.outFile);
   execFileSync('ffmpeg', args);
+  // Keep the deliverable under GitHub's 100 MB file limit (e.g. when reusing older high-bitrate chunks)
+  if (statSync(opts.outFile).size > 95e6) {
+    const tmp = opts.outFile.replace(/\.mp4$/, '.small.mp4');
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', opts.outFile, '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp]);
+    renameSync(tmp, opts.outFile);
+  }
   return total;
 }
 

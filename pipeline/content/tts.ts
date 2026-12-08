@@ -1,6 +1,8 @@
-// Offline narration. English: Kokoro-82M (Apache-2.0, natural deep male voices) via kokoro-onnx.
-// German (Kokoro has no German voice) or fallback: Piper TTS (MIT).
-// Install:  pip install kokoro-onnx soundfile   and/or   pip install piper-tts
+// Offline narration.
+//   English default: Chatterbox TTS (Resemble AI, MIT) – the most natural, human-sounding option.
+//   English alternative (--voice am_onyx, bm_lewis, …): Kokoro-82M (Apache-2.0) via kokoro-onnx.
+//   German (neither has a German voice here) or fallback: Piper TTS (MIT).
+// Install:  see README (Chatterbox lives in its own venv: .cache/venv-cb, or set CHATTERBOX_PYTHON)
 // Model files are downloaded on first use. Each subtitle cue is synthesised and
 // placed at its exact start time with FFmpeg.
 import {execFileSync, spawnSync} from 'node:child_process';
@@ -20,8 +22,12 @@ const HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main';
 // Kokoro model files (Apache-2.0) from the kokoro-onnx project releases
 const KOKORO_URL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0';
 const KOKORO_FILES = ['kokoro-v1.0.onnx', 'voices-v1.0.bin'];
-/** Deepest Kokoro male voice (median pitch ≈ 85 Hz). Others: bm_lewis, am_michael, bm_fable, am_fenrir, bm_george. */
-export const DEFAULT_VOICE = 'am_onyx';
+/** 'chatterbox' = Chatterbox default voice. Kokoro voices: am_onyx (deepest), bm_lewis, am_michael, bm_fable, am_fenrir, bm_george. */
+export const DEFAULT_VOICE = 'chatterbox';
+const chatterboxPython = () => {
+  const py = process.env.CHATTERBOX_PYTHON ?? join(process.cwd(), '.cache', 'venv-cb', 'bin', 'python');
+  return existsSync(py) && spawnSync(py, ['-c', 'import chatterbox, torchaudio']).status === 0 ? py : null;
+};
 const hasKokoro = () => spawnSync('python3', ['-c', 'import kokoro_onnx, soundfile']).status === 0;
 
 const piperCmd = (): string[] | null => {
@@ -51,6 +57,17 @@ async function kokoroSynth(voice: string): Promise<Synth> {
   };
 }
 
+function chatterboxSynth(py: string): Synth {
+  const script = join(process.cwd(), 'pipeline', 'content', 'chatterbox_tts.py');
+  return (jobs) => {
+    const jf = join(process.cwd(), '.cache', 'voices', 'cb-jobs.json');
+    writeFileSync(jf, JSON.stringify(jobs.map((j) => ({text: speakable(j.text), file: j.file, ref: null, exaggeration: 0.5, cfg_weight: 0.5}))));
+    // HF_HUB_DISABLE_XET: download model files over plain HTTPS (the Xet CAS host may be blocked)
+    const r = spawnSync(py, [script, jf], {encoding: 'utf8', maxBuffer: 1 << 26, env: {...process.env, HF_HUB_DISABLE_XET: '1'}});
+    if (r.status !== 0) throw new Error(`chatterbox failed: ${r.stderr.slice(-2000)}`);
+  };
+}
+
 async function piperSynth(lang: Language): Promise<Synth | null> {
   const cmd = piperCmd();
   if (!cmd) return null;
@@ -76,19 +93,25 @@ export async function synthesizeNarration(
   outWav: string,
   totalSeconds: number,
   voice: string = DEFAULT_VOICE,
-): Promise<boolean> {
+): Promise<string | null> {
   let synth: Synth | null = null;
   let engine = '';
-  if (lang === 'en' && hasKokoro()) {
-    synth = await kokoroSynth(voice);
-    engine = `Kokoro (${voice})`;
+  const cb = lang === 'en' && voice === 'chatterbox' ? chatterboxPython() : null;
+  if (cb) {
+    synth = chatterboxSynth(cb);
+    engine = 'Chatterbox (default voice)';
+  } else if (lang === 'en' && hasKokoro()) {
+    const kv = voice === 'chatterbox' ? 'am_onyx' : voice;
+    if (voice === 'chatterbox') console.warn('  ⚠ Chatterbox not installed – falling back to Kokoro am_onyx (see README).');
+    synth = await kokoroSynth(kv);
+    engine = `Kokoro (${kv})`;
   } else {
     synth = await piperSynth(lang);
     engine = `Piper (${VOICES[lang].name})`;
   }
   if (!synth) {
     console.warn('  ⚠ No TTS engine installed (pip install kokoro-onnx soundfile, or piper-tts) – skipping voice-over.');
-    return false;
+    return null;
   }
   console.log(`  ✓ voice: ${engine}`);
   const tmp = join(process.cwd(), '.cache', 'voices', 'tmp');
@@ -115,5 +138,5 @@ export async function synthesizeNarration(
   const polish = 'highpass=f=60,equalizer=f=120:t=q:w=1.1:g=2.5,equalizer=f=5500:t=q:w=1.5:g=-2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=180:makeup=2';
   const mix = `${filters.join(';')};${cues.map((_, i) => `[a${i}]`).join('')}amix=inputs=${cues.length}:normalize=0,${polish},atrim=0:${totalSeconds.toFixed(2)},loudnorm=I=-16:TP=-1.5[out]`;
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', mix, '-map', '[out]', '-ar', '48000', '-ac', '2', outWav]);
-  return true;
+  return engine;
 }

@@ -22,7 +22,7 @@ npm run generate -- --city "Leipzig" --budget
 npm run generate -- --city "Passau" --lang de                     # German version
 npm run generate -- --city "Weiden in der Oberpfalz" --preview    # half-res preview + QA frames
 npm run generate -- --city "Weiden in der Oberpfalz" --no-render  # research + assets only
-npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + deep Kokoro narration (am_onyx)
+npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + natural Chatterbox narration
 npm run studio                                                    # open Remotion Studio
 ```
 
@@ -35,8 +35,8 @@ npm run studio                                                    # open Remotio
 | `--preview` | 540×960 preview MP4 + QA still frames |
 | `--frames` | QA still frames only |
 | `--no-render` | stop after research/assets |
-| `--voiceover` | narration track: Kokoro-82M for English (`pip install kokoro-onnx soundfile`, Apache-2.0), Piper for German (`pip install piper-tts`) |
-| `--voice <name>` | Kokoro voice, default `am_onyx` (deepest). Also `bm_lewis` (deep British), `am_michael`, `bm_fable`, `am_fenrir`, `bm_george`. Samples: `output/voice-samples/` |
+| `--voiceover` | narration track: Chatterbox (English, default), Kokoro (English alternative), Piper (German). See "Voice-over" below |
+| `--voice <name>` | `chatterbox` (default, most natural) or a Kokoro voice: `am_onyx` (deepest), `bm_lewis`, `am_michael`, `bm_fable`, `am_fenrir`, `bm_george`. Samples: `output/voice-samples/` |
 | `--concurrency` | browser tabs used for rendering (default 2) |
 
 ## What gets generated
@@ -115,3 +115,27 @@ All HTTP responses are cached in `.cache/http`, so re-running a city costs no AP
 * `REMOTION_BROWSER=/path/to/chrome-headless-shell` to use a specific browser.
 * Remotion is free for individuals and companies with ≤3 employees; larger companies need a
   [Remotion company licence](https://www.remotion.dev/license).
+
+## Voice-over
+
+All engines run offline and free; all three licences allow commercial use. The narration is AI-generated
+and `ATTRIBUTION.md` says so.
+
+| Engine | Used for | Licence | Install |
+|---|---|---|---|
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, default (`--voice chatterbox`) | MIT | own venv, see below |
+| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | English, `--voice am_onyx` etc. | Apache-2.0 | `pip install kokoro-onnx soundfile` |
+| [Piper](https://github.com/rhasspy/piper) | German (`--lang de`) | MIT, voice CC0 | `pip install piper-tts` |
+
+Chatterbox needs PyTorch, so it lives in its own virtual environment:
+
+```bash
+python3 -m venv .cache/venv-cb
+.cache/venv-cb/bin/pip install chatterbox-tts "setuptools<81"
+# or point to another Python that has it:  export CHATTERBOX_PYTHON=/path/to/python
+```
+
+The model (~2 GB) downloads from Hugging Face on first use. On CPU it takes about 5 s per second of speech
+(~6–8 min for one episode); a CUDA GPU is used automatically when present. Chatterbox embeds Resemble's
+inaudible Perth watermark in its audio, and the pipeline keeps it. If Chatterbox is missing, English falls back
+to Kokoro `am_onyx`.
