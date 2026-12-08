@@ -215,7 +215,7 @@ async function main() {
     data,
     outFile: file,
     scale: preview ? 0.5 : 1,
-    crf: preview ? 26 : 18,
+    crf: preview ? 26 : 21, // 21 keeps a ~75 s 1080p episode well under GitHub's 100 MB file limit
     concurrency: Number(o.concurrency),
     audioFile: data.narration ? join(ROOT, 'public', data.narration.file) : undefined,
     onProgress: (p) => {

@@ -5,6 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {existsSync, mkdirSync, renameSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData} from '../../src/types';
+import {FPS as FPS_OUT} from '../../src/lib/timeline';
 
 const PREINSTALLED = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const browserExecutable = process.env.REMOTION_BROWSER ?? (existsSync(PREINSTALLED) ? PREINSTALLED : null);
@@ -56,7 +57,7 @@ export async function renderEpisode(opts: {
       composition,
       inputProps,
       codec: 'h264',
-      crf: opts.crf ?? 18,
+      crf: opts.crf ?? 21,
       pixelFormat: 'yuv420p',
       outputLocation: file + '.tmp.mp4',
       frameRange: [a, b],
@@ -77,7 +78,7 @@ export async function renderEpisode(opts: {
   writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
   const args = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list];
   if (opts.audioFile && existsSync(opts.audioFile)) {
-    args.push('-i', opts.audioFile, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest');
+    args.push('-i', opts.audioFile, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', (total / FPS_OUT).toFixed(3));
   } else {
     args.push('-c', 'copy');
   }
