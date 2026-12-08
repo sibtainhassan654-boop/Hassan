@@ -192,6 +192,13 @@ export function attributionMarkdown(data: EpisodeData, r: Research): string {
   out.push(`- Walking routes: ${r.routingProvider.includes('openrouteservice') ? '[openrouteservice](https://openrouteservice.org) © HeiGIT gGmbH, routing data © OpenStreetMap contributors' : '[OSRM](https://project-osrm.org) foot profile hosted by [FOSSGIS e.V.](https://routing.openstreetmap.de), data © OpenStreetMap contributors'}.`);
   out.push('- Geocoding: [Nominatim](https://nominatim.openstreetmap.org) · POI queries: Overpass API.');
   out.push('');
+  if (data.narration) {
+    out.push('## Narration');
+    out.push(data.language === 'en'
+      ? '- Synthetic (text-to-speech) voice generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).'
+      : '- Synthetic (text-to-speech) voice generated offline with [Piper](https://github.com/rhasspy/piper) (MIT), voice "thorsten" (CC0).');
+    out.push('');
+  }
   out.push('## Photographs (Wikimedia Commons)');
   out.push('');
   out.push('| Stop | File | Author | Licence | Source |');

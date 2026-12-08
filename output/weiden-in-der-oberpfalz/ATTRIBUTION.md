@@ -1,6 +1,6 @@
 # Sources & attribution – Weiden
 
-Generated 2026-12-07T23:46:52.398Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-08T00:49:50.065Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -8,6 +8,9 @@ Generated 2026-12-07T23:46:52.398Z. Mode: classic, length: one-day, language: en
 - Map rendering: [MapLibre GL JS](https://maplibre.org) (BSD-3-Clause). Map style: original "Night Gold" style (this project).
 - Walking routes: [openrouteservice](https://openrouteservice.org) © HeiGIT gGmbH, routing data © OpenStreetMap contributors.
 - Geocoding: [Nominatim](https://nominatim.openstreetmap.org) · POI queries: Overpass API.
+
+## Narration
+- Synthetic (text-to-speech) voice generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).
 
 ## Photographs (Wikimedia Commons)
 
@@ -84,7 +87,7 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - Beanery (cafe) – https://www.openstreetmap.org/node/1576562060
 
 ## Other sources
-- [OpenStreetMap / Nominatim: Weiden in der Oberpfalz, Bavaria, 92637, Germany](https://www.openstreetmap.org/relation/62554) (retrieved 2026-12-07)
-- [OpenStreetMap: Weiden (Oberpf) station](https://www.openstreetmap.org/node/13924098) (retrieved 2026-12-07)
+- [OpenStreetMap / Nominatim: Weiden in der Oberpfalz, Bavaria, 92637, Germany](https://www.openstreetmap.org/relation/62554) (retrieved 2026-12-08)
+- [OpenStreetMap: Weiden (Oberpf) station](https://www.openstreetmap.org/node/13924098) (retrieved 2026-12-08)
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

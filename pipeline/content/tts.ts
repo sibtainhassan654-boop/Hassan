@@ -1,8 +1,10 @@
-// Optional offline narration with Piper TTS (https://github.com/rhasspy/piper, MIT).
-// Install:  pip install piper-tts   (voices are downloaded on first use)
-// Each subtitle cue is synthesised and placed at its exact start time with FFmpeg.
+// Offline narration. English: Kokoro-82M (Apache-2.0, natural deep male voices) via kokoro-onnx.
+// German (Kokoro has no German voice) or fallback: Piper TTS (MIT).
+// Install:  pip install kokoro-onnx soundfile   and/or   pip install piper-tts
+// Model files are downloaded on first use. Each subtitle cue is synthesised and
+// placed at its exact start time with FFmpeg.
 import {execFileSync, spawnSync} from 'node:child_process';
-import {existsSync, mkdirSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {fetchBuffer} from '../lib/http';
 import type {Language} from '../../src/types';
@@ -15,6 +17,13 @@ const VOICES: Record<Language, {path: string; name: string}> = {
 };
 const HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main';
 
+// Kokoro model files (Apache-2.0) from the kokoro-onnx project releases
+const KOKORO_URL = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0';
+const KOKORO_FILES = ['kokoro-v1.0.onnx', 'voices-v1.0.bin'];
+/** Deepest Kokoro male voice (median pitch ≈ 85 Hz). Others: bm_lewis, am_michael, bm_fable, am_fenrir, bm_george. */
+export const DEFAULT_VOICE = 'am_onyx';
+const hasKokoro = () => spawnSync('python3', ['-c', 'import kokoro_onnx, soundfile']).status === 0;
+
 const piperCmd = (): string[] | null => {
   if (spawnSync('piper', ['--help']).status === 0) return ['piper'];
   if (spawnSync('python3', ['-c', 'import piper']).status === 0) return ['python3', '-m', 'piper'];
@@ -24,12 +33,27 @@ const piperCmd = (): string[] | null => {
 const duration = (file: string) =>
   Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim());
 
-export async function synthesizeNarration(cues: Cue[], lang: Language, outWav: string, totalSeconds: number): Promise<boolean> {
-  const cmd = piperCmd();
-  if (!cmd) {
-    console.warn('  ⚠ Piper TTS not installed (pip install piper-tts) – skipping voice-over.');
-    return false;
+type Synth = (jobs: {text: string; file: string}[]) => void;
+
+async function kokoroSynth(voice: string): Promise<Synth> {
+  const dir = join(process.cwd(), '.cache', 'voices', 'kokoro');
+  mkdirSync(dir, {recursive: true});
+  for (const f of KOKORO_FILES) {
+    if (!existsSync(join(dir, f))) writeFileSync(join(dir, f), await fetchBuffer(`${KOKORO_URL}/${f}`, {timeoutMs: 600000}));
   }
+  const lang = voice.startsWith('b') ? 'en-gb' : 'en-us';
+  const script = join(process.cwd(), 'pipeline', 'content', 'kokoro_tts.py');
+  return (jobs) => {
+    const jf = join(dir, 'jobs.json');
+    writeFileSync(jf, JSON.stringify(jobs.map((j) => ({text: speakable(j.text), file: j.file, voice, lang, speed: 0.95}))));
+    const r = spawnSync('python3', [script, dir, jf], {encoding: 'utf8', maxBuffer: 1 << 26});
+    if (r.status !== 0) throw new Error(`kokoro failed: ${r.stderr}`);
+  };
+}
+
+async function piperSynth(lang: Language): Promise<Synth | null> {
+  const cmd = piperCmd();
+  if (!cmd) return null;
   const v = VOICES[lang];
   const dir = join(process.cwd(), '.cache', 'voices');
   mkdirSync(dir, {recursive: true});
@@ -38,26 +62,58 @@ export async function synthesizeNarration(cues: Cue[], lang: Language, outWav: s
     const f = join(dir, `${v.name}${ext}`);
     if (!existsSync(f)) writeFileSync(f, await fetchBuffer(`${HF}/${v.path}/${v.name}${ext}`, {timeoutMs: 300000}));
   }
-  const tmp = join(dir, 'tmp');
+  return (jobs) => {
+    for (const j of jobs) {
+      const r = spawnSync(cmd[0], [...cmd.slice(1), '--model', model, '--output_file', j.file], {input: speakable(j.text)});
+      if (r.status !== 0) throw new Error(`piper failed: ${r.stderr}`);
+    }
+  };
+}
+
+export async function synthesizeNarration(
+  cues: Cue[],
+  lang: Language,
+  outWav: string,
+  totalSeconds: number,
+  voice: string = DEFAULT_VOICE,
+): Promise<boolean> {
+  let synth: Synth | null = null;
+  let engine = '';
+  if (lang === 'en' && hasKokoro()) {
+    synth = await kokoroSynth(voice);
+    engine = `Kokoro (${voice})`;
+  } else {
+    synth = await piperSynth(lang);
+    engine = `Piper (${VOICES[lang].name})`;
+  }
+  if (!synth) {
+    console.warn('  ⚠ No TTS engine installed (pip install kokoro-onnx soundfile, or piper-tts) – skipping voice-over.');
+    return false;
+  }
+  console.log(`  ✓ voice: ${engine}`);
+  const tmp = join(process.cwd(), '.cache', 'voices', 'tmp');
+  rmSync(tmp, {recursive: true, force: true});
   mkdirSync(tmp, {recursive: true});
+  const raw = (i: number) => join(tmp, `c${i}.wav`);
+  // Pass 1: full lines. Pass 2: short versions for lines that clearly overrun their slot.
+  synth(cues.map((c, i) => ({text: c.text, file: raw(i)})));
+  const slot = (c: Cue) => Math.max(0.5, c.end - c.start);
+  const redo = cues.map((c, i) => ({c, i})).filter(({c, i}) => c.short && duration(raw(i)) / slot(c) > 1.2);
+  if (redo.length) synth(redo.map(({c, i}) => ({text: c.short!, file: raw(i)})));
+
   const inputs: string[] = [];
   const filters: string[] = [];
-  const synth = (text: string, file: string) => {
-    const r = spawnSync(cmd[0], [...cmd.slice(1), '--model', model, '--output_file', file], {input: speakable(text)});
-    if (r.status !== 0) throw new Error(`piper failed: ${r.stderr}`);
-    return duration(file);
-  };
   cues.forEach((c, i) => {
-    const raw = join(tmp, `c${i}.wav`);
-    const slot = Math.max(0.5, c.end - c.start);
-    let d = synth(c.text, raw);
-    if (d / slot > 1.2 && c.short) d = synth(c.short, raw);
-    const tempo = Math.min(1.2, Math.max(1, d / slot));
-    if (d / tempo > slot + 0.4) console.warn(`  ⚠ narration line ${i} runs ${(d / tempo - slot).toFixed(1)} s over its slot`);
-    inputs.push('-i', raw);
-    filters.push(`[${i}:a]atempo=${tempo.toFixed(3)},adelay=${Math.round(c.start * 1000)}|${Math.round(c.start * 1000)},apad[a${i}]`);
+    const d = duration(raw(i));
+    const tempo = Math.min(1.15, Math.max(1, d / slot(c)));
+    if (d / tempo > slot(c) + 0.4) console.warn(`  ⚠ narration line ${i} runs ${(d / tempo - slot(c)).toFixed(1)} s over its slot`);
+    const ms = Math.round(c.start * 1000);
+    inputs.push('-i', raw(i));
+    filters.push(`[${i}:a]aresample=48000,atempo=${tempo.toFixed(3)},adelay=${ms}|${ms},apad[a${i}]`);
   });
-  const mix = `${filters.join(';')};${cues.map((_, i) => `[a${i}]`).join('')}amix=inputs=${cues.length}:normalize=0,atrim=0:${totalSeconds.toFixed(2)},loudnorm=I=-16:TP=-1.5[out]`;
+  // Documentary polish: gentle low-end warmth, de-harsh the top, light compression, broadcast loudness.
+  const polish = 'highpass=f=60,equalizer=f=120:t=q:w=1.1:g=2.5,equalizer=f=5500:t=q:w=1.5:g=-2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=180:makeup=2';
+  const mix = `${filters.join(';')};${cues.map((_, i) => `[a${i}]`).join('')}amix=inputs=${cues.length}:normalize=0,${polish},atrim=0:${totalSeconds.toFixed(2)},loudnorm=I=-16:TP=-1.5[out]`;
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', mix, '-map', '[out]', '-ar', '48000', '-ac', '2', outWav]);
   return true;
 }

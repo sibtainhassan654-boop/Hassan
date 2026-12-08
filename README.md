@@ -22,7 +22,7 @@ npm run generate -- --city "Leipzig" --budget
 npm run generate -- --city "Passau" --lang de                     # German version
 npm run generate -- --city "Weiden in der Oberpfalz" --preview    # half-res preview + QA frames
 npm run generate -- --city "Weiden in der Oberpfalz" --no-render  # research + assets only
-npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + Piper TTS narration
+npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + deep Kokoro narration (am_onyx)
 npm run studio                                                    # open Remotion Studio
 ```
 
@@ -35,7 +35,8 @@ npm run studio                                                    # open Remotio
 | `--preview` | 540×960 preview MP4 + QA still frames |
 | `--frames` | QA still frames only |
 | `--no-render` | stop after research/assets |
-| `--voiceover` | narration track via Piper TTS (`pip install piper-tts`) |
+| `--voiceover` | narration track: Kokoro-82M for English (`pip install kokoro-onnx soundfile`, Apache-2.0), Piper for German (`pip install piper-tts`) |
+| `--voice <name>` | Kokoro voice, default `am_onyx` (deepest). Also `bm_lewis` (deep British), `am_michael`, `bm_fable`, `am_fenrir`, `bm_george`. Samples: `output/voice-samples/` |
 | `--concurrency` | browser tabs used for rendering (default 2) |
 
 ## What gets generated

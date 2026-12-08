@@ -33,7 +33,8 @@ const program = new Command()
   .option('--preview', 'render a half-resolution preview MP4 + QA frames instead of the final video')
   .option('--frames', 'render QA still frames only')
   .option('--no-render', 'research + assets only, no video render')
-  .option('--voiceover', 'add a TTS narration track (needs Piper, see README)')
+  .option('--voiceover', 'add a TTS narration track (Kokoro for English, Piper for German; see README)')
+  .option('--voice <voice>', 'Kokoro voice for English narration (am_onyx, bm_lewis, am_michael, bm_fable, …)', 'am_onyx')
   .option('--concurrency <n>', 'parallel browser tabs for rendering', '2')
   .parse();
 
@@ -150,7 +151,7 @@ async function main() {
   log('Writing research, route, script, subtitles, caption, hashtags, attribution…');
   const cues = narrationCues(data);
   if (o.voiceover) {
-    const nar = await synthesizeNarration(cues, language, join(pubDir, 'narration.wav'), buildTimeline(data).durationInFrames / FPS);
+    const nar = await synthesizeNarration(cues, language, join(pubDir, 'narration.wav'), buildTimeline(data).durationInFrames / FPS, o.voice);
     if (nar) data.narration = {file: `${pubRel}/narration.wav`, segments: cues.map((c) => ({startFrame: Math.round(c.start * FPS), text: c.text}))};
   }
   writeFileSync(join(pubDir, 'episode.json'), JSON.stringify(data, null, 1));

@@ -1053,7 +1053,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-07T23:46:52.398Z",
+  "generatedAt": "2026-12-08T00:49:50.065Z",
   "narration": {
    "file": "episodes/weiden-in-der-oberpfalz/narration.wav",
    "segments": [
@@ -2709,12 +2709,12 @@
    {
     "label": "OpenStreetMap / Nominatim: Weiden in der Oberpfalz, Bavaria, 92637, Germany",
     "url": "https://www.openstreetmap.org/relation/62554",
-    "retrieved": "2026-12-07"
+    "retrieved": "2026-12-08"
    },
    {
     "label": "OpenStreetMap: Weiden (Oberpf) station",
     "url": "https://www.openstreetmap.org/node/13924098",
-    "retrieved": "2026-12-07"
+    "retrieved": "2026-12-08"
    }
   ],
   "warnings": [],
