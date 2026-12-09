@@ -320,7 +320,7 @@ def flat_face(bg, path):
     if fl.size != bg.size:
         fl = fl.resize(bg.size, Image.LANCZOS)
     a = np.asarray(fl).astype(np.float32)
-    key = np.clip((np.minimum(a[..., 0], a[..., 2]) - a[..., 1]) / 120.0, 0, 1)
+    key = np.clip((np.minimum(a[..., 0], a[..., 2]) - a[..., 1] - 50) / 60.0, 0, 1)   # only real magenta, not pinkish-white beard
     m = a[..., 3] / 255.0 * (1 - key)
     m = (m > 0.98).astype(np.float32)               # only clean face pixels...
     mi = Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))

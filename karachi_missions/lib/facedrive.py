@@ -119,6 +119,9 @@ def bake(actor, f0, f1, seed=3):
     glances = _glances(f0, f1, seed)
     shock_frames = [kf for kf, kind, _ in actor.face_expr if kind == 'shock']
 
+    # a shocked stare: no blinks for the first 40 frames after a shock
+    blinks = [b for b in blinks if not any(0 <= b - s <= 40 for s in shock_frames)]
+
     def blink(f):
         v = 0.0
         for b in blinks:
@@ -139,7 +142,7 @@ def bake(actor, f0, f1, seed=3):
         for name, w in expr(f).items():
             for k, v in FC.EXPRESSIONS[name].items():
                 c[k] = c.get(k, 0.0) + v * w
-        if any(0 <= f - s <= 20 for s in shock_frames):   # eyes pop for the first moment of a shock
+        if any(0 <= f - s <= 40 for s in shock_frames):   # eyes pop for the first moment of a shock
             c['lid_wide'] = 1.0
         v = vis(f)
         if v:
