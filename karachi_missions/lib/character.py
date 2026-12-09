@@ -204,6 +204,10 @@ class Actor:
         self.bone_locs = {}     # bone -> {frame: (x,y,z)}
         self.root_keys = {}     # frame -> (x, y, z, heading)
         self.part_scale = {}    # part name -> {frame: s}
+        self.face = None        # acting face (PhotoFace / HDFace), driven by facedrive at bake time
+        self.face_expr = []     # (frame, kind, ramp)
+        self.face_talk = []     # (start, env, gain, urdu text)
+        self.face_range = None  # (f0, f1) to bake the face over
 
     # ---- low level -----------------------------------------------------------
     def rot(self, frame, bone, xyz):
@@ -246,3 +250,6 @@ class Actor:
             for f, s in sorted(keys.items()):
                 ob.scale = (base[0] * s, base[1] * s, base[2] * s)
                 ob.keyframe_insert('scale', frame=f)
+        if self.face is not None and self.face_range:
+            from . import facedrive
+            facedrive.bake(self, *self.face_range)

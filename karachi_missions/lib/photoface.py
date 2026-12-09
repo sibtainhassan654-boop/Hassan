@@ -36,6 +36,10 @@ S = 0.00182                         # metres per photo pixel (matches the HD hea
 Z_OFF = 0.026                       # eye line height above the head-bone origin
 STEP = 2                            # grid spacing in photo pixels
 
+BACK_HAIR = (192, 338)   # photo rows that become hair on the back of the head
+RIM_ROWS = (196, 330)    # head rows whose outer rim gets the hair texture
+RIM_PX = 0     # 0 = off: any rim change shows on the front edge of the approved face
+BACK_SRC = 372           # beard rows used as the hair texture
 DEFAULT_REF = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                            'assets', 'reference', 'chacha_ref.jpg')
 
@@ -183,6 +187,31 @@ def prepare(ref_path, out_dir):
         p = os.path.join(out_dir, f'photoface_{name}.png')
         rgba.save(p)
         paths[name] = p
+    # back of the head: same cap, but the face rows replaced by real hair texture taken from the
+    # photo's own beard (shifted up), so no second face appears when the head is seen from behind
+    b = np.asarray(big).astype(np.float32)
+    H = b.shape[0]
+    r0, r1, shift = (BACK_HAIR[0] - y0) * UP, (BACK_HAIR[1] - y0) * UP, (BACK_SRC - BACK_HAIR[0]) * UP
+    back = b.copy()
+    rows = np.arange(H)[:, None, None].astype(np.float32)
+    # tile a mirrored band of beard rows so the texture never runs past the photo's bottom edge
+    band = b[(BACK_SRC - y0) * UP:(BACK_SRC + 70 - y0) * UP]
+    band = np.concatenate([band, band[::-1]], axis=0)
+    reps = H // band.shape[0] + 2
+    src = np.roll(np.tile(band, (reps, 1, 1))[:H], r0 % band.shape[0], axis=0) * np.array([0.86, 0.86, 0.88])
+    # use only the middle of the beard (the photo's edge columns hold background/glasses colours)
+    cxu = (CX - x0) * UP
+    cols = np.arange(b.shape[1])
+    src = src[:, cxu + ((cols - cxu) * 0.45).astype(int)]
+    w = np.clip((rows - r0) / (6 * UP), 0, 1) * np.clip((r1 - rows) / (10 * UP), 0, 1)
+    cap = b[(130 - y0) * UP:(160 - y0) * UP, cxu - 40 * UP:cxu + 40 * UP].mean(axis=(0, 1))
+    wc = np.clip((r0 + 8 * UP - rows) / (6 * UP), 0, 1) * (rows >= r0 - 6 * UP)  # cap reaches a bit lower at the back
+    back = back * (1 - w) + src * w
+    back = back * (1 - wc) + cap * wc
+    bim = Image.fromarray(np.clip(back, 0, 255).astype('uint8')).filter(ImageFilter.GaussianBlur(1.2))
+    bim.putalpha(alpha)
+    paths['back'] = os.path.join(out_dir, 'photoface_back.png')
+    bim.save(paths['back'])
     # soft eye mask (for gaze UV nudging), same UV space
     em = Image.new('L', big.size, 0)
     d = ImageDraw.Draw(em)
@@ -286,6 +315,7 @@ class PhotoFace:
             if MOUTH_X0 < px < MOUTH_X1 and F[mj, i] >= 0:
                 lowdup[i] = add(px, MOUTH_Y, verts[F[mj, i]].y, True, lower=True)
         faces = []
+        back_faces = set()
         for j in range(ny - 1):
             for i in range(nx - 1):
                 q = [(j, i), (j, i + 1), (j + 1, i + 1), (j + 1, i)]
@@ -297,8 +327,13 @@ class PhotoFace:
                     fv[1] = lowdup.get(i + 1, fv[1])
                 # front faces must face -Y (toward the camera)
                 faces.append((fv[3], fv[2], fv[1], fv[0]))
+                # steep rim around the head sides (ears): only seen from the side, where the
+                # front-projected photo would smear -> give it the hair texture instead
+                if RIM_ROWS[0] < rows[j] < RIM_ROWS[1] and min(dd[a, b] for a, b in q) < RIM_PX:
+                    back_faces.add(len(faces) - 1)
                 bv = [B[a, b] for a, b in q]
                 faces.append(tuple(bv))
+                back_faces.add(len(faces) - 1)
         me = bpy.data.meshes.new(self.name + '_photohead')
         me.from_pydata([tuple(v) for v in verts], [], faces)
         me.update()
@@ -307,6 +342,7 @@ class PhotoFace:
             poly.use_smooth = True
             for li in poly.loop_indices:
                 uvl.data[li].uv = uvs[me.loops[li].vertex_index]
+        self.back_faces = back_faces
         ob = bpy.data.objects.new(self.name + '_photohead', me)
         C._collection('Characters').objects.link(ob)
         ob.parent = self.root
@@ -375,6 +411,11 @@ class PhotoFace:
         """Plain image material (works in Workbench and EEVEE)."""
         self.mat = C.mat(self.name + '_photo', '#ffffff', image=self.paths['open'])
         self.ob.data.materials.append(self.mat)
+        self.mat_back = C.mat(self.name + '_photo_back', '#ffffff', image=self.paths['back'])
+        self.ob.data.materials.append(self.mat_back)
+        for poly in self.ob.data.polygons:
+            if poly.index in self.back_faces:
+                poly.material_index = 1
         self._build_patches()
 
     PATCH = (176, 226, 292, 264)    # photo box covering both lens openings

@@ -103,8 +103,17 @@ def hold(actor, f0, f1, pose, x, y, z=0.0, heading=0.0, breathe=True, pitch=0.0)
     actor.at(f1, x, y, z, heading, pitch)
 
 
-def talk(actor, start, env, gain=1.0, nod=True):
-    """Lip sync: jaw + mouth from a per-frame loudness envelope."""
+def talk(actor, start, env, gain=1.0, nod=True, text=None):
+    """Lip sync: jaw + mouth from a per-frame loudness envelope.
+    Actors with an acting face (photo face) get visemes from the line's phonemes instead."""
+    if getattr(actor, 'face', None) is not None:
+        actor.face_talk.append((start, list(env), gain, text))
+        if nod:
+            for i, e in enumerate(env):
+                if i % 3 == 0:
+                    e = min(1.0, e * gain)
+                    actor.rot(start + i, 'neck', (4 * e * math.sin(i * 0.7), 5 * math.sin(i * 0.31), 0))
+        return
     for i, e in enumerate(env + [0, 0]):
         f = start + i
         e = min(1.0, e * gain)
@@ -116,6 +125,9 @@ def talk(actor, start, env, gain=1.0, nod=True):
 
 def expression(actor, f, kind, ramp=3):
     """Facial expression keys at frame f (and a hold key ramp frames before)."""
+    if getattr(actor, 'face', None) is not None:
+        actor.face_expr.append((f, kind, ramp))
+        return
     table = {
         'neutral': ((0, 0, 0), 0, 1.0, 1.0),
         'shock': ((0, 0, 0.035), 0, 1.4, 1.2),

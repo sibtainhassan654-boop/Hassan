@@ -307,6 +307,27 @@ def lens_splat(d, f, f0, f1):
 
 
 # ----------------------------------------------------------------------------- main
+FLAT_MIX = 0.65   # share of the flat-lit (photo-true) face over the shaded one, as in the face test
+
+
+def flat_face(bg, path):
+    """Blend the flat-lit photo face pass over the frame. Everything that is not the face was rendered
+    in pure magenta (so it still hides the face); key it out."""
+    if not os.path.exists(path):
+        return
+    import numpy as np
+    fl = Image.open(path).convert('RGBA')
+    if fl.size != bg.size:
+        fl = fl.resize(bg.size, Image.LANCZOS)
+    a = np.asarray(fl).astype(np.float32)
+    key = np.clip((np.minimum(a[..., 0], a[..., 2]) - a[..., 1]) / 120.0, 0, 1)
+    m = a[..., 3] / 255.0 * (1 - key)
+    m = (m > 0.98).astype(np.float32)               # only clean face pixels...
+    mi = Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
+    mi = mi.point(lambda v: int(v * FLAT_MIX))        # ...with a soft, slightly shrunk edge
+    bg.paste(fl.convert('RGB'), (0, 0), mi)
+
+
 def composite(S, build, preview=False):
     ev = json.load(open(os.path.join(build, 'events.json')))
     timing = json.load(open(os.path.join(build, 'timing.json')))
@@ -330,6 +351,7 @@ def composite(S, build, preview=False):
         bd = ImageDraw.Draw(bg)
         birds(bd, f, render.size[0] / W)
         bg.alpha_composite(render)
+        flat_face(bg, os.path.join(build, 'flat', f'{f:04d}.png'))
         desat = 0.0
         if S.FREEZE_DESAT[0] <= f:
             desat = min(0.85, (f - S.FREEZE_DESAT[0]) / 8 * 0.85)

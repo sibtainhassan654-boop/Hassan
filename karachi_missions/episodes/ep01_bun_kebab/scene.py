@@ -80,7 +80,7 @@ def build(preview=False):
     steps = []
 
     # ---------------------------------------------------------------- characters (built first: faster)
-    chacha = CH.build_person('chacha', CH.CHACHA)
+    chacha = CH.build_person('chacha', CH.CHACHA_PHOTO)   # the user's photo as the face
     npcs = {k: CH.build_person(k, cfg) for k, cfg in NPC.items()}
 
     # ---------------------------------------------------------------- environment
@@ -137,6 +137,8 @@ def build(preview=False):
 
     # ---------------------------------------------------------------- CHACHA performance
     ch = chacha
+    ch.face_range = (1, S.FRAMES)
+    URDU = {lid: urdu for lid, spk, start, urdu, roman in S.LINES}
     X0, Y0, Z0 = 4.3, 3.8, SIDEWALK_Z
     cup = P.chai_cup('chacha_cup', (0, 0, 0))
     cup_world = None
@@ -161,7 +163,7 @@ def build(preview=False):
     A.expression(ch, 50, 'shock')
     A.expression(ch, 58, 'angry')
     t1 = timing['l1']
-    A.talk(ch, t1['start'], t1['env'], gain=1.2)
+    A.talk(ch, t1['start'], t1['env'], gain=1.2, text=URDU['l1'])
     droplets('chai_spray', (X0, Y0 - 0.25, Z0 + 1.6), 14, 14, 30, 0.6, 1.0, '#9c5a26', r=0.025, seed=1,
              direction=(0, -3.2, 0))
 
@@ -169,7 +171,7 @@ def build(preview=False):
     run1 = [(60, X0, Y0, Z0), (70, 2.4, 2.2, 0), (150, 1.6, -12.5, 0), (205, 1.5, -22.4, 0), (216, 1.5, -23.6, 0)]
     A.locomote(ch, run1, period=10, style='run', steps=steps)
     t2 = timing['l2']
-    A.talk(ch, t2['start'], t2['env'], gain=1.2, nod=False)
+    A.talk(ch, t2['start'], t2['env'], gain=1.2, nod=False, text=URDU['l2'])
     A.expression(ch, 96, 'angry')
     A.expression(ch, 150, 'neutral')
 
@@ -203,7 +205,7 @@ def build(preview=False):
     A.hold(ch, 291, 334, A.SINK, GUTTER[0], GUTTER[1], -1.0, 0)
     A.expression(ch, 296, 'sad')
     t4 = timing['l4']
-    A.talk(ch, t4['start'], t4['env'], gain=1.2)
+    A.talk(ch, t4['start'], t4['env'], gain=1.2, text=URDU['l4'])
     droplets('splash', (GUTTER[0], GUTTER[1], 0.3), 18, 286, 306, 1.6, 4.0, '#5a6633', r=0.05, seed=4)
     shalwar = bpy.data.materials['chacha_shalwar']
     shalwar.keyframe_insert('diffuse_color', frame=287)
@@ -225,7 +227,7 @@ def build(preview=False):
     ch.pose(440, A.IDLE)
     ch.pose(446, A.GIVE)
     ch.pose(486, A.GIVE)
-    A.talk(ch, t6['start'], t6['env'], gain=1.2)
+    A.talk(ch, t6['start'], t6['env'], gain=1.2, text=URDU['l6'])
     note = P.money_note('rupee', loc=(-0.30, -0.08, 0.76))
     C.set_bone_parent(note, ch.rig, 'hand.R')
     C.key_hide(note, 1, True)
@@ -237,7 +239,7 @@ def build(preview=False):
     ch.pose(490, A.SHOCK)
     A.hold(ch, 491, 600, A.SHOCK, 3.45, -45.0, SIDEWALK_Z, heading=90)
     t7 = timing['l7']
-    A.talk(ch, t7['start'], t7['env'], gain=1.3)
+    A.talk(ch, t7['start'], t7['env'], gain=1.3, text=URDU['l7'])
     A.expression(ch, 556, 'angry')
     # chase, trip, faceplant
     chase = [(604, 3.45, -45.0, SIDEWALK_Z), (614, 2.7, -46.6, 0), (638, 2.45, -52.4, 0)]
@@ -253,7 +255,7 @@ def build(preview=False):
     A.hold(ch, 692, S.FRAMES, lift, 2.45, -53.9, 0.16, 0, pitch=88)
     A.expression(ch, 686, 'sad')
     t8 = timing['l8']
-    A.talk(ch, t8['start'], t8['env'], gain=1.2, nod=False)
+    A.talk(ch, t8['start'], t8['env'], gain=1.2, nod=False, text=URDU['l8'])
 
     # ---------------------------------------------------------------- vendor
     vd = npcs['vendor']
@@ -390,7 +392,7 @@ def build(preview=False):
 
 
 def render(scene, preview=False, frames=None):
-    R.setup(scene, S.FRAMES, res=(270, 480) if preview else (540, 960), studio='outdoor.sl', exposure=0.6)
+    R.setup(scene, S.FRAMES, res=(270, 480) if preview else (1080, 1920), studio='outdoor.sl', exposure=0.6)
     out = os.path.join(BUILD, 'frames')
     f0, f1 = (1, S.FRAMES)
     if frames:
@@ -405,6 +407,32 @@ def render(scene, preview=False, frames=None):
     bpy.ops.render.render(animation=True)
     n = len(range(f0, f1 + 1, scene.frame_step))
     print(f'  rendered {n} frames in {time.time() - t0:.1f}s', flush=True)
+    flat_face_pass(scene)
+
+
+def flat_face_pass(scene):
+    """Second pass: the photo face flat-lit (colours identical to the picture). Every other object is
+    painted one key colour so it still hides the face; post.composite keys it out and blends the face."""
+    face = bpy.data.objects.get('chacha_photoface')
+    keep = set(face.children_recursive) if face else set()
+    key = C.mat('flatpass_key', (1.0, 0.0, 1.0))
+    for ob in scene.objects:
+        if ob in keep or ob.type not in ('MESH', 'CURVE', 'FONT'):
+            continue
+        if not ob.material_slots:
+            ob.data.materials.append(key)
+        for slot in ob.material_slots:
+            slot.link = 'OBJECT'
+            slot.material = key
+    sh = scene.display.shading
+    sh.light = 'FLAT'
+    sh.show_cavity = False
+    sh.show_shadows = False
+    scene.view_settings.exposure = 0.0
+    scene.render.filepath = os.path.join(BUILD, 'flat', '')
+    t0 = time.time()
+    bpy.ops.render.render(animation=True)
+    print(f'  flat face pass in {time.time() - t0:.1f}s', flush=True)
 
 
 if __name__ == '__main__':
