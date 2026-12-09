@@ -40,6 +40,8 @@ CHACHA = dict(
     cap='tall_black', beard='long_white', mustache='#ececec', brows='#d8d8d8',
     glasses=True, belly=0.45, hair='#e8e8e8', shoes='#5a3b22',
 )
+# Hero with the high-detail acting face (used from the face-test onwards).
+CHACHA_HD = dict(CHACHA, face='hd', skin_hd='#b8846a', moustache_hd='#a39d95')
 
 
 def _make_armature(name, loc):
@@ -112,67 +114,77 @@ def build_person(name, cfg, loc=(0, 0, 0), heading=0.0):
         P(C.sphere(f'{name}_thumb.{s}', 0.022, (0.26 * sx, -0.05, 0.82), m=skin, seg=6, rings=4, coll=co), f'hand.{s}')
     # --- head ------------------------------------------------------------------
     P(C.cyl(f'{name}_neck', 0.07, 0.14, (0, 0, 1.47), m=skin, verts=8, coll=co), 'neck')
-    head = P(C.sphere(f'{name}_head', 0.19, (0, -0.02, 1.68), m=skin, seg=12, rings=8,
-                      scale=(0.98, 0.95, 1.12), coll=co), 'head')
-    P(C.cyl(f'{name}_nose', 0.042, 0.09, (0, -0.215, 1.665), rot=(90, 0, 0), m=skin, r2=0.018, verts=6, coll=co), 'head')
-    for s, sx in (('L', 1), ('R', -1)):
-        P(C.sphere(f'{name}_ear.{s}', 0.045, (0.19 * sx, -0.01, 1.68), m=skin, seg=6, rings=4,
-                   scale=(0.45, 0.9, 1.3), coll=co), 'head')
-        eye = P(C.sphere(f'{name}_eye.{s}', 0.037, (0.07 * sx, -0.165, 1.715), m=white, seg=8, rings=6,
-                         scale=(1, 0.65, 1.05), coll=co), 'head')
-        pup = P(C.sphere(f'{name}_pupil.{s}', 0.017, (0.07 * sx, -0.2, 1.71), m=black, seg=6, rings=4,
-                         scale=(1, 0.6, 1), coll=co), 'head')
-        brow = P(C.box(f'{name}_brow.{s}', (0.075, 0.025, 0.02), (0.075 * sx, -0.2, 1.765),
-                       m=C.mat(f'{name}_brows', cfg.get('brows', '#202020')), coll=co), f'brow.{s}')
-        parts[f'eye.{s}'] = eye
-        parts[f'pupil.{s}'] = pup
-        parts[f'brow.{s}'] = brow
-    mouth = P(C.sphere(f'{name}_mouth', 0.045, (0, -0.19, 1.585), m=mouth_m, seg=8, rings=5,
-                       scale=(1.2, 0.45, 0.45), coll=co), 'jaw')
-    parts['mouth'] = mouth
-    if cfg.get('mustache'):
-        P(C.box(f'{name}_mustache', (0.15, 0.05, 0.035), (0, -0.205, 1.618), m=C.mat(f'{name}_must', cfg['mustache']),
-                taper=(0.7, 0.9), coll=co), 'head')
-    beard = cfg.get('beard')
-    if beard == 'long_white':
-        bm = C.mat(f'{name}_beard', '#eeeeee')
-        P(C.cyl(f'{name}_beard', 0.07, 0.56, (0, -0.15, 1.33), m=bm, r2=0.18, verts=9,
-                scale=(1, 0.62, 1), coll=co), 'jaw')
-        P(C.sphere(f'{name}_cheekbeard', 0.17, (0, -0.07, 1.56), m=bm, seg=10, rings=6,
-                   scale=(1.08, 0.82, 0.55), coll=co), 'jaw')
-    elif beard == 'short_black':
-        P(C.sphere(f'{name}_beard', 0.17, (0, -0.06, 1.55), m=C.mat(f'{name}_beard', '#1c1714'), seg=10, rings=6,
-                   scale=(1.08, 0.85, 0.6), coll=co), 'jaw')
-    if cfg.get('glasses'):
-        gl = C.mat('glasses', '#0c0c0c')
+    if cfg.get('face') == 'hd':
+        from .face import HDFace
+        face = HDFace(name, cfg, scale=0.2)
+        face.root.location = (0, -0.02, 1.68)
+        C.set_bone_parent(face.root, rig, 'head')
+        parts['face'] = face
+    else:
+        head = P(C.sphere(f'{name}_head', 0.19, (0, -0.02, 1.68), m=skin, seg=12, rings=8,
+                          scale=(0.98, 0.95, 1.12), coll=co), 'head')
+        P(C.cyl(f'{name}_nose', 0.042, 0.09, (0, -0.215, 1.665), rot=(90, 0, 0), m=skin, r2=0.018, verts=6, coll=co), 'head')
         for s, sx in (('L', 1), ('R', -1)):
-            fr = C.torus_rect(f'{name}_lens.{s}', 0.115, 0.075, 0.016, (0.075 * sx, -0.212, 1.712), m=gl, coll=co)
-            P(fr, 'head')
-            P(C.box(f'{name}_temple.{s}', (0.012, 0.2, 0.012), (0.18 * sx, -0.12, 1.735), m=gl, coll=co), 'head')
-        P(C.box(f'{name}_bridge', (0.04, 0.012, 0.012), (0, -0.212, 1.725), m=gl, coll=co), 'head')
-    cap = cfg.get('cap')
-    if cap == 'tall_black':
-        cm = C.mat('cap_black', '#151515')
-        P(C.cyl(f'{name}_cap', 0.168, 0.17, (0, 0.0, 1.86), m=cm, r2=0.158, verts=12,
-                scale=(1, 0.97, 1), coll=co), 'head')
-        P(C.cyl(f'{name}_captop', 0.158, 0.02, (0, 0.0, 1.95), m=C.mat('cap_top', '#262626'), verts=12, coll=co), 'head')
-    elif cap == 'white_topi':
-        P(C.sphere(f'{name}_cap', 0.17, (0, 0.0, 1.81), m=C.mat('topi', '#f2f2f2'), seg=10, rings=6,
-                   scale=(1, 0.97, 0.55), coll=co), 'head')
-    elif cap == 'hair':
-        P(C.sphere(f'{name}_hair', 0.192, (0, 0.01, 1.74), m=C.mat(f'{name}_hair', cfg.get('hair', '#151210')),
-                   seg=10, rings=6, scale=(1.0, 0.98, 0.9), coll=co), 'head')
-    if cfg.get('hair') and cap == 'tall_black':
-        hm = C.mat(f'{name}_hairs', cfg['hair'])
-        for s, sx in (('L', 1), ('R', -1)):
-            P(C.box(f'{name}_sidehair.{s}', (0.03, 0.12, 0.09), (0.185 * sx, 0.04, 1.75), m=hm, coll=co), 'head')
+            P(C.sphere(f'{name}_ear.{s}', 0.045, (0.19 * sx, -0.01, 1.68), m=skin, seg=6, rings=4,
+                       scale=(0.45, 0.9, 1.3), coll=co), 'head')
+            eye = P(C.sphere(f'{name}_eye.{s}', 0.037, (0.07 * sx, -0.165, 1.715), m=white, seg=8, rings=6,
+                             scale=(1, 0.65, 1.05), coll=co), 'head')
+            pup = P(C.sphere(f'{name}_pupil.{s}', 0.017, (0.07 * sx, -0.2, 1.71), m=black, seg=6, rings=4,
+                             scale=(1, 0.6, 1), coll=co), 'head')
+            brow = P(C.box(f'{name}_brow.{s}', (0.075, 0.025, 0.02), (0.075 * sx, -0.2, 1.765),
+                           m=C.mat(f'{name}_brows', cfg.get('brows', '#202020')), coll=co), f'brow.{s}')
+            parts[f'eye.{s}'] = eye
+            parts[f'pupil.{s}'] = pup
+            parts[f'brow.{s}'] = brow
+        mouth = P(C.sphere(f'{name}_mouth', 0.045, (0, -0.19, 1.585), m=mouth_m, seg=8, rings=5,
+                           scale=(1.2, 0.45, 0.45), coll=co), 'jaw')
+        parts['mouth'] = mouth
+        if cfg.get('mustache'):
+            P(C.box(f'{name}_mustache', (0.15, 0.05, 0.035), (0, -0.205, 1.618), m=C.mat(f'{name}_must', cfg['mustache']),
+                    taper=(0.7, 0.9), coll=co), 'head')
+        beard = cfg.get('beard')
+        if beard == 'long_white':
+            bm = C.mat(f'{name}_beard', '#eeeeee')
+            P(C.cyl(f'{name}_beard', 0.07, 0.56, (0, -0.15, 1.33), m=bm, r2=0.18, verts=9,
+                    scale=(1, 0.62, 1), coll=co), 'jaw')
+            P(C.sphere(f'{name}_cheekbeard', 0.17, (0, -0.07, 1.56), m=bm, seg=10, rings=6,
+                       scale=(1.08, 0.82, 0.55), coll=co), 'jaw')
+        elif beard == 'short_black':
+            P(C.sphere(f'{name}_beard', 0.17, (0, -0.06, 1.55), m=C.mat(f'{name}_beard', '#1c1714'), seg=10, rings=6,
+                       scale=(1.08, 0.85, 0.6), coll=co), 'jaw')
+        if cfg.get('glasses'):
+            gl = C.mat('glasses', '#0c0c0c')
+            for s, sx in (('L', 1), ('R', -1)):
+                fr = C.torus_rect(f'{name}_lens.{s}', 0.115, 0.075, 0.016, (0.075 * sx, -0.212, 1.712), m=gl, coll=co)
+                P(fr, 'head')
+                P(C.box(f'{name}_temple.{s}', (0.012, 0.2, 0.012), (0.18 * sx, -0.12, 1.735), m=gl, coll=co), 'head')
+            P(C.box(f'{name}_bridge', (0.04, 0.012, 0.012), (0, -0.212, 1.725), m=gl, coll=co), 'head')
+        cap = cfg.get('cap')
+        if cap == 'tall_black':
+            cm = C.mat('cap_black', '#151515')
+            P(C.cyl(f'{name}_cap', 0.168, 0.17, (0, 0.0, 1.86), m=cm, r2=0.158, verts=12,
+                    scale=(1, 0.97, 1), coll=co), 'head')
+            P(C.cyl(f'{name}_captop', 0.158, 0.02, (0, 0.0, 1.95), m=C.mat('cap_top', '#262626'), verts=12, coll=co), 'head')
+        elif cap == 'white_topi':
+            P(C.sphere(f'{name}_cap', 0.17, (0, 0.0, 1.81), m=C.mat('topi', '#f2f2f2'), seg=10, rings=6,
+                       scale=(1, 0.97, 0.55), coll=co), 'head')
+        elif cap == 'hair':
+            P(C.sphere(f'{name}_hair', 0.192, (0, 0.01, 1.74), m=C.mat(f'{name}_hair', cfg.get('hair', '#151210')),
+                       seg=10, rings=6, scale=(1.0, 0.98, 0.9), coll=co), 'head')
+        if cfg.get('hair') and cap == 'tall_black':
+            hm = C.mat(f'{name}_hairs', cfg['hair'])
+            for s, sx in (('L', 1), ('R', -1)):
+                P(C.box(f'{name}_sidehair.{s}', (0.03, 0.12, 0.09), (0.185 * sx, 0.04, 1.75), m=hm, coll=co), 'head')
+
     if cfg.get('scarf'):
         P(C.box(f'{name}_scarf', (0.12, 0.05, 0.5), (0.16, -0.02, 1.2), m=C.mat(f'{name}_scarf', cfg['scarf']),
                 rot=(0, -8, 0), coll=co), 'spine')
 
     rig.location = loc
     rig.rotation_euler = (0, 0, math.radians(heading))
-    return Actor(rig, parts, cfg)
+    actor = Actor(rig, parts, cfg)
+    actor.face = parts.get('face')
+    return actor
 
 
 class Actor:
