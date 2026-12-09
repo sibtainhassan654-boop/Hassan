@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 assets/generated/
 output/*_preview.mp4
+assets/reference/
+output/face_test*

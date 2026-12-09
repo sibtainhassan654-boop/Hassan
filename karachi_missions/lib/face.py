@@ -68,6 +68,35 @@ def pbr(name, color, rough=0.6, sheen=0.0, spec=0.5, image=None, subsurface=0.0)
     return m
 
 
+def hair_streaks(m, light='#f5f3ef', dark='#aaa59d', scale=22.0, bump=0.35, axis='X'):
+    """Add vertical strand streaks (wave texture) to a material: hair/beard look without hair particles."""
+    nt = m.node_tree
+    b = nt.nodes.get('Principled BSDF')
+    if not b:
+        return m
+    tc = nt.nodes.new('ShaderNodeTexCoord')
+    wv = nt.nodes.new('ShaderNodeTexWave')
+    wv.wave_type = 'BANDS'
+    wv.bands_direction = axis
+    wv.inputs['Scale'].default_value = scale
+    wv.inputs['Distortion'].default_value = 7.0
+    wv.inputs['Detail'].default_value = 4.0
+    wv.inputs['Detail Scale'].default_value = 1.5
+    nt.links.new(tc.outputs['Object'], wv.inputs['Vector'])
+    ramp = nt.nodes.new('ShaderNodeValToRGB')
+    ramp.color_ramp.elements[0].position = 0.25
+    ramp.color_ramp.elements[0].color = (*C.srgb_to_linear(C.hexcol(dark)), 1)
+    ramp.color_ramp.elements[1].position = 0.8
+    ramp.color_ramp.elements[1].color = (*C.srgb_to_linear(C.hexcol(light)), 1)
+    nt.links.new(wv.outputs['Fac'], ramp.inputs['Fac'])
+    nt.links.new(ramp.outputs['Color'], b.inputs['Base Color'])
+    bp = nt.nodes.new('ShaderNodeBump')
+    bp.inputs['Strength'].default_value = bump
+    nt.links.new(wv.outputs['Fac'], bp.inputs['Height'])
+    nt.links.new(bp.outputs['Normal'], b.inputs['Normal'])
+    return m
+
+
 def make_mesh(name, verts, faces, mats=None, face_mats=None, smooth=True, parent=None, uvs=None):
     me = bpy.data.meshes.new(name)
     me.from_pydata([tuple(v) for v in verts], [], faces)
@@ -116,9 +145,12 @@ def grid_faces(nu, nv, wrap_u=True):
 
 # ------------------------------------------------------------------ head surface (shared by several parts)
 
+HEAD_SX = 0.93
+
+
 def head_point(x, y, z):
     """Unit-sphere point -> sculpted head (head units)."""
-    X, Y, Z = x * 0.86, y * 0.95, z * 1.08
+    X, Y, Z = x * HEAD_SX, y * 0.95, z * 1.08
     front = smoothstep(-0.05, -0.45, Y)
     w = 1 + 0.08 * g(Z + 0.3, 0.33)               # full cheeks
     if Z < -0.55:
@@ -138,10 +170,27 @@ def head_point(x, y, z):
     return Vector((X, Y, Z))
 
 
+_SIDE_CACHE = []
+
+
+def head_side_x(y, z):
+    """|x| of the head surface (side) at given y, z."""
+    if not _SIDE_CACHE:
+        for i in range(60):
+            th = math.pi * (i + 0.5) / 60
+            for j in range(60):
+                ph = math.pi * (j + 0.5) / 60
+                _SIDE_CACHE.append(head_point(math.sin(th) * math.sin(ph), -math.cos(ph) * math.sin(th) * 1.0,
+                                              math.cos(th)))
+    best = min(_SIDE_CACHE, key=lambda q: (q.y - y) ** 2 + (q.z - z) ** 2 - 0.0 * q.x)
+    near = [q.x for q in _SIDE_CACHE if (q.y - y) ** 2 + (q.z - z) ** 2 < 0.004]
+    return max(near) if near else best.x
+
+
 def face_front_y(x, z):
     """Approximate y of the face surface at (x, z) (front)."""
     zz = z / 1.08
-    xx = x / 0.86
+    xx = x / HEAD_SX
     r = 1 - xx * xx - zz * zz
     y = -0.95 * math.sqrt(max(0.02, r)) * 0.92
     return y
@@ -302,8 +351,8 @@ def moustache_faces():
 BEARD_YF = [(0.10, -0.15), (-0.20, -0.52), (-0.45, -0.80), (-0.80, -0.99), (-1.15, -1.1), (-1.6, -1.13),
             (-2.0, -1.09), (-2.3, -0.99), (-2.45, -0.86)]
 BEARD_YB = [(0.10, 0.10), (-0.5, 0.05), (-1.0, -0.40), (-1.4, -0.62), (-2.0, -0.70), (-2.45, -0.72)]
-BEARD_W = [(0.10, 0.86), (-0.15, 0.97), (-0.45, 1.03), (-0.9, 1.02), (-1.3, 0.95), (-1.8, 0.82), (-2.15, 0.66),
-           (-2.38, 0.42), (-2.47, 0.05)]
+BEARD_W = [(0.10, 0.93), (-0.15, 1.0), (-0.45, 1.0), (-0.8, 0.9), (-1.2, 0.74), (-1.6, 0.6), (-2.0, 0.46),
+           (-2.3, 0.3), (-2.47, 0.06)]
 BNZ, BNA = 30, 40
 
 
@@ -320,14 +369,15 @@ def beard_verts(c):
             sx = math.copysign(abs(xs) ** 0.75, xs)
             Z = Z0
             # jagged bottom clumps
-            Z += 0.09 * smoothstep(-1.9, -2.45, Z0) * math.sin(a * 7 + 1.3)
+            Z += smoothstep(-1.7, -2.45, Z0) * (0.12 * math.sin(a * 9 + 1.3) + 0.06 * math.sin(a * 23 + 0.4))
             W = lerp_table(BEARD_W, Z0)
             yf, yb = lerp_table(BEARD_YF, Z0), lerp_table(BEARD_YB, Z0)
             ym, hd = (yf + yb) / 2, (yb - yf) / 2
             y = ym + ys * hd
             x = W * sx
             # strand grooves on the front/sides
-            groove = 0.03 * math.sin(a * 15 + Z0 * 3) * smoothstep(-0.5, -1.0, Z0) * smoothstep(0.0, -0.6, ys)
+            groove = (0.032 * math.sin(a * 17 + Z0 * 2.5) + 0.018 * math.sin(a * 41 - Z0 * 4)) * \
+                smoothstep(-0.45, -1.0, Z0) * smoothstep(0.3, -0.6, ys)
             x += groove * xs
             y += groove * ys
             # keep the area right under the lower lip clear (beard starts below the lip)
@@ -369,9 +419,9 @@ def brow_verts(side, raise_=0.0, frown=0.0, sad=0.0):
         u = i / (n - 1)          # 0 = inner, 1 = outer
         x = 0.13 + 0.42 * u
         z = 0.405 + 0.045 * math.sin(math.pi * u) - 0.02 * u
-        z += 0.085 * raise_ * (0.7 + 0.5 * math.sin(math.pi * u))
-        z += -0.09 * frown * (1 - u) ** 1.3 + 0.02 * frown * u
-        x += -0.035 * frown * (1 - u)
+        z += 0.11 * raise_ * (0.7 + 0.5 * math.sin(math.pi * u))
+        z += -0.13 * frown * (1 - u) ** 1.2 + 0.03 * frown * u
+        x += -0.05 * frown * (1 - u)
         z += 0.085 * sad * (1 - u) ** 1.3 - 0.035 * sad * u
         y = face_front_y(x, z) - 0.045
         h = 0.075 * (1 - 0.45 * u) + 0.01 * math.sin(i * 2.3)
@@ -410,7 +460,7 @@ def paint_skin(path, base=(184, 132, 104)):
     x = np.cos(lat) * np.cos(lon + HEAD_UV_ROT[0]) * HEAD_UV_ROT[1]
     y = np.cos(lat) * np.sin(lon + HEAD_UV_ROT[0]) * HEAD_UV_ROT[2]
     z = np.sin(lat)
-    X, Z = x * 0.86, z * 1.08
+    X, Z = x * HEAD_SX, z * 1.08
     front = np.clip((-y - 0.05) / 0.4, 0, 1)
     img = np.zeros((H, W, 3), dtype=np.float32)
     img[:] = base
@@ -511,7 +561,7 @@ class HDFace:
             wj = smoothstep(-0.41, -0.5, p.z) * (1 - 0.6 * smoothstep(-0.8, -1.1, p.z)) * g(p.x, 0.45) * front
             jw.append(p + Vector((0, 0.0, -0.2 * wj)))
             wf = g2(p.x, p.z, 0.0, 0.34, 0.12) * front
-            fr.append(p + Vector((0, -0.015 * wf, -0.035 * wf)))
+            fr.append(p + Vector((0, -0.025 * wf, -0.05 * wf)))
             wu = smoothstep(0.35, 0.6, p.z) * front * g(p.x, 0.5)
             up.append(p + Vector((0, 0, 0.025 * wu)))
         add_keys(head, {'smile': sm, 'jaw': jw, 'frown': fr, 'brow_up': up})
@@ -545,31 +595,31 @@ class HDFace:
 
         # ears -------------------------------------------------------------
         for s in (-1, 1):
-            C.sphere(f'{self.name}_earhd{s}', 0.2, (0.86 * s, 0.05, 0.02), rot=(0, 0, -12 * s), m=skin, seg=14, rings=10,
+            C.sphere(f'{self.name}_earhd{s}', 0.2, (0.92 * s, 0.05, 0.02), rot=(0, 0, -12 * s), m=skin, seg=14, rings=10,
                      scale=(0.35, 0.55, 1.0), parent=R, coll='Characters', smooth=True)
-            C.sphere(f'{self.name}_earin{s}', 0.1, (0.92 * s, 0.03, 0.02), m=pbr('earin', '#8e5a44'), seg=10, rings=8,
+            C.sphere(f'{self.name}_earin{s}', 0.1, (0.98 * s, 0.03, 0.02), m=pbr('earin', '#8e5a44'), seg=10, rings=8,
                      scale=(0.3, 0.6, 1.1), parent=R, coll='Characters', smooth=True)
 
         # eyes + lids --------------------------------------------------------
         white = pbr('eyewhite', '#f2ede6', rough=0.15, spec=0.8)
         iris = pbr('iris', '#3d2617', rough=0.2)
         pupil = pbr('pupilhd', '#050505', rough=0.1, spec=1.0)
-        lidm = pbr(self.name + '_lid', '#a8765c', rough=0.6, subsurface=0.1)
+        lidm = pbr(self.name + '_lid', cfg.get('lid_hd', '#b98a70'), rough=0.6, subsurface=0.1)
         self.eyes, self.lids = {}, {}
         for side, s in (('L', 1), ('R', -1)):
             ec = (0.33 * s, -0.64, 0.13)
             piv = C.empty(f'{self.name}_eye{side}', ec, parent=R, coll='Characters')
-            C.sphere(f'{self.name}_ball{side}', 0.165, (0, 0, 0), m=white, seg=24, rings=16, parent=piv, coll='Characters', smooth=True)
-            C.sphere(f'{self.name}_iris{side}', 0.082, (0, -0.145, 0), m=iris, seg=20, rings=10,
+            C.sphere(f'{self.name}_ball{side}', 0.15, (0, 0, 0), m=white, seg=24, rings=16, parent=piv, coll='Characters', smooth=True)
+            C.sphere(f'{self.name}_iris{side}', 0.072, (0, -0.132, 0), m=iris, seg=20, rings=10,
                      scale=(1, 0.32, 1), parent=piv, coll='Characters', smooth=True)
-            C.sphere(f'{self.name}_pup{side}', 0.042, (0, -0.168, 0), m=pupil, seg=16, rings=8,
+            C.sphere(f'{self.name}_pup{side}', 0.036, (0, -0.153, 0), m=pupil, seg=16, rings=8,
                      scale=(1, 0.3, 1), parent=piv, coll='Characters', smooth=True)
-            C.sphere(f'{self.name}_glint{side}', 0.018, (0.03, -0.176, 0.035), m=C.mat('glint', '#ffffff', emission=4.0), seg=8, rings=6, scale=(1, 0.4, 1), parent=piv, coll='Characters')
+            C.sphere(f'{self.name}_glint{side}', 0.013, (0.026, -0.16, 0.03), m=C.mat('glint', '#ffffff', emission=4.0), seg=8, rings=6, scale=(1, 0.4, 1), parent=piv, coll='Characters')
             self.eyes[side] = piv
             for part in ('up', 'lo'):
                 lp = C.empty(f'{self.name}_lid{part}{side}', ec, parent=R, coll='Characters')
                 bm = bmesh.new()
-                bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=16, radius=0.19)
+                bmesh.ops.create_uvsphere(bm, u_segments=24, v_segments=16, radius=0.172)
                 kill = [v for v in bm.verts if (v.co.z < -0.002 if part == 'up' else v.co.z > 0.002)]
                 bmesh.ops.delete(bm, geom=kill, context='VERTS')
                 # thicker lid rim
@@ -618,7 +668,7 @@ class HDFace:
                  {'side': moustache_verts(dict(NEUTRAL, side=1))})
         self.objs['moustache'] = mo
         # beard
-        beardm = pbr(self.name + '_beardhd', '#eceae6', rough=0.95)
+        beardm = hair_streaks(pbr(self.name + '_beardhd', '#eceae6', rough=0.95), scale=26.0)
         bd = make_mesh(self.name + '_beardhd', beard_verts(NEUTRAL), beard_faces(), [beardm], smooth=True, parent=R)
         bkeys = {'open': beard_verts(dict(NEUTRAL, open=1)), 'round': beard_verts(dict(NEUTRAL, round=1)),
                  'wide': beard_verts(dict(NEUTRAL, wide=1)), 'smile': beard_verts(dict(NEUTRAL, smile=1)),
@@ -626,7 +676,7 @@ class HDFace:
         add_keys(bd, bkeys)
         self.objs['beard'] = bd
         # sideburns / white hair band under the cap
-        hair = pbr(self.name + '_hairhd', '#e4e1dc', rough=0.95)
+        hair = hair_streaks(pbr(self.name + '_hairhd', '#e4e1dc', rough=0.95), scale=30.0, axis='Z')
         bm = bmesh.new()
         bmesh.ops.create_uvsphere(bm, u_segments=40, v_segments=24, radius=1.0)
         for v in bm.verts:
@@ -702,8 +752,15 @@ class HDFace:
                     faces.append((a, b, c, d) if s > 0 else (d, c, b, a))
             make_mesh(f'{self.name}_frame{side}', verts, faces, [fm], smooth=True, parent=R)
             # temple arm
-            C.box(f'{self.name}_temple{side}', (0.04, 0.95, 0.04), (0.82 * s, -0.5, 0.22), rot=(4, 0, -16 * s), m=fm,
-                  parent=R, coll='Characters')
+            # temple arm hugging the side of the head, hooking behind the ear
+            pts = [(0.6 * s, -0.93, 0.19)]
+            for yy in (-0.7, -0.45, -0.2, 0.0):
+                zz = 0.19 - 0.06 * (yy + 0.7)
+                pts.append(((head_side_x(yy, zz) + 0.035) * s, yy, zz))
+            pts.append(((head_side_x(0.15, 0.0) + 0.06) * s, 0.15, -0.06))
+            pts.append(((head_side_x(0.2, -0.15) + 0.02) * s, 0.2, -0.2))
+            t = C.wire(f'{self.name}_temple{side}', pts, radius=0.022, m=fm, coll='Characters', res=6)
+            t.parent = R
         C.box(f'{self.name}_bridgehd', (0.2, 0.04, 0.045), (0, -0.975, 0.22), m=fm, parent=R, coll='Characters')
         # faint lens glare
         glare = pbr('glare', '#ffffff', rough=0.0)
@@ -720,7 +777,7 @@ class HDFace:
                     coll='Characters')
 
     def _cap(self, R):
-        cm = pbr('cap_velvet', '#151313', rough=0.75, sheen=0.6)
+        cm = pbr('cap_velvet', '#070606', rough=0.85, sheen=0.12, spec=0.25)
         nu, nv = 48, 14
         verts = []
         for j in range(nv):
@@ -729,7 +786,7 @@ class HDFace:
                 a = 2 * math.pi * i / nu
                 xs, ys = math.sin(a), -math.cos(a)
                 rim = 0.5 + 0.08 * (-ys)  # sits high on the forehead, lower at the back
-                rx, ry = 0.83, 0.9
+                rx, ry = 0.9, 0.92
                 k = math.cos(phi) ** 0.45
                 x = rx * k * xs
                 y = 0.02 + ry * k * ys
@@ -750,8 +807,8 @@ class HDFace:
                 rim = 0.5 + 0.08 * (-ys)
                 off = (0.035, 0.05, 0.035, 0.0)[j]
                 dz = (0.0, 0.04, 0.09, 0.1)[j]
-                bandv.append(((0.83 + off) * xs, 0.02 + (0.9 + off) * ys, rim - 0.02 + dz))
-        make_mesh(self.name + '_capband', bandv, grid_faces(nu, 4), [pbr('cap_band', '#0c0b0b', rough=0.8, sheen=0.4)],
+                bandv.append(((0.9 + off) * xs, 0.02 + (0.92 + off) * ys, rim - 0.02 + dz))
+        make_mesh(self.name + '_capband', bandv, grid_faces(nu, 4), [pbr('cap_band', '#050404', rough=0.85, sheen=0.1, spec=0.25)],
                   smooth=True, parent=R)
 
     # ---------------------------------------------------------- animation API
@@ -793,11 +850,11 @@ class HDFace:
                 # lids
                 blink = c[f'blink{side}']
                 sx = 1 if side == 'L' else -1
-                up_open = -24 - 22 * c['lid_wide'] + 14 * c['lid_angry'] + 10 * c['squint'] + 6 * c['lid_sad']
+                up_open = -12 - 30 * c['lid_wide'] + 16 * c['lid_angry'] + 12 * c['squint'] + 8 * c['lid_sad']
                 up_closed = 14
                 a_up = up_open + (up_closed - up_open) * blink
-                tilt = (14 * c['lid_angry'] - 12 * c['lid_sad']) * sx
-                lo_open = 34 + 10 * c['lid_wide'] - 20 * c['squint']
+                tilt = (22 * c['lid_angry'] - 16 * c['lid_sad']) * sx
+                lo_open = 28 + 12 * c['lid_wide'] - 18 * c['squint'] - 6 * c['lid_angry']
                 a_lo = lo_open + (14 - lo_open) * blink
                 lu = self.lids[('up', side)]
                 ll = self.lids[('lo', side)]
@@ -816,8 +873,8 @@ EXPRESSIONS = {
     'neutral': {},
     'smile': dict(smile=1.0, wide=0.25, cheek=1.0, squint=0.55, browL_raise=0.25, browR_raise=0.25),
     'grin': dict(smile=1.0, wide=0.6, open=0.25, cheek=1.0, squint=0.7, browL_raise=0.4, browR_raise=0.4),
-    'angry': dict(frown=0.8, press=0.35, browL_frown=1.0, browR_frown=1.0, lid_angry=1.0, squint=0.3),
-    'confused': dict(side=0.9, frown=0.35, browL_raise=1.0, browR_frown=0.8, lid_wide=0.15, gaze_y=0.35, gaze_x=0.3),
+    'angry': dict(frown=1.0, press=0.25, open=0.12, wide=0.35, browL_frown=1.0, browR_frown=1.0, lid_angry=1.0, squint=0.35),
+    'confused': dict(side=1.0, frown=0.45, pucker=0.25, browL_raise=1.2, browR_frown=1.0, lid_wide=0.3, squint=0.0, gaze_y=0.4, gaze_x=0.45),
     'surprised': dict(round=0.6, open=0.35, browL_raise=1.0, browR_raise=1.0, lid_wide=1.0),
     'sad': dict(frown=0.7, browL_sad=1.0, browR_sad=1.0, lid_sad=1.0, gaze_y=-0.3),
     'smug': dict(smile=0.6, side=-0.5, cheek=0.5, squint=0.5, browR_raise=0.7),

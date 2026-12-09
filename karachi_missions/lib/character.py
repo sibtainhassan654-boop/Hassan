@@ -41,7 +41,9 @@ CHACHA = dict(
     glasses=True, belly=0.45, hair='#e8e8e8', shoes='#5a3b22',
 )
 # Hero with the high-detail acting face (used from the face-test onwards).
-CHACHA_HD = dict(CHACHA, face='hd', skin_hd='#b8846a', moustache_hd='#a39d95')
+# Hero with the user's reference photo mapped onto a 3D relief head (face kept identical to the picture).
+CHACHA_PHOTO = dict(CHACHA, face='photo')
+CHACHA_HD = dict(CHACHA, face='hd', skin_hd='#c99c82', lid_hd='#c0927a', moustache_hd='#b0aaa3')
 
 
 def _make_armature(name, loc):
@@ -114,7 +116,13 @@ def build_person(name, cfg, loc=(0, 0, 0), heading=0.0):
         P(C.sphere(f'{name}_thumb.{s}', 0.022, (0.26 * sx, -0.05, 0.82), m=skin, seg=6, rings=4, coll=co), f'hand.{s}')
     # --- head ------------------------------------------------------------------
     P(C.cyl(f'{name}_neck', 0.07, 0.14, (0, 0, 1.47), m=skin, verts=8, coll=co), 'neck')
-    if cfg.get('face') == 'hd':
+    if cfg.get('face') == 'photo':
+        from .photoface import PhotoFace
+        face = PhotoFace(name, cfg)
+        face.root.location = (0, -0.02, 1.68)
+        C.set_bone_parent(face.root, rig, 'head')
+        parts['face'] = face
+    elif cfg.get('face') == 'hd':
         from .face import HDFace
         face = HDFace(name, cfg, scale=0.2)
         face.root.location = (0, -0.02, 1.68)
