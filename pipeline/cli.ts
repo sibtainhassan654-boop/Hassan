@@ -78,6 +78,7 @@ async function main() {
         category: hints?.category,
         coord: s.coord,
         nameHints: [s.name, ...(hints?.hints ?? [])].filter(Boolean),
+        town: [o.city, r.displayName],
       });
       if (info) {
         const rel = `${pubRel}/photos/${String(s.number).padStart(2, '0')}.jpg`;

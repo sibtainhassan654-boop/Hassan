@@ -1,0 +1,33 @@
+{
+ "displayName": "Nuremberg",
+ "region": "Middle Franconia · Bavaria",
+ "notes": [
+  "Photo overrides chosen after visual review (2026-12-18): the automatic picks were an off-site replica train (Transport Museum) and a dark silhouette (St. Lorenz).",
+  "Christkindlesmarkt is excluded automatically outside --christmas mode (seasonal, late Nov – 24 Dec).",
+  "Frauenkirche: the automatic sentence from en.wikipedia called it 'brick Gothic', which the German article does not support, so it was replaced with facts both articles state. Dürer's House: replaced a generic sentence with the core fact, worded as the source states it."
+ ],
+ "stops": {
+  "Q458915": {
+   "photo": "File:Nürnberg Verkehrsmuseum.jpg"
+  },
+  "Q707357": {
+   "photo": "File:Lorenzer Platz 1 Nürnberg 20180723 004.jpg"
+  },
+  "Q695069": {
+   "fact": "Built 1352–1362 at the behest of Emperor Charles IV. Its 'Männleinlaufen' clock of 1509 still works today.",
+   "factSource": {
+    "label": "Wikipedia (de): Frauenkirche (Nürnberg); Wikipedia (en): Frauenkirche, Nuremberg",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-18"
+   }
+  },
+  "Q523148": {
+   "fact": "This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528.",
+   "factSource": {
+    "label": "Wikipedia (en): Albrecht Dürer's House",
+    "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House",
+    "retrieved": "2026-12-18"
+   }
+  }
+ }
+}

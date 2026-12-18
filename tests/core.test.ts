@@ -33,3 +33,10 @@ test('fact picker returns a real sentence from the text', () => {
   assert.ok(ex.includes(f));
   assert.match(f, /1539/);
 });
+
+test('fact picker does not split sentences after "St."', () => {
+  const ex =
+    'St. Sebaldus is a medieval church in Nuremberg. Along with St. Lorenz, it is one of the most important churches of the city, and also one of the oldest, begun in 1225.';
+  const f = pickFact(ex)!;
+  assert.ok(f.startsWith('Along with St. Lorenz'), f);
+});

@@ -111,7 +111,10 @@ export function pickFact(extract: string, maxLen = 170): string | undefined {
     .replace(/\s*\([^()]*\)/g, '') // drop parentheticals (pronunciations etc.)
     .replace(/\s+/g, ' ')
     .trim();
-  const sentences = clean.split(/(?<=[.!?])\s+(?=[A-ZÄÖÜ])/).map((s) => s.trim());
+  // Split into sentences, but not after abbreviations such as "St." or "Dr." ("Along with St. Lorenz, …")
+  const sentences = clean
+    .split(/(?<!\b(?:St|Sts|Dr|Hl|Mt|Ft|ca|bzw|Nr|Jh|Mr|Mrs|Ms|vs|No|Prof|Bf|Hbf)\.)(?<=[.!?])\s+(?=[A-ZÄÖÜ])/)
+    .map((s) => s.trim());
   const ok = sentences.filter((s) => s.length >= 40 && s.length <= maxLen);
   const score = (s: string) =>
     (/\b(1[0-9]{3}|20[0-2][0-9])\b/.test(s) ? 3 : 0) +

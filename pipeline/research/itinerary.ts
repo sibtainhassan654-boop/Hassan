@@ -256,7 +256,8 @@ export async function researchCity(opts: {
       name: o.name ?? prettyName(c, opts.language),
       localName: c.name,
       coord: o.coord ?? c.coord,
-      category: o.category ?? categoryLabel(opts.language, c.kind, c.wd?.inceptionYear),
+      // No year on museums: Wikidata's date may be the building, the founding or an unrelated event.
+      category: o.category ?? categoryLabel(opts.language, c.kind, c.kind === 'museum' ? undefined : c.wd?.inceptionYear),
       fact,
       factSource,
       visitMinutes: o.visitMinutes ?? VISIT_MIN[c.kind] ?? 10,

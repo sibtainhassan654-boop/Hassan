@@ -18,7 +18,11 @@ export interface Candidate {
   reasons: string[];
 }
 
+// Seasonal markets (late Nov – 24 Dec): only shown in --christmas mode, never in year-round itineraries.
+const SEASONAL = /weihnachtsmarkt|christkindl|christmas market|adventsmarkt|winterzauber/i;
+
 const kindOf = (t: Record<string, string>, wd?: WdItem): string => {
+  if (SEASONAL.test(t.name ?? '')) return 'christmas';
   if (t.tourism === 'viewpoint') return 'viewpoint';
   if (t.tourism === 'museum' || t.tourism === 'gallery') return 'museum';
   if (t.amenity === 'fountain') return 'fountain';
@@ -163,8 +167,14 @@ out center tags;`;
   const centre = turf.point(opts.center);
   for (const c of out) {
     const wd = c.wd;
+    if (SEASONAL.test(c.name)) c.kind = 'christmas';
     let s = BASE_KIND[c.kind] ?? 0;
     c.reasons.push(`kind:${c.kind}`);
+    if (c.kind === 'christmas' && opts.mode !== 'christmas') {
+      c.score = -999; // seasonal: would mislead viewers outside Advent
+      c.reasons.push('seasonal-excluded');
+      continue;
+    }
     if (wd) {
       s += Math.min(18, wd.sitelinks * 1.5);
       if (wd.wikipedia.en) s += 4;
