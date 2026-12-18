@@ -14,26 +14,35 @@ export interface OsmElement {
   tags: Record<string, string>;
 }
 
+// Index of the mirror that last answered; later queries try it first (sticky mirror).
+let preferred = 0;
+
 export async function overpass(query: string): Promise<OsmElement[]> {
   let lastErr: unknown;
-  for (const url of OVERPASS) {
-    try {
-      const opts = {
-        method: 'POST' as const,
-        body: qs({data: query}),
-        headers: {'Content-Type': 'application/x-www-form-urlencoded'},
-        retries: 3,
-        timeoutMs: 240000,
-      };
-      const res = await fetchJson<{elements: OsmElement[]; remark?: string}>(url, opts);
-      if (res.remark && /error|timed out/i.test(res.remark)) {
-        forgetCached(url, opts);
-        throw new Error(`Overpass: ${res.remark}`);
+  const order = OVERPASS.map((_, i) => (preferred + i) % OVERPASS.length);
+  // Pass 1: one quick try per mirror (fail fast on 504s / resets). Pass 2: patient retries.
+  for (const [retries, timeoutMs] of [[0, 120000], [3, 240000]] as const) {
+    for (const i of order) {
+      const url = OVERPASS[i];
+      try {
+        const opts = {
+          method: 'POST' as const,
+          body: qs({data: query}),
+          headers: {'Content-Type': 'application/x-www-form-urlencoded'},
+          retries,
+          timeoutMs,
+        };
+        const res = await fetchJson<{elements: OsmElement[]; remark?: string}>(url, opts);
+        if (res.remark && /error|timed out/i.test(res.remark)) {
+          forgetCached(url, opts);
+          throw new Error(`Overpass: ${res.remark}`);
+        }
+        preferred = i;
+        return res.elements.filter((e) => e.tags);
+      } catch (e) {
+        lastErr = e;
+        console.warn(`  overpass mirror failed (${new URL(url).host}): ${String(e).slice(0, 120)}`);
       }
-      return res.elements.filter((e) => e.tags);
-    } catch (e) {
-      lastErr = e;
-      console.warn(`  overpass mirror failed (${new URL(url).host}): ${String(e).slice(0, 120)}`);
     }
   }
   throw lastErr;
