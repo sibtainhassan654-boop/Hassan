@@ -1,0 +1,6511 @@
+{
+ "episode": {
+  "slug": "nuernberg",
+  "city": "Nuremberg",
+  "cityLocal": "Nürnberg",
+  "region": "Middle Franconia · Bavaria",
+  "language": "en",
+  "mode": "classic",
+  "length": "one-day",
+  "center": [
+   11.077298,
+   49.453872
+  ],
+  "bbox": [
+   11.073715,
+   49.444962,
+   11.082387,
+   49.458095
+  ],
+  "tilesPath": "episodes/nuernberg/tiles",
+  "tilesMaxZoom": 14,
+  "glyphsPath": "map-assets/fonts",
+  "stops": [
+   {
+    "id": "Q682583",
+    "number": 0,
+    "kind": "start",
+    "name": "Nürnberg Hauptbahnhof",
+    "coord": [
+     11.0823089,
+     49.4451991
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 4543919208
+    }
+   },
+   {
+    "id": "Q458915",
+    "number": 1,
+    "kind": "sight",
+    "name": "Nuremberg Transport Museum",
+    "localName": "Verkehrsmuseum Nürnberg (DB Museum)",
+    "coord": [
+     11.0743607,
+     49.4455031
+    ],
+    "category": "Museum",
+    "fact": "The Nuremberg Transport Museum is one of the oldest technical history museums in Europe and is a milestone on the European Route of Industrial Heritage.",
+    "factSource": {
+     "label": "Wikipedia (en): Nuremberg Transport Museum",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_Transport_Museum",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 60,
+    "entry": {
+     "status": "paid",
+     "source": {
+      "label": "OpenStreetMap fee/charge tags",
+      "url": "https://www.openstreetmap.org/node/1539285608",
+      "retrieved": "2026-12-18"
+     }
+    },
+    "openingHours": "Mo-Tu off; We-Fr 09:00-17:00; Sa,Su,PH 10:00-18:00; Jan 01 off; May 01 off; Dec 24 off; Dec 25 off; Dec 31 off",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/node/1539285608",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "node",
+     "id": 1539285608
+    },
+    "wikidata": "Q458915",
+    "photo": {
+     "file": "episodes/nuernberg/photos/01.jpg",
+     "title": "File:Nürnberg Verkehrsmuseum.jpg",
+     "artist": "Photo: Andreas Praefcke",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Verkehrsmuseum.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 962
+    }
+   },
+   {
+    "id": "Q707357",
+    "number": 2,
+    "kind": "sight",
+    "name": "St. Lawrence",
+    "localName": "St. Lorenz",
+    "coord": [
+     11.0786516,
+     49.4509989
+    ],
+    "category": "Church · 1250",
+    "fact": "The church was badly damaged during the Second World War and later restored.",
+    "factSource": {
+     "label": "Wikipedia (en): St. Lorenz, Nuremberg",
+     "url": "https://en.wikipedia.org/wiki/St._Lorenz%2C_Nuremberg",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 144721691
+    },
+    "wikidata": "Q707357",
+    "photo": {
+     "file": "episodes/nuernberg/photos/02.jpg",
+     "title": "File:Lorenzer Platz 1 Nürnberg 20180723 004.jpg",
+     "artist": "Tilman2007",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lorenzer_Platz_1_N%C3%BCrnberg_20180723_004.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 855
+    }
+   },
+   {
+    "id": "Q695069",
+    "number": 3,
+    "kind": "sight",
+    "name": "Frauenkirche",
+    "localName": "Frauenkirche",
+    "coord": [
+     11.0781995,
+     49.4540458
+    ],
+    "category": "Church · 1352",
+    "fact": "Built 1352–1362 at the behest of Emperor Charles IV. Its 'Männleinlaufen' clock of 1509 still works today.",
+    "factSource": {
+     "label": "Wikipedia (de): Frauenkirche (Nürnberg); Wikipedia (en): Frauenkirche, Nuremberg",
+     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(N%C3%BCrnberg)",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 143415043
+    },
+    "wikidata": "Q695069",
+    "photo": {
+     "file": "episodes/nuernberg/photos/03.jpg",
+     "title": "File:Nürnberger Frauenkirche Front von WSW.jpg",
+     "artist": "jailbird",
+     "license": "CC BY-SA 2.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Frauenkirche_Front_von_WSW.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1707
+    }
+   },
+   {
+    "id": "Q461314",
+    "number": 4,
+    "kind": "sight",
+    "name": "Altes Rathaus Nürnberg",
+    "localName": "Altes Rathaus",
+    "coord": [
+     11.0775581,
+     49.4552537
+    ],
+    "category": "Historic Town Hall",
+    "fact": "It was severely damaged during the Second World War and was rebuilt in the 1950s.",
+    "factSource": {
+     "label": "Wikipedia (en): Nuremberg City Hall",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_City_Hall",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "relation",
+     "id": 1841447
+    },
+    "wikidata": "Q461314",
+    "photo": {
+     "file": "episodes/nuernberg/photos/04.jpg",
+     "title": "File:Rathaus Nürnberg 013.JPG",
+     "artist": "DALIBRI",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathaus_N%C3%BCrnberg_013.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q368576",
+    "number": 5,
+    "kind": "sight",
+    "name": "St. Sebaldus",
+    "localName": "St. Sebald",
+    "coord": [
+     11.0764359,
+     49.4552816
+    ],
+    "category": "Church · 1225",
+    "fact": "Along with Frauenkirche and St. Lorenz, it is one of the most important churches of the city, and also one of the oldest.",
+    "factSource": {
+     "label": "Wikipedia (en): St. Sebaldus Church, Nuremberg",
+     "url": "https://en.wikipedia.org/wiki/St._Sebaldus_Church%2C_Nuremberg",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "openingHours": "Mo-Su 09:30-18:00",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/way/139460727",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 139460727
+    },
+    "wikidata": "Q368576",
+    "photo": {
+     "file": "episodes/nuernberg/photos/05.jpg",
+     "title": "File:Bild von St. Sebald.JPG",
+     "artist": "Keete 37",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bild_von_St._Sebald.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q523148",
+    "number": 6,
+    "kind": "sight",
+    "name": "Albrecht Dürer's House",
+    "localName": "Albrecht-Dürer-Haus",
+    "coord": [
+     11.0737698,
+     49.4571541
+    ],
+    "category": "Museum",
+    "fact": "This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528.",
+    "factSource": {
+     "label": "Wikipedia (en): Albrecht Dürer's House",
+     "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 60,
+    "entry": {
+     "status": "paid",
+     "source": {
+      "label": "OpenStreetMap fee/charge tags",
+      "url": "https://www.openstreetmap.org/way/32477251",
+      "retrieved": "2026-12-18"
+     }
+    },
+    "openingHours": "Tu-Fr 10:00-17:00, Th 10:00-20:00, Sa,Su 10:00-18:00; Jul-Sep Mo 10:00-17:00; Dec 24 off; Dec 25 off",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/way/32477251",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 32477251
+    },
+    "wikidata": "Q523148",
+    "photo": {
+     "file": "episodes/nuernberg/photos/06.jpg",
+     "title": "File:Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033.jpg",
+     "artist": "Daderot",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht-D%C3%BCrer-Haus_-_Tierg%C3%A4rtnerplatz_-_Nuremberg,_Germany_-_DSC02033.jpg",
+     "attributionRequired": false,
+     "width": 1280,
+     "height": 1730
+    }
+   },
+   {
+    "id": "Q707396",
+    "number": 7,
+    "kind": "sight",
+    "name": "Nuremberg Castle",
+    "localName": "Kaiserburg",
+    "coord": [
+     11.0753908,
+     49.4580789
+    ],
+    "category": "Castle",
+    "fact": "The castle, together with the city walls, is considered to be one of Europe's most formidable medieval fortifications.",
+    "factSource": {
+     "label": "Wikipedia (en): Nuremberg Castle",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_Castle",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "openingHours": "Mo-Su 09:00-18:00",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/node/31013768",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "node",
+     "id": 31013768
+    },
+    "wikidata": "Q707396",
+    "photo": {
+     "file": "episodes/nuernberg/photos/07.jpg",
+     "title": "File:Nürnberg Burg ArM.jpg",
+     "artist": "ArtMechanic",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Burg_ArM.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 424
+    }
+   },
+   {
+    "id": "Q2318048",
+    "number": 8,
+    "kind": "sight",
+    "name": "St. Egidien",
+    "localName": "St. Egidien",
+    "coord": [
+     11.0818042,
+     49.4565618
+    ],
+    "category": "Church",
+    "fact": "St Egidien on Egidienplatz is the former Benedictine Abbey of Saint Giles, now a church in the former free imperial city of Nuremberg, southern Germany.",
+    "factSource": {
+     "label": "Wikipedia (en): St. Egidien, Nuremberg",
+     "url": "https://en.wikipedia.org/wiki/St._Egidien%2C_Nuremberg",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 363763914
+    },
+    "wikidata": "Q2318048",
+    "photo": {
+     "file": "episodes/nuernberg/photos/08.jpg",
+     "title": "File:D-5-64-000-394 Egidienplatz 12, St. Egidien, von Osten Nürnberg 20241020 0108.jpg",
+     "artist": "Tilman2007",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:D-5-64-000-394_Egidienplatz_12,_St._Egidien,_von_Osten_N%C3%BCrnberg_20241020_0108.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 854
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      11.0823089,
+      49.4451991
+     ],
+     [
+      11.082387,
+      49.445216
+     ],
+     [
+      11.082333,
+      49.445318
+     ],
+     [
+      11.082258,
+      49.445463
+     ],
+     [
+      11.082187,
+      49.445598
+     ],
+     [
+      11.082116,
+      49.445732
+     ],
+     [
+      11.082037,
+      49.445884
+     ],
+     [
+      11.081979,
+      49.445995
+     ],
+     [
+      11.081888,
+      49.445975
+     ],
+     [
+      11.08183,
+      49.445993
+     ],
+     [
+      11.081778,
+      49.446096
+     ],
+     [
+      11.081834,
+      49.446143
+     ],
+     [
+      11.081789,
+      49.446191
+     ],
+     [
+      11.081625,
+      49.446156
+     ],
+     [
+      11.081287,
+      49.446081
+     ],
+     [
+      11.08108,
+      49.446036
+     ],
+     [
+      11.081093,
+      49.44601
+     ],
+     [
+      11.080947,
+      49.445978
+     ],
+     [
+      11.080835,
+      49.445954
+     ],
+     [
+      11.080769,
+      49.44594
+     ],
+     [
+      11.08072,
+      49.44593
+     ],
+     [
+      11.080623,
+      49.445908
+     ],
+     [
+      11.080535,
+      49.445889
+     ],
+     [
+      11.080558,
+      49.445805
+     ],
+     [
+      11.080029,
+      49.445696
+     ],
+     [
+      11.078742,
+      49.445453
+     ],
+     [
+      11.077744,
+      49.445422
+     ],
+     [
+      11.077697,
+      49.445361
+     ],
+     [
+      11.077685,
+      49.445168
+     ],
+     [
+      11.077636,
+      49.4451
+     ],
+     [
+      11.077528,
+      49.445067
+     ],
+     [
+      11.076761,
+      49.444993
+     ],
+     [
+      11.076428,
+      49.444962
+     ],
+     [
+      11.07616,
+      49.444962
+     ],
+     [
+      11.075845,
+      49.44498
+     ],
+     [
+      11.075729,
+      49.444986
+     ],
+     [
+      11.075569,
+      49.445001
+     ],
+     [
+      11.075032,
+      49.44512
+     ],
+     [
+      11.074921,
+      49.445148
+     ],
+     [
+      11.074717,
+      49.445202
+     ],
+     [
+      11.074602,
+      49.445227
+     ],
+     [
+      11.074632,
+      49.445281
+     ],
+     [
+      11.074592,
+      49.445311
+     ],
+     [
+      11.074375,
+      49.445305
+     ],
+     [
+      11.0743607,
+      49.4455031
+     ]
+    ],
+    "distanceM": 735.8,
+    "durationS": 529.7,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      11.0743607,
+      49.4455031
+     ],
+     [
+      11.074375,
+      49.445305
+     ],
+     [
+      11.074592,
+      49.445311
+     ],
+     [
+      11.074632,
+      49.445281
+     ],
+     [
+      11.074602,
+      49.445227
+     ],
+     [
+      11.074717,
+      49.445202
+     ],
+     [
+      11.074921,
+      49.445148
+     ],
+     [
+      11.075032,
+      49.44512
+     ],
+     [
+      11.075569,
+      49.445001
+     ],
+     [
+      11.075729,
+      49.444986
+     ],
+     [
+      11.075845,
+      49.44498
+     ],
+     [
+      11.07616,
+      49.444962
+     ],
+     [
+      11.076428,
+      49.444962
+     ],
+     [
+      11.076761,
+      49.444993
+     ],
+     [
+      11.077528,
+      49.445067
+     ],
+     [
+      11.077636,
+      49.4451
+     ],
+     [
+      11.077685,
+      49.445168
+     ],
+     [
+      11.077697,
+      49.445361
+     ],
+     [
+      11.077744,
+      49.445422
+     ],
+     [
+      11.077675,
+      49.445505
+     ],
+     [
+      11.077702,
+      49.445795
+     ],
+     [
+      11.07771,
+      49.445862
+     ],
+     [
+      11.077713,
+      49.445966
+     ],
+     [
+      11.077789,
+      49.446029
+     ],
+     [
+      11.077858,
+      49.446377
+     ],
+     [
+      11.077878,
+      49.446464
+     ],
+     [
+      11.077911,
+      49.446703
+     ],
+     [
+      11.07792,
+      49.446765
+     ],
+     [
+      11.07806,
+      49.446765
+     ],
+     [
+      11.078108,
+      49.44687
+     ],
+     [
+      11.078132,
+      49.447016
+     ],
+     [
+      11.07809,
+      49.447063
+     ],
+     [
+      11.078167,
+      49.44736
+     ],
+     [
+      11.078201,
+      49.447924
+     ],
+     [
+      11.078191,
+      49.448137
+     ],
+     [
+      11.078162,
+      49.448353
+     ],
+     [
+      11.078104,
+      49.448765
+     ],
+     [
+      11.078086,
+      49.448795
+     ],
+     [
+      11.077936,
+      49.449038
+     ],
+     [
+      11.07784,
+      49.449247
+     ],
+     [
+      11.077839,
+      49.44932
+     ],
+     [
+      11.077871,
+      49.449658
+     ],
+     [
+      11.077827,
+      49.449988
+     ],
+     [
+      11.077828,
+      49.450037
+     ],
+     [
+      11.077807,
+      49.450264
+     ],
+     [
+      11.077717,
+      49.450542
+     ],
+     [
+      11.078151,
+      49.450632
+     ],
+     [
+      11.077878,
+      49.450966
+     ],
+     [
+      11.077847,
+      49.451176
+     ],
+     [
+      11.078622,
+      49.45122
+     ],
+     [
+      11.0786516,
+      49.4509989
+     ]
+    ],
+    "distanceM": 1034.1,
+    "durationS": 744.5,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      11.0786516,
+      49.4509989
+     ],
+     [
+      11.078622,
+      49.45122
+     ],
+     [
+      11.077847,
+      49.451176
+     ],
+     [
+      11.077834,
+      49.451271
+     ],
+     [
+      11.077717,
+      49.451624
+     ],
+     [
+      11.077662,
+      49.451729
+     ],
+     [
+      11.077681,
+      49.451812
+     ],
+     [
+      11.077619,
+      49.451961
+     ],
+     [
+      11.077582,
+      49.45205
+     ],
+     [
+      11.077581,
+      49.45216
+     ],
+     [
+      11.077646,
+      49.452261
+     ],
+     [
+      11.07782,
+      49.452522
+     ],
+     [
+      11.077837,
+      49.452548
+     ],
+     [
+      11.07789,
+      49.452654
+     ],
+     [
+      11.078018,
+      49.452912
+     ],
+     [
+      11.07802,
+      49.452922
+     ],
+     [
+      11.078057,
+      49.453081
+     ],
+     [
+      11.078056,
+      49.453182
+     ],
+     [
+      11.078035,
+      49.453238
+     ],
+     [
+      11.077907,
+      49.453494
+     ],
+     [
+      11.077875,
+      49.453558
+     ],
+     [
+      11.077815,
+      49.453677
+     ],
+     [
+      11.078055,
+      49.453705
+     ],
+     [
+      11.078043,
+      49.45372
+     ],
+     [
+      11.077994,
+      49.453874
+     ],
+     [
+      11.078236,
+      49.4539
+     ],
+     [
+      11.0781995,
+      49.4540458
+     ]
+    ],
+    "distanceM": 400.6,
+    "durationS": 288.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      11.0781995,
+      49.4540458
+     ],
+     [
+      11.078236,
+      49.4539
+     ],
+     [
+      11.078513,
+      49.45393
+     ],
+     [
+      11.078555,
+      49.454056
+     ],
+     [
+      11.078513,
+      49.45423
+     ],
+     [
+      11.078702,
+      49.454235
+     ],
+     [
+      11.078673,
+      49.454597
+     ],
+     [
+      11.078568,
+      49.455118
+     ],
+     [
+      11.078528,
+      49.455305
+     ],
+     [
+      11.078219,
+      49.455289
+     ],
+     [
+      11.078129,
+      49.455338
+     ],
+     [
+      11.07803,
+      49.455356
+     ],
+     [
+      11.077856,
+      49.455374
+     ],
+     [
+      11.077685,
+      49.455392
+     ],
+     [
+      11.0775581,
+      49.4552537
+     ]
+    ],
+    "distanceM": 251.2,
+    "durationS": 180.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      11.0775581,
+      49.4552537
+     ],
+     [
+      11.077685,
+      49.455392
+     ],
+     [
+      11.077856,
+      49.455374
+     ],
+     [
+      11.07803,
+      49.455356
+     ],
+     [
+      11.078043,
+      49.455511
+     ],
+     [
+      11.078048,
+      49.455577
+     ],
+     [
+      11.078088,
+      49.455701
+     ],
+     [
+      11.077492,
+      49.455704
+     ],
+     [
+      11.077359,
+      49.45572
+     ],
+     [
+      11.077284,
+      49.45575
+     ],
+     [
+      11.077188,
+      49.455487
+     ],
+     [
+      11.076646,
+      49.45552
+     ],
+     [
+      11.076633,
+      49.455453
+     ],
+     [
+      11.076514,
+      49.455445
+     ],
+     [
+      11.076453,
+      49.455412
+     ],
+     [
+      11.076418,
+      49.45541
+     ],
+     [
+      11.0764359,
+      49.4552816
+     ]
+    ],
+    "distanceM": 217.1,
+    "durationS": 156.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      11.0764359,
+      49.4552816
+     ],
+     [
+      11.076418,
+      49.45541
+     ],
+     [
+      11.076018,
+      49.455387
+     ],
+     [
+      11.076027,
+      49.455529
+     ],
+     [
+      11.076044,
+      49.455774
+     ],
+     [
+      11.075966,
+      49.455945
+     ],
+     [
+      11.075863,
+      49.456162
+     ],
+     [
+      11.075742,
+      49.456325
+     ],
+     [
+      11.075706,
+      49.456374
+     ],
+     [
+      11.075671,
+      49.456417
+     ],
+     [
+      11.075641,
+      49.456442
+     ],
+     [
+      11.075599,
+      49.456476
+     ],
+     [
+      11.075542,
+      49.45655
+     ],
+     [
+      11.075407,
+      49.456724
+     ],
+     [
+      11.075331,
+      49.456821
+     ],
+     [
+      11.075237,
+      49.456915
+     ],
+     [
+      11.075157,
+      49.456967
+     ],
+     [
+      11.075036,
+      49.45705
+     ],
+     [
+      11.074595,
+      49.45728
+     ],
+     [
+      11.074569,
+      49.457325
+     ],
+     [
+      11.074514,
+      49.45732
+     ],
+     [
+      11.074221,
+      49.457358
+     ],
+     [
+      11.074024,
+      49.457304
+     ],
+     [
+      11.073994,
+      49.457283
+     ],
+     [
+      11.073928,
+      49.45729
+     ],
+     [
+      11.073874,
+      49.457276
+     ],
+     [
+      11.073715,
+      49.457217
+     ],
+     [
+      11.0737698,
+      49.4571541
+     ]
+    ],
+    "distanceM": 346.2,
+    "durationS": 249.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      11.0737698,
+      49.4571541
+     ],
+     [
+      11.073715,
+      49.457217
+     ],
+     [
+      11.073874,
+      49.457276
+     ],
+     [
+      11.073928,
+      49.45729
+     ],
+     [
+      11.073994,
+      49.457283
+     ],
+     [
+      11.074024,
+      49.457304
+     ],
+     [
+      11.074221,
+      49.457358
+     ],
+     [
+      11.074518,
+      49.4575
+     ],
+     [
+      11.07475,
+      49.457623
+     ],
+     [
+      11.074831,
+      49.457639
+     ],
+     [
+      11.074941,
+      49.45761
+     ],
+     [
+      11.075108,
+      49.457594
+     ],
+     [
+      11.075284,
+      49.457544
+     ],
+     [
+      11.075424,
+      49.457536
+     ],
+     [
+      11.075528,
+      49.457513
+     ],
+     [
+      11.075799,
+      49.457454
+     ],
+     [
+      11.075954,
+      49.457439
+     ],
+     [
+      11.076783,
+      49.45741
+     ],
+     [
+      11.076787,
+      49.457441
+     ],
+     [
+      11.07689,
+      49.45745
+     ],
+     [
+      11.076893,
+      49.457466
+     ],
+     [
+      11.076945,
+      49.457516
+     ],
+     [
+      11.076974,
+      49.457522
+     ],
+     [
+      11.076975,
+      49.457566
+     ],
+     [
+      11.076557,
+      49.457597
+     ],
+     [
+      11.076518,
+      49.457602
+     ],
+     [
+      11.076153,
+      49.457672
+     ],
+     [
+      11.076048,
+      49.457717
+     ],
+     [
+      11.075819,
+      49.457815
+     ],
+     [
+      11.075747,
+      49.457835
+     ],
+     [
+      11.075618,
+      49.457872
+     ],
+     [
+      11.07556,
+      49.457884
+     ],
+     [
+      11.075641,
+      49.458083
+     ],
+     [
+      11.075393,
+      49.458095
+     ],
+     [
+      11.0753908,
+      49.4580789
+     ]
+    ],
+    "distanceM": 417.4,
+    "durationS": 300.5,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      11.0753908,
+      49.4580789
+     ],
+     [
+      11.075393,
+      49.458095
+     ],
+     [
+      11.075641,
+      49.458083
+     ],
+     [
+      11.07556,
+      49.457884
+     ],
+     [
+      11.075618,
+      49.457872
+     ],
+     [
+      11.075747,
+      49.457835
+     ],
+     [
+      11.075819,
+      49.457815
+     ],
+     [
+      11.076048,
+      49.457717
+     ],
+     [
+      11.076153,
+      49.457672
+     ],
+     [
+      11.076518,
+      49.457602
+     ],
+     [
+      11.076557,
+      49.457597
+     ],
+     [
+      11.076975,
+      49.457566
+     ],
+     [
+      11.077402,
+      49.45751
+     ],
+     [
+      11.077559,
+      49.457393
+     ],
+     [
+      11.077553,
+      49.457254
+     ],
+     [
+      11.077532,
+      49.457076
+     ],
+     [
+      11.077529,
+      49.456997
+     ],
+     [
+      11.078161,
+      49.457069
+     ],
+     [
+      11.078356,
+      49.457095
+     ],
+     [
+      11.07862,
+      49.457161
+     ],
+     [
+      11.078632,
+      49.457136
+     ],
+     [
+      11.078688,
+      49.457037
+     ],
+     [
+      11.078732,
+      49.456958
+     ],
+     [
+      11.079763,
+      49.457063
+     ],
+     [
+      11.079924,
+      49.457045
+     ],
+     [
+      11.080137,
+      49.457009
+     ],
+     [
+      11.080797,
+      49.456844
+     ],
+     [
+      11.080845,
+      49.45683
+     ],
+     [
+      11.080996,
+      49.456432
+     ],
+     [
+      11.081037,
+      49.456513
+     ],
+     [
+      11.081436,
+      49.456504
+     ],
+     [
+      11.0818042,
+      49.4565618
+     ]
+    ],
+    "distanceM": 591,
+    "durationS": 425.5,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "totals": {
+   "stops": 8,
+   "distanceM": 3993.3999999999996,
+   "walkMinutes": 48,
+   "visitMinutes": 250,
+   "tripMinutes": 358,
+   "entryFeesEur": 0,
+   "unverifiedFees": 8,
+   "foodEstimateEur": [
+    20,
+    35
+   ]
+  },
+  "strings": {
+   "hook": "Only have one day in Nuremberg? Follow this route.",
+   "title": "Walking Route",
+   "subtitle": "",
+   "cta": "Save this itinerary for your next Germany trip.",
+   "start": "Start",
+   "stop": "Stop",
+   "walked": "Walked",
+   "minutes": "min",
+   "free": "Free entry",
+   "paid": "Entry",
+   "unknownEntry": "Check entry on site",
+   "visit": "Visit",
+   "summaryTitle": "Nuremberg in one day",
+   "totalStops": "Stops",
+   "totalDistance": "Distance",
+   "walkingTime": "Walking time",
+   "tripDuration": "Total trip",
+   "budget": "Budget",
+   "photoSpots": "Best photo spots",
+   "routeOverview": "The complete route",
+   "day": "Day",
+   "feesNote": "Only verified entry fees.",
+   "foodNote": "Food: rough estimate."
+  },
+  "attribution": {
+   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+   "routing": "Routes: openrouteservice",
+   "photos": "Photos: Wikimedia Commons"
+  },
+  "targetSeconds": 75,
+  "generatedAt": "2026-12-18T14:58:23.031Z",
+  "narration": {
+   "file": "episodes/nuernberg/narration.wav",
+   "engine": "Chatterbox (default voice)",
+   "segments": [
+    {
+     "startFrame": 18,
+     "text": "Only have one day in Nuremberg? Follow this route."
+    },
+    {
+     "startFrame": 112,
+     "text": "We start at Nürnberg Hauptbahnhof station."
+    },
+    {
+     "startFrame": 186,
+     "text": "Stop 1: Nuremberg Transport Museum, 9 minutes on foot. The Nuremberg Transport Museum is one of the oldest technical history museums in Europe and is a milestone on the European Route of Industrial Heritage."
+    },
+    {
+     "startFrame": 409,
+     "text": "Stop 2: St. Lawrence, 12 minutes on foot. The church was badly damaged during the Second World War and later restored."
+    },
+    {
+     "startFrame": 641,
+     "text": "Stop 3: Frauenkirche, 5 minutes on foot. Built 1352–1362 at the behest of Emperor Charles IV. Its 'Männleinlaufen' clock of 1509 still works today."
+    },
+    {
+     "startFrame": 848,
+     "text": "Stop 4: Altes Rathaus Nürnberg, 3 minutes on foot. It was severely damaged during the Second World War and was rebuilt in the 1950s."
+    },
+    {
+     "startFrame": 1048,
+     "text": "Stop 5: St. Sebaldus, 3 minutes on foot. Along with Frauenkirche and St. Lorenz, it is one of the most important churches of the city, and also one of the oldest."
+    },
+    {
+     "startFrame": 1247,
+     "text": "Stop 6: Albrecht Dürer's House, 4 minutes on foot. This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528."
+    },
+    {
+     "startFrame": 1451,
+     "text": "Stop 7: Nuremberg Castle, 5 minutes on foot. The castle, together with the city walls, is considered to be one of Europe's most formidable medieval fortifications."
+    },
+    {
+     "startFrame": 1659,
+     "text": "Stop 8: St. Egidien, 7 minutes on foot. St Egidien on Egidienplatz is the former Benedictine Abbey of Saint Giles, now a church in the former free imperial city of Nuremberg, southern Germany."
+    },
+    {
+     "startFrame": 1878,
+     "text": "Here is the complete route."
+    },
+    {
+     "startFrame": 1968,
+     "text": "8 stops, 4.0 km on foot, about 48 min of walking and 5 h 58 min in total."
+    },
+    {
+     "startFrame": 2175,
+     "text": "Save this itinerary for your next Germany trip."
+    }
+   ]
+  }
+ },
+ "research": {
+  "place": {
+   "name": "Nuremberg",
+   "nameLocal": "Nürnberg",
+   "displayName": "Nuremberg, Bavaria, Germany",
+   "center": [
+    11.077298,
+    49.453872
+   ],
+   "bbox": [
+    10.9887326,
+    49.3314339,
+    11.2825957,
+    49.5407534
+   ],
+   "region": "Bavaria",
+   "state": "Bavaria",
+   "wikidata": "Q2090",
+   "osm": {
+    "type": "relation",
+    "id": 62780
+   },
+   "population": 531159
+  },
+  "centre": [
+   11.077298,
+   49.453872
+  ],
+  "displayName": "Nuremberg",
+  "region": "Middle Franconia · Bavaria",
+  "station": {
+   "name": "Nürnberg Hauptbahnhof",
+   "coord": [
+    11.0823089,
+    49.4451991
+   ],
+   "osm": "node/4543919208",
+   "wikidata": "Q682583",
+   "usedAsStart": true,
+   "walkToCentreM": 1030
+  },
+  "candidates": [
+   {
+    "key": "Q707396",
+    "name": "Kaiserburg",
+    "kind": "castle",
+    "score": 45,
+    "reasons": [
+     "kind:castle",
+     "sitelinks:33"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q368576",
+    "name": "St. Sebald",
+    "kind": "church",
+    "score": 44,
+    "reasons": [
+     "kind:church",
+     "sitelinks:21"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q695069",
+    "name": "Frauenkirche",
+    "kind": "church",
+    "score": 44,
+    "reasons": [
+     "kind:church",
+     "sitelinks:19"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q707357",
+    "name": "St. Lorenz",
+    "kind": "church",
+    "score": 44,
+    "reasons": [
+     "kind:church",
+     "sitelinks:19"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q461314",
+    "name": "Altes Rathaus",
+    "kind": "townhall",
+    "score": 41,
+    "reasons": [
+     "kind:townhall",
+     "sitelinks:10"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q523148",
+    "name": "Albrecht-Dürer-Haus",
+    "kind": "museum",
+    "score": 38,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:17"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q458915",
+    "name": "Verkehrsmuseum Nürnberg (DB Museum)",
+    "kind": "museum",
+    "score": 37.1,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:12"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q2318048",
+    "name": "St. Egidien",
+    "kind": "church",
+    "score": 36.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:7"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q1736108",
+    "name": "St. Katharina",
+    "kind": "church",
+    "score": 36,
+    "reasons": [
+     "kind:church",
+     "sitelinks:8"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q478695",
+    "name": "Germanisches Nationalmuseum",
+    "kind": "museum",
+    "score": 36,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:26"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q519595",
+    "name": "Schöner Brunnen",
+    "kind": "fountain",
+    "score": 35,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:10"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q138528",
+    "name": "St. Jakob",
+    "kind": "church",
+    "score": 35,
+    "reasons": [
+     "kind:church",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q883512",
+    "name": "Staatstheater Nürnberg",
+    "kind": "historic",
+    "score": 34.7,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:12"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q682583",
+    "name": "Nürnberg Hauptbahnhof",
+    "kind": "historic",
+    "score": 34.4,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:20"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q538314",
+    "name": "Stadtmauer Nürnberg",
+    "kind": "historic",
+    "score": 34.4,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:15"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q833679",
+    "name": "Fleischbrücke",
+    "kind": "bridge",
+    "score": 33.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:9"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q128652",
+    "name": "Justizpalast",
+    "kind": "attraction",
+    "score": 33.1,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:12"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q985129",
+    "name": "Nassauer Haus",
+    "kind": "historic",
+    "score": 31.5,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:7"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2321040",
+    "name": "St. Martha",
+    "kind": "church",
+    "score": 31,
+    "reasons": [
+     "kind:church",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q154364",
+    "name": "St. Elisabeth",
+    "kind": "church",
+    "score": 31,
+    "reasons": [
+     "kind:church",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2310413",
+    "name": "Spielzeugmuseum",
+    "kind": "museum",
+    "score": 30.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:7"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1225005",
+    "name": "Heilig-Geist-Spital Nürnberg",
+    "kind": "historic",
+    "score": 30.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:9"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q895720",
+    "name": "Neues Museum",
+    "kind": "museum",
+    "score": 30,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:8"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1627131",
+    "name": "Pellerhaus",
+    "kind": "historic",
+    "score": 27.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:7"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q549878",
+    "name": "Kartäuserkloster Nürnberg",
+    "kind": "church",
+    "score": 27.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1569173",
+    "name": "St. Rochusfriedhof",
+    "kind": "attraction",
+    "score": 27.3,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2556277",
+    "name": "Weinstadel",
+    "kind": "attraction",
+    "score": 27,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2557138",
+    "name": "Weißer Turm",
+    "kind": "tower",
+    "score": 26.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1792415",
+    "name": "Kunsthalle Nürnberg",
+    "kind": "museum",
+    "score": 26,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1439511",
+    "name": "St. Klara",
+    "kind": "church",
+    "score": 26,
+    "reasons": [
+     "kind:church",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1311217",
+    "name": "Kettensteg (Nürnberg)",
+    "kind": "historic",
+    "score": 26,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1911848",
+    "name": "Mauthalle",
+    "kind": "attraction",
+    "score": 25.5,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1279207",
+    "name": "Pilatushaus",
+    "kind": "historic",
+    "score": 24.5,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1254235",
+    "name": "Laufer Torturm",
+    "kind": "tower",
+    "score": 24.4,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1605293",
+    "name": "Henkersteg",
+    "kind": "bridge",
+    "score": 23.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1698918",
+    "name": "Johannisfriedhof",
+    "kind": "attraction",
+    "score": 23.2,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2459075",
+    "name": "Tucherschloss",
+    "kind": "museum",
+    "score": 22,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2327648",
+    "name": "Fembohaus",
+    "kind": "museum",
+    "score": 22,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1404238",
+    "name": "Felsengänge",
+    "kind": "historic",
+    "score": 21.5,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1451897",
+    "name": "Frauentorturm",
+    "kind": "tower",
+    "score": 21.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1981845",
+    "name": "Neutorturm",
+    "kind": "tower",
+    "score": 21.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1807440",
+    "name": "Laufer Schlagturm",
+    "kind": "tower",
+    "score": 21.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2496747",
+    "name": "Unschlittplatz (Nürnberg)",
+    "kind": "square",
+    "score": 21.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1589543",
+    "name": "Hauptmarkt (Nürnberg)",
+    "kind": "square",
+    "score": 21.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2443316",
+    "name": "Toplerhaus (Nürnberg)",
+    "kind": "historic",
+    "score": 21.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2354270",
+    "name": "1. Artikel der Menschenrechte",
+    "kind": "monument",
+    "score": 21,
+    "reasons": [
+     "kind:monument",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1605295",
+    "name": "Henkerturm",
+    "kind": "tower",
+    "score": 21,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1733910",
+    "name": "Südliche Karlsbrücke",
+    "kind": "bridge",
+    "score": 21,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1615657",
+    "name": "Hesperidengärten",
+    "kind": "park",
+    "score": 20.8,
+    "reasons": [
+     "kind:park",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2250927",
+    "name": "Schuldturm",
+    "kind": "tower",
+    "score": 20.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1954801",
+    "name": "Museumsbrücke",
+    "kind": "bridge",
+    "score": 20.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1538130",
+    "name": "Landauerkapelle",
+    "kind": "church",
+    "score": 20.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1488981",
+    "name": "Schürstabhaus",
+    "kind": "historic",
+    "score": 20.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q59163428",
+    "name": "Kunstvilla",
+    "kind": "museum",
+    "score": 20.3,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2581799",
+    "name": "Willy-Brandt-Denkmal",
+    "kind": "historic",
+    "score": 20.3,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q569940",
+    "name": "Nagel",
+    "kind": "artwork",
+    "score": 20,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:14"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1986741",
+    "name": "Nicolaus-Copernicus-Planetarium Nürnberg",
+    "kind": "attraction",
+    "score": 19.9,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1327984",
+    "name": "Maxbrücke",
+    "kind": "bridge",
+    "score": 19.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q231585",
+    "name": "Zwangsarbeiter-Mahnmal „Transit“",
+    "kind": "historic",
+    "score": 19.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q120513863",
+    "name": "Holzschuherkapelle",
+    "kind": "church",
+    "score": 19.2,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1205987",
+    "name": "Deutsches Spielearchiv Nürnberg",
+    "kind": "attraction",
+    "score": 19,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2311413",
+    "name": "Spittlertorturm",
+    "kind": "tower",
+    "score": 19,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q261203",
+    "name": "Ehekarussell",
+    "kind": "fountain",
+    "score": 19,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1604544",
+    "name": "Unschlitthaus",
+    "kind": "historic",
+    "score": 19,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1578188",
+    "name": "Hans-Sachs-Denkmal (Nürnberg)",
+    "kind": "historic",
+    "score": 19,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1810013",
+    "name": "Le Méridien Grand Hotel Nürnberg",
+    "kind": "historic",
+    "score": 19,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1541045",
+    "name": "Albrecht-Dürer-Denkmal",
+    "kind": "monument",
+    "score": 18.5,
+    "reasons": [
+     "kind:monument",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2460905",
+    "name": "turmdersinne",
+    "kind": "museum",
+    "score": 18.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630365",
+    "name": "Heidenturm",
+    "kind": "tower",
+    "score": 18.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2454326",
+    "name": "Tritonbrunnen",
+    "kind": "fountain",
+    "score": 18,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1272032",
+    "name": "Dürer-Pirckheimer-Brunnen",
+    "kind": "fountain",
+    "score": 18,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1558805",
+    "name": "Gänsemännchenbrunnen",
+    "kind": "fountain",
+    "score": 18,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q972490",
+    "name": "Narrenschiff",
+    "kind": "fountain",
+    "score": 17.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1378711",
+    "name": "Schlayerturm",
+    "kind": "tower",
+    "score": 17.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1014793",
+    "name": "Burgbasteien",
+    "kind": "park",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:park",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1520447",
+    "name": "Gewerbemuseum Nürnberg",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1800440",
+    "name": "Martin-Behaim-Denkmal (Nürnberg)",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1456819",
+    "name": "Friedenskirche",
+    "kind": "church",
+    "score": 17.2,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1410049",
+    "name": "Feuerwehrmuseum",
+    "kind": "museum",
+    "score": 17,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q124838795",
+    "name": "Henkerhaus",
+    "kind": "museum",
+    "score": 17,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q59220609",
+    "name": "Hutmuseum",
+    "kind": "museum",
+    "score": 17,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q106945957",
+    "name": "Deutsches Museum Nürnberg",
+    "kind": "museum",
+    "score": 17,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1747361",
+    "name": "Naturhistorisches Museum",
+    "kind": "museum",
+    "score": 17,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1571634",
+    "name": "Hallertürlein",
+    "kind": "historic",
+    "score": 17,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1451375",
+    "name": "Synagogendenkmal Nürnberg",
+    "kind": "historic",
+    "score": 17,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1456860",
+    "name": "Friedensmuseum",
+    "kind": "museum",
+    "score": 16.9,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2073419",
+    "name": "Peter-Henlein-Brunnen",
+    "kind": "fountain",
+    "score": 16.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1015623",
+    "name": "Burgschmietbrunnen",
+    "kind": "fountain",
+    "score": 16.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1583596",
+    "name": "Hansa-Haus",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1579046",
+    "name": "Sankt Martin",
+    "kind": "church",
+    "score": 15.8,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41413558",
+    "name": "St. Bartholomäuskirche",
+    "kind": "church",
+    "score": 15.7,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1697679",
+    "name": "Reformations-Gedächtnis-Kirche",
+    "kind": "church",
+    "score": 15.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1783382",
+    "name": "Kontumazgarten",
+    "kind": "park",
+    "score": 15.5,
+    "reasons": [
+     "kind:park",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1910590",
+    "name": "Sankt Matthäus",
+    "kind": "church",
+    "score": 14.9,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2099898",
+    "name": "Plärrerhochhaus",
+    "kind": "historic",
+    "score": 14.9,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427682",
+    "name": "Christuskirche",
+    "kind": "church",
+    "score": 14.6,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1263653",
+    "name": "Dudelsackpfeiferbrunnen",
+    "kind": "fountain",
+    "score": 14.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q680489",
+    "name": "Schnepperschützenbrunnen",
+    "kind": "fountain",
+    "score": 14.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q63758686",
+    "name": "St. Josef",
+    "kind": "church",
+    "score": 14.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1616398",
+    "name": "Heubrücke",
+    "kind": "bridge",
+    "score": 14.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98606482",
+    "name": "Minnesängerbrunnen",
+    "kind": "fountain",
+    "score": 14.2,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1575248",
+    "name": "Handwerkerhof",
+    "kind": "attraction",
+    "score": 14,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98608589",
+    "name": "Grübelsbrunnen",
+    "kind": "fountain",
+    "score": 13.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1977831",
+    "name": "Neptunbrunnen",
+    "kind": "fountain",
+    "score": 13.3,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q635978",
+    "name": "Archivpark",
+    "kind": "park",
+    "score": 13.2,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1138775",
+    "name": "Cramer-Klett-Park",
+    "kind": "park",
+    "score": 13.1,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q877333",
+    "name": "Dokumentationszentrum Reichsparteitagsgelände",
+    "kind": "museum",
+    "score": 13,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:7"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1302127",
+    "name": "Steubenbrücke",
+    "kind": "bridge",
+    "score": 13,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q394815",
+    "name": "Agnesbrücke",
+    "kind": "bridge",
+    "score": 13,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1616500",
+    "name": "Heunensäule",
+    "kind": "artwork",
+    "score": 12.5,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630274",
+    "name": "L",
+    "kind": "tower",
+    "score": 12.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q437999",
+    "name": "Alter Jüdischer Friedhof Nürnberg",
+    "kind": "historic",
+    "score": 12.1,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2168814",
+    "name": "Rotkreuz-Museum",
+    "kind": "museum",
+    "score": 12,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q23796888",
+    "name": "Gustav-Adolf-Gedächtniskirche",
+    "kind": "church",
+    "score": 11.9,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1457725",
+    "name": "Platnersanlage",
+    "kind": "park",
+    "score": 11.9,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2327771",
+    "name": "Stadtpark Nürnberg",
+    "kind": "park",
+    "score": 11.9,
+    "reasons": [
+     "wikidata-only",
+     "kind:park",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630371",
+    "name": "Finanzstadel",
+    "kind": "historic",
+    "score": 11.5,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1092369",
+    "name": "Cinecittà-Brücke",
+    "kind": "bridge",
+    "score": 11.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1920112",
+    "name": "Memorium Nürnberger Prozesse",
+    "kind": "museum",
+    "score": 11.2,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1792358",
+    "name": "Kunstbunker",
+    "kind": "museum",
+    "score": 10.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1571636",
+    "name": "Hallerwiese",
+    "kind": "park",
+    "score": 10.5,
+    "reasons": [
+     "kind:park",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1605372",
+    "name": "Ludwig-Eisenbahn-Denkmalbrunnen",
+    "kind": "fountain",
+    "score": 10.4,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427739",
+    "name": "Herz-Jesu",
+    "kind": "church",
+    "score": 10.1,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98607088",
+    "name": "St. Michael",
+    "kind": "church",
+    "score": 10.1,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630363",
+    "name": "Himmelsstallung",
+    "kind": "historic",
+    "score": 10,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1621032",
+    "name": "Historisches Straßenbahndepot St. Peter",
+    "kind": "museum",
+    "score": 9.6,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2531625",
+    "name": "Volksbad Nürnberg",
+    "kind": "historic",
+    "score": 9.6,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98606772",
+    "name": "Verkündigungsengel",
+    "kind": "artwork",
+    "score": 9.5,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2317007",
+    "name": "St. Andreas",
+    "kind": "church",
+    "score": 9.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2238837",
+    "name": "Schleifersteg",
+    "kind": "bridge",
+    "score": 9.5,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2166988",
+    "name": "Rosenau",
+    "kind": "park",
+    "score": 9.4,
+    "reasons": [
+     "kind:park",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427838",
+    "name": "St. Leonhard",
+    "kind": "church",
+    "score": 9.4,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q63343307",
+    "name": "Dreieinigkeitskirche",
+    "kind": "church",
+    "score": 9.3,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427476",
+    "name": "Peterskapelle",
+    "kind": "church",
+    "score": 9.1,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1441092",
+    "name": "Konrad-Adenauer-Brücke",
+    "kind": "bridge",
+    "score": 8.9,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427549",
+    "name": "St. Peter",
+    "kind": "church",
+    "score": 8.7,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1423672",
+    "name": "Museum Industriekultur",
+    "kind": "museum",
+    "score": 8.4,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q138947527",
+    "name": "Port Arthur",
+    "kind": "bridge",
+    "score": 8.2,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/7985144",
+    "name": "Burggarten",
+    "kind": "park",
+    "score": 8,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630169",
+    "name": "S",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630173",
+    "name": "V",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630174",
+    "name": "X",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630262",
+    "name": "DAV Jugendturm",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630254",
+    "name": "F",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630252",
+    "name": "Anne-Frank-Turm",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630247",
+    "name": "C",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630434",
+    "name": "F",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630420",
+    "name": "Alcibiades-Turm",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630466",
+    "name": "B",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630213",
+    "name": "A",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630216",
+    "name": "Mohrenturm",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630192",
+    "name": "H",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630182",
+    "name": "K",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630185",
+    "name": "L",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630187",
+    "name": "M",
+    "kind": "tower",
+    "score": 8,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630271",
+    "name": "K",
+    "kind": "tower",
+    "score": 7.7,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630431",
+    "name": "H",
+    "kind": "tower",
+    "score": 7.7,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630424",
+    "name": "K",
+    "kind": "tower",
+    "score": 7.6,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630426",
+    "name": "J",
+    "kind": "tower",
+    "score": 7.6,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q87830396",
+    "name": "Margarethe-Engelhardt-Denkmal",
+    "kind": "artwork",
+    "score": 7.5,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630276",
+    "name": "M",
+    "kind": "tower",
+    "score": 7.3,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427732",
+    "name": "St. Ludwig",
+    "kind": "church",
+    "score": 7.2,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630279",
+    "name": "N",
+    "kind": "tower",
+    "score": 7.2,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2381523",
+    "name": "Südstadtpark",
+    "kind": "park",
+    "score": 7.2,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630281",
+    "name": "O",
+    "kind": "tower",
+    "score": 7.1,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5396661241",
+    "name": "Wochenmarkt Hauptmarkt",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5677985349",
+    "name": "Bahnhofplatz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/5022968",
+    "name": "Sebalder Platz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/22996368",
+    "name": "Nägeleinsplatz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/31823653",
+    "name": "Albrecht-Dürer-Platz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/61557335",
+    "name": "Inge-Lauterbach-Platz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/136660399",
+    "name": "Rathausplatz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98630287",
+    "name": "P",
+    "kind": "tower",
+    "score": 7,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1092319903",
+    "name": "Essbare Stadt Jakobsplatz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427948",
+    "name": "Zeltnerschloss",
+    "kind": "historic",
+    "score": 6.7,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1543340",
+    "name": "Grafische Sammlung",
+    "kind": "museum",
+    "score": 6.6,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/140505696",
+    "name": "Willy-Brandt-Platz",
+    "kind": "square",
+    "score": 6.4,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427479",
+    "name": "St. Kunigund",
+    "kind": "church",
+    "score": 5.8,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q134485743",
+    "name": "Porträt von Mann und Frau",
+    "kind": "artwork",
+    "score": 5.5,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1507622170",
+    "name": "Wochenmarkt Palmplatz",
+    "kind": "square",
+    "score": 5.4,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427762",
+    "name": "Kreuzkirche",
+    "kind": "church",
+    "score": 5.2,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/31655223",
+    "name": "Freiung",
+    "kind": "viewpoint",
+    "score": 5,
+    "reasons": [
+     "kind:viewpoint"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9656691398",
+    "name": "Brunnen am Tiergärtnertor",
+    "kind": "gate",
+    "score": 5,
+    "reasons": [
+     "kind:gate"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/13946499004",
+    "name": "Balkon über der Pegnitz",
+    "kind": "viewpoint",
+    "score": 5,
+    "reasons": [
+     "kind:viewpoint"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/137272657",
+    "name": "Tiergärtnertor",
+    "kind": "gate",
+    "score": 5,
+    "reasons": [
+     "kind:gate"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/137276710",
+    "name": "Walburgiskapelle",
+    "kind": "church",
+    "score": 5,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/908863310",
+    "name": "Nelson-Mandela-Platz",
+    "kind": "square",
+    "score": 4.7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5046780986",
+    "name": "Bauernmarkt Kobergerplatz",
+    "kind": "square",
+    "score": 4.6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/23220036",
+    "name": "Prateranlage",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/23448852",
+    "name": "Sinwellturm",
+    "kind": "tower",
+    "score": 4,
+    "reasons": [
+     "kind:tower"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/46154425",
+    "name": "Barockgarten",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/84052748",
+    "name": "St. Johanniskirche",
+    "kind": "church",
+    "score": 4,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1218802679",
+    "name": "Pocket Park Peststadel",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1419147838",
+    "name": "Klostergarten",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427963",
+    "name": "Allerheiligen",
+    "kind": "church",
+    "score": 3.9,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5396661234",
+    "name": "Wochenmarkt Schillerplatz",
+    "kind": "square",
+    "score": 3.8,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/35824645",
+    "name": "Guttenbergplatz",
+    "kind": "square",
+    "score": 3.8,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98626606",
+    "name": "Kongresshalle",
+    "kind": "historic",
+    "score": 3.8,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q134485990",
+    "name": "Rolihlahla",
+    "kind": "artwork",
+    "score": 3.7,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1146088",
+    "name": "Kinder- und Jugendmuseum",
+    "kind": "museum",
+    "score": 3.6,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41427822",
+    "name": "St. Bonifatius",
+    "kind": "church",
+    "score": 3.6,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1053267539",
+    "name": "Gemeinschaftsgarten Bielingplatz",
+    "kind": "square",
+    "score": 3.6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/365384234",
+    "name": "Der Ochs von der Fleischbrücke",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/2462815289",
+    "name": "Heilpflanzengarten",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5108132241",
+    "name": "Rathaus am Fünferplatz",
+    "kind": "townhall",
+    "score": 3,
+    "reasons": [
+     "kind:townhall"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5194318621",
+    "name": "Treffpunkt Führungen - Felsengänge Nürnberg",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5403640277",
+    "name": "Mittelalterliche Lochgefängnisse",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5415419596",
+    "name": "Nürnberger Stadtmauer",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32125632",
+    "name": "Burghof",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/136660398",
+    "name": "Neues Rathaus",
+    "kind": "townhall",
+    "score": 3,
+    "reasons": [
+     "kind:townhall"
+    ],
+    "selected": false
+   },
+   {
+    "key": "relation/4289544",
+    "name": "Vorhof",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/124786101",
+    "name": "Petra-Kelly-Platz",
+    "kind": "square",
+    "score": 2.9,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/532283709",
+    "name": "Stresemannplatz",
+    "kind": "square",
+    "score": 2.6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q63312314",
+    "name": "St. Markus-Kirche",
+    "kind": "church",
+    "score": 2.3,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/143038602",
+    "name": "Harsdörfferplatz",
+    "kind": "square",
+    "score": 2.2,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32112921",
+    "name": "Kaiserkapelle",
+    "kind": "historic",
+    "score": 2,
+    "reasons": [
+     "kind:historic"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32113831",
+    "name": "Kemenate",
+    "kind": "historic",
+    "score": 2,
+    "reasons": [
+     "kind:historic"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/221539177",
+    "name": "Heilig-Geist-Spital",
+    "kind": "historic",
+    "score": 2,
+    "reasons": [
+     "kind:historic"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/140193453",
+    "name": "Melanchthonplatz",
+    "kind": "square",
+    "score": 1.8,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5396661239",
+    "name": "Wochenmarkt Kopernikusplatz",
+    "kind": "square",
+    "score": 1.6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1564930",
+    "name": "Tafelhalle",
+    "kind": "attraction",
+    "score": 1.5,
+    "reasons": [
+     "kind:attraction",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q76628912",
+    "name": "BMF Museum Bayerische Metallwarenfabrik",
+    "kind": "museum",
+    "score": 1.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/198475556",
+    "name": "Carett'scher Park",
+    "kind": "park",
+    "score": 1.5,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/577730110",
+    "name": "Margarete-Tanner-Park",
+    "kind": "park",
+    "score": 1.5,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/2282879658",
+    "name": "Galerie Von & Von",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/2942742342",
+    "name": "Akademie Galerie Nürnberg",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5580604238",
+    "name": "Raum für zeitgenössische Kunst",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5903439673",
+    "name": "Kunstraum Dürereck",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/6412628865",
+    "name": "Galerie Ostermayr",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/6436309487",
+    "name": "Kunstraum des Konfuzius-Instituts",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/6462821807",
+    "name": "Prapone",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/14316184201",
+    "name": "Atombunker",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/31862063",
+    "name": "Hirsvogelsaal",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/115112359",
+    "name": "Christengemeinschaft",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/115112363",
+    "name": "Evangelisch-Freikirchliche Gemeinde",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/127064776",
+    "name": "Kreuzigungshof",
+    "kind": "bridge",
+    "score": 1,
+    "reasons": [
+     "kind:bridge"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/199710888",
+    "name": "Königreichssaal der Zeugen Jehovas",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/205287835",
+    "name": "Erste Kirche Christi, Wissenschafter",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1369731115",
+    "name": "Neuapostolische Kirche",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/4230460553",
+    "name": "Anja Spagl Kunstgalerie",
+    "kind": "museum",
+    "score": 0.9,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1406575",
+    "name": "Luitpoldhain",
+    "kind": "park",
+    "score": 0.8,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1476383696",
+    "name": "Ruth-Schloss-Platz",
+    "kind": "square",
+    "score": 0.8,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2532111",
+    "name": "Volkspark Dutzendteich",
+    "kind": "park",
+    "score": 0.6,
+    "reasons": [
+     "kind:park",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/239362981",
+    "name": "Kapelle der Maria-Ward-Schwestern",
+    "kind": "church",
+    "score": 0.2,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/446859295",
+    "name": "Garnisonmuseum, Außenstelle Spittlertorturm",
+    "kind": "museum",
+    "score": 0,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q114644530",
+    "name": "Maffeiplatz",
+    "kind": "square",
+    "score": -0.1,
+    "reasons": [
+     "kind:square",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1386287879",
+    "name": "Brunnengarten",
+    "kind": "park",
+    "score": -0.3,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/135746210",
+    "name": "Kirche Jesu Christi der Heiligen der Letzten Tage",
+    "kind": "church",
+    "score": -0.4,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/140592717",
+    "name": "Schuckertplatz",
+    "kind": "square",
+    "score": -0.6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/8412798214",
+    "name": "Kunst Banane",
+    "kind": "museum",
+    "score": -0.7,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/708644225",
+    "name": "Norduferpark Wöhrder See",
+    "kind": "park",
+    "score": -0.8,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/2237858949",
+    "name": "Rote Galerie",
+    "kind": "museum",
+    "score": -1.2,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/856544670",
+    "name": "Cream Art & Design Gallery",
+    "kind": "museum",
+    "score": -1.3,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/6208218806",
+    "name": "Galeriehaus Nord",
+    "kind": "museum",
+    "score": -1.6,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32960135",
+    "name": "Militärfriedhof 1693 bis 1919",
+    "kind": "historic",
+    "score": -2.2,
+    "reasons": [
+     "kind:historic"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/148742484",
+    "name": "Küblerzwinger",
+    "kind": "historic",
+    "score": -2.4,
+    "reasons": [
+     "kind:historic"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/638799229",
+    "name": "Rochuskapelle",
+    "kind": "church",
+    "score": -2.6,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1066283980",
+    "name": "İsmail-Yaşar-Platz",
+    "kind": "square",
+    "score": -2.6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32129284",
+    "name": "Neuapostolische Kirche",
+    "kind": "church",
+    "score": -2.7,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/140620403",
+    "name": "Annapark",
+    "kind": "park",
+    "score": -2.7,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/35499224",
+    "name": "Wasserrad",
+    "kind": "attraction",
+    "score": -2.8,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/31978975",
+    "name": "Krankenhaus-Museum",
+    "kind": "museum",
+    "score": -2.9,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32344537",
+    "name": "Al Madinah Darussalam - deutsch Pakistanischer Freundschafts- & Kulturverein",
+    "kind": "church",
+    "score": -2.9,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/280329720",
+    "name": "Gesprengte Kugel-Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/340272497",
+    "name": "Schalen-Kaskaden-Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/420196186",
+    "name": "Geiersbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/534726318",
+    "name": "Fischschwarmbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1246712504",
+    "name": "Hanselbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/2044423167",
+    "name": "Teufelsbrünnlein",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/4469839676",
+    "name": "Vier-Jahreszeiten-Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5629320531",
+    "name": "Fleischhauerbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/35428813",
+    "name": "Knöpfles-Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/11151849111",
+    "name": "2Bananas",
+    "kind": "museum",
+    "score": -3.5,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/138602782",
+    "name": "Tullnaupark",
+    "kind": "park",
+    "score": -3.7,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/32934659",
+    "name": "Heiliger Apostel Paulus",
+    "kind": "church",
+    "score": -3.8,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/11151791652",
+    "name": "Moy Gallery",
+    "kind": "museum",
+    "score": -3.9,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1299505",
+    "name": "Volkspark Marienberg",
+    "kind": "park",
+    "score": -4.1,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/224632595",
+    "name": "Norisbrunnen",
+    "kind": "fountain",
+    "score": -4.1,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/125082744",
+    "name": "Europaplatz",
+    "kind": "square",
+    "score": -4.2,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/488577271",
+    "name": "DATEV-Gärten",
+    "kind": "park",
+    "score": -4.8,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1769654269",
+    "name": "Flow-Form-Brunnen",
+    "kind": "fountain",
+    "score": -4.9,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9540552634",
+    "name": "Atelier-Galerie Hesselmann",
+    "kind": "museum",
+    "score": -4.9,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1107959401",
+    "name": "Leipziger Platz",
+    "kind": "square",
+    "score": -5.1,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/97827754",
+    "name": "Zionskirche",
+    "kind": "church",
+    "score": -5.4,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/145039692",
+    "name": "Hummelsteiner Schloss",
+    "kind": "castle",
+    "score": -5.8,
+    "reasons": [
+     "kind:castle"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/145037839",
+    "name": "Hummelsteiner Park",
+    "kind": "park",
+    "score": -5.9,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/251535072",
+    "name": "Aqua Sol-Brunnen",
+    "kind": "fountain",
+    "score": -6.2,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/11874370808",
+    "name": "Storchenbrunnen",
+    "kind": "fountain",
+    "score": -6.2,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/143048018",
+    "name": "Abdurrahim-Özüdoğru-Park",
+    "kind": "park",
+    "score": -6.2,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/23573209",
+    "name": "Rechenberganlage",
+    "kind": "park",
+    "score": -6.7,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/207740939",
+    "name": "St.Ulrich",
+    "kind": "church",
+    "score": -6.7,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/254432837",
+    "name": "Adventgemeinde Maranatha",
+    "kind": "church",
+    "score": -6.7,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/267883613",
+    "name": "St. Anton",
+    "kind": "church",
+    "score": -6.7,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/11705769662",
+    "name": "Cube 600",
+    "kind": "museum",
+    "score": -7,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/857363674",
+    "name": "Dein Gemüse Selbsterntegärten e.V.",
+    "kind": "park",
+    "score": -7.2,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1490064191",
+    "name": "Meergott/Triton-Brunnen",
+    "kind": "fountain",
+    "score": -7.3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1119274980",
+    "name": "Brunnen der tanzenden Figuren",
+    "kind": "fountain",
+    "score": -7.5,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/35820262",
+    "name": "Marie-Juchacz-Park",
+    "kind": "park",
+    "score": -8.1,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/31726827",
+    "name": "Galvani Galerie",
+    "kind": "museum",
+    "score": -8.2,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/3463463196",
+    "name": "Gliederpuppen-Brunnen",
+    "kind": "fountain",
+    "score": -9,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/195370688",
+    "name": "JesusCentrum",
+    "kind": "church",
+    "score": -9,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5396661237",
+    "name": "Wochenmarkt Gostenhof",
+    "kind": "market",
+    "score": -9.2,
+    "reasons": [
+     "kind:market"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/2480640745",
+    "name": "LeonArt",
+    "kind": "museum",
+    "score": -10.3,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/37789620",
+    "name": "LUX – Junge Kirche Nürnberg",
+    "kind": "church",
+    "score": -12.2,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/344298242",
+    "name": "Wasser-Licht-Brunnen",
+    "kind": "fountain",
+    "score": -14.9,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/65426372",
+    "name": "MERKS MOTOR MUSEUM Oldtimermuseum",
+    "kind": "museum",
+    "score": -15.9,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q832700",
+    "name": "Nürnberger Christkindlesmarkt",
+    "kind": "christmas",
+    "score": -999,
+    "reasons": [
+     "kind:christmas",
+     "seasonal-excluded"
+    ],
+    "selected": false
+   }
+  ],
+  "stops": [
+   {
+    "id": "Q682583",
+    "number": 0,
+    "kind": "start",
+    "name": "Nürnberg Hauptbahnhof",
+    "coord": [
+     11.0823089,
+     49.4451991
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 4543919208
+    }
+   },
+   {
+    "id": "Q458915",
+    "number": 1,
+    "kind": "sight",
+    "name": "Nuremberg Transport Museum",
+    "localName": "Verkehrsmuseum Nürnberg (DB Museum)",
+    "coord": [
+     11.0743607,
+     49.4455031
+    ],
+    "category": "Museum",
+    "fact": "The Nuremberg Transport Museum is one of the oldest technical history museums in Europe and is a milestone on the European Route of Industrial Heritage.",
+    "factSource": {
+     "label": "Wikipedia (en): Nuremberg Transport Museum",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_Transport_Museum",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 60,
+    "entry": {
+     "status": "paid",
+     "source": {
+      "label": "OpenStreetMap fee/charge tags",
+      "url": "https://www.openstreetmap.org/node/1539285608",
+      "retrieved": "2026-12-18"
+     }
+    },
+    "openingHours": "Mo-Tu off; We-Fr 09:00-17:00; Sa,Su,PH 10:00-18:00; Jan 01 off; May 01 off; Dec 24 off; Dec 25 off; Dec 31 off",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/node/1539285608",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "node",
+     "id": 1539285608
+    },
+    "wikidata": "Q458915",
+    "photo": {
+     "file": "episodes/nuernberg/photos/01.jpg",
+     "title": "File:Nürnberg Verkehrsmuseum.jpg",
+     "artist": "Photo: Andreas Praefcke",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Verkehrsmuseum.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 962
+    }
+   },
+   {
+    "id": "Q707357",
+    "number": 2,
+    "kind": "sight",
+    "name": "St. Lawrence",
+    "localName": "St. Lorenz",
+    "coord": [
+     11.0786516,
+     49.4509989
+    ],
+    "category": "Church · 1250",
+    "fact": "The church was badly damaged during the Second World War and later restored.",
+    "factSource": {
+     "label": "Wikipedia (en): St. Lorenz, Nuremberg",
+     "url": "https://en.wikipedia.org/wiki/St._Lorenz%2C_Nuremberg",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 144721691
+    },
+    "wikidata": "Q707357",
+    "photo": {
+     "file": "episodes/nuernberg/photos/02.jpg",
+     "title": "File:Lorenzer Platz 1 Nürnberg 20180723 004.jpg",
+     "artist": "Tilman2007",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lorenzer_Platz_1_N%C3%BCrnberg_20180723_004.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 855
+    }
+   },
+   {
+    "id": "Q695069",
+    "number": 3,
+    "kind": "sight",
+    "name": "Frauenkirche",
+    "localName": "Frauenkirche",
+    "coord": [
+     11.0781995,
+     49.4540458
+    ],
+    "category": "Church · 1352",
+    "fact": "Built 1352–1362 at the behest of Emperor Charles IV. Its 'Männleinlaufen' clock of 1509 still works today.",
+    "factSource": {
+     "label": "Wikipedia (de): Frauenkirche (Nürnberg); Wikipedia (en): Frauenkirche, Nuremberg",
+     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(N%C3%BCrnberg)",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 143415043
+    },
+    "wikidata": "Q695069",
+    "photo": {
+     "file": "episodes/nuernberg/photos/03.jpg",
+     "title": "File:Nürnberger Frauenkirche Front von WSW.jpg",
+     "artist": "jailbird",
+     "license": "CC BY-SA 2.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Frauenkirche_Front_von_WSW.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1707
+    }
+   },
+   {
+    "id": "Q461314",
+    "number": 4,
+    "kind": "sight",
+    "name": "Altes Rathaus Nürnberg",
+    "localName": "Altes Rathaus",
+    "coord": [
+     11.0775581,
+     49.4552537
+    ],
+    "category": "Historic Town Hall",
+    "fact": "It was severely damaged during the Second World War and was rebuilt in the 1950s.",
+    "factSource": {
+     "label": "Wikipedia (en): Nuremberg City Hall",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_City_Hall",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "relation",
+     "id": 1841447
+    },
+    "wikidata": "Q461314",
+    "photo": {
+     "file": "episodes/nuernberg/photos/04.jpg",
+     "title": "File:Rathaus Nürnberg 013.JPG",
+     "artist": "DALIBRI",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathaus_N%C3%BCrnberg_013.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q368576",
+    "number": 5,
+    "kind": "sight",
+    "name": "St. Sebaldus",
+    "localName": "St. Sebald",
+    "coord": [
+     11.0764359,
+     49.4552816
+    ],
+    "category": "Church · 1225",
+    "fact": "Along with Frauenkirche and St. Lorenz, it is one of the most important churches of the city, and also one of the oldest.",
+    "factSource": {
+     "label": "Wikipedia (en): St. Sebaldus Church, Nuremberg",
+     "url": "https://en.wikipedia.org/wiki/St._Sebaldus_Church%2C_Nuremberg",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "openingHours": "Mo-Su 09:30-18:00",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/way/139460727",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 139460727
+    },
+    "wikidata": "Q368576",
+    "photo": {
+     "file": "episodes/nuernberg/photos/05.jpg",
+     "title": "File:Bild von St. Sebald.JPG",
+     "artist": "Keete 37",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bild_von_St._Sebald.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q523148",
+    "number": 6,
+    "kind": "sight",
+    "name": "Albrecht Dürer's House",
+    "localName": "Albrecht-Dürer-Haus",
+    "coord": [
+     11.0737698,
+     49.4571541
+    ],
+    "category": "Museum",
+    "fact": "This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528.",
+    "factSource": {
+     "label": "Wikipedia (en): Albrecht Dürer's House",
+     "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 60,
+    "entry": {
+     "status": "paid",
+     "source": {
+      "label": "OpenStreetMap fee/charge tags",
+      "url": "https://www.openstreetmap.org/way/32477251",
+      "retrieved": "2026-12-18"
+     }
+    },
+    "openingHours": "Tu-Fr 10:00-17:00, Th 10:00-20:00, Sa,Su 10:00-18:00; Jul-Sep Mo 10:00-17:00; Dec 24 off; Dec 25 off",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/way/32477251",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 32477251
+    },
+    "wikidata": "Q523148",
+    "photo": {
+     "file": "episodes/nuernberg/photos/06.jpg",
+     "title": "File:Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033.jpg",
+     "artist": "Daderot",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht-D%C3%BCrer-Haus_-_Tierg%C3%A4rtnerplatz_-_Nuremberg,_Germany_-_DSC02033.jpg",
+     "attributionRequired": false,
+     "width": 1280,
+     "height": 1730
+    }
+   },
+   {
+    "id": "Q707396",
+    "number": 7,
+    "kind": "sight",
+    "name": "Nuremberg Castle",
+    "localName": "Kaiserburg",
+    "coord": [
+     11.0753908,
+     49.4580789
+    ],
+    "category": "Castle",
+    "fact": "The castle, together with the city walls, is considered to be one of Europe's most formidable medieval fortifications.",
+    "factSource": {
+     "label": "Wikipedia (en): Nuremberg Castle",
+     "url": "https://en.wikipedia.org/wiki/Nuremberg_Castle",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "openingHours": "Mo-Su 09:00-18:00",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/node/31013768",
+     "retrieved": "2026-12-18"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "node",
+     "id": 31013768
+    },
+    "wikidata": "Q707396",
+    "photo": {
+     "file": "episodes/nuernberg/photos/07.jpg",
+     "title": "File:Nürnberg Burg ArM.jpg",
+     "artist": "ArtMechanic",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Burg_ArM.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 424
+    }
+   },
+   {
+    "id": "Q2318048",
+    "number": 8,
+    "kind": "sight",
+    "name": "St. Egidien",
+    "localName": "St. Egidien",
+    "coord": [
+     11.0818042,
+     49.4565618
+    ],
+    "category": "Church",
+    "fact": "St Egidien on Egidienplatz is the former Benedictine Abbey of Saint Giles, now a church in the former free imperial city of Nuremberg, southern Germany.",
+    "factSource": {
+     "label": "Wikipedia (en): St. Egidien, Nuremberg",
+     "url": "https://en.wikipedia.org/wiki/St._Egidien%2C_Nuremberg",
+     "retrieved": "2026-12-18"
+    },
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 363763914
+    },
+    "wikidata": "Q2318048",
+    "photo": {
+     "file": "episodes/nuernberg/photos/08.jpg",
+     "title": "File:D-5-64-000-394 Egidienplatz 12, St. Egidien, von Osten Nürnberg 20241020 0108.jpg",
+     "artist": "Tilman2007",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:D-5-64-000-394_Egidienplatz_12,_St._Egidien,_von_Osten_N%C3%BCrnberg_20241020_0108.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 854
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      11.0823089,
+      49.4451991
+     ],
+     [
+      11.082387,
+      49.445216
+     ],
+     [
+      11.082333,
+      49.445318
+     ],
+     [
+      11.082258,
+      49.445463
+     ],
+     [
+      11.082187,
+      49.445598
+     ],
+     [
+      11.082116,
+      49.445732
+     ],
+     [
+      11.082037,
+      49.445884
+     ],
+     [
+      11.081979,
+      49.445995
+     ],
+     [
+      11.081888,
+      49.445975
+     ],
+     [
+      11.08183,
+      49.445993
+     ],
+     [
+      11.081778,
+      49.446096
+     ],
+     [
+      11.081834,
+      49.446143
+     ],
+     [
+      11.081789,
+      49.446191
+     ],
+     [
+      11.081625,
+      49.446156
+     ],
+     [
+      11.081287,
+      49.446081
+     ],
+     [
+      11.08108,
+      49.446036
+     ],
+     [
+      11.081093,
+      49.44601
+     ],
+     [
+      11.080947,
+      49.445978
+     ],
+     [
+      11.080835,
+      49.445954
+     ],
+     [
+      11.080769,
+      49.44594
+     ],
+     [
+      11.08072,
+      49.44593
+     ],
+     [
+      11.080623,
+      49.445908
+     ],
+     [
+      11.080535,
+      49.445889
+     ],
+     [
+      11.080558,
+      49.445805
+     ],
+     [
+      11.080029,
+      49.445696
+     ],
+     [
+      11.078742,
+      49.445453
+     ],
+     [
+      11.077744,
+      49.445422
+     ],
+     [
+      11.077697,
+      49.445361
+     ],
+     [
+      11.077685,
+      49.445168
+     ],
+     [
+      11.077636,
+      49.4451
+     ],
+     [
+      11.077528,
+      49.445067
+     ],
+     [
+      11.076761,
+      49.444993
+     ],
+     [
+      11.076428,
+      49.444962
+     ],
+     [
+      11.07616,
+      49.444962
+     ],
+     [
+      11.075845,
+      49.44498
+     ],
+     [
+      11.075729,
+      49.444986
+     ],
+     [
+      11.075569,
+      49.445001
+     ],
+     [
+      11.075032,
+      49.44512
+     ],
+     [
+      11.074921,
+      49.445148
+     ],
+     [
+      11.074717,
+      49.445202
+     ],
+     [
+      11.074602,
+      49.445227
+     ],
+     [
+      11.074632,
+      49.445281
+     ],
+     [
+      11.074592,
+      49.445311
+     ],
+     [
+      11.074375,
+      49.445305
+     ],
+     [
+      11.0743607,
+      49.4455031
+     ]
+    ],
+    "distanceM": 735.8,
+    "durationS": 529.7,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      11.0743607,
+      49.4455031
+     ],
+     [
+      11.074375,
+      49.445305
+     ],
+     [
+      11.074592,
+      49.445311
+     ],
+     [
+      11.074632,
+      49.445281
+     ],
+     [
+      11.074602,
+      49.445227
+     ],
+     [
+      11.074717,
+      49.445202
+     ],
+     [
+      11.074921,
+      49.445148
+     ],
+     [
+      11.075032,
+      49.44512
+     ],
+     [
+      11.075569,
+      49.445001
+     ],
+     [
+      11.075729,
+      49.444986
+     ],
+     [
+      11.075845,
+      49.44498
+     ],
+     [
+      11.07616,
+      49.444962
+     ],
+     [
+      11.076428,
+      49.444962
+     ],
+     [
+      11.076761,
+      49.444993
+     ],
+     [
+      11.077528,
+      49.445067
+     ],
+     [
+      11.077636,
+      49.4451
+     ],
+     [
+      11.077685,
+      49.445168
+     ],
+     [
+      11.077697,
+      49.445361
+     ],
+     [
+      11.077744,
+      49.445422
+     ],
+     [
+      11.077675,
+      49.445505
+     ],
+     [
+      11.077702,
+      49.445795
+     ],
+     [
+      11.07771,
+      49.445862
+     ],
+     [
+      11.077713,
+      49.445966
+     ],
+     [
+      11.077789,
+      49.446029
+     ],
+     [
+      11.077858,
+      49.446377
+     ],
+     [
+      11.077878,
+      49.446464
+     ],
+     [
+      11.077911,
+      49.446703
+     ],
+     [
+      11.07792,
+      49.446765
+     ],
+     [
+      11.07806,
+      49.446765
+     ],
+     [
+      11.078108,
+      49.44687
+     ],
+     [
+      11.078132,
+      49.447016
+     ],
+     [
+      11.07809,
+      49.447063
+     ],
+     [
+      11.078167,
+      49.44736
+     ],
+     [
+      11.078201,
+      49.447924
+     ],
+     [
+      11.078191,
+      49.448137
+     ],
+     [
+      11.078162,
+      49.448353
+     ],
+     [
+      11.078104,
+      49.448765
+     ],
+     [
+      11.078086,
+      49.448795
+     ],
+     [
+      11.077936,
+      49.449038
+     ],
+     [
+      11.07784,
+      49.449247
+     ],
+     [
+      11.077839,
+      49.44932
+     ],
+     [
+      11.077871,
+      49.449658
+     ],
+     [
+      11.077827,
+      49.449988
+     ],
+     [
+      11.077828,
+      49.450037
+     ],
+     [
+      11.077807,
+      49.450264
+     ],
+     [
+      11.077717,
+      49.450542
+     ],
+     [
+      11.078151,
+      49.450632
+     ],
+     [
+      11.077878,
+      49.450966
+     ],
+     [
+      11.077847,
+      49.451176
+     ],
+     [
+      11.078622,
+      49.45122
+     ],
+     [
+      11.0786516,
+      49.4509989
+     ]
+    ],
+    "distanceM": 1034.1,
+    "durationS": 744.5,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      11.0786516,
+      49.4509989
+     ],
+     [
+      11.078622,
+      49.45122
+     ],
+     [
+      11.077847,
+      49.451176
+     ],
+     [
+      11.077834,
+      49.451271
+     ],
+     [
+      11.077717,
+      49.451624
+     ],
+     [
+      11.077662,
+      49.451729
+     ],
+     [
+      11.077681,
+      49.451812
+     ],
+     [
+      11.077619,
+      49.451961
+     ],
+     [
+      11.077582,
+      49.45205
+     ],
+     [
+      11.077581,
+      49.45216
+     ],
+     [
+      11.077646,
+      49.452261
+     ],
+     [
+      11.07782,
+      49.452522
+     ],
+     [
+      11.077837,
+      49.452548
+     ],
+     [
+      11.07789,
+      49.452654
+     ],
+     [
+      11.078018,
+      49.452912
+     ],
+     [
+      11.07802,
+      49.452922
+     ],
+     [
+      11.078057,
+      49.453081
+     ],
+     [
+      11.078056,
+      49.453182
+     ],
+     [
+      11.078035,
+      49.453238
+     ],
+     [
+      11.077907,
+      49.453494
+     ],
+     [
+      11.077875,
+      49.453558
+     ],
+     [
+      11.077815,
+      49.453677
+     ],
+     [
+      11.078055,
+      49.453705
+     ],
+     [
+      11.078043,
+      49.45372
+     ],
+     [
+      11.077994,
+      49.453874
+     ],
+     [
+      11.078236,
+      49.4539
+     ],
+     [
+      11.0781995,
+      49.4540458
+     ]
+    ],
+    "distanceM": 400.6,
+    "durationS": 288.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      11.0781995,
+      49.4540458
+     ],
+     [
+      11.078236,
+      49.4539
+     ],
+     [
+      11.078513,
+      49.45393
+     ],
+     [
+      11.078555,
+      49.454056
+     ],
+     [
+      11.078513,
+      49.45423
+     ],
+     [
+      11.078702,
+      49.454235
+     ],
+     [
+      11.078673,
+      49.454597
+     ],
+     [
+      11.078568,
+      49.455118
+     ],
+     [
+      11.078528,
+      49.455305
+     ],
+     [
+      11.078219,
+      49.455289
+     ],
+     [
+      11.078129,
+      49.455338
+     ],
+     [
+      11.07803,
+      49.455356
+     ],
+     [
+      11.077856,
+      49.455374
+     ],
+     [
+      11.077685,
+      49.455392
+     ],
+     [
+      11.0775581,
+      49.4552537
+     ]
+    ],
+    "distanceM": 251.2,
+    "durationS": 180.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      11.0775581,
+      49.4552537
+     ],
+     [
+      11.077685,
+      49.455392
+     ],
+     [
+      11.077856,
+      49.455374
+     ],
+     [
+      11.07803,
+      49.455356
+     ],
+     [
+      11.078043,
+      49.455511
+     ],
+     [
+      11.078048,
+      49.455577
+     ],
+     [
+      11.078088,
+      49.455701
+     ],
+     [
+      11.077492,
+      49.455704
+     ],
+     [
+      11.077359,
+      49.45572
+     ],
+     [
+      11.077284,
+      49.45575
+     ],
+     [
+      11.077188,
+      49.455487
+     ],
+     [
+      11.076646,
+      49.45552
+     ],
+     [
+      11.076633,
+      49.455453
+     ],
+     [
+      11.076514,
+      49.455445
+     ],
+     [
+      11.076453,
+      49.455412
+     ],
+     [
+      11.076418,
+      49.45541
+     ],
+     [
+      11.0764359,
+      49.4552816
+     ]
+    ],
+    "distanceM": 217.1,
+    "durationS": 156.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      11.0764359,
+      49.4552816
+     ],
+     [
+      11.076418,
+      49.45541
+     ],
+     [
+      11.076018,
+      49.455387
+     ],
+     [
+      11.076027,
+      49.455529
+     ],
+     [
+      11.076044,
+      49.455774
+     ],
+     [
+      11.075966,
+      49.455945
+     ],
+     [
+      11.075863,
+      49.456162
+     ],
+     [
+      11.075742,
+      49.456325
+     ],
+     [
+      11.075706,
+      49.456374
+     ],
+     [
+      11.075671,
+      49.456417
+     ],
+     [
+      11.075641,
+      49.456442
+     ],
+     [
+      11.075599,
+      49.456476
+     ],
+     [
+      11.075542,
+      49.45655
+     ],
+     [
+      11.075407,
+      49.456724
+     ],
+     [
+      11.075331,
+      49.456821
+     ],
+     [
+      11.075237,
+      49.456915
+     ],
+     [
+      11.075157,
+      49.456967
+     ],
+     [
+      11.075036,
+      49.45705
+     ],
+     [
+      11.074595,
+      49.45728
+     ],
+     [
+      11.074569,
+      49.457325
+     ],
+     [
+      11.074514,
+      49.45732
+     ],
+     [
+      11.074221,
+      49.457358
+     ],
+     [
+      11.074024,
+      49.457304
+     ],
+     [
+      11.073994,
+      49.457283
+     ],
+     [
+      11.073928,
+      49.45729
+     ],
+     [
+      11.073874,
+      49.457276
+     ],
+     [
+      11.073715,
+      49.457217
+     ],
+     [
+      11.0737698,
+      49.4571541
+     ]
+    ],
+    "distanceM": 346.2,
+    "durationS": 249.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      11.0737698,
+      49.4571541
+     ],
+     [
+      11.073715,
+      49.457217
+     ],
+     [
+      11.073874,
+      49.457276
+     ],
+     [
+      11.073928,
+      49.45729
+     ],
+     [
+      11.073994,
+      49.457283
+     ],
+     [
+      11.074024,
+      49.457304
+     ],
+     [
+      11.074221,
+      49.457358
+     ],
+     [
+      11.074518,
+      49.4575
+     ],
+     [
+      11.07475,
+      49.457623
+     ],
+     [
+      11.074831,
+      49.457639
+     ],
+     [
+      11.074941,
+      49.45761
+     ],
+     [
+      11.075108,
+      49.457594
+     ],
+     [
+      11.075284,
+      49.457544
+     ],
+     [
+      11.075424,
+      49.457536
+     ],
+     [
+      11.075528,
+      49.457513
+     ],
+     [
+      11.075799,
+      49.457454
+     ],
+     [
+      11.075954,
+      49.457439
+     ],
+     [
+      11.076783,
+      49.45741
+     ],
+     [
+      11.076787,
+      49.457441
+     ],
+     [
+      11.07689,
+      49.45745
+     ],
+     [
+      11.076893,
+      49.457466
+     ],
+     [
+      11.076945,
+      49.457516
+     ],
+     [
+      11.076974,
+      49.457522
+     ],
+     [
+      11.076975,
+      49.457566
+     ],
+     [
+      11.076557,
+      49.457597
+     ],
+     [
+      11.076518,
+      49.457602
+     ],
+     [
+      11.076153,
+      49.457672
+     ],
+     [
+      11.076048,
+      49.457717
+     ],
+     [
+      11.075819,
+      49.457815
+     ],
+     [
+      11.075747,
+      49.457835
+     ],
+     [
+      11.075618,
+      49.457872
+     ],
+     [
+      11.07556,
+      49.457884
+     ],
+     [
+      11.075641,
+      49.458083
+     ],
+     [
+      11.075393,
+      49.458095
+     ],
+     [
+      11.0753908,
+      49.4580789
+     ]
+    ],
+    "distanceM": 417.4,
+    "durationS": 300.5,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      11.0753908,
+      49.4580789
+     ],
+     [
+      11.075393,
+      49.458095
+     ],
+     [
+      11.075641,
+      49.458083
+     ],
+     [
+      11.07556,
+      49.457884
+     ],
+     [
+      11.075618,
+      49.457872
+     ],
+     [
+      11.075747,
+      49.457835
+     ],
+     [
+      11.075819,
+      49.457815
+     ],
+     [
+      11.076048,
+      49.457717
+     ],
+     [
+      11.076153,
+      49.457672
+     ],
+     [
+      11.076518,
+      49.457602
+     ],
+     [
+      11.076557,
+      49.457597
+     ],
+     [
+      11.076975,
+      49.457566
+     ],
+     [
+      11.077402,
+      49.45751
+     ],
+     [
+      11.077559,
+      49.457393
+     ],
+     [
+      11.077553,
+      49.457254
+     ],
+     [
+      11.077532,
+      49.457076
+     ],
+     [
+      11.077529,
+      49.456997
+     ],
+     [
+      11.078161,
+      49.457069
+     ],
+     [
+      11.078356,
+      49.457095
+     ],
+     [
+      11.07862,
+      49.457161
+     ],
+     [
+      11.078632,
+      49.457136
+     ],
+     [
+      11.078688,
+      49.457037
+     ],
+     [
+      11.078732,
+      49.456958
+     ],
+     [
+      11.079763,
+      49.457063
+     ],
+     [
+      11.079924,
+      49.457045
+     ],
+     [
+      11.080137,
+      49.457009
+     ],
+     [
+      11.080797,
+      49.456844
+     ],
+     [
+      11.080845,
+      49.45683
+     ],
+     [
+      11.080996,
+      49.456432
+     ],
+     [
+      11.081037,
+      49.456513
+     ],
+     [
+      11.081436,
+      49.456504
+     ],
+     [
+      11.0818042,
+      49.4565618
+     ]
+    ],
+    "distanceM": 591,
+    "durationS": 425.5,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "food": [
+   {
+    "name": "Wirtshaus Albrecht",
+    "coord": [
+     11.0771665,
+     49.4549487
+    ],
+    "amenity": "restaurant",
+    "cuisine": "bavarian;german",
+    "openingHours": "Mo-Th,Su 11:30-23:00; Fr-Sa 11:30-24:00",
+    "website": "https://www.wirtshaus-albrecht.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/13664524601",
+    "nearStop": "Altes Rathaus Nürnberg"
+   },
+   {
+    "name": "Bratwursthäusle Nürnberg",
+    "coord": [
+     11.0766541,
+     49.4550003
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Sa 11:00-22:00; Su 11:00-20:00",
+    "website": "https://bratwursthaeuslenuernberg.de/",
+    "osmUrl": "https://www.openstreetmap.org/way/32500103",
+    "nearStop": "Altes Rathaus Nürnberg"
+   },
+   {
+    "name": "Bratwurst Röslein",
+    "coord": [
+     11.0778552,
+     49.4545791
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "11:00-23:00",
+    "website": "https://www.bratwurst-roeslein.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1806697531",
+    "nearStop": "Altes Rathaus Nürnberg"
+   },
+   {
+    "name": "Eglantine",
+    "coord": [
+     11.0770214,
+     49.4558836
+    ],
+    "amenity": "restaurant",
+    "cuisine": "mediterranean;regional",
+    "openingHours": "Mo-Sa 10:30-20:00",
+    "website": "https://eglantine-nuernberg.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1870199781",
+    "nearStop": "Altes Rathaus Nürnberg"
+   },
+   {
+    "name": "Goldenes Posthorn",
+    "coord": [
+     11.0765869,
+     49.4558002
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 11:00-23:00",
+    "website": "https://www.goldenes-posthorn.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/2941182521",
+    "nearStop": "Altes Rathaus Nürnberg"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "10:00",
+    "kind": "walk",
+    "text": "Walk to Nuremberg Transport Museum (736 m)",
+    "minutes": 9
+   },
+   {
+    "time": "10:09",
+    "kind": "visit",
+    "text": "1. Nuremberg Transport Museum",
+    "minutes": 60
+   },
+   {
+    "time": "11:09",
+    "kind": "walk",
+    "text": "Walk to St. Lawrence (1034 m)",
+    "minutes": 12
+   },
+   {
+    "time": "11:21",
+    "kind": "visit",
+    "text": "2. St. Lawrence",
+    "minutes": 15
+   },
+   {
+    "time": "11:36",
+    "kind": "walk",
+    "text": "Walk to Frauenkirche (401 m)",
+    "minutes": 5
+   },
+   {
+    "time": "11:41",
+    "kind": "visit",
+    "text": "3. Frauenkirche",
+    "minutes": 15
+   },
+   {
+    "time": "11:56",
+    "kind": "walk",
+    "text": "Walk to Altes Rathaus Nürnberg (251 m)",
+    "minutes": 3
+   },
+   {
+    "time": "11:59",
+    "kind": "photo",
+    "text": "4. Altes Rathaus Nürnberg – photo stop",
+    "minutes": 10
+   },
+   {
+    "time": "12:09",
+    "kind": "walk",
+    "text": "Walk to St. Sebaldus (217 m)",
+    "minutes": 3
+   },
+   {
+    "time": "12:12",
+    "kind": "visit",
+    "text": "5. St. Sebaldus",
+    "minutes": 15
+   },
+   {
+    "time": "12:27",
+    "kind": "food",
+    "text": "Optional lunch: Wirtshaus Albrecht (bavarian;german)",
+    "minutes": 60
+   },
+   {
+    "time": "13:27",
+    "kind": "walk",
+    "text": "Walk to Albrecht Dürer's House (346 m)",
+    "minutes": 4
+   },
+   {
+    "time": "13:31",
+    "kind": "visit",
+    "text": "6. Albrecht Dürer's House",
+    "minutes": 60
+   },
+   {
+    "time": "14:31",
+    "kind": "walk",
+    "text": "Walk to Nuremberg Castle (417 m)",
+    "minutes": 5
+   },
+   {
+    "time": "14:36",
+    "kind": "photo",
+    "text": "7. Nuremberg Castle – photo stop",
+    "minutes": 60
+   },
+   {
+    "time": "15:36",
+    "kind": "walk",
+    "text": "Walk to St. Egidien (591 m)",
+    "minutes": 7
+   },
+   {
+    "time": "15:43",
+    "kind": "visit",
+    "text": "8. St. Egidien",
+    "minutes": 15
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenStreetMap / Nominatim: Nuremberg, Bavaria, Germany",
+    "url": "https://www.openstreetmap.org/relation/62780",
+    "retrieved": "2026-12-18"
+   },
+   {
+    "label": "OpenStreetMap: Nürnberg Hauptbahnhof station",
+    "url": "https://www.openstreetmap.org/node/4543919208",
+    "retrieved": "2026-12-18"
+   }
+  ],
+  "warnings": [],
+  "routingProvider": "openrouteservice (foot-walking)"
+ }
+}
