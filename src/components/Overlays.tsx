@@ -368,7 +368,14 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
   const budgetText = (() => {
     const fees = t.entryFeesEur;
     const food = t.foodEstimateEur;
-    const base = fees === 0 ? (lang === 'de' ? '€0 Eintritt' : '€0 entry') : `€${Math.round(count(fees, 24))}`;
+    const unchecked = t.unverifiedFees ?? 0;
+    // Never show "€0" when some stops charge entry but their price is unverified.
+    const base =
+      fees === 0
+        ? unchecked
+          ? lang === 'de' ? 'Eintritt vor Ort prüfen' : 'Entry: check on site'
+          : lang === 'de' ? '€0 Eintritt' : '€0 entry'
+        : `€${Math.round(count(fees, 24))}${unchecked ? '+' : ''}`;
     return food ? `${base} + ~€${food[0]}–${food[1]}` : base;
   })();
 
