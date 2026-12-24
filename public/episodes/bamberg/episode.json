@@ -1521,5 +1521,122 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T10:13:12.932Z"
+ "generatedAt": "2026-12-24T10:13:12.932Z",
+ "speech": {
+  "hook": 3.461896,
+  "start": 1.700938,
+  "overview": 1.941042,
+  "stats": 8.075104,
+  "cta": 2.825208,
+  "heads": [
+   4.976104,
+   3.760125,
+   3.927125,
+   3.48675,
+   4.470604,
+   4.926104,
+   3.800542,
+   3.672333
+  ],
+  "facts": [
+   3.415083,
+   3.060667,
+   3.207917,
+   3.372375,
+   3.067167,
+   3.835104,
+   3.767938,
+   4.09175
+  ]
+ },
+ "narration": {
+  "file": "episodes/bamberg/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "Only have one day in Bamberg? Follow this route."
+   },
+   {
+    "startFrame": 129,
+    "text": "We start at Bamberg station."
+   },
+   {
+    "startFrame": 198,
+    "text": "Stop 1: Old Town Hall, 19 minutes on foot."
+   },
+   {
+    "startFrame": 356,
+    "text": "This landmark was built right in the middle of the river."
+   },
+   {
+    "startFrame": 476,
+    "text": "Stop 2: Little Venice, 5 minutes on foot."
+   },
+   {
+    "startFrame": 598,
+    "text": "These riverside houses were once home to fishermen."
+   },
+   {
+    "startFrame": 706,
+    "text": "Stop 3: New Residence, 5 minutes on foot."
+   },
+   {
+    "startFrame": 834,
+    "text": "Its rose garden looks out over the roofs of the town."
+   },
+   {
+    "startFrame": 948,
+    "text": "Stop 4: Old Court, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1062,
+    "text": "It was built on the site of an emperor's palace."
+   },
+   {
+    "startFrame": 1181,
+    "text": "Stop 5: Bamberg Cathedral, 1 minute on foot."
+   },
+   {
+    "startFrame": 1324,
+    "text": "It holds the only papal grave in Germany."
+   },
+   {
+    "startFrame": 1434,
+    "text": "Stop 6: Upper Parish Church, 5 minutes on foot."
+   },
+   {
+    "startFrame": 1591,
+    "text": "Inside this Gothic church hangs a painting by Tintoretto."
+   },
+   {
+    "startFrame": 1723,
+    "text": "Stop 7: Böttingerhaus, 3 minutes on foot."
+   },
+   {
+    "startFrame": 1847,
+    "text": "One of southern Germany's most important Baroque town houses."
+   },
+   {
+    "startFrame": 1978,
+    "text": "Stop 8: St. Stephen's, 2 minutes on foot."
+   },
+   {
+    "startFrame": 2097,
+    "text": "A pope consecrated the first church here about a thousand years ago."
+   },
+   {
+    "startFrame": 2240,
+    "text": "Here is the complete route."
+   },
+   {
+    "startFrame": 2318,
+    "text": "8 stops, 3.4 km on foot, 5 h 6 min in total."
+   },
+   {
+    "startFrame": 2580,
+    "text": "Save this itinerary for your next Germany trip."
+   }
+  ]
+ }
 }
