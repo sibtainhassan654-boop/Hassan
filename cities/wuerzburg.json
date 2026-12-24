@@ -6,7 +6,7 @@
  ],
  "include": [
   "Q883989",
-  "Q2349038",
+  "Q1394229",
   "Q156316",
   "Q252166",
   "Q220038",
@@ -37,27 +37,27 @@
    },
    "photo": "File:Stifthaug wuerzburg festungsfoto.jpg"
   },
-  "Q2349038": {
-   "name": "Juliusspital",
-   "category": "Hospital and wine estate",
+  "Q1394229": {
+   "name": "Falcon House",
+   "category": "Rococo façade · 1751",
    "kind": "attraction",
-   "fact": "A foundation set up in 1579 by Prince-Bishop Julius Echter. It runs a hospital and Germany's second-largest wine estate.",
+   "fact": "An innkeeper's widow had the stucco Rococo façade added in 1751. Burnt out in 1945, it was rebuilt from old photographs.",
    "factSource": {
-    "label": "Wikipedia (de): Stiftung Juliusspital Würzburg",
-    "url": "https://de.wikipedia.org/wiki/Stiftung_Juliusspital_W%C3%BCrzburg",
+    "label": "Wikipedia (de): Haus zum Falken",
+    "url": "https://de.wikipedia.org/wiki/Haus_zum_Falken",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This old hospital also owns a huge wine estate.",
+   "spokenFact": "An innkeeper's widow ordered this façade in 1751.",
    "coord": [
-    9.93144,
-    49.79758
+    9.93019,
+    49.79492
    ],
    "coordSource": {
-    "label": "Wikipedia (de): Stiftung Juliusspital Würzburg",
-    "url": "https://de.wikipedia.org/wiki/Stiftung_Juliusspital_W%C3%BCrzburg",
+    "label": "Wikipedia (de): Haus zum Falken",
+    "url": "https://de.wikipedia.org/wiki/Haus_zum_Falken",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Juliusspital Stiftung Würzburg 04.JPG"
+   "photo": "File:FalkenhausWuerzburg 2013-06.jpg"
   },
   "Q156316": {
    "name": "Würzburg Residence",
@@ -102,7 +102,7 @@
     "url": "https://de.wikipedia.org/wiki/W%C3%BCrzburger_Dom",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Lange Städte in Deutschland Band 1 Nr. 11.jpg"
+   "photo": "File:St. Killian, Würzburger Dom, as seen from Festung Marienburg 20140112 2.jpg"
   },
   "Q220038": {
    "name": "Marienkapelle",

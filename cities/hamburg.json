@@ -5,7 +5,7 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q564532",
+  "Q542783",
   "Q535443",
   "Q3987",
   "Q661881",
@@ -15,27 +15,27 @@
   "Q674472"
  ],
  "stops": {
-  "Q564532": {
-   "name": "St. James's Church",
-   "category": "Medieval main church",
-   "kind": "church",
-   "fact": "The easternmost of Hamburg's five main churches, and one of the few medieval buildings left in the city centre.",
+  "Q542783": {
+   "name": "Chilehaus",
+   "category": "Brick Expressionism · 1924",
+   "kind": "attraction",
+   "fact": "An office building of 1922 to 1924 by Fritz Höger, a model of Brick Expressionism. Its eastern tip looks like a ship's bow.",
    "factSource": {
-    "label": "Wikipedia (de): Hauptkirche Sankt Jacobi",
-    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Jacobi",
+    "label": "Wikipedia (de): Chilehaus",
+    "url": "https://de.wikipedia.org/wiki/Chilehaus",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This is one of the few medieval buildings left here.",
+   "spokenFact": "Its pointed tip looks like the bow of a ship.",
    "coord": [
-    10.00056,
-    53.55028
+    10.00167,
+    53.54806
    ],
    "coordSource": {
-    "label": "Wikipedia (de): Hauptkirche Sankt Jacobi",
-    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Jacobi",
+    "label": "Wikipedia (de): Chilehaus",
+    "url": "https://de.wikipedia.org/wiki/Chilehaus",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:St. Jacobi (Hamburg-Altstadt).11866.ajb.jpg"
+   "photo": "File:Chilehaus Point.jpg"
   },
   "Q535443": {
    "name": "St. Peter's Church",
