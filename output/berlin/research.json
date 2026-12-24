@@ -3,7 +3,7 @@
   "slug": "berlin",
   "city": "Berlin",
   "cityLocal": "Berlin",
-  "region": "Capital of Germany",
+  "region": "Capital city",
   "language": "en",
   "mode": "classic",
   "length": "one-day",
@@ -1712,7 +1712,7 @@
    52.5173885
   ],
   "displayName": "Berlin",
-  "region": "Capital of Germany",
+  "region": "Capital city",
   "station": {
    "name": "Berlin Hauptbahnhof",
    "coord": [

@@ -1,0 +1,2429 @@
+{
+ "episode": {
+  "slug": "heidelberg",
+  "city": "Heidelberg",
+  "cityLocal": "Heidelberg",
+  "region": "Baden-Württemberg · Germany",
+  "language": "en",
+  "mode": "classic",
+  "length": "one-day",
+  "center": [
+   8.694724,
+   49.4093582
+  ],
+  "bbox": [
+   8.701935,
+   49.409435,
+   8.716763,
+   49.41425
+  ],
+  "tilesPath": "episodes/heidelberg/tiles",
+  "tilesMaxZoom": 14,
+  "glyphsPath": "map-assets/fonts",
+  "stops": [
+   {
+    "id": "Q2113901",
+    "number": 0,
+    "kind": "start",
+    "name": "Providence Church",
+    "localName": "Providence Church",
+    "coord": [
+     8.70194,
+     49.41111
+    ],
+    "category": "Protestant church",
+    "fact": "A Protestant church on the main street. Until 1821 it was the church of Heidelberg's Lutheran community.",
+    "factSource": {
+     "label": "Wikipedia (de): Providenzkirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Providenzkirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This was the city's Lutheran church until 1821.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q2113901",
+    "_photo": {
+     "override": "File:Heidelberg Providenzkirche Turm 2005-07-30.jpeg",
+     "hints": [
+      "Providence Church",
+      "",
+      ""
+     ]
+    }
+   },
+   {
+    "id": "Q2079687",
+    "number": 1,
+    "kind": "sight",
+    "name": "St. Peter's Church",
+    "localName": "St. Peter's Church",
+    "coord": [
+     8.70583,
+     49.40944
+    ],
+    "category": "Oldest church in the old town",
+    "fact": "The oldest church in Heidelberg's old town, and officially the university church since 1896.",
+    "factSource": {
+     "label": "Wikipedia (de): Peterskirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Peterskirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is the oldest church in the old town.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q2079687",
+    "photo": {
+     "file": "episodes/heidelberg/photos/01.jpg",
+     "title": "File:Peterskirche.JPG",
+     "artist": "BishkekRocks",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peterskirche.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q1387313",
+    "number": 2,
+    "kind": "sight",
+    "name": "Student Prison",
+    "localName": "Student Prison",
+    "coord": [
+     8.70669,
+     49.41136
+    ],
+    "category": "Former university prison",
+    "fact": "The university once locked up its own students here. Today it is part of the university museum.",
+    "factSource": {
+     "label": "Wikipedia (de): Studentenkarzer (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The university once locked up its own students here.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q1387313",
+    "photo": {
+     "file": "episodes/heidelberg/photos/02.jpg",
+     "title": "File:Fassade Barockgebäude Augustinergasse Studentenkarzer IMG 1263.jpg",
+     "artist": "Ribax",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fassade_Barockgeb%C3%A4ude_Augustinergasse_Studentenkarzer_IMG_1263.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1707
+    }
+   },
+   {
+    "id": "Q884093",
+    "number": 3,
+    "kind": "sight",
+    "name": "Jesuit Church",
+    "localName": "Jesuit Church",
+    "coord": [
+     8.70778,
+     49.41111
+    ],
+    "category": "Church of the old Jesuit quarter",
+    "fact": "The architectural centre of Heidelberg's former Jesuit quarter. Building work began in 1712.",
+    "factSource": {
+     "label": "Wikipedia (de): Jesuitenkirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It was the heart of the old Jesuit quarter.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q884093"
+   },
+   {
+    "id": "Q1590949",
+    "number": 4,
+    "kind": "sight",
+    "name": "Knight's House",
+    "localName": "Knight's House",
+    "coord": [
+     8.70917,
+     49.41167
+    ],
+    "category": "Oldest surviving town house",
+    "fact": "The oldest surviving residential house in Heidelberg's old town.",
+    "factSource": {
+     "label": "Wikipedia (de): Haus zum Ritter (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is the oldest surviving house in the old town.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q1590949",
+    "photo": {
+     "file": "episodes/heidelberg/photos/04.jpg",
+     "title": "File:Heidelberg-Haus zum Ritter von Norden-20110708.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-Haus_zum_Ritter_von_Norden-20110708.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
+    "id": "Q574702",
+    "number": 5,
+    "kind": "sight",
+    "name": "Church of the Holy Spirit",
+    "localName": "Church of the Holy Spirit",
+    "coord": [
+     8.70944,
+     49.41222
+    ],
+    "category": "Gothic hall church",
+    "fact": "The largest and most important church in Heidelberg: a Gothic hall church of red sandstone on the market square.",
+    "factSource": {
+     "label": "Wikipedia (de): Heiliggeistkirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The city's largest church stands right on the market square.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q574702"
+   },
+   {
+    "id": "Q435416",
+    "number": 6,
+    "kind": "sight",
+    "name": "Old Bridge",
+    "localName": "Old Bridge",
+    "coord": [
+     8.70955,
+     49.41425
+    ],
+    "category": "Sandstone bridge · 1788",
+    "fact": "Built of red sandstone in 1788 under Elector Karl Theodor. It is the ninth bridge on this spot.",
+    "factSource": {
+     "label": "Wikipedia (de): Alte Brücke (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Alte_Br%C3%BCcke_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It is the ninth bridge on this very spot.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q435416",
+    "photo": {
+     "file": "episodes/heidelberg/photos/06.jpg",
+     "title": "File:Alte Brücke Heidelberg.JPG",
+     "artist": "BishkekRocks",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Br%C3%BCcke_Heidelberg.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 628
+    }
+   },
+   {
+    "id": "Q327265",
+    "number": 7,
+    "kind": "sight",
+    "name": "Heidelberg Castle",
+    "localName": "Heidelberg Castle",
+    "coord": [
+     8.716,
+     49.41
+    ],
+    "category": "Famous castle ruin",
+    "fact": "One of the most famous ruins in Germany and the landmark of Heidelberg, built of red Neckar valley sandstone.",
+    "factSource": {
+     "label": "Wikipedia (de): Heidelberger Schloss",
+     "url": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is one of the most famous ruins in Germany.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q327265",
+    "photo": {
+     "file": "episodes/heidelberg/photos/07.jpg",
+     "title": "File:Heidelberg-2726936.jpg",
+     "artist": "Motatcho",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 728
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      8.70194,
+      49.41111
+     ],
+     [
+      8.701935,
+      49.411126
+     ],
+     [
+      8.702095,
+      49.411146
+     ],
+     [
+      8.702109,
+      49.411099
+     ],
+     [
+      8.702587,
+      49.411163
+     ],
+     [
+      8.702923,
+      49.411207
+     ],
+     [
+      8.70363,
+      49.41133
+     ],
+     [
+      8.703726,
+      49.411336
+     ],
+     [
+      8.70462,
+      49.411421
+     ],
+     [
+      8.704741,
+      49.411103
+     ],
+     [
+      8.704839,
+      49.410869
+     ],
+     [
+      8.704926,
+      49.410656
+     ],
+     [
+      8.705119,
+      49.410248
+     ],
+     [
+      8.705254,
+      49.410195
+     ],
+     [
+      8.705331,
+      49.410095
+     ],
+     [
+      8.705526,
+      49.409743
+     ],
+     [
+      8.705597,
+      49.409567
+     ],
+     [
+      8.705589,
+      49.409495
+     ],
+     [
+      8.705589,
+      49.409477
+     ],
+     [
+      8.705591,
+      49.409435
+     ],
+     [
+      8.705817,
+      49.409443
+     ],
+     [
+      8.705825,
+      49.409446
+     ],
+     [
+      8.70583,
+      49.40944
+     ]
+    ],
+    "distanceM": 455.3,
+    "durationS": 327.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      8.70583,
+      49.40944
+     ],
+     [
+      8.705825,
+      49.409446
+     ],
+     [
+      8.705857,
+      49.409458
+     ],
+     [
+      8.706123,
+      49.409466
+     ],
+     [
+      8.706369,
+      49.409457
+     ],
+     [
+      8.70637,
+      49.409502
+     ],
+     [
+      8.70637,
+      49.409509
+     ],
+     [
+      8.706371,
+      49.409573
+     ],
+     [
+      8.706444,
+      49.409574
+     ],
+     [
+      8.706401,
+      49.409669
+     ],
+     [
+      8.707335,
+      49.409844
+     ],
+     [
+      8.707322,
+      49.409886
+     ],
+     [
+      8.707318,
+      49.409898
+     ],
+     [
+      8.707295,
+      49.409965
+     ],
+     [
+      8.70727,
+      49.410041
+     ],
+     [
+      8.707226,
+      49.41019
+     ],
+     [
+      8.707219,
+      49.410215
+     ],
+     [
+      8.70718,
+      49.410321
+     ],
+     [
+      8.707174,
+      49.410348
+     ],
+     [
+      8.70709,
+      49.41043
+     ],
+     [
+      8.70708,
+      49.410459
+     ],
+     [
+      8.707074,
+      49.410474
+     ],
+     [
+      8.707061,
+      49.410511
+     ],
+     [
+      8.707014,
+      49.410641
+     ],
+     [
+      8.707002,
+      49.410673
+     ],
+     [
+      8.706994,
+      49.410694
+     ],
+     [
+      8.706974,
+      49.41075
+     ],
+     [
+      8.706907,
+      49.410936
+     ],
+     [
+      8.70683,
+      49.411146
+     ],
+     [
+      8.706818,
+      49.411181
+     ],
+     [
+      8.706756,
+      49.411387
+     ],
+     [
+      8.706713,
+      49.411381
+     ],
+     [
+      8.70669,
+      49.41136
+     ]
+    ],
+    "distanceM": 320,
+    "durationS": 230.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      8.70669,
+      49.41136
+     ],
+     [
+      8.706713,
+      49.411381
+     ],
+     [
+      8.706756,
+      49.411387
+     ],
+     [
+      8.706818,
+      49.411181
+     ],
+     [
+      8.70683,
+      49.411146
+     ],
+     [
+      8.706877,
+      49.411152
+     ],
+     [
+      8.706935,
+      49.411159
+     ],
+     [
+      8.707431,
+      49.411218
+     ],
+     [
+      8.707435,
+      49.41116
+     ],
+     [
+      8.707441,
+      49.411092
+     ],
+     [
+      8.707552,
+      49.411099
+     ],
+     [
+      8.707585,
+      49.411096
+     ],
+     [
+      8.707584,
+      49.411106
+     ],
+     [
+      8.707676,
+      49.41111
+     ],
+     [
+      8.707768,
+      49.411113
+     ],
+     [
+      8.707769,
+      49.411102
+     ],
+     [
+      8.707782,
+      49.411105
+     ],
+     [
+      8.70778,
+      49.41111
+     ]
+    ],
+    "distanceM": 115.8,
+    "durationS": 83.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      8.70778,
+      49.41111
+     ],
+     [
+      8.707782,
+      49.411105
+     ],
+     [
+      8.707804,
+      49.411108
+     ],
+     [
+      8.7079,
+      49.411102
+     ],
+     [
+      8.707884,
+      49.411214
+     ],
+     [
+      8.707888,
+      49.41126
+     ],
+     [
+      8.707851,
+      49.411278
+     ],
+     [
+      8.707727,
+      49.41127
+     ],
+     [
+      8.707737,
+      49.411287
+     ],
+     [
+      8.708619,
+      49.411328
+     ],
+     [
+      8.708615,
+      49.411368
+     ],
+     [
+      8.708565,
+      49.411757
+     ],
+     [
+      8.709008,
+      49.411781
+     ],
+     [
+      8.709031,
+      49.411659
+     ],
+     [
+      8.70917,
+      49.41167
+     ]
+    ],
+    "distanceM": 198.1,
+    "durationS": 142.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      8.70917,
+      49.41167
+     ],
+     [
+      8.709031,
+      49.411659
+     ],
+     [
+      8.709008,
+      49.411781
+     ],
+     [
+      8.709004,
+      49.411827
+     ],
+     [
+      8.7092,
+      49.411836
+     ],
+     [
+      8.709197,
+      49.411869
+     ],
+     [
+      8.709272,
+      49.411875
+     ],
+     [
+      8.709254,
+      49.411978
+     ],
+     [
+      8.709215,
+      49.411994
+     ],
+     [
+      8.709202,
+      49.41213
+     ],
+     [
+      8.709241,
+      49.412185
+     ],
+     [
+      8.709341,
+      49.412188
+     ],
+     [
+      8.70934,
+      49.412207
+     ],
+     [
+      8.709357,
+      49.412207
+     ],
+     [
+      8.709359,
+      49.412188
+     ],
+     [
+      8.709419,
+      49.41219
+     ],
+     [
+      8.70943,
+      49.412205
+     ],
+     [
+      8.709432,
+      49.412205
+     ],
+     [
+      8.70944,
+      49.41222
+     ]
+    ],
+    "distanceM": 97.9,
+    "durationS": 70.5,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      8.70944,
+      49.41222
+     ],
+     [
+      8.709432,
+      49.412205
+     ],
+     [
+      8.709488,
+      49.412193
+     ],
+     [
+      8.709501,
+      49.412209
+     ],
+     [
+      8.709501,
+      49.412193
+     ],
+     [
+      8.709546,
+      49.412194
+     ],
+     [
+      8.709546,
+      49.412208
+     ],
+     [
+      8.709671,
+      49.412198
+     ],
+     [
+      8.709654,
+      49.412276
+     ],
+     [
+      8.709651,
+      49.412302
+     ],
+     [
+      8.709645,
+      49.412331
+     ],
+     [
+      8.709601,
+      49.412732
+     ],
+     [
+      8.709574,
+      49.413153
+     ],
+     [
+      8.709583,
+      49.413208
+     ],
+     [
+      8.709595,
+      49.413291
+     ],
+     [
+      8.709593,
+      49.413354
+     ],
+     [
+      8.709592,
+      49.413373
+     ],
+     [
+      8.709553,
+      49.41425
+     ],
+     [
+      8.70955,
+      49.41425
+     ]
+    ],
+    "distanceM": 250.5,
+    "durationS": 180.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      8.70955,
+      49.41425
+     ],
+     [
+      8.709553,
+      49.41425
+     ],
+     [
+      8.709592,
+      49.413373
+     ],
+     [
+      8.709593,
+      49.413354
+     ],
+     [
+      8.709595,
+      49.413291
+     ],
+     [
+      8.709583,
+      49.413208
+     ],
+     [
+      8.709574,
+      49.413153
+     ],
+     [
+      8.709601,
+      49.412732
+     ],
+     [
+      8.709645,
+      49.412331
+     ],
+     [
+      8.709651,
+      49.412302
+     ],
+     [
+      8.709654,
+      49.412276
+     ],
+     [
+      8.710139,
+      49.41229
+     ],
+     [
+      8.710647,
+      49.412362
+     ],
+     [
+      8.710783,
+      49.412005
+     ],
+     [
+      8.711568,
+      49.412157
+     ],
+     [
+      8.711584,
+      49.41212
+     ],
+     [
+      8.711606,
+      49.412062
+     ],
+     [
+      8.711879,
+      49.411695
+     ],
+     [
+      8.71187,
+      49.411692
+     ],
+     [
+      8.711937,
+      49.411576
+     ],
+     [
+      8.711951,
+      49.411508
+     ],
+     [
+      8.71201,
+      49.411497
+     ],
+     [
+      8.712083,
+      49.411435
+     ],
+     [
+      8.712305,
+      49.411145
+     ],
+     [
+      8.712414,
+      49.411048
+     ],
+     [
+      8.712459,
+      49.41103
+     ],
+     [
+      8.712547,
+      49.411008
+     ],
+     [
+      8.712648,
+      49.411008
+     ],
+     [
+      8.71298,
+      49.411063
+     ],
+     [
+      8.713385,
+      49.411107
+     ],
+     [
+      8.714463,
+      49.411348
+     ],
+     [
+      8.715627,
+      49.41191
+     ],
+     [
+      8.715702,
+      49.411873
+     ],
+     [
+      8.715794,
+      49.411746
+     ],
+     [
+      8.715724,
+      49.4117
+     ],
+     [
+      8.715782,
+      49.411549
+     ],
+     [
+      8.716105,
+      49.411113
+     ],
+     [
+      8.716293,
+      49.41091
+     ],
+     [
+      8.716398,
+      49.410872
+     ],
+     [
+      8.716449,
+      49.41087
+     ],
+     [
+      8.716497,
+      49.410894
+     ],
+     [
+      8.7167,
+      49.410861
+     ],
+     [
+      8.716763,
+      49.410827
+     ],
+     [
+      8.716737,
+      49.410797
+     ],
+     [
+      8.716735,
+      49.410702
+     ],
+     [
+      8.716668,
+      49.410589
+     ],
+     [
+      8.716643,
+      49.410189
+     ],
+     [
+      8.716637,
+      49.410173
+     ],
+     [
+      8.716619,
+      49.410113
+     ],
+     [
+      8.716595,
+      49.410098
+     ],
+     [
+      8.716362,
+      49.410055
+     ],
+     [
+      8.715999,
+      49.410003
+     ],
+     [
+      8.716,
+      49.41
+     ]
+    ],
+    "distanceM": 1088.9,
+    "durationS": 784,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "totals": {
+   "stops": 7,
+   "distanceM": 2526.5,
+   "walkMinutes": 30,
+   "visitMinutes": 195,
+   "tripMinutes": 285,
+   "entryFeesEur": 0,
+   "unverifiedFees": 7,
+   "foodEstimateEur": [
+    20,
+    35
+   ]
+  },
+  "strings": {
+   "hook": "Only have one day in Heidelberg? Follow this route.",
+   "title": "Walking Route",
+   "subtitle": "",
+   "cta": "Save this itinerary for your next Germany trip.",
+   "start": "Start",
+   "stop": "Stop",
+   "walked": "Walked",
+   "minutes": "min",
+   "free": "Free entry",
+   "paid": "Entry",
+   "unknownEntry": "Check entry on site",
+   "visit": "Visit",
+   "summaryTitle": "Heidelberg in one day",
+   "totalStops": "Stops",
+   "totalDistance": "Distance",
+   "walkingTime": "Walking time",
+   "tripDuration": "Total trip",
+   "budget": "Budget",
+   "photoSpots": "Best photo spots",
+   "routeOverview": "The complete route",
+   "day": "Day",
+   "feesNote": "Only verified entry fees.",
+   "foodNote": "Food: rough estimate."
+  },
+  "attribution": {
+   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+   "routing": "Routes: openrouteservice",
+   "photos": "Photos: Wikimedia Commons"
+  },
+  "targetSeconds": 75,
+  "generatedAt": "2026-12-24T13:32:14.461Z"
+ },
+ "research": {
+  "place": {
+   "name": "Heidelberg",
+   "nameLocal": "Heidelberg",
+   "displayName": "Heidelberg, Baden-Württemberg, Germany",
+   "center": [
+    8.694724,
+    49.4093582
+   ],
+   "bbox": [
+    8.5731788,
+    49.3520029,
+    8.7939863,
+    49.4596927
+   ],
+   "region": "Baden-Württemberg",
+   "state": "Baden-Württemberg",
+   "wikidata": "Q2966",
+   "osm": {
+    "type": "relation",
+    "id": 62487
+   },
+   "population": 155756
+  },
+  "centre": [
+   8.694724,
+   49.4093582
+  ],
+  "displayName": "Heidelberg",
+  "region": "Baden-Württemberg · Germany",
+  "station": {
+   "name": "Heidelberg Hauptbahnhof",
+   "coord": [
+    8.6754223,
+    49.4034737
+   ],
+   "osm": "node/2820941790",
+   "wikidata": "Q467998",
+   "usedAsStart": false,
+   "walkToCentreM": 2537
+  },
+  "candidates": [],
+  "stops": [
+   {
+    "id": "Q2113901",
+    "number": 0,
+    "kind": "start",
+    "name": "Providence Church",
+    "localName": "Providence Church",
+    "coord": [
+     8.70194,
+     49.41111
+    ],
+    "category": "Protestant church",
+    "fact": "A Protestant church on the main street. Until 1821 it was the church of Heidelberg's Lutheran community.",
+    "factSource": {
+     "label": "Wikipedia (de): Providenzkirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Providenzkirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This was the city's Lutheran church until 1821.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q2113901",
+    "_photo": {
+     "override": "File:Heidelberg Providenzkirche Turm 2005-07-30.jpeg",
+     "hints": [
+      "Providence Church",
+      "",
+      ""
+     ]
+    }
+   },
+   {
+    "id": "Q2079687",
+    "number": 1,
+    "kind": "sight",
+    "name": "St. Peter's Church",
+    "localName": "St. Peter's Church",
+    "coord": [
+     8.70583,
+     49.40944
+    ],
+    "category": "Oldest church in the old town",
+    "fact": "The oldest church in Heidelberg's old town, and officially the university church since 1896.",
+    "factSource": {
+     "label": "Wikipedia (de): Peterskirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Peterskirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is the oldest church in the old town.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q2079687",
+    "photo": {
+     "file": "episodes/heidelberg/photos/01.jpg",
+     "title": "File:Peterskirche.JPG",
+     "artist": "BishkekRocks",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peterskirche.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q1387313",
+    "number": 2,
+    "kind": "sight",
+    "name": "Student Prison",
+    "localName": "Student Prison",
+    "coord": [
+     8.70669,
+     49.41136
+    ],
+    "category": "Former university prison",
+    "fact": "The university once locked up its own students here. Today it is part of the university museum.",
+    "factSource": {
+     "label": "Wikipedia (de): Studentenkarzer (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The university once locked up its own students here.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q1387313",
+    "photo": {
+     "file": "episodes/heidelberg/photos/02.jpg",
+     "title": "File:Fassade Barockgebäude Augustinergasse Studentenkarzer IMG 1263.jpg",
+     "artist": "Ribax",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fassade_Barockgeb%C3%A4ude_Augustinergasse_Studentenkarzer_IMG_1263.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1707
+    }
+   },
+   {
+    "id": "Q884093",
+    "number": 3,
+    "kind": "sight",
+    "name": "Jesuit Church",
+    "localName": "Jesuit Church",
+    "coord": [
+     8.70778,
+     49.41111
+    ],
+    "category": "Church of the old Jesuit quarter",
+    "fact": "The architectural centre of Heidelberg's former Jesuit quarter. Building work began in 1712.",
+    "factSource": {
+     "label": "Wikipedia (de): Jesuitenkirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It was the heart of the old Jesuit quarter.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q884093"
+   },
+   {
+    "id": "Q1590949",
+    "number": 4,
+    "kind": "sight",
+    "name": "Knight's House",
+    "localName": "Knight's House",
+    "coord": [
+     8.70917,
+     49.41167
+    ],
+    "category": "Oldest surviving town house",
+    "fact": "The oldest surviving residential house in Heidelberg's old town.",
+    "factSource": {
+     "label": "Wikipedia (de): Haus zum Ritter (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is the oldest surviving house in the old town.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q1590949",
+    "photo": {
+     "file": "episodes/heidelberg/photos/04.jpg",
+     "title": "File:Heidelberg-Haus zum Ritter von Norden-20110708.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-Haus_zum_Ritter_von_Norden-20110708.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
+    "id": "Q574702",
+    "number": 5,
+    "kind": "sight",
+    "name": "Church of the Holy Spirit",
+    "localName": "Church of the Holy Spirit",
+    "coord": [
+     8.70944,
+     49.41222
+    ],
+    "category": "Gothic hall church",
+    "fact": "The largest and most important church in Heidelberg: a Gothic hall church of red sandstone on the market square.",
+    "factSource": {
+     "label": "Wikipedia (de): Heiliggeistkirche (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The city's largest church stands right on the market square.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q574702"
+   },
+   {
+    "id": "Q435416",
+    "number": 6,
+    "kind": "sight",
+    "name": "Old Bridge",
+    "localName": "Old Bridge",
+    "coord": [
+     8.70955,
+     49.41425
+    ],
+    "category": "Sandstone bridge · 1788",
+    "fact": "Built of red sandstone in 1788 under Elector Karl Theodor. It is the ninth bridge on this spot.",
+    "factSource": {
+     "label": "Wikipedia (de): Alte Brücke (Heidelberg)",
+     "url": "https://de.wikipedia.org/wiki/Alte_Br%C3%BCcke_(Heidelberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It is the ninth bridge on this very spot.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q435416",
+    "photo": {
+     "file": "episodes/heidelberg/photos/06.jpg",
+     "title": "File:Alte Brücke Heidelberg.JPG",
+     "artist": "BishkekRocks",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Br%C3%BCcke_Heidelberg.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 628
+    }
+   },
+   {
+    "id": "Q327265",
+    "number": 7,
+    "kind": "sight",
+    "name": "Heidelberg Castle",
+    "localName": "Heidelberg Castle",
+    "coord": [
+     8.716,
+     49.41
+    ],
+    "category": "Famous castle ruin",
+    "fact": "One of the most famous ruins in Germany and the landmark of Heidelberg, built of red Neckar valley sandstone.",
+    "factSource": {
+     "label": "Wikipedia (de): Heidelberger Schloss",
+     "url": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is one of the most famous ruins in Germany.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q327265",
+    "photo": {
+     "file": "episodes/heidelberg/photos/07.jpg",
+     "title": "File:Heidelberg-2726936.jpg",
+     "artist": "Motatcho",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 728
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      8.70194,
+      49.41111
+     ],
+     [
+      8.701935,
+      49.411126
+     ],
+     [
+      8.702095,
+      49.411146
+     ],
+     [
+      8.702109,
+      49.411099
+     ],
+     [
+      8.702587,
+      49.411163
+     ],
+     [
+      8.702923,
+      49.411207
+     ],
+     [
+      8.70363,
+      49.41133
+     ],
+     [
+      8.703726,
+      49.411336
+     ],
+     [
+      8.70462,
+      49.411421
+     ],
+     [
+      8.704741,
+      49.411103
+     ],
+     [
+      8.704839,
+      49.410869
+     ],
+     [
+      8.704926,
+      49.410656
+     ],
+     [
+      8.705119,
+      49.410248
+     ],
+     [
+      8.705254,
+      49.410195
+     ],
+     [
+      8.705331,
+      49.410095
+     ],
+     [
+      8.705526,
+      49.409743
+     ],
+     [
+      8.705597,
+      49.409567
+     ],
+     [
+      8.705589,
+      49.409495
+     ],
+     [
+      8.705589,
+      49.409477
+     ],
+     [
+      8.705591,
+      49.409435
+     ],
+     [
+      8.705817,
+      49.409443
+     ],
+     [
+      8.705825,
+      49.409446
+     ],
+     [
+      8.70583,
+      49.40944
+     ]
+    ],
+    "distanceM": 455.3,
+    "durationS": 327.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      8.70583,
+      49.40944
+     ],
+     [
+      8.705825,
+      49.409446
+     ],
+     [
+      8.705857,
+      49.409458
+     ],
+     [
+      8.706123,
+      49.409466
+     ],
+     [
+      8.706369,
+      49.409457
+     ],
+     [
+      8.70637,
+      49.409502
+     ],
+     [
+      8.70637,
+      49.409509
+     ],
+     [
+      8.706371,
+      49.409573
+     ],
+     [
+      8.706444,
+      49.409574
+     ],
+     [
+      8.706401,
+      49.409669
+     ],
+     [
+      8.707335,
+      49.409844
+     ],
+     [
+      8.707322,
+      49.409886
+     ],
+     [
+      8.707318,
+      49.409898
+     ],
+     [
+      8.707295,
+      49.409965
+     ],
+     [
+      8.70727,
+      49.410041
+     ],
+     [
+      8.707226,
+      49.41019
+     ],
+     [
+      8.707219,
+      49.410215
+     ],
+     [
+      8.70718,
+      49.410321
+     ],
+     [
+      8.707174,
+      49.410348
+     ],
+     [
+      8.70709,
+      49.41043
+     ],
+     [
+      8.70708,
+      49.410459
+     ],
+     [
+      8.707074,
+      49.410474
+     ],
+     [
+      8.707061,
+      49.410511
+     ],
+     [
+      8.707014,
+      49.410641
+     ],
+     [
+      8.707002,
+      49.410673
+     ],
+     [
+      8.706994,
+      49.410694
+     ],
+     [
+      8.706974,
+      49.41075
+     ],
+     [
+      8.706907,
+      49.410936
+     ],
+     [
+      8.70683,
+      49.411146
+     ],
+     [
+      8.706818,
+      49.411181
+     ],
+     [
+      8.706756,
+      49.411387
+     ],
+     [
+      8.706713,
+      49.411381
+     ],
+     [
+      8.70669,
+      49.41136
+     ]
+    ],
+    "distanceM": 320,
+    "durationS": 230.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      8.70669,
+      49.41136
+     ],
+     [
+      8.706713,
+      49.411381
+     ],
+     [
+      8.706756,
+      49.411387
+     ],
+     [
+      8.706818,
+      49.411181
+     ],
+     [
+      8.70683,
+      49.411146
+     ],
+     [
+      8.706877,
+      49.411152
+     ],
+     [
+      8.706935,
+      49.411159
+     ],
+     [
+      8.707431,
+      49.411218
+     ],
+     [
+      8.707435,
+      49.41116
+     ],
+     [
+      8.707441,
+      49.411092
+     ],
+     [
+      8.707552,
+      49.411099
+     ],
+     [
+      8.707585,
+      49.411096
+     ],
+     [
+      8.707584,
+      49.411106
+     ],
+     [
+      8.707676,
+      49.41111
+     ],
+     [
+      8.707768,
+      49.411113
+     ],
+     [
+      8.707769,
+      49.411102
+     ],
+     [
+      8.707782,
+      49.411105
+     ],
+     [
+      8.70778,
+      49.41111
+     ]
+    ],
+    "distanceM": 115.8,
+    "durationS": 83.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      8.70778,
+      49.41111
+     ],
+     [
+      8.707782,
+      49.411105
+     ],
+     [
+      8.707804,
+      49.411108
+     ],
+     [
+      8.7079,
+      49.411102
+     ],
+     [
+      8.707884,
+      49.411214
+     ],
+     [
+      8.707888,
+      49.41126
+     ],
+     [
+      8.707851,
+      49.411278
+     ],
+     [
+      8.707727,
+      49.41127
+     ],
+     [
+      8.707737,
+      49.411287
+     ],
+     [
+      8.708619,
+      49.411328
+     ],
+     [
+      8.708615,
+      49.411368
+     ],
+     [
+      8.708565,
+      49.411757
+     ],
+     [
+      8.709008,
+      49.411781
+     ],
+     [
+      8.709031,
+      49.411659
+     ],
+     [
+      8.70917,
+      49.41167
+     ]
+    ],
+    "distanceM": 198.1,
+    "durationS": 142.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      8.70917,
+      49.41167
+     ],
+     [
+      8.709031,
+      49.411659
+     ],
+     [
+      8.709008,
+      49.411781
+     ],
+     [
+      8.709004,
+      49.411827
+     ],
+     [
+      8.7092,
+      49.411836
+     ],
+     [
+      8.709197,
+      49.411869
+     ],
+     [
+      8.709272,
+      49.411875
+     ],
+     [
+      8.709254,
+      49.411978
+     ],
+     [
+      8.709215,
+      49.411994
+     ],
+     [
+      8.709202,
+      49.41213
+     ],
+     [
+      8.709241,
+      49.412185
+     ],
+     [
+      8.709341,
+      49.412188
+     ],
+     [
+      8.70934,
+      49.412207
+     ],
+     [
+      8.709357,
+      49.412207
+     ],
+     [
+      8.709359,
+      49.412188
+     ],
+     [
+      8.709419,
+      49.41219
+     ],
+     [
+      8.70943,
+      49.412205
+     ],
+     [
+      8.709432,
+      49.412205
+     ],
+     [
+      8.70944,
+      49.41222
+     ]
+    ],
+    "distanceM": 97.9,
+    "durationS": 70.5,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      8.70944,
+      49.41222
+     ],
+     [
+      8.709432,
+      49.412205
+     ],
+     [
+      8.709488,
+      49.412193
+     ],
+     [
+      8.709501,
+      49.412209
+     ],
+     [
+      8.709501,
+      49.412193
+     ],
+     [
+      8.709546,
+      49.412194
+     ],
+     [
+      8.709546,
+      49.412208
+     ],
+     [
+      8.709671,
+      49.412198
+     ],
+     [
+      8.709654,
+      49.412276
+     ],
+     [
+      8.709651,
+      49.412302
+     ],
+     [
+      8.709645,
+      49.412331
+     ],
+     [
+      8.709601,
+      49.412732
+     ],
+     [
+      8.709574,
+      49.413153
+     ],
+     [
+      8.709583,
+      49.413208
+     ],
+     [
+      8.709595,
+      49.413291
+     ],
+     [
+      8.709593,
+      49.413354
+     ],
+     [
+      8.709592,
+      49.413373
+     ],
+     [
+      8.709553,
+      49.41425
+     ],
+     [
+      8.70955,
+      49.41425
+     ]
+    ],
+    "distanceM": 250.5,
+    "durationS": 180.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      8.70955,
+      49.41425
+     ],
+     [
+      8.709553,
+      49.41425
+     ],
+     [
+      8.709592,
+      49.413373
+     ],
+     [
+      8.709593,
+      49.413354
+     ],
+     [
+      8.709595,
+      49.413291
+     ],
+     [
+      8.709583,
+      49.413208
+     ],
+     [
+      8.709574,
+      49.413153
+     ],
+     [
+      8.709601,
+      49.412732
+     ],
+     [
+      8.709645,
+      49.412331
+     ],
+     [
+      8.709651,
+      49.412302
+     ],
+     [
+      8.709654,
+      49.412276
+     ],
+     [
+      8.710139,
+      49.41229
+     ],
+     [
+      8.710647,
+      49.412362
+     ],
+     [
+      8.710783,
+      49.412005
+     ],
+     [
+      8.711568,
+      49.412157
+     ],
+     [
+      8.711584,
+      49.41212
+     ],
+     [
+      8.711606,
+      49.412062
+     ],
+     [
+      8.711879,
+      49.411695
+     ],
+     [
+      8.71187,
+      49.411692
+     ],
+     [
+      8.711937,
+      49.411576
+     ],
+     [
+      8.711951,
+      49.411508
+     ],
+     [
+      8.71201,
+      49.411497
+     ],
+     [
+      8.712083,
+      49.411435
+     ],
+     [
+      8.712305,
+      49.411145
+     ],
+     [
+      8.712414,
+      49.411048
+     ],
+     [
+      8.712459,
+      49.41103
+     ],
+     [
+      8.712547,
+      49.411008
+     ],
+     [
+      8.712648,
+      49.411008
+     ],
+     [
+      8.71298,
+      49.411063
+     ],
+     [
+      8.713385,
+      49.411107
+     ],
+     [
+      8.714463,
+      49.411348
+     ],
+     [
+      8.715627,
+      49.41191
+     ],
+     [
+      8.715702,
+      49.411873
+     ],
+     [
+      8.715794,
+      49.411746
+     ],
+     [
+      8.715724,
+      49.4117
+     ],
+     [
+      8.715782,
+      49.411549
+     ],
+     [
+      8.716105,
+      49.411113
+     ],
+     [
+      8.716293,
+      49.41091
+     ],
+     [
+      8.716398,
+      49.410872
+     ],
+     [
+      8.716449,
+      49.41087
+     ],
+     [
+      8.716497,
+      49.410894
+     ],
+     [
+      8.7167,
+      49.410861
+     ],
+     [
+      8.716763,
+      49.410827
+     ],
+     [
+      8.716737,
+      49.410797
+     ],
+     [
+      8.716735,
+      49.410702
+     ],
+     [
+      8.716668,
+      49.410589
+     ],
+     [
+      8.716643,
+      49.410189
+     ],
+     [
+      8.716637,
+      49.410173
+     ],
+     [
+      8.716619,
+      49.410113
+     ],
+     [
+      8.716595,
+      49.410098
+     ],
+     [
+      8.716362,
+      49.410055
+     ],
+     [
+      8.715999,
+      49.410003
+     ],
+     [
+      8.716,
+      49.41
+     ]
+    ],
+    "distanceM": 1088.9,
+    "durationS": 784,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "food": [
+   {
+    "name": "Palmbräu Gasse",
+    "coord": [
+     8.7087974,
+     49.411875
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Mo-Th 11:30-01:00, Fr-Sa 11:30-03:00, Su 11:30-03:00",
+    "website": "https://palmbraeugasse.de",
+    "osmUrl": "https://www.openstreetmap.org/node/1101923490",
+    "nearStop": "Knight's House"
+   },
+   {
+    "name": "Panno",
+    "coord": [
+     8.7102152,
+     49.4112852
+    ],
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "openingHours": "Mo-Fr 10:00-17:30; Sa-Su 12:00-17:00",
+    "website": "https://instagram.com/pannonica_hd",
+    "osmUrl": "https://www.openstreetmap.org/node/2702692863",
+    "nearStop": "Knight's House"
+   },
+   {
+    "name": "Schnookeloch",
+    "coord": [
+     8.7089355,
+     49.4129241
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Mo-Su 11:30-24:00",
+    "website": "https://www.schnookeloch-heidelberg.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1029513830",
+    "nearStop": "Knight's House"
+   },
+   {
+    "name": "Wirtshaus zum Spreisel",
+    "coord": [
+     8.7091392,
+     49.4130878
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Mo-Fr 17:00-24:00; Sa,Su 12:00-24:00",
+    "website": "https://www.wirtshaus-zum-spreisel.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1040998783",
+    "nearStop": "Knight's House"
+   },
+   {
+    "name": "Wirtshaus zum Nepomuk",
+    "coord": [
+     8.7098944,
+     49.4131445
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Mo-Fr 17:30-24:00, Sa-Su 11:00-24:00",
+    "website": "https://www.hotel-zur-alten-bruecke.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/4956460840",
+    "nearStop": "Knight's House"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "10:00",
+    "kind": "walk",
+    "text": "Walk to St. Peter's Church (455 m)",
+    "minutes": 5
+   },
+   {
+    "time": "10:05",
+    "kind": "visit",
+    "text": "1. St. Peter's Church",
+    "minutes": 15
+   },
+   {
+    "time": "10:20",
+    "kind": "walk",
+    "text": "Walk to Student Prison (320 m)",
+    "minutes": 4
+   },
+   {
+    "time": "10:24",
+    "kind": "visit",
+    "text": "2. Student Prison",
+    "minutes": 60
+   },
+   {
+    "time": "11:24",
+    "kind": "walk",
+    "text": "Walk to Jesuit Church (116 m)",
+    "minutes": 1
+   },
+   {
+    "time": "11:25",
+    "kind": "visit",
+    "text": "3. Jesuit Church",
+    "minutes": 15
+   },
+   {
+    "time": "11:40",
+    "kind": "walk",
+    "text": "Walk to Knight's House (198 m)",
+    "minutes": 2
+   },
+   {
+    "time": "11:42",
+    "kind": "visit",
+    "text": "4. Knight's House",
+    "minutes": 15
+   },
+   {
+    "time": "11:57",
+    "kind": "walk",
+    "text": "Walk to Church of the Holy Spirit (98 m)",
+    "minutes": 1
+   },
+   {
+    "time": "11:58",
+    "kind": "visit",
+    "text": "5. Church of the Holy Spirit",
+    "minutes": 15
+   },
+   {
+    "time": "12:13",
+    "kind": "walk",
+    "text": "Walk to Old Bridge (251 m)",
+    "minutes": 3
+   },
+   {
+    "time": "12:16",
+    "kind": "photo",
+    "text": "6. Old Bridge – photo stop",
+    "minutes": 15
+   },
+   {
+    "time": "12:31",
+    "kind": "food",
+    "text": "Optional lunch: Palmbräu Gasse (german)",
+    "minutes": 60
+   },
+   {
+    "time": "13:31",
+    "kind": "walk",
+    "text": "Walk to Heidelberg Castle (1089 m)",
+    "minutes": 13
+   },
+   {
+    "time": "13:44",
+    "kind": "photo",
+    "text": "7. Heidelberg Castle – photo stop",
+    "minutes": 60
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenStreetMap / Nominatim: Heidelberg, Baden-Württemberg, Germany",
+    "url": "https://www.openstreetmap.org/relation/62487",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "OpenStreetMap: Heidelberg Hauptbahnhof station",
+    "url": "https://www.openstreetmap.org/node/2820941790",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Providenzkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Providenzkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Peterskirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Peterskirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Studentenkarzer (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Jesuitenkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Heiliggeistkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Haus zum Ritter (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Alte Brücke (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Br%C3%BCcke_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Heidelberger Schloss",
+    "url": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+    "retrieved": "2026-12-24"
+   }
+  ],
+  "warnings": [
+   "Station is 2.5 km from the centre – starting at the first sight instead (take a bus/taxi).",
+   "No freely licensed photo found for \"Jesuit Church\" – card shows no photo.",
+   "No freely licensed photo found for \"Church of the Holy Spirit\" – card shows no photo."
+  ],
+  "routingProvider": "openrouteservice (foot-walking)"
+ }
+}

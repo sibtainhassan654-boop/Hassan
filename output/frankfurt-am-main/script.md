@@ -3,15 +3,23 @@
 | Time | Line |
 |---|---|
 | 00:00. | Only have one day in Frankfurt am Main? Follow this route. |
-| 00:03. | We start at Frankfurt Hauptbahnhof station. |
-| 00:06. | Stop 1: Old Opera House, 17 minutes on foot. Built as an opera house from 1873 to 1880, destroyed in an air raid in 1944 and reopened after rebuilding ended in 1981. |
-| 00:13. | Stop 2: Eschenheim Tower, 9 minutes on foot. A gate tower of the medieval city wall, built in the early 15th century and preserved almost entirely in its original state. |
-| 00:21. | Stop 3: Hauptwache, 5 minutes on foot. A Baroque guardhouse built in 1729–30. It was taken down for the underground station and reopened in 1968. |
-| 00:28. | Stop 4: Goethe House, 4 minutes on foot. The Goethe family lived here until 1795. The house was destroyed in the Second World War and faithfully rebuilt. |
-| 00:35. | Stop 5: St. Paul's Church, 4 minutes on foot. The first freely elected parliament for all of Germany met here in 1848 and 1849. |
-| 00:41. | Stop 6: Römer, 4 minutes on foot. Frankfurt's town hall since the 15th century. Its stepped-gable front is one of the city's landmarks. |
-| 00:48. | Stop 7: Frankfurt Cathedral, 4 minutes on foot. The former election and coronation church of the Holy Roman emperors, and the city's largest church building. |
-| 00:55. | Stop 8: Iron Footbridge, 6 minutes on foot. A footbridge over the River Main since 1868. Blown up in the last days of the Second World War, it was rebuilt in 1946. |
-| 01:02. | Here is the complete route. |
-| 01:05. | 8 stops, 4.4 km on foot, about 53 min of walking and 4 h 33 min in total. |
-| 01:12. | Save this itinerary for your next Germany trip. |
+| 00:04. | We start at Frankfurt am Main's main railway station. |
+| 00:09. | Stop 1: Old Opera House. |
+| 00:12. | Bombed in 1944, it stood as a ruin for decades. |
+| 00:17. | Stop 2: Eschenheim Tower. |
+| 00:20. | This medieval gate tower is almost entirely original. |
+| 00:24. | Stop 3: Hauptwache. |
+| 00:27. | This old guardhouse was taken down for the underground, then rebuilt. |
+| 00:31. | Stop 4: Goethe House. |
+| 00:34. | The Goethe family lived here until 1795. |
+| 00:38. | Stop 5: St. Paul's Church. |
+| 00:41. | Germany's first freely elected parliament met here. |
+| 00:44. | Stop 6: Römer. |
+| 00:47. | This has been the town hall since the 15th century. |
+| 00:51. | Stop 7: Frankfurt Cathedral. |
+| 00:54. | Holy Roman emperors were crowned here. |
+| 00:57. | Stop 8: Iron Footbridge. |
+| 01:00. | People have crossed the Main here on foot since 1868. |
+| 01:04. | Here is the complete route. |
+| 01:06. | 8 stops, 4.4 km on foot, 4 h 33 min in total. |
+| 01:14. | Save this itinerary for your next Germany trip. |

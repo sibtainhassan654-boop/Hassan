@@ -58,7 +58,7 @@ export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, s
     <AbsoluteFill>
       <div style={{position: 'absolute', top: 250, left: 80, right: 80, opacity: out}}>
         <Eyebrow style={{opacity: inP, transform: `translateY(${(1 - inP) * 20}px)`}}>
-          {data.region} · Germany
+          {data.region.replace(/ · Germany$/, '')} · Germany
         </Eyebrow>
         <div
           style={{
