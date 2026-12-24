@@ -2,7 +2,7 @@
 
 | Time | Line |
 |---|---|
-| 00:00. | Only have one day in Hannover? Follow this route. |
+| 00:00. | This looks like a palace, but it is a town hall. |
 | 00:03. | We start at Hannover Hauptbahnhof station. |
 | 00:06. | Stop 1: Hannover Opera House, 7 minutes on foot. Home of opera, ballet and concerts of the Lower Saxony State Theatre in Hannover. |
 | 00:13. | Stop 2: Old Town Hall, 6 minutes on foot. The city's first town hall and its oldest secular building, in North German Brick Gothic style. |

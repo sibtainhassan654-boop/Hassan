@@ -1,0 +1,1401 @@
+{
+ "slug": "stuttgart",
+ "city": "Stuttgart",
+ "cityLocal": "Stuttgart",
+ "region": "Baden-Württemberg · Germany",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  9.1800132,
+  48.7784485
+ ],
+ "bbox": [
+  9.17775,
+  48.776186,
+  9.18688,
+  48.786029
+ ],
+ "tilesPath": "episodes/stuttgart/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q613766",
+   "number": 0,
+   "kind": "start",
+   "name": "Stuttgart Hauptbahnhof",
+   "coord": [
+    9.1833959,
+    48.7856099
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 1635698272
+   }
+  },
+  {
+   "id": "Q17128255",
+   "number": 1,
+   "kind": "sight",
+   "name": "State Theatre",
+   "localName": "State Theatre",
+   "coord": [
+    9.185,
+    48.78028
+   ],
+   "category": "Opera and ballet",
+   "fact": "Home of the Stuttgart State Opera and the Stuttgart Ballet, in a theatre built from 1909 to 1912.",
+   "factSource": {
+    "label": "Wikipedia (de): Württembergische Staatstheater Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/W%C3%BCrttembergische_Staatstheater_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the home of the Stuttgart Ballet.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q17128255",
+   "photo": {
+    "file": "episodes/stuttgart/photos/01.jpg",
+    "title": "File:Stuttgart Staatsoper.jpg",
+    "artist": "Photo: Andreas Praefcke",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stuttgart_Staatsoper.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 759
+   }
+  },
+  {
+   "id": "Q14917275",
+   "number": 2,
+   "kind": "sight",
+   "name": "Staatsgalerie",
+   "localName": "Staatsgalerie",
+   "coord": [
+    9.18688,
+    48.78023
+   ],
+   "category": "Major art museum",
+   "fact": "One of the most important art collections in Germany. Its first building opened in 1843.",
+   "factSource": {
+    "label": "Wikipedia (de): Staatsgalerie Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Staatsgalerie_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of Germany's most important art collections.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q14917275",
+   "photo": {
+    "file": "episodes/stuttgart/photos/02.jpg",
+    "title": "File:Alte Staatsgalerie Stuttgart 2013 02.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Staatsgalerie_Stuttgart_2013_02.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 850
+   }
+  },
+  {
+   "id": "Q695076",
+   "number": 3,
+   "kind": "sight",
+   "name": "New Palace",
+   "localName": "New Palace",
+   "coord": [
+    9.18194,
+    48.77806
+   ],
+   "category": "Baroque palace · 1807",
+   "fact": "The former residence of the dukes and kings of Württemberg, begun in 1746 and completed in 1807.",
+   "factSource": {
+    "label": "Wikipedia (de): Neues Schloss Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The kings of Württemberg once lived here.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q695076",
+   "photo": {
+    "file": "episodes/stuttgart/photos/03.jpg",
+    "title": "File:Neues Schloss Schlossplatz Stuttgart 2015 03.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatz_Stuttgart_2015_03.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 619
+   }
+  },
+  {
+   "id": "Q1901036",
+   "number": 4,
+   "kind": "sight",
+   "name": "Market Hall",
+   "localName": "Market Hall",
+   "coord": [
+    9.17944,
+    48.77627
+   ],
+   "category": "Food hall since 1914",
+   "fact": "A market hall opened in 1914. Today it is an upmarket food market.",
+   "factSource": {
+    "label": "Wikipedia (de): Markthalle Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Markthalle_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This food hall opened in 1914.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q1901036"
+  },
+  {
+   "id": "Q871198",
+   "number": 5,
+   "kind": "sight",
+   "name": "Schillerplatz",
+   "localName": "Schillerplatz",
+   "coord": [
+    9.17847,
+    48.77716
+   ],
+   "category": "Square of the poet Schiller",
+   "fact": "A square named after the poet Friedrich Schiller. His monument has stood in the middle since 1839.",
+   "factSource": {
+    "label": "Wikipedia (de): Schillerplatz (Stuttgart)",
+    "url": "https://de.wikipedia.org/wiki/Schillerplatz_(Stuttgart)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The poet Schiller has stood here since 1839.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q871198",
+   "photo": {
+    "file": "episodes/stuttgart/photos/05.jpg",
+    "title": "File:Schillerplatz und Stiftskirche Stuttgart 2013 Panorama.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schillerplatz_und_Stiftskirche_Stuttgart_2013_Panorama.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 551
+   }
+  },
+  {
+   "id": "Q384841",
+   "number": 6,
+   "kind": "sight",
+   "name": "Old Castle",
+   "localName": "Old Castle",
+   "coord": [
+    9.17917,
+    48.77722
+   ],
+   "category": "Former moated castle",
+   "fact": "A moated castle from its beginnings around 1200 until the 18th century.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Schloss Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Altes_Schloss_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This was once a castle surrounded by water.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q384841",
+   "photo": {
+    "file": "episodes/stuttgart/photos/06.jpg",
+    "title": "File:Aerial image of the Old Castle Stuttgart (view from the east).jpg",
+    "artist": "Carsten Steger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Old_Castle_Stuttgart_(view_from_the_east).jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1012
+   }
+  },
+  {
+   "id": "Q242067",
+   "number": 7,
+   "kind": "sight",
+   "name": "Schlossplatz",
+   "localName": "Schlossplatz",
+   "coord": [
+    9.17991,
+    48.77855
+   ],
+   "category": "Largest central square",
+   "fact": "The largest square in the centre of Stuttgart, in front of the New Palace.",
+   "factSource": {
+    "label": "Wikipedia (de): Schlossplatz (Stuttgart)",
+    "url": "https://de.wikipedia.org/wiki/Schlossplatz_(Stuttgart)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the largest square in the city centre.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q242067"
+  },
+  {
+   "id": "Q317398",
+   "number": 8,
+   "kind": "sight",
+   "name": "Kunstmuseum",
+   "localName": "Kunstmuseum",
+   "coord": [
+    9.17775,
+    48.77827
+   ],
+   "category": "Art museum · 2005",
+   "fact": "An art museum opened in March 2005, with works from the 19th century to the present.",
+   "factSource": {
+    "label": "Wikipedia (de): Kunstmuseum Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Kunstmuseum_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This art museum opened in 2005.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q317398",
+   "photo": {
+    "file": "episodes/stuttgart/photos/08.jpg",
+    "title": "File:Kunstmuseum Stuttgart 2013 01.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Stuttgart_2013_01.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 850
+   }
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     9.1833959,
+     48.7856099
+    ],
+    [
+     9.182345,
+     48.786029
+    ],
+    [
+     9.181851,
+     48.785492
+    ],
+    [
+     9.181754,
+     48.785393
+    ],
+    [
+     9.181601,
+     48.785377
+    ],
+    [
+     9.181569,
+     48.785387
+    ],
+    [
+     9.181472,
+     48.785526
+    ],
+    [
+     9.181265,
+     48.785481
+    ],
+    [
+     9.181164,
+     48.785389
+    ],
+    [
+     9.181046,
+     48.785302
+    ],
+    [
+     9.181002,
+     48.785288
+    ],
+    [
+     9.180895,
+     48.785321
+    ],
+    [
+     9.180705,
+     48.785375
+    ],
+    [
+     9.180555,
+     48.785399
+    ],
+    [
+     9.180472,
+     48.785391
+    ],
+    [
+     9.18031,
+     48.785214
+    ],
+    [
+     9.18006,
+     48.785049
+    ],
+    [
+     9.179865,
+     48.784748
+    ],
+    [
+     9.179714,
+     48.78461
+    ],
+    [
+     9.179421,
+     48.784371
+    ],
+    [
+     9.179311,
+     48.784314
+    ],
+    [
+     9.17927,
+     48.784262
+    ],
+    [
+     9.179271,
+     48.784184
+    ],
+    [
+     9.179305,
+     48.78414
+    ],
+    [
+     9.179434,
+     48.784074
+    ],
+    [
+     9.180095,
+     48.783768
+    ],
+    [
+     9.180314,
+     48.78372
+    ],
+    [
+     9.180475,
+     48.783645
+    ],
+    [
+     9.180378,
+     48.783544
+    ],
+    [
+     9.180282,
+     48.783443
+    ],
+    [
+     9.180232,
+     48.783394
+    ],
+    [
+     9.180273,
+     48.783329
+    ],
+    [
+     9.180308,
+     48.783273
+    ],
+    [
+     9.180519,
+     48.783188
+    ],
+    [
+     9.180499,
+     48.783167
+    ],
+    [
+     9.180487,
+     48.783155
+    ],
+    [
+     9.180482,
+     48.783149
+    ],
+    [
+     9.180646,
+     48.783081
+    ],
+    [
+     9.180759,
+     48.783034
+    ],
+    [
+     9.181028,
+     48.782908
+    ],
+    [
+     9.181136,
+     48.782865
+    ],
+    [
+     9.181782,
+     48.782607
+    ],
+    [
+     9.181891,
+     48.782564
+    ],
+    [
+     9.18194,
+     48.782547
+    ],
+    [
+     9.182132,
+     48.782481
+    ],
+    [
+     9.182412,
+     48.782381
+    ],
+    [
+     9.182559,
+     48.782362
+    ],
+    [
+     9.182612,
+     48.782339
+    ],
+    [
+     9.182652,
+     48.782286
+    ],
+    [
+     9.18271,
+     48.782211
+    ],
+    [
+     9.182754,
+     48.782084
+    ],
+    [
+     9.182837,
+     48.782016
+    ],
+    [
+     9.182946,
+     48.781964
+    ],
+    [
+     9.183057,
+     48.781945
+    ],
+    [
+     9.183182,
+     48.781946
+    ],
+    [
+     9.183275,
+     48.781977
+    ],
+    [
+     9.183375,
+     48.78208
+    ],
+    [
+     9.183722,
+     48.781976
+    ],
+    [
+     9.183606,
+     48.781826
+    ],
+    [
+     9.183595,
+     48.781767
+    ],
+    [
+     9.184048,
+     48.781652
+    ],
+    [
+     9.184131,
+     48.781592
+    ],
+    [
+     9.184198,
+     48.781512
+    ],
+    [
+     9.184227,
+     48.781434
+    ],
+    [
+     9.18423,
+     48.781337
+    ],
+    [
+     9.184188,
+     48.781262
+    ],
+    [
+     9.184121,
+     48.781143
+    ],
+    [
+     9.184342,
+     48.781097
+    ],
+    [
+     9.184414,
+     48.781138
+    ],
+    [
+     9.185074,
+     48.780931
+    ],
+    [
+     9.185296,
+     48.780826
+    ],
+    [
+     9.185669,
+     48.780713
+    ],
+    [
+     9.185816,
+     48.780693
+    ],
+    [
+     9.185783,
+     48.780646
+    ],
+    [
+     9.185444,
+     48.780148
+    ],
+    [
+     9.185,
+     48.78028
+    ]
+   ],
+   "distanceM": 1168.7,
+   "durationS": 841.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     9.185,
+     48.78028
+    ],
+    [
+     9.185444,
+     48.780148
+    ],
+    [
+     9.185783,
+     48.780646
+    ],
+    [
+     9.185816,
+     48.780693
+    ],
+    [
+     9.185863,
+     48.780678
+    ],
+    [
+     9.18586,
+     48.780757
+    ],
+    [
+     9.186094,
+     48.781155
+    ],
+    [
+     9.18618,
+     48.781124
+    ],
+    [
+     9.186209,
+     48.781115
+    ],
+    [
+     9.186631,
+     48.780982
+    ],
+    [
+     9.186754,
+     48.780946
+    ],
+    [
+     9.186795,
+     48.780935
+    ],
+    [
+     9.186625,
+     48.780689
+    ],
+    [
+     9.186577,
+     48.780621
+    ],
+    [
+     9.186505,
+     48.780514
+    ],
+    [
+     9.186472,
+     48.78047
+    ],
+    [
+     9.186674,
+     48.780411
+    ],
+    [
+     9.186797,
+     48.780375
+    ],
+    [
+     9.186766,
+     48.780329
+    ],
+    [
+     9.18676,
+     48.780309
+    ],
+    [
+     9.186736,
+     48.780278
+    ],
+    [
+     9.18688,
+     48.78023
+    ]
+   ],
+   "distanceM": 278.1,
+   "durationS": 200.2,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     9.18688,
+     48.78023
+    ],
+    [
+     9.186736,
+     48.780278
+    ],
+    [
+     9.18676,
+     48.780309
+    ],
+    [
+     9.186555,
+     48.78028
+    ],
+    [
+     9.186493,
+     48.780299
+    ],
+    [
+     9.186481,
+     48.780281
+    ],
+    [
+     9.186279,
+     48.779989
+    ],
+    [
+     9.186164,
+     48.780022
+    ],
+    [
+     9.185639,
+     48.779253
+    ],
+    [
+     9.185438,
+     48.778953
+    ],
+    [
+     9.185489,
+     48.778938
+    ],
+    [
+     9.185412,
+     48.778822
+    ],
+    [
+     9.185354,
+     48.778838
+    ],
+    [
+     9.185207,
+     48.778612
+    ],
+    [
+     9.184891,
+     48.778159
+    ],
+    [
+     9.184744,
+     48.778197
+    ],
+    [
+     9.184651,
+     48.778221
+    ],
+    [
+     9.184525,
+     48.778254
+    ],
+    [
+     9.184441,
+     48.778275
+    ],
+    [
+     9.184301,
+     48.778306
+    ],
+    [
+     9.184117,
+     48.778127
+    ],
+    [
+     9.183814,
+     48.777941
+    ],
+    [
+     9.18314,
+     48.777648
+    ],
+    [
+     9.183013,
+     48.777679
+    ],
+    [
+     9.182911,
+     48.777709
+    ],
+    [
+     9.182883,
+     48.777717
+    ],
+    [
+     9.182774,
+     48.777837
+    ],
+    [
+     9.182488,
+     48.777922
+    ],
+    [
+     9.182467,
+     48.777892
+    ],
+    [
+     9.182375,
+     48.777919
+    ],
+    [
+     9.182317,
+     48.777835
+    ],
+    [
+     9.182305,
+     48.777838
+    ],
+    [
+     9.182289,
+     48.777843
+    ],
+    [
+     9.182264,
+     48.77785
+    ],
+    [
+     9.182285,
+     48.777882
+    ],
+    [
+     9.182297,
+     48.777899
+    ],
+    [
+     9.182313,
+     48.777922
+    ],
+    [
+     9.182277,
+     48.777933
+    ],
+    [
+     9.18194,
+     48.77806
+    ]
+   ],
+   "distanceM": 562.9,
+   "durationS": 405.2,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     9.18194,
+     48.77806
+    ],
+    [
+     9.182277,
+     48.777933
+    ],
+    [
+     9.182313,
+     48.777922
+    ],
+    [
+     9.182297,
+     48.777899
+    ],
+    [
+     9.182285,
+     48.777882
+    ],
+    [
+     9.182264,
+     48.77785
+    ],
+    [
+     9.182289,
+     48.777843
+    ],
+    [
+     9.182305,
+     48.777838
+    ],
+    [
+     9.182317,
+     48.777835
+    ],
+    [
+     9.182256,
+     48.777746
+    ],
+    [
+     9.182347,
+     48.777719
+    ],
+    [
+     9.182328,
+     48.77769
+    ],
+    [
+     9.182618,
+     48.777609
+    ],
+    [
+     9.182089,
+     48.777353
+    ],
+    [
+     9.181909,
+     48.777266
+    ],
+    [
+     9.181873,
+     48.777204
+    ],
+    [
+     9.181788,
+     48.777141
+    ],
+    [
+     9.181723,
+     48.777063
+    ],
+    [
+     9.181631,
+     48.776927
+    ],
+    [
+     9.181589,
+     48.776864
+    ],
+    [
+     9.181546,
+     48.776803
+    ],
+    [
+     9.180797,
+     48.777014
+    ],
+    [
+     9.180689,
+     48.777044
+    ],
+    [
+     9.180591,
+     48.777069
+    ],
+    [
+     9.180125,
+     48.776389
+    ],
+    [
+     9.180105,
+     48.77636
+    ],
+    [
+     9.180061,
+     48.776353
+    ],
+    [
+     9.180018,
+     48.776288
+    ],
+    [
+     9.179962,
+     48.77619
+    ],
+    [
+     9.179959,
+     48.776186
+    ],
+    [
+     9.179476,
+     48.776324
+    ],
+    [
+     9.17944,
+     48.77627
+    ]
+   ],
+   "distanceM": 407.9,
+   "durationS": 293.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     9.17944,
+     48.77627
+    ],
+    [
+     9.179476,
+     48.776324
+    ],
+    [
+     9.179007,
+     48.776459
+    ],
+    [
+     9.178922,
+     48.77649
+    ],
+    [
+     9.178993,
+     48.776561
+    ],
+    [
+     9.179026,
+     48.776594
+    ],
+    [
+     9.178984,
+     48.776641
+    ],
+    [
+     9.178707,
+     48.776813
+    ],
+    [
+     9.178615,
+     48.776898
+    ],
+    [
+     9.178599,
+     48.776978
+    ],
+    [
+     9.178503,
+     48.777022
+    ],
+    [
+     9.178364,
+     48.777087
+    ],
+    [
+     9.178451,
+     48.777169
+    ],
+    [
+     9.17847,
+     48.77716
+    ]
+   ],
+   "distanceM": 145.1,
+   "durationS": 104.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     9.17847,
+     48.77716
+    ],
+    [
+     9.178451,
+     48.777169
+    ],
+    [
+     9.17857,
+     48.77728
+    ],
+    [
+     9.178682,
+     48.777243
+    ],
+    [
+     9.178733,
+     48.777219
+    ],
+    [
+     9.178791,
+     48.777271
+    ],
+    [
+     9.178831,
+     48.777254
+    ],
+    [
+     9.178847,
+     48.777268
+    ],
+    [
+     9.178833,
+     48.777274
+    ],
+    [
+     9.178776,
+     48.777299
+    ],
+    [
+     9.178744,
+     48.777314
+    ],
+    [
+     9.178615,
+     48.777194
+    ],
+    [
+     9.178647,
+     48.777178
+    ],
+    [
+     9.179009,
+     48.777271
+    ],
+    [
+     9.179135,
+     48.777212
+    ],
+    [
+     9.179156,
+     48.777239
+    ],
+    [
+     9.179179,
+     48.77723
+    ],
+    [
+     9.17917,
+     48.77722
+    ]
+   ],
+   "distanceM": 115.2,
+   "durationS": 82.9,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     9.17917,
+     48.77722
+    ],
+    [
+     9.179179,
+     48.77723
+    ],
+    [
+     9.179156,
+     48.777239
+    ],
+    [
+     9.179272,
+     48.777356
+    ],
+    [
+     9.179141,
+     48.777411
+    ],
+    [
+     9.179216,
+     48.777589
+    ],
+    [
+     9.17926,
+     48.777676
+    ],
+    [
+     9.179288,
+     48.777729
+    ],
+    [
+     9.17932,
+     48.77778
+    ],
+    [
+     9.179443,
+     48.777971
+    ],
+    [
+     9.179515,
+     48.778083
+    ],
+    [
+     9.179571,
+     48.778171
+    ],
+    [
+     9.179603,
+     48.77822
+    ],
+    [
+     9.179726,
+     48.778212
+    ],
+    [
+     9.179798,
+     48.778239
+    ],
+    [
+     9.179843,
+     48.778285
+    ],
+    [
+     9.179847,
+     48.778348
+    ],
+    [
+     9.17991,
+     48.778443
+    ],
+    [
+     9.179968,
+     48.778532
+    ],
+    [
+     9.179968,
+     48.778532
+    ],
+    [
+     9.17991,
+     48.77855
+    ]
+   ],
+   "distanceM": 177.3,
+   "durationS": 127.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     9.17991,
+     48.77855
+    ],
+    [
+     9.179968,
+     48.778532
+    ],
+    [
+     9.179968,
+     48.778532
+    ],
+    [
+     9.17991,
+     48.778443
+    ],
+    [
+     9.179847,
+     48.778348
+    ],
+    [
+     9.179843,
+     48.778285
+    ],
+    [
+     9.179798,
+     48.778239
+    ],
+    [
+     9.179726,
+     48.778212
+    ],
+    [
+     9.179603,
+     48.77822
+    ],
+    [
+     9.179571,
+     48.778171
+    ],
+    [
+     9.179515,
+     48.778083
+    ],
+    [
+     9.179085,
+     48.778207
+    ],
+    [
+     9.178702,
+     48.778317
+    ],
+    [
+     9.178677,
+     48.778325
+    ],
+    [
+     9.178637,
+     48.778287
+    ],
+    [
+     9.178513,
+     48.77825
+    ],
+    [
+     9.178198,
+     48.778358
+    ],
+    [
+     9.178156,
+     48.778318
+    ],
+    [
+     9.178108,
+     48.778272
+    ],
+    [
+     9.17796,
+     48.778333
+    ],
+    [
+     9.177858,
+     48.778377
+    ],
+    [
+     9.17775,
+     48.77827
+    ]
+   ],
+   "distanceM": 210.5,
+   "durationS": 151.6,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 3065.7000000000003,
+  "walkMinutes": 37,
+  "visitMinutes": 300,
+  "tripMinutes": 397,
+  "entryFeesEur": 0,
+  "unverifiedFees": 8,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "This was once a castle surrounded by water.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Stuttgart in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T16:40:07.241Z"
+}

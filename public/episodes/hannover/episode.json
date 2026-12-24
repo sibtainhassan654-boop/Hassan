@@ -1088,7 +1088,7 @@
   ]
  },
  "strings": {
-  "hook": "Only have one day in Hannover? Follow this route.",
+  "hook": "This looks like a palace, but it is a town hall.",
   "title": "Walking Route",
   "subtitle": "",
   "cta": "Save this itinerary for your next Germany trip.",
@@ -1118,5 +1118,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T15:11:07.983Z"
+ "generatedAt": "2026-12-24T16:09:30.704Z"
 }

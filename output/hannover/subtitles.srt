@@ -1,6 +1,6 @@
 1
 00:00:00,600 --> 00:00:03,600
-Only have one day in Hannover? Follow this route.
+This looks like a palace, but it is a town hall.
 
 2
 00:00:03,720 --> 00:00:06,000

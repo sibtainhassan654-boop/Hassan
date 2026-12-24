@@ -1,0 +1,1349 @@
+{
+ "slug": "dresden",
+ "city": "Dresden",
+ "cityLocal": "Dresden",
+ "region": "Saxony · Germany",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  13.7381437,
+  51.0493286
+ ],
+ "bbox": [
+  13.732068,
+  51.03998,
+  13.741628,
+  51.05811
+ ],
+ "tilesPath": "episodes/dresden/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q704354",
+   "number": 0,
+   "kind": "start",
+   "name": "Dresden Hbf",
+   "coord": [
+    13.7320768,
+    51.0402452
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 25397500
+   }
+  },
+  {
+   "id": "Q301607",
+   "number": 1,
+   "kind": "sight",
+   "name": "Church of the Holy Cross",
+   "localName": "Church of the Holy Cross",
+   "coord": [
+    13.73936,
+    51.04878
+   ],
+   "category": "Main Protestant church",
+   "fact": "Dresden's main Protestant church on the Altmarkt, and the home of the Dresden Kreuzchor choir.",
+   "factSource": {
+    "label": "Wikipedia (de): Kreuzkirche (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the home of a famous Dresden choir.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q301607",
+   "photo": {
+    "file": "episodes/dresden/photos/01.jpg",
+    "title": "File:Dresden Kreuzkirche 2008.jpg",
+    "artist": "Jynto (talk)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_Kreuzkirche_2008.jpg",
+    "attributionRequired": false,
+    "width": 1280,
+    "height": 1733,
+    "focusY": 8
+   }
+  },
+  {
+   "id": "Q157229",
+   "number": 2,
+   "kind": "sight",
+   "name": "Frauenkirche",
+   "localName": "Frauenkirche",
+   "coord": [
+    13.74157,
+    51.05188
+   ],
+   "category": "Baroque domed church",
+   "fact": "A 91-metre domed church built from 1726 to 1743. Destroyed in 1945, it was rebuilt between 1993 and 2005.",
+   "factSource": {
+    "label": "Wikipedia (de): Frauenkirche (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Destroyed in 1945, it stood in ruins until the 1990s.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q157229",
+   "photo": {
+    "file": "episodes/dresden/photos/02.jpg",
+    "title": "File:20120914210DR Dresden Neumarkt Frauenkirche von Süden.jpg",
+    "artist": "Jörg Blobelt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120914210DR_Dresden_Neumarkt_Frauenkirche_von_S%C3%BCden.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1059
+   }
+  },
+  {
+   "id": "Q25711",
+   "number": 3,
+   "kind": "sight",
+   "name": "Brühl's Terrace",
+   "localName": "Brühl's Terrace",
+   "coord": [
+    13.74019,
+    51.05342
+   ],
+   "category": "Terrace above the Elbe",
+   "fact": "A 500-metre terrace along the River Elbe, also known as the Balcony of Europe.",
+   "factSource": {
+    "label": "Wikipedia (de): Brühlsche Terrasse",
+    "url": "https://de.wikipedia.org/wiki/Br%C3%BChlsche_Terrasse",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "People call this terrace the Balcony of Europe.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q25711"
+  },
+  {
+   "id": "Q513214",
+   "number": 4,
+   "kind": "sight",
+   "name": "Procession of Princes",
+   "localName": "Procession of Princes",
+   "coord": [
+    13.73918,
+    51.05268
+   ],
+   "category": "Porcelain wall picture",
+   "fact": "A 102-metre picture on around 23,000 Meissen porcelain tiles, regarded as the largest porcelain wall picture in the world.",
+   "factSource": {
+    "label": "Wikipedia (de): Fürstenzug",
+    "url": "https://de.wikipedia.org/wiki/F%C3%BCrstenzug",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This giant picture is made of 23 thousand porcelain tiles.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q513214",
+   "photo": {
+    "file": "episodes/dresden/photos/04.jpg",
+    "title": "File:Fürstenzug in der Augustusstraße in Dresden...IMG 7478OB1.JPG",
+    "artist": "Kora27",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F%C3%BCrstenzug_in_der_Augustusstra%C3%9Fe_in_Dresden...IMG_7478OB1.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 667
+   }
+  },
+  {
+   "id": "Q167314",
+   "number": 5,
+   "kind": "sight",
+   "name": "Dresden Castle",
+   "localName": "Dresden Castle",
+   "coord": [
+    13.73692,
+    51.05274
+   ],
+   "category": "Royal palace",
+   "fact": "The former main residence of the electors and kings of Saxony. It was begun in 1548 and completed in 1901.",
+   "factSource": {
+    "label": "Wikipedia (de): Residenzschloss Dresden",
+    "url": "https://de.wikipedia.org/wiki/Residenzschloss_Dresden",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The kings of Saxony once lived here.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q167314",
+   "photo": {
+    "file": "episodes/dresden/photos/05.jpg",
+    "title": "File:DD-Schloss-gp.jpg",
+    "artist": "User:Kolossos",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DD-Schloss-gp.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 760
+   }
+  },
+  {
+   "id": "Q155107",
+   "number": 6,
+   "kind": "sight",
+   "name": "Zwinger",
+   "localName": "Zwinger",
+   "coord": [
+    13.73389,
+    51.05306
+   ],
+   "category": "Baroque palace complex",
+   "fact": "A Baroque complex for court festivities and collections, built from 1711 to 1728 under Augustus the Strong.",
+   "factSource": {
+    "label": "Wikipedia (de): Zwinger (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Zwinger_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Augustus the Strong built this for his court festivities.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q155107",
+   "photo": {
+    "file": "episodes/dresden/photos/06.jpg",
+    "title": "File:Dresden Germany Zwinger-01.jpg",
+    "artist": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_Germany_Zwinger-01.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 749
+   }
+  },
+  {
+   "id": "Q127097",
+   "number": 7,
+   "kind": "sight",
+   "name": "Semperoper",
+   "localName": "Semperoper",
+   "coord": [
+    13.73517,
+    51.05451
+   ],
+   "category": "Opera house · 1878",
+   "fact": "The home of the Dresden State Opera, built from 1871 to 1878 by the architect Gottfried Semper, after whom it is named.",
+   "factSource": {
+    "label": "Wikipedia (de): Semperoper",
+    "url": "https://de.wikipedia.org/wiki/Semperoper",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is named after its architect, Gottfried Semper.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q127097",
+   "photo": {
+    "file": "episodes/dresden/photos/07.jpg",
+    "title": "File:Semperoper at night.jpg",
+    "artist": "Sebastian Terfloth User:Sese_Ingolstadt",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semperoper_at_night.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 954
+   }
+  },
+  {
+   "id": "Q558537",
+   "number": 8,
+   "kind": "sight",
+   "name": "Golden Rider",
+   "localName": "Golden Rider",
+   "coord": [
+    13.74135,
+    51.05811
+   ],
+   "category": "Baroque statue · 1736",
+   "fact": "A statue of Augustus the Strong, Elector of Saxony and King of Poland, shown as a Roman emperor on a rearing horse.",
+   "factSource": {
+    "label": "Wikipedia (de): Goldener Reiter (Reiterstandbild)",
+    "url": "https://de.wikipedia.org/wiki/Goldener_Reiter_(Reiterstandbild)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It shows Augustus the Strong as a Roman emperor.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q558537"
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     13.7320768,
+     51.0402452
+    ],
+    [
+     13.732068,
+     51.040234
+    ],
+    [
+     13.732402,
+     51.040127
+    ],
+    [
+     13.732447,
+     51.040112
+    ],
+    [
+     13.732568,
+     51.040073
+    ],
+    [
+     13.73269,
+     51.040033
+    ],
+    [
+     13.732856,
+     51.03998
+    ],
+    [
+     13.733031,
+     51.040193
+    ],
+    [
+     13.733065,
+     51.040233
+    ],
+    [
+     13.733206,
+     51.040405
+    ],
+    [
+     13.733268,
+     51.04048
+    ],
+    [
+     13.733336,
+     51.040574
+    ],
+    [
+     13.733415,
+     51.040682
+    ],
+    [
+     13.733478,
+     51.04077
+    ],
+    [
+     13.733521,
+     51.040829
+    ],
+    [
+     13.733863,
+     51.040929
+    ],
+    [
+     13.734124,
+     51.041126
+    ],
+    [
+     13.734178,
+     51.04116
+    ],
+    [
+     13.734218,
+     51.041169
+    ],
+    [
+     13.734582,
+     51.041955
+    ],
+    [
+     13.734596,
+     51.041985
+    ],
+    [
+     13.734651,
+     51.042101
+    ],
+    [
+     13.734692,
+     51.042189
+    ],
+    [
+     13.734865,
+     51.042557
+    ],
+    [
+     13.734976,
+     51.042572
+    ],
+    [
+     13.735115,
+     51.042876
+    ],
+    [
+     13.735514,
+     51.043748
+    ],
+    [
+     13.735846,
+     51.044473
+    ],
+    [
+     13.735953,
+     51.044706
+    ],
+    [
+     13.735968,
+     51.044777
+    ],
+    [
+     13.73601,
+     51.044864
+    ],
+    [
+     13.736244,
+     51.045372
+    ],
+    [
+     13.736389,
+     51.045675
+    ],
+    [
+     13.73655,
+     51.046018
+    ],
+    [
+     13.736628,
+     51.046192
+    ],
+    [
+     13.736894,
+     51.046792
+    ],
+    [
+     13.736858,
+     51.046933
+    ],
+    [
+     13.73699,
+     51.047072
+    ],
+    [
+     13.736987,
+     51.047129
+    ],
+    [
+     13.738365,
+     51.047126
+    ],
+    [
+     13.738365,
+     51.047165
+    ],
+    [
+     13.73864,
+     51.047309
+    ],
+    [
+     13.73866,
+     51.047345
+    ],
+    [
+     13.738647,
+     51.0476
+    ],
+    [
+     13.73865,
+     51.047871
+    ],
+    [
+     13.738724,
+     51.048404
+    ],
+    [
+     13.7386,
+     51.048415
+    ],
+    [
+     13.738635,
+     51.048589
+    ],
+    [
+     13.738671,
+     51.048817
+    ],
+    [
+     13.738695,
+     51.049073
+    ],
+    [
+     13.738844,
+     51.04902
+    ],
+    [
+     13.739233,
+     51.04898
+    ],
+    [
+     13.739222,
+     51.048937
+    ],
+    [
+     13.73936,
+     51.04878
+    ]
+   ],
+   "distanceM": 1302,
+   "durationS": 937.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     13.73936,
+     51.04878
+    ],
+    [
+     13.739222,
+     51.048937
+    ],
+    [
+     13.739233,
+     51.04898
+    ],
+    [
+     13.73966,
+     51.048925
+    ],
+    [
+     13.73988,
+     51.048795
+    ],
+    [
+     13.740033,
+     51.048753
+    ],
+    [
+     13.740177,
+     51.048991
+    ],
+    [
+     13.740393,
+     51.049238
+    ],
+    [
+     13.740623,
+     51.049793
+    ],
+    [
+     13.740643,
+     51.049869
+    ],
+    [
+     13.740696,
+     51.050014
+    ],
+    [
+     13.740711,
+     51.050053
+    ],
+    [
+     13.740618,
+     51.05007
+    ],
+    [
+     13.740615,
+     51.050134
+    ],
+    [
+     13.74058,
+     51.05014
+    ],
+    [
+     13.740693,
+     51.050426
+    ],
+    [
+     13.740688,
+     51.050455
+    ],
+    [
+     13.740868,
+     51.050529
+    ],
+    [
+     13.740886,
+     51.05055
+    ],
+    [
+     13.74075,
+     51.050683
+    ],
+    [
+     13.740828,
+     51.050716
+    ],
+    [
+     13.740789,
+     51.050757
+    ],
+    [
+     13.740636,
+     51.051071
+    ],
+    [
+     13.74101,
+     51.051332
+    ],
+    [
+     13.741051,
+     51.051352
+    ],
+    [
+     13.741628,
+     51.051642
+    ],
+    [
+     13.741509,
+     51.051655
+    ],
+    [
+     13.74157,
+     51.05188
+    ]
+   ],
+   "distanceM": 459.9,
+   "durationS": 331.1,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     13.74157,
+     51.05188
+    ],
+    [
+     13.741509,
+     51.051655
+    ],
+    [
+     13.741039,
+     51.051705
+    ],
+    [
+     13.740496,
+     51.051733
+    ],
+    [
+     13.740286,
+     51.051889
+    ],
+    [
+     13.740194,
+     51.051961
+    ],
+    [
+     13.740034,
+     51.051919
+    ],
+    [
+     13.739834,
+     51.05229
+    ],
+    [
+     13.739807,
+     51.052339
+    ],
+    [
+     13.739731,
+     51.052479
+    ],
+    [
+     13.739696,
+     51.052545
+    ],
+    [
+     13.739726,
+     51.052619
+    ],
+    [
+     13.739914,
+     51.052928
+    ],
+    [
+     13.740068,
+     51.05328
+    ],
+    [
+     13.740062,
+     51.053335
+    ],
+    [
+     13.740091,
+     51.053432
+    ],
+    [
+     13.74019,
+     51.05342
+    ]
+   ],
+   "distanceM": 293,
+   "durationS": 211,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     13.74019,
+     51.05342
+    ],
+    [
+     13.740091,
+     51.053432
+    ],
+    [
+     13.740062,
+     51.053335
+    ],
+    [
+     13.740068,
+     51.05328
+    ],
+    [
+     13.739914,
+     51.052928
+    ],
+    [
+     13.739726,
+     51.052619
+    ],
+    [
+     13.739696,
+     51.052545
+    ],
+    [
+     13.739234,
+     51.052732
+    ],
+    [
+     13.73918,
+     51.05268
+    ]
+   ],
+   "distanceM": 141.4,
+   "durationS": 101.8,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     13.73918,
+     51.05268
+    ],
+    [
+     13.739234,
+     51.052732
+    ],
+    [
+     13.738554,
+     51.053007
+    ],
+    [
+     13.738498,
+     51.052953
+    ],
+    [
+     13.738319,
+     51.053027
+    ],
+    [
+     13.738314,
+     51.053043
+    ],
+    [
+     13.738284,
+     51.053042
+    ],
+    [
+     13.738207,
+     51.052951
+    ],
+    [
+     13.738174,
+     51.052911
+    ],
+    [
+     13.738139,
+     51.052924
+    ],
+    [
+     13.737934,
+     51.052984
+    ],
+    [
+     13.737868,
+     51.052886
+    ],
+    [
+     13.737853,
+     51.052858
+    ],
+    [
+     13.737733,
+     51.052637
+    ],
+    [
+     13.737674,
+     51.052506
+    ],
+    [
+     13.737633,
+     51.052327
+    ],
+    [
+     13.737537,
+     51.052334
+    ],
+    [
+     13.73715,
+     51.052369
+    ],
+    [
+     13.737181,
+     51.05256
+    ],
+    [
+     13.737153,
+     51.052562
+    ],
+    [
+     13.737153,
+     51.052573
+    ],
+    [
+     13.737087,
+     51.052566
+    ],
+    [
+     13.737118,
+     51.052682
+    ],
+    [
+     13.73692,
+     51.05274
+    ]
+   ],
+   "distanceM": 270.4,
+   "durationS": 194.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     13.73692,
+     51.05274
+    ],
+    [
+     13.737118,
+     51.052682
+    ],
+    [
+     13.737087,
+     51.052566
+    ],
+    [
+     13.737153,
+     51.052573
+    ],
+    [
+     13.737153,
+     51.052562
+    ],
+    [
+     13.737181,
+     51.05256
+    ],
+    [
+     13.73715,
+     51.052369
+    ],
+    [
+     13.737537,
+     51.052334
+    ],
+    [
+     13.737633,
+     51.052327
+    ],
+    [
+     13.737545,
+     51.051887
+    ],
+    [
+     13.737445,
+     51.051904
+    ],
+    [
+     13.73674,
+     51.052028
+    ],
+    [
+     13.736581,
+     51.052056
+    ],
+    [
+     13.736406,
+     51.05212
+    ],
+    [
+     13.735863,
+     51.052213
+    ],
+    [
+     13.73589,
+     51.052276
+    ],
+    [
+     13.735783,
+     51.052376
+    ],
+    [
+     13.735729,
+     51.052491
+    ],
+    [
+     13.735699,
+     51.05272
+    ],
+    [
+     13.735594,
+     51.052782
+    ],
+    [
+     13.735357,
+     51.053006
+    ],
+    [
+     13.735135,
+     51.053225
+    ],
+    [
+     13.73499,
+     51.053368
+    ],
+    [
+     13.734903,
+     51.053454
+    ],
+    [
+     13.734849,
+     51.053431
+    ],
+    [
+     13.734491,
+     51.053288
+    ],
+    [
+     13.734475,
+     51.053281
+    ],
+    [
+     13.734394,
+     51.05325
+    ],
+    [
+     13.734304,
+     51.053214
+    ],
+    [
+     13.733901,
+     51.053049
+    ],
+    [
+     13.73389,
+     51.05306
+    ]
+   ],
+   "distanceM": 491.2,
+   "durationS": 353.6,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     13.73389,
+     51.05306
+    ],
+    [
+     13.733901,
+     51.053049
+    ],
+    [
+     13.734304,
+     51.053214
+    ],
+    [
+     13.734394,
+     51.05325
+    ],
+    [
+     13.734475,
+     51.053281
+    ],
+    [
+     13.734491,
+     51.053288
+    ],
+    [
+     13.734849,
+     51.053431
+    ],
+    [
+     13.734903,
+     51.053454
+    ],
+    [
+     13.734809,
+     51.053547
+    ],
+    [
+     13.734663,
+     51.053691
+    ],
+    [
+     13.734751,
+     51.053723
+    ],
+    [
+     13.734731,
+     51.053792
+    ],
+    [
+     13.734795,
+     51.05385
+    ],
+    [
+     13.73473,
+     51.053915
+    ],
+    [
+     13.734676,
+     51.053968
+    ],
+    [
+     13.734709,
+     51.054005
+    ],
+    [
+     13.734696,
+     51.054032
+    ],
+    [
+     13.73479,
+     51.05407
+    ],
+    [
+     13.734695,
+     51.054166
+    ],
+    [
+     13.734563,
+     51.054268
+    ],
+    [
+     13.734662,
+     51.054292
+    ],
+    [
+     13.73517,
+     51.05451
+    ]
+   ],
+   "distanceM": 203.1,
+   "durationS": 146.2,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     13.73517,
+     51.05451
+    ],
+    [
+     13.734662,
+     51.054292
+    ],
+    [
+     13.734563,
+     51.054268
+    ],
+    [
+     13.734695,
+     51.054166
+    ],
+    [
+     13.73479,
+     51.05407
+    ],
+    [
+     13.734846,
+     51.054015
+    ],
+    [
+     13.734916,
+     51.053993
+    ],
+    [
+     13.734968,
+     51.054015
+    ],
+    [
+     13.735044,
+     51.05404
+    ],
+    [
+     13.735103,
+     51.05406
+    ],
+    [
+     13.73556,
+     51.054151
+    ],
+    [
+     13.735764,
+     51.053957
+    ],
+    [
+     13.73583,
+     51.053974
+    ],
+    [
+     13.735969,
+     51.053959
+    ],
+    [
+     13.736023,
+     51.053929
+    ],
+    [
+     13.736057,
+     51.05389
+    ],
+    [
+     13.736051,
+     51.053802
+    ],
+    [
+     13.736351,
+     51.053923
+    ],
+    [
+     13.736409,
+     51.053942
+    ],
+    [
+     13.736462,
+     51.05396
+    ],
+    [
+     13.736867,
+     51.054067
+    ],
+    [
+     13.73728,
+     51.053933
+    ],
+    [
+     13.737324,
+     51.053887
+    ],
+    [
+     13.737526,
+     51.053947
+    ],
+    [
+     13.737629,
+     51.053964
+    ],
+    [
+     13.737749,
+     51.053958
+    ],
+    [
+     13.738084,
+     51.053891
+    ],
+    [
+     13.738289,
+     51.053859
+    ],
+    [
+     13.738479,
+     51.053888
+    ],
+    [
+     13.738639,
+     51.053981
+    ],
+    [
+     13.738701,
+     51.054049
+    ],
+    [
+     13.738903,
+     51.054338
+    ],
+    [
+     13.740596,
+     51.056764
+    ],
+    [
+     13.740612,
+     51.056786
+    ],
+    [
+     13.740709,
+     51.05676
+    ],
+    [
+     13.74085,
+     51.056964
+    ],
+    [
+     13.741024,
+     51.057081
+    ],
+    [
+     13.741291,
+     51.057465
+    ],
+    [
+     13.74136,
+     51.057502
+    ],
+    [
+     13.741431,
+     51.057604
+    ],
+    [
+     13.741565,
+     51.057803
+    ],
+    [
+     13.741601,
+     51.057852
+    ],
+    [
+     13.741495,
+     51.057892
+    ],
+    [
+     13.741457,
+     51.057906
+    ],
+    [
+     13.741232,
+     51.05801
+    ],
+    [
+     13.74135,
+     51.05811
+    ]
+   ],
+   "distanceM": 876.4,
+   "durationS": 631,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 4037.4,
+  "walkMinutes": 48,
+  "visitMinutes": 205,
+  "tripMinutes": 313,
+  "entryFeesEur": 0,
+  "unverifiedFees": 8,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "This church lay in ruins until the 1990s.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Dresden in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T16:52:04.657Z"
+}
