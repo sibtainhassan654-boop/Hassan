@@ -1,0 +1,199 @@
+{
+ "displayName": "Bremen",
+ "region": "Free Hanseatic City",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q1609640",
+  "Q1756463",
+  "Q112015",
+  "Q19479",
+  "Q695038",
+  "Q1245040",
+  "Q531367",
+  "Q538341"
+ ],
+ "stops": {
+  "Q1609640": {
+   "name": "Windmill on the Wall",
+   "category": "Windmill in the park",
+   "kind": "attraction",
+   "fact": "A windmill in the park along Bremen's old ramparts. It has been a listed monument since 1953.",
+   "factSource": {
+    "label": "Wikipedia (de): Herdentorswallmühle",
+    "url": "https://de.wikipedia.org/wiki/Herdentorswallm%C3%BChle",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This windmill stands in a park in the middle of the city.",
+   "coord": [
+    8.80682,
+    53.08015
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Herdentorswallmühle",
+    "url": "https://de.wikipedia.org/wiki/Herdentorswallm%C3%BChle",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Windmuehle Bremen am Wall.jpg",
+   "photoSpot": true
+  },
+  "Q1756463": {
+   "name": "Church of Our Lady",
+   "category": "Old council church",
+   "kind": "church",
+   "fact": "After the cathedral, the oldest church in the city. It was once the church of the city council.",
+   "factSource": {
+    "label": "Wikipedia (de): Liebfrauenkirche (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/Liebfrauenkirche_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "After the cathedral, this is the city's oldest church.",
+   "coord": [
+    8.8075,
+    53.07639
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Liebfrauenkirche (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/Liebfrauenkirche_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Bremen Liebfrauenkirche aus der Hakenstr987.jpg"
+  },
+  "Q112015": {
+   "name": "Town Musicians of Bremen",
+   "category": "Bronze statue · 1953",
+   "kind": "attraction",
+   "fact": "Gerhard Marcks's bronze of the four animals from the Grimms' fairy tale. Visitors hold the donkey's front legs and make a wish.",
+   "factSource": {
+    "label": "Wikipedia (de): Die Bremer Stadtmusikanten",
+    "url": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Hold the donkey's front legs and make a wish.",
+   "coord": [
+    8.80753,
+    53.07618
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Die Bremer Stadtmusikanten",
+    "url": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Stadtmusikanten Bremen.png",
+   "photoSpot": true
+  },
+  "Q19479": {
+   "name": "Town Hall",
+   "category": "UNESCO World Heritage",
+   "kind": "townhall",
+   "fact": "One of the most important buildings of Brick Gothic and Weser Renaissance in Europe. UNESCO World Heritage since 2004.",
+   "factSource": {
+    "label": "Wikipedia (de): Bremer Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This town hall has been World Heritage since 2004.",
+   "coord": [
+    8.80806,
+    53.07611
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Bremer Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Rathaus Bremen-msu-2021-8714-3.jpg",
+   "photoSpot": true
+  },
+  "Q695038": {
+   "name": "Bremen Cathedral",
+   "category": "St. Peter's Cathedral",
+   "kind": "church",
+   "fact": "A sandstone cathedral built from the 11th century and rebuilt in the Gothic style from the 13th century.",
+   "factSource": {
+    "label": "Wikipedia (de): Bremer Dom",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Building began here in the 11th century.",
+   "coord": [
+    8.80906,
+    53.07548
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Bremer Dom",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Bremen Domtürme von Rathausstufen 19h51b4h.jpg"
+  },
+  "Q1245040": {
+   "name": "Schütting",
+   "category": "Merchants' guild house",
+   "kind": "attraction",
+   "fact": "The former guild house of Bremen's merchants, opposite the town hall. The Chamber of Commerce has been here since 1849.",
+   "factSource": {
+    "label": "Wikipedia (de): Schütting (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/Sch%C3%BCtting_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Bremen's merchants once met in this guild house.",
+   "coord": [
+    8.80667,
+    53.07556
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schütting (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/Sch%C3%BCtting_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:\"Schütting\" am Markt 13, Sitz der Handelskammer Bremen (2023).jpg"
+  },
+  "Q531367": {
+   "name": "Böttcherstraße",
+   "category": "Brick art street",
+   "kind": "attraction",
+   "fact": "A 108-metre street famous for its architecture. Most of the buildings date from 1922 to 1931.",
+   "factSource": {
+    "label": "Wikipedia (de): Böttcherstraße (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This whole street is famous for its architecture.",
+   "coord": [
+    8.80556,
+    53.075
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Böttcherstraße (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:EngelBoettcherstrasse.jpg"
+  },
+  "Q538341": {
+   "name": "Schnoor",
+   "category": "Historic quarter",
+   "kind": "attraction",
+   "fact": "A quarter of narrow lanes dating back to the High Middle Ages. Its oldest houses are from the early 15th century.",
+   "factSource": {
+    "label": "Wikipedia (de): Schnoor",
+    "url": "https://de.wikipedia.org/wiki/Schnoor",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "These narrow lanes go back to the Middle Ages.",
+   "coord": [
+    8.80972,
+    53.07278
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schnoor",
+    "url": "https://de.wikipedia.org/wiki/Schnoor",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Schnoor-Bremen-msu-2024-6063-.jpg",
+   "photoSpot": true
+  }
+ }
+}

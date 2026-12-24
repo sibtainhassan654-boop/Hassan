@@ -1,0 +1,199 @@
+{
+ "displayName": "Dresden",
+ "region": "Saxony · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q301607",
+  "Q157229",
+  "Q25711",
+  "Q513214",
+  "Q167314",
+  "Q127097",
+  "Q155107",
+  "Q558537"
+ ],
+ "stops": {
+  "Q301607": {
+   "name": "Church of the Holy Cross",
+   "category": "Main Protestant church",
+   "kind": "church",
+   "fact": "Dresden's main Protestant church on the Altmarkt, and the home of the Dresden Kreuzchor choir.",
+   "factSource": {
+    "label": "Wikipedia (de): Kreuzkirche (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the home of a famous Dresden choir.",
+   "coord": [
+    13.73936,
+    51.04878
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Kreuzkirche (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Dresden Kreuzkirche 2008.jpg"
+  },
+  "Q157229": {
+   "name": "Frauenkirche",
+   "category": "Baroque domed church",
+   "kind": "church",
+   "fact": "A 91-metre domed church built from 1726 to 1743. Destroyed in 1945, it was rebuilt between 1993 and 2005.",
+   "factSource": {
+    "label": "Wikipedia (de): Frauenkirche (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Destroyed in 1945, it stood in ruins until the 1990s.",
+   "coord": [
+    13.74157,
+    51.05188
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Frauenkirche (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:20120914210DR Dresden Neumarkt Frauenkirche von Süden.jpg",
+   "photoSpot": true
+  },
+  "Q25711": {
+   "name": "Brühl's Terrace",
+   "category": "Terrace above the Elbe",
+   "kind": "viewpoint",
+   "fact": "A 500-metre terrace along the River Elbe, also known as the Balcony of Europe.",
+   "factSource": {
+    "label": "Wikipedia (de): Brühlsche Terrasse",
+    "url": "https://de.wikipedia.org/wiki/Br%C3%BChlsche_Terrasse",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "People call this terrace the Balcony of Europe.",
+   "coord": [
+    13.74019,
+    51.05342
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Brühlsche Terrasse",
+    "url": "https://de.wikipedia.org/wiki/Br%C3%BChlsche_Terrasse",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:DD-BrühlscheTerrasse.JPG",
+   "photoSpot": true
+  },
+  "Q513214": {
+   "name": "Procession of Princes",
+   "category": "Porcelain wall picture",
+   "kind": "attraction",
+   "fact": "A 102-metre picture on around 23,000 Meissen porcelain tiles, regarded as the largest porcelain wall picture in the world.",
+   "factSource": {
+    "label": "Wikipedia (de): Fürstenzug",
+    "url": "https://de.wikipedia.org/wiki/F%C3%BCrstenzug",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This giant picture is made of 23 thousand porcelain tiles.",
+   "coord": [
+    13.73918,
+    51.05268
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Fürstenzug",
+    "url": "https://de.wikipedia.org/wiki/F%C3%BCrstenzug",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Fürstenzug in der Augustusstraße in Dresden...IMG 7478OB1.JPG",
+   "photoSpot": true
+  },
+  "Q167314": {
+   "name": "Dresden Castle",
+   "category": "Royal palace",
+   "kind": "castle",
+   "fact": "The former main residence of the electors and kings of Saxony. It was begun in 1548 and completed in 1901.",
+   "factSource": {
+    "label": "Wikipedia (de): Residenzschloss Dresden",
+    "url": "https://de.wikipedia.org/wiki/Residenzschloss_Dresden",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The kings of Saxony once lived here.",
+   "coord": [
+    13.73692,
+    51.05274
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Residenzschloss Dresden",
+    "url": "https://de.wikipedia.org/wiki/Residenzschloss_Dresden",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:DD-Schloss-gp.jpg"
+  },
+  "Q127097": {
+   "name": "Semperoper",
+   "category": "Opera house · 1878",
+   "kind": "attraction",
+   "fact": "The home of the Dresden State Opera, built from 1871 to 1878 by the architect Gottfried Semper, after whom it is named.",
+   "factSource": {
+    "label": "Wikipedia (de): Semperoper",
+    "url": "https://de.wikipedia.org/wiki/Semperoper",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is named after its architect, Gottfried Semper.",
+   "coord": [
+    13.73517,
+    51.05451
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Semperoper",
+    "url": "https://de.wikipedia.org/wiki/Semperoper",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Semperoper at night.jpg"
+  },
+  "Q155107": {
+   "name": "Zwinger",
+   "category": "Baroque palace complex",
+   "kind": "castle",
+   "fact": "A Baroque complex for court festivities and collections, built from 1711 to 1728 under Augustus the Strong.",
+   "factSource": {
+    "label": "Wikipedia (de): Zwinger (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Zwinger_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Augustus the Strong built this for his court festivities.",
+   "coord": [
+    13.73389,
+    51.05306
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Zwinger (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Zwinger_(Dresden)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Dresden Germany Zwinger-01.jpg",
+   "photoSpot": true
+  },
+  "Q558537": {
+   "name": "Golden Rider",
+   "category": "Baroque statue · 1736",
+   "kind": "attraction",
+   "fact": "A statue of Augustus the Strong, Elector of Saxony and King of Poland, shown as a Roman emperor on a rearing horse.",
+   "factSource": {
+    "label": "Wikipedia (de): Goldener Reiter (Reiterstandbild)",
+    "url": "https://de.wikipedia.org/wiki/Goldener_Reiter_(Reiterstandbild)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It shows Augustus the Strong as a Roman emperor.",
+   "coord": [
+    13.74135,
+    51.05811
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Goldener Reiter (Reiterstandbild)",
+    "url": "https://de.wikipedia.org/wiki/Goldener_Reiter_(Reiterstandbild)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Dresden Germany Golden-Rider-01.jpg"
+  }
+ }
+}
