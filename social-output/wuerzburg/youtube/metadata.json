@@ -1,0 +1,42 @@
+{
+ "episode": "wuerzburg",
+ "platform": "youtube",
+ "video": "wuerzburg-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Würzburg in one day, station to fortress.",
+ "cta": "Subscribe for the next walk on the rail map.",
+ "pinned": "The last stretch goes uphill. Would you do it in reverse?",
+ "keywords": [
+  "Würzburg walking route",
+  "one day in Würzburg",
+  "things to do in Würzburg",
+  "Würzburg old town",
+  "Würzburg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-15",
+  "time": "16:00"
+ },
+ "title": "Würzburg in One Day: Residence to Marienberg",
+ "titleB": "Würzburg Walking Route: 8 Stops, 4.4 km",
+ "hashtags": [
+  "#wurzburg",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Würzburg in One Day: Residence to Marienberg",
+ "description": "A one-day route through Würzburg: the Baroque Residence, the cathedral, the Falcon House, the Old Crane, the Old Main Bridge and Marienberg Fortress.\n\nTHE ROUTE (one day, from Würzburg Hauptbahnhof)\n1. Stift Haug: A former collegiate church completed in 1691 to plans by Antonio Petrini. Its two towers are 75 metres high.\n2. Würzburg Residence: The Baroque palace of the prince-bishops, built from 1720 to 1780 to designs by Balthasar Neumann.\n3. Würzburg Cathedral: The cathedral of St. Kilian is 105 metres long and is the fourth-largest Romanesque church building in Germany.\n4. Falcon House: An innkeeper's widow had the stucco Rococo façade added in 1751. Burnt out in 1945, it was rebuilt from old photographs.\n5. Marienkapelle: A Gothic church of the 14th century on the market square, built by the townspeople. Officially it is only a chapel.\n6. Old Crane: A Baroque harbour crane with two arms, built in 1773 on the bank of the River Main.\n7. Old Main Bridge: Würzburg's oldest bridge over the Main, begun in the 15th century. Until 1886 it was the only river crossing here.\n8. Marienberg Fortress: A former fortress and palace of the prince-bishops, 100 metres above the River Main.\n\n8 stops · 4.4 km on foot · 53 min walking · 5 h 23 min with visits\nCheck opening hours and entry before you go.\n\nSubscribe for the next walk on the rail map.\n\nPHOTO CREDITS (Wikimedia Commons, cropped and animated)\n1. Lukas M. (Benutzer:Renredam), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Stifthaug_wuerzburg_festungsfoto.jpg\n2. José Luiz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_Residenz_-_W%C3%BCrzburg_-_Germany_2017_(3).jpg\n3. DXR, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:St._Killian,_W%C3%BCrzburger_Dom,_as_seen_from_Festung_Marienburg_20140112_2.jpg\n4. Mussklprozz, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:FalkenhausWuerzburg_2013-06.jpg\n5. DXR, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Marienkapelle_W%C3%BCrzburg,_South-West_View_20140107_15.jpg\n6. Welleschik, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Alter_Kranen_W%C3%BCrzburg.jpg\n7. Tors, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Panorama_Alte_Mainbr%C3%BCcke_W%C3%BCrzburg.jpg\n8. Avda, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Festung_Marienberg_-_W%C3%BCrzburg_-_2013.jpg\n\nSOURCES\nFacts: Wikipedia (de): Stift Haug; Wikipedia (de): Würzburger Residenz; Wikipedia (de): Würzburger Dom; Wikipedia (de): Haus zum Falken; Wikipedia (de): Marienkapelle (Würzburg); Wikipedia (de): Alter Kranen (Würzburg); Wikipedia (de): Alte Mainbrücke; Wikipedia (de): Festung Marienberg. Text from Wikipedia: CC BY-SA 4.0.\nMap data © OpenStreetMap contributors (ODbL). Routes: openrouteservice.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\n\n#wurzburg #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77.9,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

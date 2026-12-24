@@ -1,0 +1,43 @@
+{
+ "episode": "wuerzburg",
+ "platform": "instagram",
+ "video": "wuerzburg-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "A palace, a bridge and a fortress in one walk.",
+ "cta": "Send this to someone who loves a view after the climb.",
+ "pinned": "Would you walk up to the fortress or stop at the bridge?",
+ "keywords": [
+  "Würzburg walking route",
+  "one day in Würzburg",
+  "things to do in Würzburg",
+  "Würzburg old town",
+  "Würzburg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-13",
+  "time": "09:00"
+ },
+ "title": "Würzburg fits a palace, a bridge and a fortress into one walk.",
+ "hashtags": [
+  "#wurzburg",
+  "#visitwurzburg",
+  "#franconia",
+  "#castle",
+  "#germanytravel"
+ ],
+ "caption": "Würzburg fits a palace, a bridge and a fortress into one walk.\n\nThe Residence was built from 1720 to 1780. The fortress waits 100 metres above the river.\n\n1. Stift Haug\n2. Würzburg Residence\n3. Würzburg Cathedral\n4. Falcon House\n5. Marienkapelle\n6. Old Crane\n7. Old Main Bridge\n8. Marienberg Fortress\n\n8 stops · 4.4 km on foot · 53 min walking · 5 h 23 min with visits\n\nSend this to someone who loves a view after the climb.\n\nCheck opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: Lukas M. (Benutzer:Renredam), DXR, Mussklprozz, Welleschik, Tors, Avda (CC BY-SA 3.0); José Luiz (CC BY-SA 4.0). Map © OpenStreetMap contributors.\n\n#wurzburg #visitwurzburg #franconia #castle #germanytravel",
+ "description": "Reel. Alt text: walking route through Würzburg on a dark map, starting at the railway station, with real photos of Stift Haug, Würzburg Residence, Würzburg Cathedral and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77.9,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}
