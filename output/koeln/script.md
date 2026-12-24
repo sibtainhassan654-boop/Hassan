@@ -2,7 +2,7 @@
 
 | Time | Line |
 |---|---|
-| 00:00. | Only have one day in Cologne? Follow this route. |
+| 00:00. | There is a Roman tower in the middle of Cologne. |
 | 00:03. | We start at Köln Hauptbahnhof station. |
 | 00:06. | Stop 1: Cologne Cathedral, 2 minutes on foot. One of the largest Gothic cathedrals. At 157 metres it is the fourth-tallest church in the world. |
 | 00:12. | Stop 2: Museum Ludwig, 3 minutes on foot. Art of the 20th and 21st centuries, with Europe's largest Pop Art collection and the world's third-largest Picasso collection. |

@@ -19,6 +19,3 @@
 - **14:04** 8. Roman Tower _(15 min)_
 
 Total: 8 stops · 3.2 km · 38 min walking · 258 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "Cologne Cathedral" – card shows no photo.

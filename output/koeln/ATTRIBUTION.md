@@ -1,6 +1,6 @@
 # Sources & attribution – Cologne
 
-Generated 2026-12-24T15:34:12.034Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T16:13:35.198Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -13,6 +13,7 @@ Generated 2026-12-24T15:34:12.034Z. Mode: classic, length: one-day, language: en
 
 | Stop | File | Author | Licence | Source |
 |---|---|---|---|---|
+| 1. Cologne Cathedral | Kölner Dom nachts 2013.jpg | Thomas Wolf, www.foto-tw.de | [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg) |
 | 2. Museum Ludwig | Museum Ludwig Köln - Südansicht.jpg | Raimond Spekking | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Museum_Ludwig_K%C3%B6ln_-_S%C3%BCdansicht.jpg) |
 | 3. Great St. Martin | Fischmarkt.jpg | Thomas Robbin | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Fischmarkt.jpg) |
 | 4. Alter Markt | Alter Markt, Köln-7847.jpg | Raimond Spekking | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Alter_Markt,_K%C3%B6ln-7847.jpg) |
@@ -85,8 +86,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Gürzenich](https://de.wikipedia.org/wiki/G%C3%BCrzenich) (retrieved 2026-12-24)
 - [Wikipedia (de): St. Maria im Kapitol](https://de.wikipedia.org/wiki/St._Maria_im_Kapitol) (retrieved 2026-12-24)
 - [Wikipedia (de): Römerturm (Köln)](https://de.wikipedia.org/wiki/R%C3%B6merturm_(K%C3%B6ln)) (retrieved 2026-12-24)
-
-## Research warnings
-- No freely licensed photo found for "Cologne Cathedral" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

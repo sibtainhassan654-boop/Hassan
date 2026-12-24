@@ -60,7 +60,18 @@
      "status": "unknown"
     },
     "photoSpot": true,
-    "wikidata": "Q4176"
+    "wikidata": "Q4176",
+    "photo": {
+     "file": "episodes/koeln/photos/01.jpg",
+     "title": "File:Kölner Dom nachts 2013.jpg",
+     "artist": "Thomas Wolf, www.foto-tw.de",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1194
+    }
    },
    {
     "id": "Q703640",
@@ -239,7 +250,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCrzenich_(9096-98).jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920
+     "height": 1920,
+     "focusY": 40
     }
    },
    {
@@ -1407,7 +1419,7 @@
    ]
   },
   "strings": {
-   "hook": "Only have one day in Cologne? Follow this route.",
+   "hook": "There is a Roman tower in the middle of Cologne.",
    "title": "Walking Route",
    "subtitle": "",
    "cta": "Save this itinerary for your next Germany trip.",
@@ -1437,7 +1449,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T15:34:12.034Z"
+  "generatedAt": "2026-12-24T16:13:35.198Z"
  },
  "research": {
   "place": {
@@ -1521,7 +1533,18 @@
      "status": "unknown"
     },
     "photoSpot": true,
-    "wikidata": "Q4176"
+    "wikidata": "Q4176",
+    "photo": {
+     "file": "episodes/koeln/photos/01.jpg",
+     "title": "File:Kölner Dom nachts 2013.jpg",
+     "artist": "Thomas Wolf, www.foto-tw.de",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1194
+    }
    },
    {
     "id": "Q703640",
@@ -1700,7 +1723,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCrzenich_(9096-98).jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920
+     "height": 1920,
+     "focusY": 40
     }
    },
    {
@@ -3077,9 +3101,7 @@
     "retrieved": "2026-12-24"
    }
   ],
-  "warnings": [
-   "No freely licensed photo found for \"Cologne Cathedral\" – card shows no photo."
-  ],
+  "warnings": [],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }

@@ -106,7 +106,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_6_Jesuitenkirche_St._Michael_BW_2017-03-13_17-12-30.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2166
+     "height": 2166,
+     "focusY": 0
     }
    },
    {
@@ -214,7 +215,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_-_The_Alter_Peter_tower_-_7411.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1937
+     "height": 1937,
+     "focusY": 5
     }
    },
    {
@@ -1335,7 +1337,124 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T12:56:03.056Z"
+  "generatedAt": "2026-12-24T12:56:03.056Z",
+  "speech": {
+   "hook": 3.445438,
+   "start": 2.529583,
+   "overview": 1.941042,
+   "stats": 6.488021,
+   "cta": 2.825208,
+   "heads": [
+    1.859875,
+    2.343396,
+    2.255708,
+    1.964438,
+    2.426417,
+    1.933042,
+    2.152896,
+    2.151167
+   ],
+   "facts": [
+    3.885542,
+    3.341,
+    3.703542,
+    6.947021,
+    3.455021,
+    3.375646,
+    3.264583,
+    3.845438
+   ]
+  },
+  "narration": {
+   "file": "episodes/muenchen/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Only have one day in Munich? Follow this route."
+    },
+    {
+     "startFrame": 129,
+     "text": "We start at Munich's main railway station."
+    },
+    {
+     "startFrame": 222,
+     "text": "Stop 1: Karlstor."
+    },
+    {
+     "startFrame": 301,
+     "text": "This gate has guarded the old town since around 1300."
+    },
+    {
+     "startFrame": 435,
+     "text": "Stop 2: St. Michael's Church."
+    },
+    {
+     "startFrame": 514,
+     "text": "This Jesuit church was finished in 1597."
+    },
+    {
+     "startFrame": 631,
+     "text": "Stop 3: Frauenkirche."
+    },
+    {
+     "startFrame": 711,
+     "text": "Munich's landmark cathedral was begun in 1468."
+    },
+    {
+     "startFrame": 839,
+     "text": "Stop 4: New Town Hall."
+    },
+    {
+     "startFrame": 919,
+     "text": "It looks medieval, but it was only finished in 1905."
+    },
+    {
+     "startFrame": 1145,
+     "text": "Stop 5: St. Peter's Church."
+    },
+    {
+     "startFrame": 1227,
+     "text": "Locals call its 91 metre tower Old Peter."
+    },
+    {
+     "startFrame": 1348,
+     "text": "Stop 6: Viktualienmarkt."
+    },
+    {
+     "startFrame": 1427,
+     "text": "This food market has been running since 1807."
+    },
+    {
+     "startFrame": 1546,
+     "text": "Stop 7: Hofbräuhaus."
+    },
+    {
+     "startFrame": 1625,
+     "text": "This beer hall once belonged to Bavaria's rulers."
+    },
+    {
+     "startFrame": 1740,
+     "text": "Stop 8: Munich Residence."
+    },
+    {
+     "startFrame": 1819,
+     "text": "Bavaria's rulers lived here for four hundred years."
+    },
+    {
+     "startFrame": 1955,
+     "text": "Here is the complete route."
+    },
+    {
+     "startFrame": 2033,
+     "text": "8 stops, 3.3 km on foot, 4 h 19 min in total."
+    },
+    {
+     "startFrame": 2248,
+     "text": "Save this itinerary for your next Germany trip."
+    }
+   ]
+  }
  },
  "research": {
   "place": {
