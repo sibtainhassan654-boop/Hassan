@@ -1,0 +1,3657 @@
+{
+ "episode": {
+  "slug": "frankfurt-am-main",
+  "city": "Frankfurt am Main",
+  "cityLocal": "Frankfurt am Main",
+  "region": "Hesse · Germany",
+  "language": "en",
+  "mode": "classic",
+  "length": "one-day",
+  "center": [
+   8.6820917,
+   50.1106444
+  ],
+  "bbox": [
+   8.6625808,
+   50.1066539,
+   8.685,
+   50.116947
+  ],
+  "tilesPath": "episodes/frankfurt-am-main/tiles",
+  "tilesMaxZoom": 14,
+  "glyphsPath": "map-assets/fonts",
+  "stops": [
+   {
+    "id": "Q165368",
+    "number": 0,
+    "kind": "start",
+    "name": "Frankfurt (Main) Hauptbahnhof",
+    "coord": [
+     8.6625808,
+     50.1066539
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 205364328
+    }
+   },
+   {
+    "id": "Q436079",
+    "number": 1,
+    "kind": "sight",
+    "name": "Old Opera House",
+    "localName": "Old Opera House",
+    "coord": [
+     8.67194,
+     50.11583
+    ],
+    "category": "Concert hall · 1880",
+    "fact": "Built as an opera house from 1873 to 1880, destroyed in an air raid in 1944 and reopened after rebuilding ended in 1981.",
+    "factSource": {
+     "label": "Wikipedia (de): Alte Oper",
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Bombed in 1944, it stood as a ruin for decades.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q436079",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/01.jpg",
+     "title": "File:Alte Oper Frankfurt 2019.jpg",
+     "artist": "Thomas Wolf, www.foto-tw.de",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_2019.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 860
+    }
+   },
+   {
+    "id": "Q883643",
+    "number": 2,
+    "kind": "sight",
+    "name": "Eschenheim Tower",
+    "localName": "Eschenheim Tower",
+    "coord": [
+     8.67972,
+     50.11694
+    ],
+    "category": "Medieval city gate",
+    "fact": "A gate tower of the medieval city wall, built in the early 15th century and preserved almost entirely in its original state.",
+    "factSource": {
+     "label": "Wikipedia (de): Eschenheimer Turm",
+     "url": "https://de.wikipedia.org/wiki/Eschenheimer_Turm",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This medieval gate tower is almost entirely original.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q883643",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/02.jpg",
+     "title": "File:Frankfurt Nextower.20130514.jpg",
+     "artist": "Epizentrum",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Nextower.20130514.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1901
+    }
+   },
+   {
+    "id": "Q195116",
+    "number": 3,
+    "kind": "sight",
+    "name": "Hauptwache",
+    "localName": "Hauptwache",
+    "coord": [
+     8.67877,
+     50.11346
+    ],
+    "category": "Baroque guardhouse · 1730",
+    "fact": "A Baroque guardhouse built in 1729–30. It was taken down for the underground station and reopened in 1968.",
+    "factSource": {
+     "label": "Wikipedia (de): Hauptwache (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/Hauptwache_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This old guardhouse was taken down for the underground, then rebuilt.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q195116",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/03.jpg",
+     "title": "File:Hauptwache Wachgebaeude Cafe diagonal.jpg",
+     "artist": "EvaK",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hauptwache_Wachgebaeude_Cafe_diagonal.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
+    "id": "Q896039",
+    "number": 4,
+    "kind": "sight",
+    "name": "Goethe House",
+    "localName": "Goethe House",
+    "coord": [
+     8.6775,
+     50.11111
+    ],
+    "category": "Goethe family home",
+    "fact": "The Goethe family lived here until 1795. The house was destroyed in the Second World War and faithfully rebuilt.",
+    "factSource": {
+     "label": "Wikipedia (de): Goethe-Haus",
+     "url": "https://de.wikipedia.org/wiki/Goethe-Haus",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The Goethe family lived here until 1795.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q896039",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/04.jpg",
+     "title": "File:Frankfurt Am Main-Goethe-Haus-Ansicht am Grossen Hirschgraben.jpg",
+     "artist": "Mylius",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
+    "id": "Q198106",
+    "number": 5,
+    "kind": "sight",
+    "name": "St. Paul's Church",
+    "localName": "St. Paul's Church",
+    "coord": [
+     8.68086,
+     50.11119
+    ],
+    "category": "Birthplace of German democracy",
+    "fact": "The first freely elected parliament for all of Germany met here in 1848 and 1849.",
+    "factSource": {
+     "label": "Wikipedia (de): Paulskirche (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/Paulskirche_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Germany's first freely elected parliament met here.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q198106",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/05.jpg",
+     "title": "File:Frankfurter-Paulskirche-vor-Dom-Roemer-Areal-2018-Ffm-10054.jpg",
+     "artist": "Simsalabimbam",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurter-Paulskirche-vor-Dom-Roemer-Areal-2018-Ffm-10054.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 965
+    }
+   },
+   {
+    "id": "Q195146",
+    "number": 6,
+    "kind": "sight",
+    "name": "Römer",
+    "localName": "Römer",
+    "coord": [
+     8.68167,
+     50.11028
+    ],
+    "category": "Town hall since the 15th century",
+    "fact": "Frankfurt's town hall since the 15th century. Its stepped-gable front is one of the city's landmarks.",
+    "factSource": {
+     "label": "Wikipedia (de): Römer (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/R%C3%B6mer_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This has been the town hall since the 15th century.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q195146",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/06.jpg",
+     "title": "File:Frankfurt Am Main-Roemerberg 19-27 von Suedosten-20110307.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q57341",
+    "number": 7,
+    "kind": "sight",
+    "name": "Frankfurt Cathedral",
+    "localName": "Frankfurt Cathedral",
+    "coord": [
+     8.685,
+     50.11056
+    ],
+    "category": "Imperial coronation church",
+    "fact": "The former election and coronation church of the Holy Roman emperors, and the city's largest church building.",
+    "factSource": {
+     "label": "Wikipedia (de): Kaiserdom St. Bartholomäus",
+     "url": "https://de.wikipedia.org/wiki/Kaiserdom_St._Bartholom%C3%A4us",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Holy Roman emperors were crowned here.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q57341",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/07.jpg",
+     "title": "File:Frankfurt Am Main-St Bartholomaeus-Ansicht vom Nextower-20110812.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q1313525",
+    "number": 8,
+    "kind": "sight",
+    "name": "Iron Footbridge",
+    "localName": "Iron Footbridge",
+    "coord": [
+     8.68217,
+     50.10806
+    ],
+    "category": "Footbridge over the Main",
+    "fact": "A footbridge over the River Main since 1868. Blown up in the last days of the Second World War, it was rebuilt in 1946.",
+    "factSource": {
+     "label": "Wikipedia (de): Eiserner Steg (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/Eiserner_Steg_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "People have crossed the Main here on foot since 1868.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1313525",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/08.jpg",
+     "title": "File:Frankfurt Am Main-Eiserner Steg-Ansicht vom Domturm-20101024.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 720
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      8.6625808,
+      50.1066539
+     ],
+     [
+      8.663055,
+      50.106812
+     ],
+     [
+      8.663105,
+      50.106831
+     ],
+     [
+      8.663065,
+      50.106874
+     ],
+     [
+      8.663254,
+      50.106948
+     ],
+     [
+      8.6632,
+      50.107005
+     ],
+     [
+      8.663665,
+      50.107196
+     ],
+     [
+      8.663876,
+      50.107282
+     ],
+     [
+      8.663934,
+      50.107228
+     ],
+     [
+      8.664056,
+      50.107274
+     ],
+     [
+      8.664102,
+      50.107293
+     ],
+     [
+      8.664203,
+      50.107334
+     ],
+     [
+      8.663724,
+      50.107804
+     ],
+     [
+      8.663547,
+      50.10795
+     ],
+     [
+      8.663349,
+      50.108045
+     ],
+     [
+      8.663557,
+      50.108362
+     ],
+     [
+      8.663543,
+      50.108383
+     ],
+     [
+      8.663383,
+      50.108416
+     ],
+     [
+      8.663286,
+      50.108459
+     ],
+     [
+      8.663404,
+      50.108464
+     ],
+     [
+      8.6635,
+      50.108518
+     ],
+     [
+      8.663673,
+      50.109391
+     ],
+     [
+      8.663627,
+      50.109395
+     ],
+     [
+      8.66364,
+      50.10945
+     ],
+     [
+      8.663657,
+      50.10952
+     ],
+     [
+      8.663726,
+      50.109555
+     ],
+     [
+      8.663735,
+      50.109578
+     ],
+     [
+      8.663763,
+      50.109995
+     ],
+     [
+      8.66374,
+      50.110039
+     ],
+     [
+      8.663392,
+      50.11041
+     ],
+     [
+      8.663461,
+      50.110437
+     ],
+     [
+      8.66358,
+      50.110482
+     ],
+     [
+      8.663616,
+      50.110495
+     ],
+     [
+      8.663579,
+      50.110555
+     ],
+     [
+      8.664757,
+      50.111016
+     ],
+     [
+      8.664792,
+      50.111027
+     ],
+     [
+      8.664834,
+      50.111041
+     ],
+     [
+      8.665174,
+      50.111167
+     ],
+     [
+      8.66521,
+      50.111182
+     ],
+     [
+      8.665246,
+      50.111193
+     ],
+     [
+      8.666306,
+      50.111612
+     ],
+     [
+      8.666409,
+      50.111622
+     ],
+     [
+      8.66649,
+      50.111668
+     ],
+     [
+      8.666545,
+      50.111698
+     ],
+     [
+      8.666603,
+      50.111768
+     ],
+     [
+      8.667378,
+      50.112295
+     ],
+     [
+      8.66742,
+      50.112323
+     ],
+     [
+      8.667484,
+      50.112369
+     ],
+     [
+      8.668264,
+      50.112913
+     ],
+     [
+      8.668426,
+      50.113016
+     ],
+     [
+      8.668555,
+      50.11301
+     ],
+     [
+      8.668562,
+      50.113051
+     ],
+     [
+      8.668567,
+      50.113073
+     ],
+     [
+      8.66856,
+      50.113098
+     ],
+     [
+      8.668601,
+      50.113103
+     ],
+     [
+      8.668695,
+      50.113123
+     ],
+     [
+      8.668783,
+      50.113143
+     ],
+     [
+      8.668976,
+      50.113132
+     ],
+     [
+      8.669116,
+      50.113147
+     ],
+     [
+      8.669343,
+      50.113203
+     ],
+     [
+      8.669473,
+      50.113267
+     ],
+     [
+      8.66962,
+      50.113347
+     ],
+     [
+      8.66974,
+      50.113436
+     ],
+     [
+      8.669799,
+      50.113552
+     ],
+     [
+      8.669957,
+      50.113746
+     ],
+     [
+      8.669995,
+      50.113778
+     ],
+     [
+      8.670065,
+      50.113829
+     ],
+     [
+      8.670117,
+      50.113865
+     ],
+     [
+      8.670143,
+      50.113884
+     ],
+     [
+      8.670249,
+      50.113946
+     ],
+     [
+      8.670318,
+      50.11397
+     ],
+     [
+      8.670509,
+      50.113962
+     ],
+     [
+      8.670583,
+      50.113973
+     ],
+     [
+      8.670711,
+      50.114012
+     ],
+     [
+      8.670804,
+      50.114059
+     ],
+     [
+      8.670899,
+      50.114142
+     ],
+     [
+      8.670989,
+      50.114278
+     ],
+     [
+      8.671088,
+      50.114443
+     ],
+     [
+      8.671106,
+      50.114482
+     ],
+     [
+      8.671178,
+      50.114506
+     ],
+     [
+      8.67118,
+      50.114538
+     ],
+     [
+      8.671147,
+      50.114562
+     ],
+     [
+      8.671166,
+      50.114597
+     ],
+     [
+      8.671242,
+      50.114735
+     ],
+     [
+      8.671341,
+      50.114914
+     ],
+     [
+      8.671598,
+      50.115135
+     ],
+     [
+      8.671801,
+      50.115295
+     ],
+     [
+      8.67199,
+      50.115245
+     ],
+     [
+      8.67215,
+      50.115529
+     ],
+     [
+      8.672066,
+      50.115585
+     ],
+     [
+      8.67204,
+      50.115611
+     ],
+     [
+      8.672017,
+      50.115608
+     ],
+     [
+      8.67194,
+      50.11583
+     ]
+    ],
+    "distanceM": 1444.9,
+    "durationS": 1040.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      8.67194,
+      50.11583
+     ],
+     [
+      8.672017,
+      50.115608
+     ],
+     [
+      8.67204,
+      50.115611
+     ],
+     [
+      8.672066,
+      50.115585
+     ],
+     [
+      8.67215,
+      50.115529
+     ],
+     [
+      8.672569,
+      50.11628
+     ],
+     [
+      8.672631,
+      50.116323
+     ],
+     [
+      8.672715,
+      50.116348
+     ],
+     [
+      8.672806,
+      50.116352
+     ],
+     [
+      8.672892,
+      50.116332
+     ],
+     [
+      8.672981,
+      50.116265
+     ],
+     [
+      8.673022,
+      50.116333
+     ],
+     [
+      8.673119,
+      50.116368
+     ],
+     [
+      8.673187,
+      50.116352
+     ],
+     [
+      8.673586,
+      50.116274
+     ],
+     [
+      8.673777,
+      50.116215
+     ],
+     [
+      8.673922,
+      50.116192
+     ],
+     [
+      8.674009,
+      50.116186
+     ],
+     [
+      8.674199,
+      50.116159
+     ],
+     [
+      8.67466,
+      50.116083
+     ],
+     [
+      8.674721,
+      50.116089
+     ],
+     [
+      8.674813,
+      50.116109
+     ],
+     [
+      8.674884,
+      50.115992
+     ],
+     [
+      8.675399,
+      50.116125
+     ],
+     [
+      8.675501,
+      50.116151
+     ],
+     [
+      8.675542,
+      50.116187
+     ],
+     [
+      8.67603,
+      50.116313
+     ],
+     [
+      8.676384,
+      50.116395
+     ],
+     [
+      8.676411,
+      50.116348
+     ],
+     [
+      8.676441,
+      50.116301
+     ],
+     [
+      8.676461,
+      50.116264
+     ],
+     [
+      8.676592,
+      50.116274
+     ],
+     [
+      8.677652,
+      50.116526
+     ],
+     [
+      8.678772,
+      50.116802
+     ],
+     [
+      8.678797,
+      50.116756
+     ],
+     [
+      8.678871,
+      50.116772
+     ],
+     [
+      8.678949,
+      50.116733
+     ],
+     [
+      8.679053,
+      50.116689
+     ],
+     [
+      8.679086,
+      50.116716
+     ],
+     [
+      8.679133,
+      50.116754
+     ],
+     [
+      8.67926,
+      50.116757
+     ],
+     [
+      8.679404,
+      50.116782
+     ],
+     [
+      8.679668,
+      50.116729
+     ],
+     [
+      8.679781,
+      50.116706
+     ],
+     [
+      8.679828,
+      50.116701
+     ],
+     [
+      8.679853,
+      50.116892
+     ],
+     [
+      8.679846,
+      50.116947
+     ],
+     [
+      8.67972,
+      50.11694
+     ]
+    ],
+    "distanceM": 717.1,
+    "durationS": 516.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      8.67972,
+      50.11694
+     ],
+     [
+      8.679846,
+      50.116947
+     ],
+     [
+      8.679853,
+      50.116892
+     ],
+     [
+      8.679828,
+      50.116701
+     ],
+     [
+      8.679794,
+      50.116593
+     ],
+     [
+      8.679766,
+      50.116469
+     ],
+     [
+      8.679733,
+      50.116263
+     ],
+     [
+      8.679664,
+      50.115981
+     ],
+     [
+      8.679603,
+      50.115749
+     ],
+     [
+      8.679561,
+      50.115483
+     ],
+     [
+      8.679555,
+      50.115439
+     ],
+     [
+      8.679535,
+      50.1153
+     ],
+     [
+      8.67953,
+      50.115266
+     ],
+     [
+      8.679505,
+      50.115095
+     ],
+     [
+      8.679485,
+      50.114953
+     ],
+     [
+      8.679473,
+      50.114875
+     ],
+     [
+      8.679462,
+      50.114797
+     ],
+     [
+      8.679434,
+      50.114607
+     ],
+     [
+      8.679421,
+      50.114514
+     ],
+     [
+      8.679411,
+      50.114448
+     ],
+     [
+      8.679401,
+      50.11438
+     ],
+     [
+      8.679283,
+      50.114355
+     ],
+     [
+      8.679281,
+      50.114341
+     ],
+     [
+      8.679268,
+      50.114319
+     ],
+     [
+      8.679254,
+      50.114213
+     ],
+     [
+      8.679262,
+      50.114177
+     ],
+     [
+      8.679246,
+      50.114092
+     ],
+     [
+      8.67924,
+      50.11405
+     ],
+     [
+      8.679226,
+      50.113956
+     ],
+     [
+      8.679219,
+      50.113895
+     ],
+     [
+      8.679212,
+      50.113839
+     ],
+     [
+      8.679113,
+      50.113726
+     ],
+     [
+      8.679128,
+      50.113757
+     ],
+     [
+      8.679103,
+      50.113756
+     ],
+     [
+      8.67897,
+      50.113472
+     ],
+     [
+      8.678933,
+      50.113416
+     ],
+     [
+      8.67877,
+      50.11346
+     ]
+    ],
+    "distanceM": 413.7,
+    "durationS": 297.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      8.67877,
+      50.11346
+     ],
+     [
+      8.678933,
+      50.113416
+     ],
+     [
+      8.67885,
+      50.113288
+     ],
+     [
+      8.678797,
+      50.113225
+     ],
+     [
+      8.678759,
+      50.113149
+     ],
+     [
+      8.678838,
+      50.113112
+     ],
+     [
+      8.678907,
+      50.11308
+     ],
+     [
+      8.678944,
+      50.113062
+     ],
+     [
+      8.678885,
+      50.113029
+     ],
+     [
+      8.678738,
+      50.112943
+     ],
+     [
+      8.678716,
+      50.112931
+     ],
+     [
+      8.678706,
+      50.112925
+     ],
+     [
+      8.678622,
+      50.112984
+     ],
+     [
+      8.677358,
+      50.112219
+     ],
+     [
+      8.677065,
+      50.112003
+     ],
+     [
+      8.677176,
+      50.111943
+     ],
+     [
+      8.677806,
+      50.111615
+     ],
+     [
+      8.677882,
+      50.11159
+     ],
+     [
+      8.677854,
+      50.111546
+     ],
+     [
+      8.677792,
+      50.111572
+     ],
+     [
+      8.677689,
+      50.111093
+     ],
+     [
+      8.6775,
+      50.11111
+     ]
+    ],
+    "distanceM": 374.8,
+    "durationS": 269.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      8.6775,
+      50.11111
+     ],
+     [
+      8.677689,
+      50.111093
+     ],
+     [
+      8.677792,
+      50.111572
+     ],
+     [
+      8.677854,
+      50.111546
+     ],
+     [
+      8.677895,
+      50.111529
+     ],
+     [
+      8.678237,
+      50.111528
+     ],
+     [
+      8.678366,
+      50.111558
+     ],
+     [
+      8.678786,
+      50.111623
+     ],
+     [
+      8.678791,
+      50.111611
+     ],
+     [
+      8.678824,
+      50.111524
+     ],
+     [
+      8.678902,
+      50.111414
+     ],
+     [
+      8.678988,
+      50.111401
+     ],
+     [
+      8.679091,
+      50.111428
+     ],
+     [
+      8.679179,
+      50.111451
+     ],
+     [
+      8.679217,
+      50.111461
+     ],
+     [
+      8.679228,
+      50.111439
+     ],
+     [
+      8.679273,
+      50.11135
+     ],
+     [
+      8.679274,
+      50.11134
+     ],
+     [
+      8.679389,
+      50.111361
+     ],
+     [
+      8.679407,
+      50.111289
+     ],
+     [
+      8.679424,
+      50.11121
+     ],
+     [
+      8.679456,
+      50.111108
+     ],
+     [
+      8.679549,
+      50.111126
+     ],
+     [
+      8.679565,
+      50.111032
+     ],
+     [
+      8.680171,
+      50.111151
+     ],
+     [
+      8.680331,
+      50.111184
+     ],
+     [
+      8.68086,
+      50.11119
+     ]
+    ],
+    "distanceM": 301.9,
+    "durationS": 217.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      8.68086,
+      50.11119
+     ],
+     [
+      8.680331,
+      50.111184
+     ],
+     [
+      8.680171,
+      50.111151
+     ],
+     [
+      8.679565,
+      50.111032
+     ],
+     [
+      8.679568,
+      50.111011
+     ],
+     [
+      8.679576,
+      50.11094
+     ],
+     [
+      8.679476,
+      50.110922
+     ],
+     [
+      8.679523,
+      50.110602
+     ],
+     [
+      8.679535,
+      50.110497
+     ],
+     [
+      8.679547,
+      50.110411
+     ],
+     [
+      8.679568,
+      50.110289
+     ],
+     [
+      8.679632,
+      50.109912
+     ],
+     [
+      8.679694,
+      50.10992
+     ],
+     [
+      8.679978,
+      50.109958
+     ],
+     [
+      8.680042,
+      50.109967
+     ],
+     [
+      8.68025,
+      50.109996
+     ],
+     [
+      8.680573,
+      50.110047
+     ],
+     [
+      8.681036,
+      50.110151
+     ],
+     [
+      8.681236,
+      50.1102
+     ],
+     [
+      8.681494,
+      50.110263
+     ],
+     [
+      8.681668,
+      50.110287
+     ],
+     [
+      8.68167,
+      50.11028
+     ]
+    ],
+    "distanceM": 339.1,
+    "durationS": 244.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      8.68167,
+      50.11028
+     ],
+     [
+      8.681668,
+      50.110287
+     ],
+     [
+      8.681707,
+      50.110292
+     ],
+     [
+      8.68199,
+      50.110345
+     ],
+     [
+      8.681966,
+      50.110611
+     ],
+     [
+      8.682503,
+      50.110619
+     ],
+     [
+      8.682729,
+      50.110629
+     ],
+     [
+      8.682737,
+      50.11063
+     ],
+     [
+      8.682844,
+      50.110623
+     ],
+     [
+      8.682999,
+      50.110616
+     ],
+     [
+      8.683355,
+      50.110627
+     ],
+     [
+      8.683746,
+      50.110694
+     ],
+     [
+      8.683828,
+      50.110708
+     ],
+     [
+      8.684037,
+      50.110741
+     ],
+     [
+      8.684381,
+      50.110785
+     ],
+     [
+      8.684449,
+      50.110791
+     ],
+     [
+      8.684504,
+      50.110796
+     ],
+     [
+      8.684693,
+      50.110815
+     ],
+     [
+      8.684718,
+      50.110708
+     ],
+     [
+      8.684731,
+      50.110671
+     ],
+     [
+      8.684778,
+      50.11054
+     ],
+     [
+      8.684832,
+      50.110544
+     ],
+     [
+      8.684885,
+      50.110548
+     ],
+     [
+      8.684881,
+      50.110565
+     ],
+     [
+      8.684997,
+      50.110574
+     ],
+     [
+      8.685,
+      50.11056
+     ]
+    ],
+    "distanceM": 299.6,
+    "durationS": 215.7,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      8.685,
+      50.11056
+     ],
+     [
+      8.684997,
+      50.110574
+     ],
+     [
+      8.684881,
+      50.110565
+     ],
+     [
+      8.684885,
+      50.110548
+     ],
+     [
+      8.684832,
+      50.110544
+     ],
+     [
+      8.684778,
+      50.11054
+     ],
+     [
+      8.684768,
+      50.110509
+     ],
+     [
+      8.684812,
+      50.110412
+     ],
+     [
+      8.684838,
+      50.110371
+     ],
+     [
+      8.684865,
+      50.110373
+     ],
+     [
+      8.684882,
+      50.110302
+     ],
+     [
+      8.684844,
+      50.110297
+     ],
+     [
+      8.684849,
+      50.110281
+     ],
+     [
+      8.684886,
+      50.110285
+     ],
+     [
+      8.684903,
+      50.110213
+     ],
+     [
+      8.684876,
+      50.11021
+     ],
+     [
+      8.684892,
+      50.11019
+     ],
+     [
+      8.684899,
+      50.11016
+     ],
+     [
+      8.684432,
+      50.110114
+     ],
+     [
+      8.684084,
+      50.11008
+     ],
+     [
+      8.683913,
+      50.110052
+     ],
+     [
+      8.683751,
+      50.110004
+     ],
+     [
+      8.683761,
+      50.109958
+     ],
+     [
+      8.683841,
+      50.109588
+     ],
+     [
+      8.683854,
+      50.109541
+     ],
+     [
+      8.683871,
+      50.109474
+     ],
+     [
+      8.683896,
+      50.10941
+     ],
+     [
+      8.683667,
+      50.109393
+     ],
+     [
+      8.682267,
+      50.109164
+     ],
+     [
+      8.682273,
+      50.10915
+     ],
+     [
+      8.682208,
+      50.109139
+     ],
+     [
+      8.681665,
+      50.109049
+     ],
+     [
+      8.681652,
+      50.109062
+     ],
+     [
+      8.681639,
+      50.10906
+     ],
+     [
+      8.681679,
+      50.108995
+     ],
+     [
+      8.681698,
+      50.10895
+     ],
+     [
+      8.681818,
+      50.10897
+     ],
+     [
+      8.681837,
+      50.108922
+     ],
+     [
+      8.681841,
+      50.108909
+     ],
+     [
+      8.681846,
+      50.108895
+     ],
+     [
+      8.681857,
+      50.108863
+     ],
+     [
+      8.681869,
+      50.108833
+     ],
+     [
+      8.681874,
+      50.108818
+     ],
+     [
+      8.682141,
+      50.108056
+     ],
+     [
+      8.68217,
+      50.10806
+     ]
+    ],
+    "distanceM": 516.6,
+    "durationS": 371.9,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "totals": {
+   "stops": 8,
+   "distanceM": 4407.7,
+   "walkMinutes": 53,
+   "visitMinutes": 160,
+   "tripMinutes": 273,
+   "entryFeesEur": 0,
+   "unverifiedFees": 8,
+   "foodEstimateEur": [
+    20,
+    35
+   ]
+  },
+  "strings": {
+   "hook": "Only have one day in Frankfurt am Main? Follow this route.",
+   "title": "Walking Route",
+   "subtitle": "",
+   "cta": "Save this itinerary for your next Germany trip.",
+   "start": "Start",
+   "stop": "Stop",
+   "walked": "Walked",
+   "minutes": "min",
+   "free": "Free entry",
+   "paid": "Entry",
+   "unknownEntry": "Check entry on site",
+   "visit": "Visit",
+   "summaryTitle": "Frankfurt am Main in one day",
+   "totalStops": "Stops",
+   "totalDistance": "Distance",
+   "walkingTime": "Walking time",
+   "tripDuration": "Total trip",
+   "budget": "Budget",
+   "photoSpots": "Best photo spots",
+   "routeOverview": "The complete route",
+   "day": "Day",
+   "feesNote": "Only verified entry fees.",
+   "foodNote": "Food: rough estimate."
+  },
+  "attribution": {
+   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+   "routing": "Routes: openrouteservice",
+   "photos": "Photos: Wikimedia Commons"
+  },
+  "targetSeconds": 75,
+  "generatedAt": "2026-12-24T10:47:04.686Z"
+ },
+ "research": {
+  "place": {
+   "name": "Frankfurt",
+   "nameLocal": "Frankfurt am Main",
+   "displayName": "Frankfurt, Hesse, Germany",
+   "center": [
+    8.6820917,
+    50.1106444
+   ],
+   "bbox": [
+    8.4727605,
+    50.0153529,
+    8.8004049,
+    50.2271424
+   ],
+   "region": "Hesse",
+   "state": "Hesse",
+   "wikidata": "Q1794",
+   "osm": {
+    "type": "relation",
+    "id": 62400
+   },
+   "population": 756021
+  },
+  "centre": [
+   8.6820917,
+   50.1106444
+  ],
+  "displayName": "Frankfurt am Main",
+  "region": "Hesse · Germany",
+  "station": {
+   "name": "Frankfurt (Main) Hauptbahnhof",
+   "coord": [
+    8.6625808,
+    50.1066539
+   ],
+   "osm": "node/205364328",
+   "wikidata": "Q165368",
+   "usedAsStart": true,
+   "walkToCentreM": 1460
+  },
+  "candidates": [],
+  "stops": [
+   {
+    "id": "Q165368",
+    "number": 0,
+    "kind": "start",
+    "name": "Frankfurt (Main) Hauptbahnhof",
+    "coord": [
+     8.6625808,
+     50.1066539
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 205364328
+    }
+   },
+   {
+    "id": "Q436079",
+    "number": 1,
+    "kind": "sight",
+    "name": "Old Opera House",
+    "localName": "Old Opera House",
+    "coord": [
+     8.67194,
+     50.11583
+    ],
+    "category": "Concert hall · 1880",
+    "fact": "Built as an opera house from 1873 to 1880, destroyed in an air raid in 1944 and reopened after rebuilding ended in 1981.",
+    "factSource": {
+     "label": "Wikipedia (de): Alte Oper",
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Bombed in 1944, it stood as a ruin for decades.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q436079",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/01.jpg",
+     "title": "File:Alte Oper Frankfurt 2019.jpg",
+     "artist": "Thomas Wolf, www.foto-tw.de",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_2019.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 860
+    }
+   },
+   {
+    "id": "Q883643",
+    "number": 2,
+    "kind": "sight",
+    "name": "Eschenheim Tower",
+    "localName": "Eschenheim Tower",
+    "coord": [
+     8.67972,
+     50.11694
+    ],
+    "category": "Medieval city gate",
+    "fact": "A gate tower of the medieval city wall, built in the early 15th century and preserved almost entirely in its original state.",
+    "factSource": {
+     "label": "Wikipedia (de): Eschenheimer Turm",
+     "url": "https://de.wikipedia.org/wiki/Eschenheimer_Turm",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This medieval gate tower is almost entirely original.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q883643",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/02.jpg",
+     "title": "File:Frankfurt Nextower.20130514.jpg",
+     "artist": "Epizentrum",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Nextower.20130514.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1901
+    }
+   },
+   {
+    "id": "Q195116",
+    "number": 3,
+    "kind": "sight",
+    "name": "Hauptwache",
+    "localName": "Hauptwache",
+    "coord": [
+     8.67877,
+     50.11346
+    ],
+    "category": "Baroque guardhouse · 1730",
+    "fact": "A Baroque guardhouse built in 1729–30. It was taken down for the underground station and reopened in 1968.",
+    "factSource": {
+     "label": "Wikipedia (de): Hauptwache (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/Hauptwache_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This old guardhouse was taken down for the underground, then rebuilt.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q195116",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/03.jpg",
+     "title": "File:Hauptwache Wachgebaeude Cafe diagonal.jpg",
+     "artist": "EvaK",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hauptwache_Wachgebaeude_Cafe_diagonal.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 854
+    }
+   },
+   {
+    "id": "Q896039",
+    "number": 4,
+    "kind": "sight",
+    "name": "Goethe House",
+    "localName": "Goethe House",
+    "coord": [
+     8.6775,
+     50.11111
+    ],
+    "category": "Goethe family home",
+    "fact": "The Goethe family lived here until 1795. The house was destroyed in the Second World War and faithfully rebuilt.",
+    "factSource": {
+     "label": "Wikipedia (de): Goethe-Haus",
+     "url": "https://de.wikipedia.org/wiki/Goethe-Haus",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The Goethe family lived here until 1795.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q896039",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/04.jpg",
+     "title": "File:Frankfurt Am Main-Goethe-Haus-Ansicht am Grossen Hirschgraben.jpg",
+     "artist": "Mylius",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
+    "id": "Q198106",
+    "number": 5,
+    "kind": "sight",
+    "name": "St. Paul's Church",
+    "localName": "St. Paul's Church",
+    "coord": [
+     8.68086,
+     50.11119
+    ],
+    "category": "Birthplace of German democracy",
+    "fact": "The first freely elected parliament for all of Germany met here in 1848 and 1849.",
+    "factSource": {
+     "label": "Wikipedia (de): Paulskirche (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/Paulskirche_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Germany's first freely elected parliament met here.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q198106",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/05.jpg",
+     "title": "File:Frankfurter-Paulskirche-vor-Dom-Roemer-Areal-2018-Ffm-10054.jpg",
+     "artist": "Simsalabimbam",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurter-Paulskirche-vor-Dom-Roemer-Areal-2018-Ffm-10054.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 965
+    }
+   },
+   {
+    "id": "Q195146",
+    "number": 6,
+    "kind": "sight",
+    "name": "Römer",
+    "localName": "Römer",
+    "coord": [
+     8.68167,
+     50.11028
+    ],
+    "category": "Town hall since the 15th century",
+    "fact": "Frankfurt's town hall since the 15th century. Its stepped-gable front is one of the city's landmarks.",
+    "factSource": {
+     "label": "Wikipedia (de): Römer (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/R%C3%B6mer_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This has been the town hall since the 15th century.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q195146",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/06.jpg",
+     "title": "File:Frankfurt Am Main-Roemerberg 19-27 von Suedosten-20110307.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q57341",
+    "number": 7,
+    "kind": "sight",
+    "name": "Frankfurt Cathedral",
+    "localName": "Frankfurt Cathedral",
+    "coord": [
+     8.685,
+     50.11056
+    ],
+    "category": "Imperial coronation church",
+    "fact": "The former election and coronation church of the Holy Roman emperors, and the city's largest church building.",
+    "factSource": {
+     "label": "Wikipedia (de): Kaiserdom St. Bartholomäus",
+     "url": "https://de.wikipedia.org/wiki/Kaiserdom_St._Bartholom%C3%A4us",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Holy Roman emperors were crowned here.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q57341",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/07.jpg",
+     "title": "File:Frankfurt Am Main-St Bartholomaeus-Ansicht vom Nextower-20110812.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q1313525",
+    "number": 8,
+    "kind": "sight",
+    "name": "Iron Footbridge",
+    "localName": "Iron Footbridge",
+    "coord": [
+     8.68217,
+     50.10806
+    ],
+    "category": "Footbridge over the Main",
+    "fact": "A footbridge over the River Main since 1868. Blown up in the last days of the Second World War, it was rebuilt in 1946.",
+    "factSource": {
+     "label": "Wikipedia (de): Eiserner Steg (Frankfurt am Main)",
+     "url": "https://de.wikipedia.org/wiki/Eiserner_Steg_(Frankfurt_am_Main)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "People have crossed the Main here on foot since 1868.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1313525",
+    "photo": {
+     "file": "episodes/frankfurt-am-main/photos/08.jpg",
+     "title": "File:Frankfurt Am Main-Eiserner Steg-Ansicht vom Domturm-20101024.jpg",
+     "artist": "Mylius",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 720
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      8.6625808,
+      50.1066539
+     ],
+     [
+      8.663055,
+      50.106812
+     ],
+     [
+      8.663105,
+      50.106831
+     ],
+     [
+      8.663065,
+      50.106874
+     ],
+     [
+      8.663254,
+      50.106948
+     ],
+     [
+      8.6632,
+      50.107005
+     ],
+     [
+      8.663665,
+      50.107196
+     ],
+     [
+      8.663876,
+      50.107282
+     ],
+     [
+      8.663934,
+      50.107228
+     ],
+     [
+      8.664056,
+      50.107274
+     ],
+     [
+      8.664102,
+      50.107293
+     ],
+     [
+      8.664203,
+      50.107334
+     ],
+     [
+      8.663724,
+      50.107804
+     ],
+     [
+      8.663547,
+      50.10795
+     ],
+     [
+      8.663349,
+      50.108045
+     ],
+     [
+      8.663557,
+      50.108362
+     ],
+     [
+      8.663543,
+      50.108383
+     ],
+     [
+      8.663383,
+      50.108416
+     ],
+     [
+      8.663286,
+      50.108459
+     ],
+     [
+      8.663404,
+      50.108464
+     ],
+     [
+      8.6635,
+      50.108518
+     ],
+     [
+      8.663673,
+      50.109391
+     ],
+     [
+      8.663627,
+      50.109395
+     ],
+     [
+      8.66364,
+      50.10945
+     ],
+     [
+      8.663657,
+      50.10952
+     ],
+     [
+      8.663726,
+      50.109555
+     ],
+     [
+      8.663735,
+      50.109578
+     ],
+     [
+      8.663763,
+      50.109995
+     ],
+     [
+      8.66374,
+      50.110039
+     ],
+     [
+      8.663392,
+      50.11041
+     ],
+     [
+      8.663461,
+      50.110437
+     ],
+     [
+      8.66358,
+      50.110482
+     ],
+     [
+      8.663616,
+      50.110495
+     ],
+     [
+      8.663579,
+      50.110555
+     ],
+     [
+      8.664757,
+      50.111016
+     ],
+     [
+      8.664792,
+      50.111027
+     ],
+     [
+      8.664834,
+      50.111041
+     ],
+     [
+      8.665174,
+      50.111167
+     ],
+     [
+      8.66521,
+      50.111182
+     ],
+     [
+      8.665246,
+      50.111193
+     ],
+     [
+      8.666306,
+      50.111612
+     ],
+     [
+      8.666409,
+      50.111622
+     ],
+     [
+      8.66649,
+      50.111668
+     ],
+     [
+      8.666545,
+      50.111698
+     ],
+     [
+      8.666603,
+      50.111768
+     ],
+     [
+      8.667378,
+      50.112295
+     ],
+     [
+      8.66742,
+      50.112323
+     ],
+     [
+      8.667484,
+      50.112369
+     ],
+     [
+      8.668264,
+      50.112913
+     ],
+     [
+      8.668426,
+      50.113016
+     ],
+     [
+      8.668555,
+      50.11301
+     ],
+     [
+      8.668562,
+      50.113051
+     ],
+     [
+      8.668567,
+      50.113073
+     ],
+     [
+      8.66856,
+      50.113098
+     ],
+     [
+      8.668601,
+      50.113103
+     ],
+     [
+      8.668695,
+      50.113123
+     ],
+     [
+      8.668783,
+      50.113143
+     ],
+     [
+      8.668976,
+      50.113132
+     ],
+     [
+      8.669116,
+      50.113147
+     ],
+     [
+      8.669343,
+      50.113203
+     ],
+     [
+      8.669473,
+      50.113267
+     ],
+     [
+      8.66962,
+      50.113347
+     ],
+     [
+      8.66974,
+      50.113436
+     ],
+     [
+      8.669799,
+      50.113552
+     ],
+     [
+      8.669957,
+      50.113746
+     ],
+     [
+      8.669995,
+      50.113778
+     ],
+     [
+      8.670065,
+      50.113829
+     ],
+     [
+      8.670117,
+      50.113865
+     ],
+     [
+      8.670143,
+      50.113884
+     ],
+     [
+      8.670249,
+      50.113946
+     ],
+     [
+      8.670318,
+      50.11397
+     ],
+     [
+      8.670509,
+      50.113962
+     ],
+     [
+      8.670583,
+      50.113973
+     ],
+     [
+      8.670711,
+      50.114012
+     ],
+     [
+      8.670804,
+      50.114059
+     ],
+     [
+      8.670899,
+      50.114142
+     ],
+     [
+      8.670989,
+      50.114278
+     ],
+     [
+      8.671088,
+      50.114443
+     ],
+     [
+      8.671106,
+      50.114482
+     ],
+     [
+      8.671178,
+      50.114506
+     ],
+     [
+      8.67118,
+      50.114538
+     ],
+     [
+      8.671147,
+      50.114562
+     ],
+     [
+      8.671166,
+      50.114597
+     ],
+     [
+      8.671242,
+      50.114735
+     ],
+     [
+      8.671341,
+      50.114914
+     ],
+     [
+      8.671598,
+      50.115135
+     ],
+     [
+      8.671801,
+      50.115295
+     ],
+     [
+      8.67199,
+      50.115245
+     ],
+     [
+      8.67215,
+      50.115529
+     ],
+     [
+      8.672066,
+      50.115585
+     ],
+     [
+      8.67204,
+      50.115611
+     ],
+     [
+      8.672017,
+      50.115608
+     ],
+     [
+      8.67194,
+      50.11583
+     ]
+    ],
+    "distanceM": 1444.9,
+    "durationS": 1040.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      8.67194,
+      50.11583
+     ],
+     [
+      8.672017,
+      50.115608
+     ],
+     [
+      8.67204,
+      50.115611
+     ],
+     [
+      8.672066,
+      50.115585
+     ],
+     [
+      8.67215,
+      50.115529
+     ],
+     [
+      8.672569,
+      50.11628
+     ],
+     [
+      8.672631,
+      50.116323
+     ],
+     [
+      8.672715,
+      50.116348
+     ],
+     [
+      8.672806,
+      50.116352
+     ],
+     [
+      8.672892,
+      50.116332
+     ],
+     [
+      8.672981,
+      50.116265
+     ],
+     [
+      8.673022,
+      50.116333
+     ],
+     [
+      8.673119,
+      50.116368
+     ],
+     [
+      8.673187,
+      50.116352
+     ],
+     [
+      8.673586,
+      50.116274
+     ],
+     [
+      8.673777,
+      50.116215
+     ],
+     [
+      8.673922,
+      50.116192
+     ],
+     [
+      8.674009,
+      50.116186
+     ],
+     [
+      8.674199,
+      50.116159
+     ],
+     [
+      8.67466,
+      50.116083
+     ],
+     [
+      8.674721,
+      50.116089
+     ],
+     [
+      8.674813,
+      50.116109
+     ],
+     [
+      8.674884,
+      50.115992
+     ],
+     [
+      8.675399,
+      50.116125
+     ],
+     [
+      8.675501,
+      50.116151
+     ],
+     [
+      8.675542,
+      50.116187
+     ],
+     [
+      8.67603,
+      50.116313
+     ],
+     [
+      8.676384,
+      50.116395
+     ],
+     [
+      8.676411,
+      50.116348
+     ],
+     [
+      8.676441,
+      50.116301
+     ],
+     [
+      8.676461,
+      50.116264
+     ],
+     [
+      8.676592,
+      50.116274
+     ],
+     [
+      8.677652,
+      50.116526
+     ],
+     [
+      8.678772,
+      50.116802
+     ],
+     [
+      8.678797,
+      50.116756
+     ],
+     [
+      8.678871,
+      50.116772
+     ],
+     [
+      8.678949,
+      50.116733
+     ],
+     [
+      8.679053,
+      50.116689
+     ],
+     [
+      8.679086,
+      50.116716
+     ],
+     [
+      8.679133,
+      50.116754
+     ],
+     [
+      8.67926,
+      50.116757
+     ],
+     [
+      8.679404,
+      50.116782
+     ],
+     [
+      8.679668,
+      50.116729
+     ],
+     [
+      8.679781,
+      50.116706
+     ],
+     [
+      8.679828,
+      50.116701
+     ],
+     [
+      8.679853,
+      50.116892
+     ],
+     [
+      8.679846,
+      50.116947
+     ],
+     [
+      8.67972,
+      50.11694
+     ]
+    ],
+    "distanceM": 717.1,
+    "durationS": 516.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      8.67972,
+      50.11694
+     ],
+     [
+      8.679846,
+      50.116947
+     ],
+     [
+      8.679853,
+      50.116892
+     ],
+     [
+      8.679828,
+      50.116701
+     ],
+     [
+      8.679794,
+      50.116593
+     ],
+     [
+      8.679766,
+      50.116469
+     ],
+     [
+      8.679733,
+      50.116263
+     ],
+     [
+      8.679664,
+      50.115981
+     ],
+     [
+      8.679603,
+      50.115749
+     ],
+     [
+      8.679561,
+      50.115483
+     ],
+     [
+      8.679555,
+      50.115439
+     ],
+     [
+      8.679535,
+      50.1153
+     ],
+     [
+      8.67953,
+      50.115266
+     ],
+     [
+      8.679505,
+      50.115095
+     ],
+     [
+      8.679485,
+      50.114953
+     ],
+     [
+      8.679473,
+      50.114875
+     ],
+     [
+      8.679462,
+      50.114797
+     ],
+     [
+      8.679434,
+      50.114607
+     ],
+     [
+      8.679421,
+      50.114514
+     ],
+     [
+      8.679411,
+      50.114448
+     ],
+     [
+      8.679401,
+      50.11438
+     ],
+     [
+      8.679283,
+      50.114355
+     ],
+     [
+      8.679281,
+      50.114341
+     ],
+     [
+      8.679268,
+      50.114319
+     ],
+     [
+      8.679254,
+      50.114213
+     ],
+     [
+      8.679262,
+      50.114177
+     ],
+     [
+      8.679246,
+      50.114092
+     ],
+     [
+      8.67924,
+      50.11405
+     ],
+     [
+      8.679226,
+      50.113956
+     ],
+     [
+      8.679219,
+      50.113895
+     ],
+     [
+      8.679212,
+      50.113839
+     ],
+     [
+      8.679113,
+      50.113726
+     ],
+     [
+      8.679128,
+      50.113757
+     ],
+     [
+      8.679103,
+      50.113756
+     ],
+     [
+      8.67897,
+      50.113472
+     ],
+     [
+      8.678933,
+      50.113416
+     ],
+     [
+      8.67877,
+      50.11346
+     ]
+    ],
+    "distanceM": 413.7,
+    "durationS": 297.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      8.67877,
+      50.11346
+     ],
+     [
+      8.678933,
+      50.113416
+     ],
+     [
+      8.67885,
+      50.113288
+     ],
+     [
+      8.678797,
+      50.113225
+     ],
+     [
+      8.678759,
+      50.113149
+     ],
+     [
+      8.678838,
+      50.113112
+     ],
+     [
+      8.678907,
+      50.11308
+     ],
+     [
+      8.678944,
+      50.113062
+     ],
+     [
+      8.678885,
+      50.113029
+     ],
+     [
+      8.678738,
+      50.112943
+     ],
+     [
+      8.678716,
+      50.112931
+     ],
+     [
+      8.678706,
+      50.112925
+     ],
+     [
+      8.678622,
+      50.112984
+     ],
+     [
+      8.677358,
+      50.112219
+     ],
+     [
+      8.677065,
+      50.112003
+     ],
+     [
+      8.677176,
+      50.111943
+     ],
+     [
+      8.677806,
+      50.111615
+     ],
+     [
+      8.677882,
+      50.11159
+     ],
+     [
+      8.677854,
+      50.111546
+     ],
+     [
+      8.677792,
+      50.111572
+     ],
+     [
+      8.677689,
+      50.111093
+     ],
+     [
+      8.6775,
+      50.11111
+     ]
+    ],
+    "distanceM": 374.8,
+    "durationS": 269.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      8.6775,
+      50.11111
+     ],
+     [
+      8.677689,
+      50.111093
+     ],
+     [
+      8.677792,
+      50.111572
+     ],
+     [
+      8.677854,
+      50.111546
+     ],
+     [
+      8.677895,
+      50.111529
+     ],
+     [
+      8.678237,
+      50.111528
+     ],
+     [
+      8.678366,
+      50.111558
+     ],
+     [
+      8.678786,
+      50.111623
+     ],
+     [
+      8.678791,
+      50.111611
+     ],
+     [
+      8.678824,
+      50.111524
+     ],
+     [
+      8.678902,
+      50.111414
+     ],
+     [
+      8.678988,
+      50.111401
+     ],
+     [
+      8.679091,
+      50.111428
+     ],
+     [
+      8.679179,
+      50.111451
+     ],
+     [
+      8.679217,
+      50.111461
+     ],
+     [
+      8.679228,
+      50.111439
+     ],
+     [
+      8.679273,
+      50.11135
+     ],
+     [
+      8.679274,
+      50.11134
+     ],
+     [
+      8.679389,
+      50.111361
+     ],
+     [
+      8.679407,
+      50.111289
+     ],
+     [
+      8.679424,
+      50.11121
+     ],
+     [
+      8.679456,
+      50.111108
+     ],
+     [
+      8.679549,
+      50.111126
+     ],
+     [
+      8.679565,
+      50.111032
+     ],
+     [
+      8.680171,
+      50.111151
+     ],
+     [
+      8.680331,
+      50.111184
+     ],
+     [
+      8.68086,
+      50.11119
+     ]
+    ],
+    "distanceM": 301.9,
+    "durationS": 217.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      8.68086,
+      50.11119
+     ],
+     [
+      8.680331,
+      50.111184
+     ],
+     [
+      8.680171,
+      50.111151
+     ],
+     [
+      8.679565,
+      50.111032
+     ],
+     [
+      8.679568,
+      50.111011
+     ],
+     [
+      8.679576,
+      50.11094
+     ],
+     [
+      8.679476,
+      50.110922
+     ],
+     [
+      8.679523,
+      50.110602
+     ],
+     [
+      8.679535,
+      50.110497
+     ],
+     [
+      8.679547,
+      50.110411
+     ],
+     [
+      8.679568,
+      50.110289
+     ],
+     [
+      8.679632,
+      50.109912
+     ],
+     [
+      8.679694,
+      50.10992
+     ],
+     [
+      8.679978,
+      50.109958
+     ],
+     [
+      8.680042,
+      50.109967
+     ],
+     [
+      8.68025,
+      50.109996
+     ],
+     [
+      8.680573,
+      50.110047
+     ],
+     [
+      8.681036,
+      50.110151
+     ],
+     [
+      8.681236,
+      50.1102
+     ],
+     [
+      8.681494,
+      50.110263
+     ],
+     [
+      8.681668,
+      50.110287
+     ],
+     [
+      8.68167,
+      50.11028
+     ]
+    ],
+    "distanceM": 339.1,
+    "durationS": 244.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      8.68167,
+      50.11028
+     ],
+     [
+      8.681668,
+      50.110287
+     ],
+     [
+      8.681707,
+      50.110292
+     ],
+     [
+      8.68199,
+      50.110345
+     ],
+     [
+      8.681966,
+      50.110611
+     ],
+     [
+      8.682503,
+      50.110619
+     ],
+     [
+      8.682729,
+      50.110629
+     ],
+     [
+      8.682737,
+      50.11063
+     ],
+     [
+      8.682844,
+      50.110623
+     ],
+     [
+      8.682999,
+      50.110616
+     ],
+     [
+      8.683355,
+      50.110627
+     ],
+     [
+      8.683746,
+      50.110694
+     ],
+     [
+      8.683828,
+      50.110708
+     ],
+     [
+      8.684037,
+      50.110741
+     ],
+     [
+      8.684381,
+      50.110785
+     ],
+     [
+      8.684449,
+      50.110791
+     ],
+     [
+      8.684504,
+      50.110796
+     ],
+     [
+      8.684693,
+      50.110815
+     ],
+     [
+      8.684718,
+      50.110708
+     ],
+     [
+      8.684731,
+      50.110671
+     ],
+     [
+      8.684778,
+      50.11054
+     ],
+     [
+      8.684832,
+      50.110544
+     ],
+     [
+      8.684885,
+      50.110548
+     ],
+     [
+      8.684881,
+      50.110565
+     ],
+     [
+      8.684997,
+      50.110574
+     ],
+     [
+      8.685,
+      50.11056
+     ]
+    ],
+    "distanceM": 299.6,
+    "durationS": 215.7,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      8.685,
+      50.11056
+     ],
+     [
+      8.684997,
+      50.110574
+     ],
+     [
+      8.684881,
+      50.110565
+     ],
+     [
+      8.684885,
+      50.110548
+     ],
+     [
+      8.684832,
+      50.110544
+     ],
+     [
+      8.684778,
+      50.11054
+     ],
+     [
+      8.684768,
+      50.110509
+     ],
+     [
+      8.684812,
+      50.110412
+     ],
+     [
+      8.684838,
+      50.110371
+     ],
+     [
+      8.684865,
+      50.110373
+     ],
+     [
+      8.684882,
+      50.110302
+     ],
+     [
+      8.684844,
+      50.110297
+     ],
+     [
+      8.684849,
+      50.110281
+     ],
+     [
+      8.684886,
+      50.110285
+     ],
+     [
+      8.684903,
+      50.110213
+     ],
+     [
+      8.684876,
+      50.11021
+     ],
+     [
+      8.684892,
+      50.11019
+     ],
+     [
+      8.684899,
+      50.11016
+     ],
+     [
+      8.684432,
+      50.110114
+     ],
+     [
+      8.684084,
+      50.11008
+     ],
+     [
+      8.683913,
+      50.110052
+     ],
+     [
+      8.683751,
+      50.110004
+     ],
+     [
+      8.683761,
+      50.109958
+     ],
+     [
+      8.683841,
+      50.109588
+     ],
+     [
+      8.683854,
+      50.109541
+     ],
+     [
+      8.683871,
+      50.109474
+     ],
+     [
+      8.683896,
+      50.10941
+     ],
+     [
+      8.683667,
+      50.109393
+     ],
+     [
+      8.682267,
+      50.109164
+     ],
+     [
+      8.682273,
+      50.10915
+     ],
+     [
+      8.682208,
+      50.109139
+     ],
+     [
+      8.681665,
+      50.109049
+     ],
+     [
+      8.681652,
+      50.109062
+     ],
+     [
+      8.681639,
+      50.10906
+     ],
+     [
+      8.681679,
+      50.108995
+     ],
+     [
+      8.681698,
+      50.10895
+     ],
+     [
+      8.681818,
+      50.10897
+     ],
+     [
+      8.681837,
+      50.108922
+     ],
+     [
+      8.681841,
+      50.108909
+     ],
+     [
+      8.681846,
+      50.108895
+     ],
+     [
+      8.681857,
+      50.108863
+     ],
+     [
+      8.681869,
+      50.108833
+     ],
+     [
+      8.681874,
+      50.108818
+     ],
+     [
+      8.682141,
+      50.108056
+     ],
+     [
+      8.68217,
+      50.10806
+     ]
+    ],
+    "distanceM": 516.6,
+    "durationS": 371.9,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "food": [
+   {
+    "name": "Haus Wertheym",
+    "coord": [
+     8.6819311,
+     50.1095279
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su,PH 11:00-23:00",
+    "website": "http://www.haus-wertheym.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/741650425",
+    "nearStop": "Goethe House"
+   },
+   {
+    "name": "Frankfurter Wirtshaus",
+    "coord": [
+     8.6818238,
+     50.109285
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 12:00-00:00",
+    "website": "https://frankfurterwirtshaus.de",
+    "osmUrl": "https://www.openstreetmap.org/node/6036170086",
+    "nearStop": "Goethe House"
+   },
+   {
+    "name": "Römer-Bembel",
+    "coord": [
+     8.6826309,
+     50.1104103
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "11:00-24:00",
+    "website": "http://www.roemer-bembel.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/4233686882",
+    "nearStop": "Goethe House"
+   },
+   {
+    "name": "Zum Standesämtchen",
+    "coord": [
+     8.682677,
+     50.1102581
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Mo-Su 10:30-24:00",
+    "website": "https://www.zum-standesaemtchen.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1506758983",
+    "nearStop": "Goethe House"
+   },
+   {
+    "name": "Schwarzer Stern",
+    "coord": [
+     8.6826183,
+     50.1101051
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "We-Su 12:00-22:00",
+    "website": "https://schwarzerstern.com/",
+    "osmUrl": "https://www.openstreetmap.org/node/1889714900",
+    "nearStop": "Goethe House"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "10:00",
+    "kind": "walk",
+    "text": "Walk to Old Opera House (1445 m)",
+    "minutes": 17
+   },
+   {
+    "time": "10:17",
+    "kind": "visit",
+    "text": "1. Old Opera House",
+    "minutes": 15
+   },
+   {
+    "time": "10:32",
+    "kind": "walk",
+    "text": "Walk to Eschenheim Tower (717 m)",
+    "minutes": 9
+   },
+   {
+    "time": "10:41",
+    "kind": "visit",
+    "text": "2. Eschenheim Tower",
+    "minutes": 15
+   },
+   {
+    "time": "10:56",
+    "kind": "walk",
+    "text": "Walk to Hauptwache (414 m)",
+    "minutes": 5
+   },
+   {
+    "time": "11:01",
+    "kind": "visit",
+    "text": "3. Hauptwache",
+    "minutes": 15
+   },
+   {
+    "time": "11:16",
+    "kind": "walk",
+    "text": "Walk to Goethe House (375 m)",
+    "minutes": 4
+   },
+   {
+    "time": "11:20",
+    "kind": "visit",
+    "text": "4. Goethe House",
+    "minutes": 60
+   },
+   {
+    "time": "12:20",
+    "kind": "food",
+    "text": "Optional lunch: Haus Wertheym (regional)",
+    "minutes": 60
+   },
+   {
+    "time": "13:20",
+    "kind": "walk",
+    "text": "Walk to St. Paul's Church (302 m)",
+    "minutes": 4
+   },
+   {
+    "time": "13:24",
+    "kind": "visit",
+    "text": "5. St. Paul's Church",
+    "minutes": 15
+   },
+   {
+    "time": "13:39",
+    "kind": "walk",
+    "text": "Walk to Römer (339 m)",
+    "minutes": 4
+   },
+   {
+    "time": "13:43",
+    "kind": "photo",
+    "text": "6. Römer – photo stop",
+    "minutes": 10
+   },
+   {
+    "time": "13:53",
+    "kind": "walk",
+    "text": "Walk to Frankfurt Cathedral (300 m)",
+    "minutes": 4
+   },
+   {
+    "time": "13:57",
+    "kind": "visit",
+    "text": "7. Frankfurt Cathedral",
+    "minutes": 15
+   },
+   {
+    "time": "14:12",
+    "kind": "walk",
+    "text": "Walk to Iron Footbridge (517 m)",
+    "minutes": 6
+   },
+   {
+    "time": "14:18",
+    "kind": "photo",
+    "text": "8. Iron Footbridge – photo stop",
+    "minutes": 15
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenStreetMap / Nominatim: Frankfurt, Hesse, Germany",
+    "url": "https://www.openstreetmap.org/relation/62400",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "OpenStreetMap: Frankfurt (Main) Hauptbahnhof station",
+    "url": "https://www.openstreetmap.org/node/205364328",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Alte Oper",
+    "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Eschenheimer Turm",
+    "url": "https://de.wikipedia.org/wiki/Eschenheimer_Turm",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Hauptwache (Frankfurt am Main)",
+    "url": "https://de.wikipedia.org/wiki/Hauptwache_(Frankfurt_am_Main)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Goethe-Haus",
+    "url": "https://de.wikipedia.org/wiki/Goethe-Haus",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Paulskirche (Frankfurt am Main)",
+    "url": "https://de.wikipedia.org/wiki/Paulskirche_(Frankfurt_am_Main)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Römer (Frankfurt am Main)",
+    "url": "https://de.wikipedia.org/wiki/R%C3%B6mer_(Frankfurt_am_Main)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Kaiserdom St. Bartholomäus",
+    "url": "https://de.wikipedia.org/wiki/Kaiserdom_St._Bartholom%C3%A4us",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Eiserner Steg (Frankfurt am Main)",
+    "url": "https://de.wikipedia.org/wiki/Eiserner_Steg_(Frankfurt_am_Main)",
+    "retrieved": "2026-12-24"
+   }
+  ],
+  "warnings": [],
+  "routingProvider": "openrouteservice (foot-walking)"
+ }
+}
