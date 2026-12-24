@@ -1,6 +1,7 @@
 // Local narration – no API keys, no accounts, no paid services.
-//   English default: Kokoro-82M (Apache-2.0) through the kokoro-js npm package, voice bm_daniel, on the CPU.
-//   English alternative (--voice chatterbox): Chatterbox TTS (MIT) in its own venv, see README.
+// The narrator is set once in voices/active.json (npm run voice -- use <name>):
+//   a cloned voice, or 'chatterbox': Chatterbox TTS (MIT) in its own venv
+//   a Kokoro voice such as bm_daniel: Kokoro-82M (Apache-2.0) through the kokoro-js npm package
 //   German (Kokoro has no German voice): Piper TTS (MIT).
 // Every line is recorded and measured first; the scenes are then timed to the voice
 // (src/lib/timeline.ts), so the audio is never squeezed or cut to fit.
@@ -10,6 +11,8 @@ import {join} from 'node:path';
 import {fetchBuffer} from '../lib/http';
 import {buildTimeline, FPS} from '../../src/lib/timeline';
 import type {EpisodeData, Language, SpeechTiming} from '../../src/types';
+import {chatterboxSpeak, describePlan, detectHardware, planFor} from './chatterbox';
+import {activeVoice, isKokoroVoice, loadProfile, referenceFile} from './voices';
 import {speakable, spokenLines, voicedCues, type Cue, type SpokenLines} from './content';
 
 // Voices with licences that permit commercial use (see each MODEL_CARD on Hugging Face).
@@ -19,15 +22,8 @@ const VOICES: Record<Language, {path: string; name: string}> = {
 };
 const HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main';
 
-/** Kokoro voice name, or 'chatterbox'. */
-export const DEFAULT_VOICE = 'bm_daniel';
 /** Longest video we allow the narration to produce. */
 const MAX_SECONDS = 90;
-const chatterboxPython = () => {
-  const py = process.env.CHATTERBOX_PYTHON ?? join(process.cwd(), '.cache', 'venv-cb', 'bin', 'python');
-  return existsSync(py) && spawnSync(py, ['-c', 'import chatterbox, torchaudio']).status === 0 ? py : null;
-};
-
 const piperCmd = (): string[] | null => {
   if (spawnSync('piper', ['--help']).status === 0) return ['piper'];
   if (spawnSync('python3', ['-c', 'import piper']).status === 0) return ['python3', '-m', 'piper'];
@@ -37,7 +33,7 @@ const piperCmd = (): string[] | null => {
 const duration = (file: string) =>
   Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim());
 
-type Synth = (jobs: {text: string; file: string}[], speed: number) => void;
+type Synth = (jobs: {text: string; file: string}[], speed: number) => void | Promise<void>;
 
 function kokoroSynth(voice: string): Synth {
   const script = join(process.cwd(), 'pipeline', 'content', 'kokoro_js.mjs');
@@ -50,15 +46,11 @@ function kokoroSynth(voice: string): Synth {
   };
 }
 
-function chatterboxSynth(py: string): Synth {
-  const script = join(process.cwd(), 'pipeline', 'content', 'chatterbox_tts.py');
-  return (jobs) => {
-    const jf = join(process.cwd(), '.cache', 'voices', 'cb-jobs.json');
-    writeFileSync(jf, JSON.stringify(jobs.map((j) => ({text: speakable(j.text), file: j.file, ref: null, exaggeration: 0.5, cfg_weight: 0.5}))));
-    // HF_HUB_DISABLE_XET: download model files over plain HTTPS (the Xet CAS host may be blocked)
-    const r = spawnSync(py, [script, jf], {encoding: 'utf8', maxBuffer: 1 << 26, env: {...process.env, HF_HUB_DISABLE_XET: '1'}});
-    if (r.status !== 0) throw new Error(`chatterbox failed: ${r.stderr.slice(-2000)}`);
-  };
+function chatterboxSynth(ref: string | null): Synth {
+  const h = detectHardware();
+  const plan = planFor(h);
+  console.log(`  ✓ ${describePlan(h, plan)}`);
+  return (jobs) => chatterboxSpeak(jobs.map((j) => ({text: speakable(j.text), file: j.file})), ref, plan);
 }
 
 async function piperSynth(lang: Language): Promise<Synth | null> {
@@ -96,16 +88,16 @@ export interface Narration {
 }
 
 /** Record the narration, time the episode to it and write the mixed track to outWav. */
-export async function synthesizeNarration(data: EpisodeData, outWav: string, voice: string = DEFAULT_VOICE): Promise<Narration | null> {
+export async function synthesizeNarration(data: EpisodeData, outWav: string, voice: string = activeVoice()): Promise<Narration | null> {
   const lang = data.language;
   let synth: Synth | null = null;
   let engine = '';
-  if (lang === 'en' && voice === 'chatterbox') {
-    const py = chatterboxPython();
-    if (!py) throw new Error('--voice chatterbox needs its Python environment (see README). Omit --voice to use Kokoro.');
-    synth = chatterboxSynth(py);
-    engine = 'Chatterbox (default voice)';
+  const profile = loadProfile(voice);
+  if (lang === 'en' && (profile || voice === 'chatterbox')) {
+    synth = chatterboxSynth(profile ? referenceFile(voice) : null);
+    engine = profile ? `Chatterbox (cloned voice "${voice}")` : 'Chatterbox (built-in voice)';
   } else if (lang === 'en') {
+    if (!isKokoroVoice(voice)) throw new Error(`Voice "${voice}" not found. Cloned voices live in voices/${voice}/; see: npm run voice -- list`);
     synth = kokoroSynth(voice);
     engine = `Kokoro (${voice})`;
   } else {
@@ -124,38 +116,40 @@ export async function synthesizeNarration(data: EpisodeData, outWav: string, voi
 
   const lines: SpokenLines = spokenLines(data);
   const wav = (id: string) => join(tmp, `${id}.wav`);
-  const record = (speed: number): SpeechTiming => {
-    const jobs = [
-      ...SINGLE.map((k) => ({id: k as string, text: lines[k]})),
-      ...lines.heads.map((text, i) => ({id: `head${i}`, text})),
-      ...lines.shortHeads.map((text, i) => ({id: `short${i}`, text})),
-      ...lines.facts.map((text, i) => ({id: `fact${i}`, text})),
-    ].filter((j) => j.text);
-    synth!(jobs.map((j) => ({text: j.text, file: wav(`${j.id}-raw`)})), speed);
+  type Line = {id: string; text: string};
+  /** Record lines and return their measured lengths. */
+  const record = async (batch: Line[], speed: number) => {
+    const jobs = batch.filter((j) => j.text);
+    await synth!(jobs.map((j) => ({text: j.text, file: wav(`${j.id}-raw`)})), speed);
     const len: Record<string, number> = {};
     for (const j of jobs) {
       trimSilence(wav(`${j.id}-raw`), wav(j.id));
       len[j.id] = duration(wav(j.id));
     }
-    return {
-      hook: len.hook, start: len.start, overview: len.overview, stats: len.stats, cta: len.cta,
-      heads: lines.heads.map((_, i) => len[`head${i}`]),
-      facts: lines.facts.map((_, i) => len[`fact${i}`] ?? 0),
-    };
+    return len;
   };
+  const body: Line[] = [...SINGLE.map((k) => ({id: k as string, text: lines[k]})), ...lines.facts.map((text, i) => ({id: `fact${i}`, text}))];
+  const heads: Line[] = lines.heads.map((text, i) => ({id: `head${i}`, text}));
+  const shorts: Line[] = lines.shortHeads.map((text, i) => ({id: `short${i}`, text}));
+  const timing = (len: Record<string, number>, head: string): SpeechTiming => ({
+    hook: len.hook, start: len.start, overview: len.overview, stats: len.stats, cta: len.cta,
+    heads: lines.heads.map((_, i) => len[`${head}${i}`]),
+    facts: lines.facts.map((_, i) => len[`fact${i}`] ?? 0),
+  });
   const seconds = (speech: SpeechTiming) => buildTimeline({...data, speech}).durationInFrames / FPS;
 
-  let speech = record(0.95);
   let headId = 'head';
-  const useShortHeads = () => {
-    headId = 'short';
-    speech = {...speech, heads: lines.shortHeads.map((_, i) => duration(wav(`short${i}`)))};
-  };
+  let len = await record([...body, ...heads], 0.95);
+  let speech = timing(len, headId);
   // Too long? Tighten in the order the listener notices least; a line is never cut mid-sentence.
-  if (seconds(speech) > MAX_SECONDS) useShortHeads();
+  if (seconds(speech) > MAX_SECONDS) {
+    headId = 'short';
+    len = {...len, ...(await record(shorts, 0.95))};
+    speech = timing(len, headId);
+  }
   if (seconds(speech) > MAX_SECONDS && adjustable) {
-    speech = record(1.08);
-    useShortHeads();
+    len = await record([...body, ...shorts], 1.08);
+    speech = timing(len, headId);
   }
   while (seconds(speech) > MAX_SECONDS && speech.facts.some((x) => x > 0)) {
     const i = speech.facts.indexOf(Math.max(...speech.facts));

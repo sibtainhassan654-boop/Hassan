@@ -2,7 +2,8 @@
 import {bundle} from '@remotion/bundler';
 import {renderFrames, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import {execFileSync} from 'node:child_process';
-import {existsSync, mkdirSync, renameSync, statSync, writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData} from '../../src/types';
 import {FPS as FPS_OUT} from '../../src/lib/timeline';
@@ -34,6 +35,8 @@ export async function renderEpisode(opts: {
   chunkFrames?: number;
   /** Absolute path of a narration WAV to mux in with FFmpeg. */
   audioFile?: string;
+  /** Render only the first N frames (short previews). */
+  maxFrames?: number;
   onProgress?: (p: number) => void;
 }) {
   const serveUrl = await getBundle();
@@ -41,12 +44,17 @@ export async function renderEpisode(opts: {
   const data = {...opts.data, narration: undefined};
   const inputProps = {data};
   const composition = await selectComposition({serveUrl, id: 'TravelEpisode', inputProps, browserExecutable, chromiumOptions});
-  const total = composition.durationInFrames;
+  const total = Math.min(composition.durationInFrames, opts.maxFrames ?? Infinity);
   const chunk = opts.chunkFrames ?? 300;
   const ranges: [number, number][] = [];
   for (let f = 0; f < total; f += chunk || total) ranges.push([f, Math.min(total, f + (chunk || total)) - 1]);
   const workDir = opts.outFile.replace(/\.mp4$/, '') + '.chunks';
+  // Resume only chunks of the same episode data; a new voice or route changes the timing.
+  const stamp = createHash('sha256').update(JSON.stringify([{...data, generatedAt: ''}, opts.crf ?? 21, opts.scale ?? 1])).digest('hex');
+  const stampFile = `${workDir}/stamp`;
+  if (existsSync(workDir) && (!existsSync(stampFile) || readFileSync(stampFile, 'utf8') !== stamp)) rmSync(workDir, {recursive: true});
   mkdirSync(workDir, {recursive: true});
+  writeFileSync(stampFile, stamp);
   const files: string[] = [];
   for (const [i, [a, b]] of ranges.entries()) {
     const file = `${workDir}/part-${String(i).padStart(3, '0')}-${a}-${b}.mp4`;

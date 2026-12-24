@@ -4,6 +4,8 @@ import {isAllowedLicense} from '../pipeline/media/commons';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
 import {spokenLines, voicedCues} from '../pipeline/content/content';
+import {planFor} from '../pipeline/content/chatterbox';
+import {bestWindow} from '../pipeline/content/voices';
 import {buildTimeline} from '../src/lib/timeline';
 
 test('licence filter accepts free licences only', () => {
@@ -56,4 +58,20 @@ test('voiced timeline: every line fits inside its own scene and lines never over
   const cards = tl.segments.filter((s) => s.kind === 'card' && s.stop !== 3);
   facts.forEach((c, i) => assert.ok(c.start >= cards[i].start / 30 && c.end <= cards[i].end / 30, `fact ${i} leaves its card`));
   assert.ok(cues.at(-1)!.end <= tl.durationInFrames / 30);
+});
+
+test('hardware plan: GPU, laptop and low-memory machines', () => {
+  const base = {cuda: false, mps: false, gpu: null, vramGb: 0, cores: 4, freeGb: 13};
+  assert.deepEqual(planFor(base), {device: 'cpu', workers: 2, threads: 2});
+  assert.equal(planFor({...base, freeGb: 4}).workers, 1);
+  assert.equal(planFor({...base, cuda: true, vramGb: 12}).device, 'cuda');
+  assert.equal(planFor({...base, cuda: true, vramGb: 2}).device, 'cpu');
+  assert.equal(planFor({...base, mps: true}).device, 'mps');
+});
+
+test('reference picker finds the speech in a longer recording', () => {
+  const levels = [...Array(400).fill(-70), ...Array(300).fill(-20), ...Array(400).fill(-70)]; // speech from 20 s to 35 s
+  const w = bestWindow(levels, 10);
+  assert.ok(w.start >= 19.5 && w.start + w.length <= 35.5, JSON.stringify(w));
+  assert.ok(w.voiced > 0.95);
 });

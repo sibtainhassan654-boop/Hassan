@@ -14,7 +14,8 @@ import {choosePhoto, downloadPhoto} from './media/commons';
 import {cacheGlyphs, cacheTiles, padBbox} from './map/tiles';
 import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
 import {loadOverrides, researchCity, slugify} from './research/itinerary';
-import {DEFAULT_VOICE, synthesizeNarration} from './content/tts';
+import {synthesizeNarration} from './content/tts';
+import {activeVoice, isKnownVoice} from './content/voices';
 
 const program = new Command()
   .name('generate')
@@ -31,10 +32,11 @@ const program = new Command()
   .option('--lang <lang>', 'en | de', 'en')
   .option('--duration <seconds>', 'target video length, 60–90 s', '75')
   .option('--preview', 'render a half-resolution preview MP4 + QA frames instead of the final video')
+  .option('--preview-seconds <n>', 'with --preview: render only the first n seconds')
   .option('--frames', 'render QA still frames only')
   .option('--no-render', 'research + assets only, no video render')
-  .option('--voiceover', 'add a TTS narration track (Kokoro for English, Piper for German; local and free, see README)')
-  .option('--voice <voice>', 'English narration voice: a Kokoro voice (bm_daniel, bm_george, am_michael, af_heart, …) or chatterbox', DEFAULT_VOICE)
+  .option('--voiceover', 'add a TTS narration track (cloned voice or Kokoro for English, Piper for German; local and free, see README)')
+  .option('--voice <voice>', 'English narration voice: a cloned voice, a Kokoro voice (bm_daniel, …) or chatterbox; default: the narrator in voices/active.json', activeVoice())
   .option('--concurrency <n>', 'parallel browser tabs for rendering', '2')
   .parse();
 
@@ -59,6 +61,8 @@ async function main() {
   mkdirSync(pubDir, {recursive: true});
   mkdirSync(outDir, {recursive: true});
   const ov = loadOverrides(citySlug);
+
+  if (o.voiceover && language === 'en' && !isKnownVoice(o.voice)) throw new Error(`Voice "${o.voice}" not found. See: npm run voice -- list`);
 
   // 1) Research
   const r = await researchCity({city: o.city, mode, length, language, targetSeconds, log});
@@ -221,6 +225,7 @@ async function main() {
     data,
     outFile: file,
     scale: preview ? 0.5 : 1,
+    maxFrames: preview && o.previewSeconds ? Math.round(Number(o.previewSeconds) * FPS) : undefined,
     crf: preview ? 26 : 21, // 21 keeps a ~75 s 1080p episode well under GitHub's 100 MB file limit
     concurrency: Number(o.concurrency),
     audioFile: data.narration ? join(ROOT, 'public', data.narration.file) : undefined,

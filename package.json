@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "generate": "tsx pipeline/cli.ts",
+    "voice": "tsx pipeline/voice.ts",
     "studio": "remotion studio src/index.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"

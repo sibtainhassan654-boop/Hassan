@@ -5,3 +5,5 @@ out/
 output/*/preview/
 public/episodes/*/narration.wav
 output/*/*.chunks/
+# reference recordings are personal voice data
+voices/*/

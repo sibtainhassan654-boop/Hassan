@@ -22,7 +22,7 @@ npm run generate -- --city "Leipzig" --budget
 npm run generate -- --city "Passau" --lang de                     # German version
 npm run generate -- --city "Weiden in der Oberpfalz" --preview    # half-res preview + QA frames
 npm run generate -- --city "Weiden in der Oberpfalz" --no-render  # research + assets only
-npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + local Kokoro narration (bm_daniel)
+npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + local, free narration
 npm run studio                                                    # open Remotion Studio
 ```
 
@@ -33,10 +33,11 @@ npm run studio                                                    # open Remotio
 | `--lang` | `en` (default) or `de` |
 | `--duration` | target seconds, clamped to 60–90 (default 75) |
 | `--preview` | 540×960 preview MP4 + QA still frames |
+| `--preview-seconds <n>` | with `--preview`: render only the first n seconds |
 | `--frames` | QA still frames only |
 | `--no-render` | stop after research/assets |
-| `--voiceover` | narration track: Kokoro (English), Piper (German). Scenes and subtitles are timed to the voice. See "Voice-over" below |
-| `--voice <name>` | `bm_daniel` (default) or any other Kokoro voice (`bm_george`, `am_michael`, `af_heart`, …), or `chatterbox`. Samples: `output/voice-samples/` |
+| `--voiceover` | narration track in the current narrator voice (German: Piper). Scenes and subtitles are timed to the voice. See "Voice-over" below |
+| `--voice <name>` | voice for this run only: `chatterbox`, a cloned voice, or a Kokoro voice (`bm_daniel`, `bm_george`, …). Default: `voices/active.json` |
 | `--concurrency` | browser tabs used for rendering (default 2) |
 
 ## What gets generated
@@ -123,8 +124,8 @@ and `ATTRIBUTION.md` says so.
 
 | Engine | Used for | Licence | Install |
 |---|---|---|---|
-| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, `--voice chatterbox` | MIT | own venv, see below |
-| [Kokoro-82M](https://github.com/hexgrad/kokoro) via `kokoro-js` | English, default (`bm_daniel`) | Apache-2.0 | `npm install`; model (~311 MB) downloads once |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, current narrator (`chatterbox`, built-in voice) and cloned voices | MIT | `npm run voice -- setup` |
+| [Kokoro-82M](https://github.com/hexgrad/kokoro) via `kokoro-js` | English, faster alternative (`bm_daniel`, …) | Apache-2.0 | `npm install`; model (~311 MB) downloads once |
 | [Piper](https://github.com/rhasspy/piper) | German (`--lang de`) | MIT, voice CC0 | `pip install piper-tts` |
 
 How the voice, scenes and subtitles stay in sync: every line is recorded and measured first, then
@@ -133,14 +134,29 @@ there, the fact while its card is on screen, and subtitles use the same measured
 90 s, the walking time is dropped from the spoken lines, then the voice speeds up slightly, then the longest
 facts stay on the card without being spoken. A sentence is never cut.
 
-Chatterbox needs PyTorch, so it lives in its own virtual environment:
+### Choosing the narrator
 
 ```bash
-python3 -m venv .cache/venv-cb
-.cache/venv-cb/bin/pip install chatterbox-tts "setuptools<81"
-# or point to another Python that has it:  export CHATTERBOX_PYTHON=/path/to/python
+npm run voice -- setup            # install Chatterbox into .cache/venv-cb (once)
+npm run voice -- hardware         # what was detected and how it will be used
+npm run voice -- list             # current narrator and cloned voices
+npm run voice -- use chatterbox   # narrator for all future videos (saved in voices/active.json)
 ```
 
-The model (~2 GB) downloads from Hugging Face on first use. On CPU it takes about 5 s per second of speech
-(~6–8 min for one episode); a CUDA GPU is used automatically when present. Chatterbox embeds Resemble's
-inaudible Perth watermark in its audio, and the pipeline keeps it.
+The hardware (CUDA GPU, Apple GPU, or CPU cores and free memory) decides the device and the number of
+parallel workers, not the model, so a voice sounds the same on every machine. Finished lines are cached in
+`.cache/voices/lines`; only changed sentences are generated again. Chatterbox embeds Resemble's inaudible
+Perth watermark, and the pipeline keeps it.
+
+### Cloning a voice (optional)
+
+Only clone your own voice, or one whose owner has agreed. Audio and video files both work; FFmpeg extracts the
+sound and the part with the most speech (15 s) is used.
+
+```bash
+npm run voice -- clone my-recording.mp4 --name my-voice --authorized "My own voice"
+npm run voice -- sample my-voice  # writes out/sample-my-voice.wav
+npm run voice -- use my-voice
+```
+
+Recordings stay in `voices/<name>/`, which is gitignored; back that folder up yourself.
