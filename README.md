@@ -22,7 +22,7 @@ npm run generate -- --city "Leipzig" --budget
 npm run generate -- --city "Passau" --lang de                     # German version
 npm run generate -- --city "Weiden in der Oberpfalz" --preview    # half-res preview + QA frames
 npm run generate -- --city "Weiden in der Oberpfalz" --no-render  # research + assets only
-npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + natural Chatterbox narration
+npm run generate -- --city "Weiden in der Oberpfalz" --voiceover  # + local Kokoro narration (bm_daniel)
 npm run studio                                                    # open Remotion Studio
 ```
 
@@ -35,8 +35,8 @@ npm run studio                                                    # open Remotio
 | `--preview` | 540×960 preview MP4 + QA still frames |
 | `--frames` | QA still frames only |
 | `--no-render` | stop after research/assets |
-| `--voiceover` | narration track: Chatterbox (English, default), Kokoro (English alternative), Piper (German). See "Voice-over" below |
-| `--voice <name>` | `chatterbox` (default, most natural) or a Kokoro voice: `am_onyx` (deepest), `bm_lewis`, `am_michael`, `bm_fable`, `am_fenrir`, `bm_george`. Samples: `output/voice-samples/` |
+| `--voiceover` | narration track: Kokoro (English), Piper (German). Scenes and subtitles are timed to the voice. See "Voice-over" below |
+| `--voice <name>` | `bm_daniel` (default) or any other Kokoro voice (`bm_george`, `am_michael`, `af_heart`, …), or `chatterbox`. Samples: `output/voice-samples/` |
 | `--concurrency` | browser tabs used for rendering (default 2) |
 
 ## What gets generated
@@ -123,9 +123,15 @@ and `ATTRIBUTION.md` says so.
 
 | Engine | Used for | Licence | Install |
 |---|---|---|---|
-| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, default (`--voice chatterbox`) | MIT | own venv, see below |
-| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | English, `--voice am_onyx` etc. | Apache-2.0 | `pip install kokoro-onnx soundfile` |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, `--voice chatterbox` | MIT | own venv, see below |
+| [Kokoro-82M](https://github.com/hexgrad/kokoro) via `kokoro-js` | English, default (`bm_daniel`) | Apache-2.0 | `npm install`; model (~311 MB) downloads once |
 | [Piper](https://github.com/rhasspy/piper) | German (`--lang de`) | MIT, voice CC0 | `pip install piper-tts` |
+
+How the voice, scenes and subtitles stay in sync: every line is recorded and measured first, then
+`src/lib/timeline.ts` gives each scene the length its line needs. "Stop N" is spoken while the camera walks
+there, the fact while its card is on screen, and subtitles use the same measured times. If the video would pass
+90 s, the walking time is dropped from the spoken lines, then the voice speeds up slightly, then the longest
+facts stay on the card without being spoken. A sentence is never cut.
 
 Chatterbox needs PyTorch, so it lives in its own virtual environment:
 
@@ -137,5 +143,4 @@ python3 -m venv .cache/venv-cb
 
 The model (~2 GB) downloads from Hugging Face on first use. On CPU it takes about 5 s per second of speech
 (~6–8 min for one episode); a CUDA GPU is used automatically when present. Chatterbox embeds Resemble's
-inaudible Perth watermark in its audio, and the pipeline keeps it. If Chatterbox is missing, English falls back
-to Kokoro `am_onyx`.
+inaudible Perth watermark in its audio, and the pipeline keeps it.

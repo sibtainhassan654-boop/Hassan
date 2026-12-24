@@ -1,7 +1,7 @@
 // Narration script, subtitles (SRT/VTT), Instagram caption, hashtags and the
 // source/attribution file. Every claim comes from the researched data.
 import type {EpisodeData} from '../../src/types';
-import {buildTimeline, FPS} from '../../src/lib/timeline';
+import {buildTimeline, FPS, LEAD} from '../../src/lib/timeline';
 import type {Research} from '../research/itinerary';
 
 const km = (m: number) => (m < 1000 ? `${Math.round(m / 10) * 10} m` : `${(m / 1000).toFixed(1)} km`);
@@ -15,8 +15,6 @@ export interface Cue {
   start: number; // seconds
   end: number;
   text: string;
-  /** Shorter alternative used by TTS when `text` does not fit the time window. */
-  short?: string;
 }
 
 /** First clause of a fact – short enough to speak while the card is on screen. */
@@ -61,7 +59,7 @@ export function narrationCues(data: EpisodeData): Cue[] {
       const walk = Math.max(1, Math.round(leg.durationS / 60));
       const head = de ? `Stopp ${to.number}: ${to.name}, ${walk} Minuten zu Fuß.` : `Stop ${to.number}: ${to.name}, ${walk} minute${walk === 1 ? '' : 's'} on foot.`;
       const clause = firstClause(to.fact);
-      cues.push({start: s + 0.2, end: sec(card.end) - 0.3, text: clause ? `${head} ${clause}` : head, short: head});
+      cues.push({start: s + 0.2, end: sec(card.end) - 0.3, text: clause ? `${head} ${clause}` : head});
     } else if (seg.kind === 'outro-overview') {
       cues.push({start: s + 0.3, end: e, text: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.'});
     } else if (seg.kind === 'outro-stats') {
@@ -76,6 +74,69 @@ export function narrationCues(data: EpisodeData): Cue[] {
     } else if (seg.kind === 'outro-cta') {
       cues.push({start: s + 0.2, end: e - 0.1, text: data.strings.cta});
     }
+  }
+  return cues;
+}
+
+export interface SpokenLines {
+  hook: string;
+  start: string;
+  /** Per leg: "Stop N: name, M minutes on foot." and the version without the walking time. */
+  heads: string[];
+  shortHeads: string[];
+  /** Per leg: the fact shown on the card ('' = none). */
+  facts: string[];
+  overview: string;
+  stats: string;
+  cta: string;
+}
+
+/** The narration as separate lines, so each one can be recorded, measured and tied to its scene. */
+export function spokenLines(data: EpisodeData): SpokenLines {
+  const de = data.language === 'de';
+  const t = data.totals;
+  const station = data.stops[0].name.replace(/\s*\([^)]*\)/, '');
+  const stops = data.legs.map((l) => ({to: data.stops[l.to], walk: Math.max(1, Math.round(l.durationS / 60))}));
+  const label = (n: number, name: string) => `${de ? 'Stopp' : 'Stop'} ${n}: ${name}`;
+  return {
+    hook: data.strings.hook,
+    start: de
+      ? `Wir starten am Bahnhof ${station}.`
+      : /hauptbahnhof/i.test(station)
+        ? `We start at ${data.city}'s main railway station.`
+        : `We start at ${station} station.`,
+    heads: stops.map(({to, walk}) => `${label(to.number, to.name)}, ${walk} ${de ? (walk === 1 ? 'Minute' : 'Minuten') : walk === 1 ? 'minute' : 'minutes'} ${de ? 'zu Fuß' : 'on foot'}.`),
+    shortHeads: stops.map(({to}) => `${label(to.number, to.name)}.`),
+    facts: stops.map(({to}) => firstClause(to.fact)),
+    overview: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.',
+    stats: de
+      ? `${t.stops} Stopps, ${km(t.distanceM)} zu Fuß, etwa ${dur(t.walkMinutes, true)} Gehzeit und ${dur(t.tripMinutes, true)} insgesamt.`
+      : `${t.stops} stops, ${km(t.distanceM)} on foot, about ${dur(t.walkMinutes, false)} of walking and ${dur(t.tripMinutes, false)} in total.`,
+    cta: data.strings.cta,
+  };
+}
+
+/** Exact start/end of every recorded line on the voiced timeline (needs data.speech). */
+export function voicedCues(data: EpisodeData, lines: SpokenLines): Cue[] {
+  const sp = data.speech!;
+  const tl = buildTimeline(data);
+  const cues: Cue[] = [];
+  const add = (start: number, len: number, text: string) => {
+    if (len > 0 && text) cues.push({start, end: start + len, text});
+  };
+  let leg = -1;
+  for (const seg of tl.segments) {
+    const s = seg.start / FPS;
+    if (seg.kind === 'intro') {
+      add(s + LEAD.hook, sp.hook, lines.hook);
+      add(s + LEAD.hook + sp.hook + LEAD.between, sp.start, lines.start);
+    } else if (seg.kind === 'travel') {
+      leg = seg.leg!;
+      add(s + LEAD.head, sp.heads[leg], lines.heads[leg]);
+    } else if (seg.kind === 'card') add(s + LEAD.fact, sp.facts[leg], lines.facts[leg]);
+    else if (seg.kind === 'outro-overview') add(s + LEAD.outro, sp.overview, lines.overview);
+    else if (seg.kind === 'outro-stats') add(s + LEAD.outro, sp.stats, lines.stats);
+    else if (seg.kind === 'outro-cta') add(s + LEAD.outro, sp.cta, lines.cta);
   }
   return cues;
 }
@@ -199,7 +260,7 @@ export function attributionMarkdown(data: EpisodeData, r: Research): string {
       eng.startsWith('Chatterbox')
         ? '- Synthetic (AI text-to-speech) voice generated offline with [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT), default voice. The audio carries Resemble\'s inaudible Perth watermark identifying it as AI-generated.'
         : eng.startsWith('Kokoro')
-          ? `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT).`
+          ? `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-js](https://github.com/hexgrad/kokoro) (Apache-2.0).`
           : `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Piper](https://github.com/rhasspy/piper) (MIT).`,
     );
     out.push('');

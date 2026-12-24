@@ -139,5 +139,18 @@ export interface EpisodeData {
   /** Target duration in seconds (60–90). */
   targetSeconds: number;
   generatedAt: string;
+  /** Measured length (s) of every spoken line. When set, scene lengths follow the voice. */
+  speech?: SpeechTiming;
   narration?: {file: string; engine?: string; segments: {startFrame: number; text: string}[]};
+}
+
+/** Seconds of speech per line; 0 = nothing is spoken there. `heads`/`facts` are indexed by leg. */
+export interface SpeechTiming {
+  hook: number;
+  start: number;
+  heads: number[];
+  facts: number[];
+  overview: number;
+  stats: number;
+  cta: number;
 }

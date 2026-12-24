@@ -14,7 +14,7 @@ import {choosePhoto, downloadPhoto} from './media/commons';
 import {cacheGlyphs, cacheTiles, padBbox} from './map/tiles';
 import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
 import {loadOverrides, researchCity, slugify} from './research/itinerary';
-import {synthesizeNarration} from './content/tts';
+import {DEFAULT_VOICE, synthesizeNarration} from './content/tts';
 
 const program = new Command()
   .name('generate')
@@ -33,8 +33,8 @@ const program = new Command()
   .option('--preview', 'render a half-resolution preview MP4 + QA frames instead of the final video')
   .option('--frames', 'render QA still frames only')
   .option('--no-render', 'research + assets only, no video render')
-  .option('--voiceover', 'add a TTS narration track (Chatterbox/Kokoro for English, Piper for German; see README)')
-  .option('--voice <voice>', 'English narration voice: chatterbox (default, most natural) or a Kokoro voice (am_onyx, bm_lewis, am_michael, …)', 'chatterbox')
+  .option('--voiceover', 'add a TTS narration track (Kokoro for English, Piper for German; local and free, see README)')
+  .option('--voice <voice>', 'English narration voice: a Kokoro voice (bm_daniel, bm_george, am_michael, af_heart, …) or chatterbox', DEFAULT_VOICE)
   .option('--concurrency <n>', 'parallel browser tabs for rendering', '2')
   .parse();
 
@@ -150,10 +150,14 @@ async function main() {
 
   // 5) Content files
   log('Writing research, route, script, subtitles, caption, hashtags, attribution…');
-  const cues = narrationCues(data);
+  let cues = narrationCues(data);
   if (o.voiceover) {
-    const nar = await synthesizeNarration(cues, language, join(pubDir, 'narration.wav'), buildTimeline(data).durationInFrames / FPS, o.voice);
-    if (nar) data.narration = {file: `${pubRel}/narration.wav`, engine: nar, segments: cues.map((c) => ({startFrame: Math.round(c.start * FPS), text: c.text}))};
+    const nar = await synthesizeNarration(data, join(pubDir, 'narration.wav'), o.voice);
+    if (nar) {
+      cues = nar.cues;
+      data.speech = nar.speech; // from here on every scene is timed to the recorded voice
+      data.narration = {file: `${pubRel}/narration.wav`, engine: nar.engine, segments: cues.map((c) => ({startFrame: Math.round(c.start * FPS), text: c.text}))};
+    }
   }
   writeFileSync(join(pubDir, 'episode.json'), JSON.stringify(data, null, 1));
   const routeGeo = {

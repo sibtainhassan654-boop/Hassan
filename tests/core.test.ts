@@ -3,6 +3,7 @@ import {test} from 'node:test';
 import {isAllowedLicense} from '../pipeline/media/commons';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
+import {spokenLines, voicedCues} from '../pipeline/content/content';
 import {buildTimeline} from '../src/lib/timeline';
 
 test('licence filter accepts free licences only', () => {
@@ -39,4 +40,20 @@ test('fact picker does not split sentences after "St."', () => {
     'St. Sebaldus is a medieval church in Nuremberg. Along with St. Lorenz, it is one of the most important churches of the city, and also one of the oldest, begun in 1225.';
   const f = pickFact(ex)!;
   assert.ok(f.startsWith('Along with St. Lorenz'), f);
+});
+
+test('voiced timeline: every line fits inside its own scene and lines never overlap', () => {
+  const n = 8;
+  const legs = Array.from({length: n}, (_, i) => ({from: i, to: i + 1, coords: [], distanceM: 400, durationS: 300, provider: 't'}));
+  const stops = Array.from({length: n + 1}, (_, i) => ({number: i, name: `Place ${i}`, fact: 'It was built in 1500.'}));
+  const speech = {hook: 3, start: 2.5, heads: [1.2, 5, 2, 2, 2, 2, 2, 2], facts: [9, 2, 0, 5, 5, 5, 5, 5], overview: 1.6, stats: 8, cta: 3};
+  const data = {language: 'en', city: 'X', legs, stops, speech, targetSeconds: 75, strings: {hook: 'Hook.', cta: 'Save.'}, totals: {stops: n, distanceM: 4000, walkMinutes: 48, tripMinutes: 300}} as any;
+  const cues = voicedCues(data, spokenLines(data));
+  assert.equal(cues.length, 2 + n + (n - 1) + 3); // one fact is silent
+  for (let i = 1; i < cues.length; i++) assert.ok(cues[i].start >= cues[i - 1].end, `cue ${i} overlaps`);
+  const tl = buildTimeline(data);
+  const facts = cues.filter((c) => c.text.startsWith('It was'));
+  const cards = tl.segments.filter((s) => s.kind === 'card' && s.stop !== 3);
+  facts.forEach((c, i) => assert.ok(c.start >= cards[i].start / 30 && c.end <= cards[i].end / 30, `fact ${i} leaves its card`));
+  assert.ok(cues.at(-1)!.end <= tl.durationInFrames / 30);
 });
