@@ -1,0 +1,1338 @@
+{
+ "slug": "muenchen",
+ "city": "Munich",
+ "cityLocal": "München",
+ "region": "Bavaria · Germany",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  11.5753822,
+  48.1371079
+ ],
+ "bbox": [
+  11.556936,
+  48.135262,
+  11.580168,
+  48.14123
+ ],
+ "tilesPath": "episodes/muenchen/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q254647",
+   "number": 0,
+   "kind": "start",
+   "name": "München Hauptbahnhof",
+   "coord": [
+    11.5569426,
+    48.1407253
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 2470201868
+   }
+  },
+  {
+   "id": "Q567400",
+   "number": 1,
+   "kind": "sight",
+   "name": "Karlstor",
+   "localName": "Karlstor",
+   "coord": [
+    11.56677,
+    48.13902
+   ],
+   "category": "Medieval city gate",
+   "fact": "The western gate of Munich's old town, built around 1300. Only the two side towers are original.",
+   "factSource": {
+    "label": "Wikipedia (de): Karlstor (München)",
+    "url": "https://de.wikipedia.org/wiki/Karlstor_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This gate has guarded the old town since around 1300.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q567400",
+   "photo": {
+    "file": "episodes/muenchen/photos/01.jpg",
+    "title": "File:Karlstor 2014-08-02.JPG",
+    "artist": "M(e)ister Eiskalt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlstor_2014-08-02.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 835
+   }
+  },
+  {
+   "id": "Q265745",
+   "number": 2,
+   "kind": "sight",
+   "name": "St. Michael's Church",
+   "localName": "St. Michael's Church",
+   "coord": [
+    11.57053,
+    48.13885
+   ],
+   "category": "Jesuit church · 1597",
+   "fact": "A Jesuit church built between 1583 and 1597, at the turn from Renaissance to Baroque.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Michael (München)",
+    "url": "https://de.wikipedia.org/wiki/St._Michael_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This Jesuit church was finished in 1597.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q265745",
+   "photo": {
+    "file": "episodes/muenchen/photos/02.jpg",
+    "title": "File:München Neuhauser Straße 6 Jesuitenkirche St. Michael BW 2017-03-13 17-12-30.jpg",
+    "artist": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_6_Jesuitenkirche_St._Michael_BW_2017-03-13_17-12-30.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 2166
+   }
+  },
+  {
+   "id": "Q167193",
+   "number": 3,
+   "kind": "sight",
+   "name": "Frauenkirche",
+   "localName": "Frauenkirche",
+   "coord": [
+    11.57389,
+    48.13861
+   ],
+   "category": "Cathedral · landmark",
+   "fact": "Munich's cathedral and one of the city's landmarks. The brick church was begun in 1468 and consecrated in 1494.",
+   "factSource": {
+    "label": "Wikipedia (de): Frauenkirche (München)",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Munich's landmark cathedral was begun in 1468.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q167193",
+   "photo": {
+    "file": "episodes/muenchen/photos/03.jpg",
+    "title": "File:Frauenkirche Munich - View from Peterskirche Tower.jpg",
+    "artist": "Diliff",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 798
+   }
+  },
+  {
+   "id": "Q152979",
+   "number": 4,
+   "kind": "sight",
+   "name": "New Town Hall",
+   "localName": "New Town Hall",
+   "coord": [
+    11.57583,
+    48.1375
+   ],
+   "category": "Neo-Gothic town hall",
+   "fact": "The neo-Gothic town hall on Marienplatz was built from 1867 to 1905 by Georg von Hauberrisser.",
+   "factSource": {
+    "label": "Wikipedia (de): Neues Rathaus (München)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It looks medieval, but it was only finished in 1905.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q152979",
+   "photo": {
+    "file": "episodes/muenchen/photos/04.jpg",
+    "title": "File:Neues Rathaus München 2018 (cropped).jpg",
+    "artist": "Steffen Flor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018_(cropped).jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 961
+   }
+  },
+  {
+   "id": "Q707645",
+   "number": 5,
+   "kind": "sight",
+   "name": "St. Peter's Church",
+   "localName": "St. Peter's Church",
+   "coord": [
+    11.57593,
+    48.13645
+   ],
+   "category": "Munich's oldest parish church",
+   "fact": "Munich's oldest parish church. Locals call its 91-metre tower Alter Peter, or Old Peter.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Peter (München)",
+    "url": "https://de.wikipedia.org/wiki/St._Peter_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Locals call its 91 metre tower Old Peter.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q707645",
+   "photo": {
+    "file": "episodes/muenchen/photos/05.jpg",
+    "title": "File:Munich - The Alter Peter tower - 7411.jpg",
+    "artist": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_-_The_Alter_Peter_tower_-_7411.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1937
+   }
+  },
+  {
+   "id": "Q686629",
+   "number": 6,
+   "kind": "sight",
+   "name": "Viktualienmarkt",
+   "localName": "Viktualienmarkt",
+   "coord": [
+    11.57611,
+    48.13528
+   ],
+   "category": "Food market since 1807",
+   "fact": "A permanent food market held since 1807, every day except Sundays and public holidays.",
+   "factSource": {
+    "label": "Wikipedia (de): Viktualienmarkt",
+    "url": "https://de.wikipedia.org/wiki/Viktualienmarkt",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This food market has been running since 1807.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q686629",
+   "photo": {
+    "file": "episodes/muenchen/photos/06.jpg",
+    "title": "File:Viktualienmarkt 2016.jpg",
+    "artist": "Wikiolo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viktualienmarkt_2016.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 853
+   }
+  },
+  {
+   "id": "Q152971",
+   "number": 7,
+   "kind": "sight",
+   "name": "Hofbräuhaus",
+   "localName": "Hofbräuhaus",
+   "coord": [
+    11.58016,
+    48.13777
+   ],
+   "category": "Historic beer hall",
+   "fact": "Munich's beer palace belonged to Bavaria's dukes, electors and kings until it passed to the Bavarian state in 1852.",
+   "factSource": {
+    "label": "Wikipedia (de): Hofbräuhaus am Platzl",
+    "url": "https://de.wikipedia.org/wiki/Hofbr%C3%A4uhaus_am_Platzl",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This beer hall once belonged to Bavaria's rulers.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q152971",
+   "photo": {
+    "file": "episodes/muenchen/photos/07.jpg",
+    "title": "File:Hofbrauhaus.JPG",
+    "artist": "Kiban",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hofbrauhaus.JPG",
+    "attributionRequired": false,
+    "width": 1280,
+    "height": 974
+   }
+  },
+  {
+   "id": "Q686548",
+   "number": 8,
+   "kind": "sight",
+   "name": "Munich Residence",
+   "localName": "Munich Residence",
+   "coord": [
+    11.57806,
+    48.14111
+   ],
+   "category": "Royal palace",
+   "fact": "The seat of Bavaria's dukes, electors and kings from the House of Wittelsbach from 1508 to 1918.",
+   "factSource": {
+    "label": "Wikipedia (de): Münchner Residenz",
+    "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Residenz",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Bavaria's rulers lived here for four hundred years.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q686548",
+   "photo": {
+    "file": "episodes/muenchen/photos/08.jpg",
+    "title": "File:Aerial image of Munich Residenz.jpg",
+    "artist": "Carsten Steger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Munich_Residenz.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 920
+   }
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     11.5569426,
+     48.1407253
+    ],
+    [
+     11.556936,
+     48.140684
+    ],
+    [
+     11.558784,
+     48.140549
+    ],
+    [
+     11.559039,
+     48.14053
+    ],
+    [
+     11.559053,
+     48.140617
+    ],
+    [
+     11.559065,
+     48.14069
+    ],
+    [
+     11.559079,
+     48.140777
+    ],
+    [
+     11.559088,
+     48.14083
+    ],
+    [
+     11.55909,
+     48.140842
+    ],
+    [
+     11.559101,
+     48.140912
+    ],
+    [
+     11.559105,
+     48.140937
+    ],
+    [
+     11.55916,
+     48.140933
+    ],
+    [
+     11.559164,
+     48.140961
+    ],
+    [
+     11.559174,
+     48.141026
+    ],
+    [
+     11.559179,
+     48.141058
+    ],
+    [
+     11.559181,
+     48.141071
+    ],
+    [
+     11.559339,
+     48.141168
+    ],
+    [
+     11.559442,
+     48.14123
+    ],
+    [
+     11.559678,
+     48.141182
+    ],
+    [
+     11.559736,
+     48.141171
+    ],
+    [
+     11.559933,
+     48.141131
+    ],
+    [
+     11.56018,
+     48.141105
+    ],
+    [
+     11.560676,
+     48.141008
+    ],
+    [
+     11.56078,
+     48.140991
+    ],
+    [
+     11.560775,
+     48.140936
+    ],
+    [
+     11.560875,
+     48.140907
+    ],
+    [
+     11.560965,
+     48.140881
+    ],
+    [
+     11.561028,
+     48.140885
+    ],
+    [
+     11.561047,
+     48.140887
+    ],
+    [
+     11.561189,
+     48.140887
+    ],
+    [
+     11.561295,
+     48.140844
+    ],
+    [
+     11.561353,
+     48.140826
+    ],
+    [
+     11.561381,
+     48.140874
+    ],
+    [
+     11.561379,
+     48.141
+    ],
+    [
+     11.562496,
+     48.140646
+    ],
+    [
+     11.562593,
+     48.140616
+    ],
+    [
+     11.562541,
+     48.140541
+    ],
+    [
+     11.56407,
+     48.140047
+    ],
+    [
+     11.564302,
+     48.139954
+    ],
+    [
+     11.564337,
+     48.13994
+    ],
+    [
+     11.56484,
+     48.13974
+    ],
+    [
+     11.564959,
+     48.139717
+    ],
+    [
+     11.564985,
+     48.139708
+    ],
+    [
+     11.565035,
+     48.139769
+    ],
+    [
+     11.565056,
+     48.139793
+    ],
+    [
+     11.565059,
+     48.139783
+    ],
+    [
+     11.56521,
+     48.139724
+    ],
+    [
+     11.565277,
+     48.139704
+    ],
+    [
+     11.565338,
+     48.13968
+    ],
+    [
+     11.565388,
+     48.139634
+    ],
+    [
+     11.565474,
+     48.139587
+    ],
+    [
+     11.565592,
+     48.139519
+    ],
+    [
+     11.565619,
+     48.139506
+    ],
+    [
+     11.565662,
+     48.139475
+    ],
+    [
+     11.565899,
+     48.139395
+    ],
+    [
+     11.565972,
+     48.139351
+    ],
+    [
+     11.566271,
+     48.139173
+    ],
+    [
+     11.566419,
+     48.139125
+    ],
+    [
+     11.56676,
+     48.138988
+    ],
+    [
+     11.566825,
+     48.13897
+    ],
+    [
+     11.56702,
+     48.138941
+    ],
+    [
+     11.566838,
+     48.138993
+    ],
+    [
+     11.566765,
+     48.139012
+    ],
+    [
+     11.56677,
+     48.13902
+    ]
+   ],
+   "distanceM": 944.1,
+   "durationS": 679.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     11.56677,
+     48.13902
+    ],
+    [
+     11.566765,
+     48.139012
+    ],
+    [
+     11.566838,
+     48.138993
+    ],
+    [
+     11.56702,
+     48.138941
+    ],
+    [
+     11.567041,
+     48.138935
+    ],
+    [
+     11.567115,
+     48.138967
+    ],
+    [
+     11.567166,
+     48.138981
+    ],
+    [
+     11.567203,
+     48.138983
+    ],
+    [
+     11.567273,
+     48.138956
+    ],
+    [
+     11.567404,
+     48.138925
+    ],
+    [
+     11.56744,
+     48.138927
+    ],
+    [
+     11.567399,
+     48.138849
+    ],
+    [
+     11.568423,
+     48.138621
+    ],
+    [
+     11.56938,
+     48.138481
+    ],
+    [
+     11.569691,
+     48.13852
+    ],
+    [
+     11.570396,
+     48.138472
+    ],
+    [
+     11.570532,
+     48.138458
+    ],
+    [
+     11.57056,
+     48.138512
+    ],
+    [
+     11.570463,
+     48.138532
+    ],
+    [
+     11.57061,
+     48.138821
+    ],
+    [
+     11.57053,
+     48.13885
+    ]
+   ],
+   "distanceM": 350.7,
+   "durationS": 252.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     11.57053,
+     48.13885
+    ],
+    [
+     11.57061,
+     48.138821
+    ],
+    [
+     11.570708,
+     48.138805
+    ],
+    [
+     11.570921,
+     48.139182
+    ],
+    [
+     11.571139,
+     48.139568
+    ],
+    [
+     11.571213,
+     48.139617
+    ],
+    [
+     11.571844,
+     48.139425
+    ],
+    [
+     11.572358,
+     48.139268
+    ],
+    [
+     11.572412,
+     48.139253
+    ],
+    [
+     11.572921,
+     48.139107
+    ],
+    [
+     11.573032,
+     48.139075
+    ],
+    [
+     11.573347,
+     48.139008
+    ],
+    [
+     11.573341,
+     48.138963
+    ],
+    [
+     11.573307,
+     48.138819
+    ],
+    [
+     11.573394,
+     48.138793
+    ],
+    [
+     11.573849,
+     48.138831
+    ],
+    [
+     11.57389,
+     48.13861
+    ]
+   ],
+   "distanceM": 341.3,
+   "durationS": 245.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     11.57389,
+     48.13861
+    ],
+    [
+     11.573849,
+     48.138831
+    ],
+    [
+     11.57414,
+     48.138855
+    ],
+    [
+     11.574272,
+     48.13882
+    ],
+    [
+     11.574395,
+     48.138757
+    ],
+    [
+     11.574485,
+     48.138613
+    ],
+    [
+     11.574489,
+     48.138551
+    ],
+    [
+     11.574466,
+     48.138496
+    ],
+    [
+     11.575305,
+     48.138333
+    ],
+    [
+     11.575172,
+     48.138056
+    ],
+    [
+     11.575158,
+     48.13801
+    ],
+    [
+     11.575073,
+     48.137708
+    ],
+    [
+     11.575034,
+     48.137558
+    ],
+    [
+     11.575026,
+     48.137533
+    ],
+    [
+     11.575473,
+     48.137436
+    ],
+    [
+     11.575554,
+     48.137418
+    ],
+    [
+     11.575767,
+     48.137371
+    ],
+    [
+     11.57583,
+     48.1375
+    ]
+   ],
+   "distanceM": 288.6,
+   "durationS": 207.8,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     11.57583,
+     48.1375
+    ],
+    [
+     11.575767,
+     48.137371
+    ],
+    [
+     11.576015,
+     48.137317
+    ],
+    [
+     11.575984,
+     48.137257
+    ],
+    [
+     11.575936,
+     48.137191
+    ],
+    [
+     11.575812,
+     48.13702
+    ],
+    [
+     11.575536,
+     48.136742
+    ],
+    [
+     11.575394,
+     48.136617
+    ],
+    [
+     11.575234,
+     48.1365
+    ],
+    [
+     11.575289,
+     48.136468
+    ],
+    [
+     11.575505,
+     48.136393
+    ],
+    [
+     11.575636,
+     48.136349
+    ],
+    [
+     11.575742,
+     48.136312
+    ],
+    [
+     11.575853,
+     48.136289
+    ],
+    [
+     11.57593,
+     48.13645
+    ]
+   ],
+   "distanceM": 179.7,
+   "durationS": 129.3,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     11.57593,
+     48.13645
+    ],
+    [
+     11.575853,
+     48.136289
+    ],
+    [
+     11.576245,
+     48.136205
+    ],
+    [
+     11.576388,
+     48.135961
+    ],
+    [
+     11.576408,
+     48.135931
+    ],
+    [
+     11.576207,
+     48.135853
+    ],
+    [
+     11.576239,
+     48.135818
+    ],
+    [
+     11.576457,
+     48.135584
+    ],
+    [
+     11.576153,
+     48.135262
+    ],
+    [
+     11.57611,
+     48.13528
+    ]
+   ],
+   "distanceM": 158.1,
+   "durationS": 113.8,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     11.57611,
+     48.13528
+    ],
+    [
+     11.576153,
+     48.135262
+    ],
+    [
+     11.576457,
+     48.135584
+    ],
+    [
+     11.576642,
+     48.1355
+    ],
+    [
+     11.57672,
+     48.135534
+    ],
+    [
+     11.577193,
+     48.135984
+    ],
+    [
+     11.577248,
+     48.136039
+    ],
+    [
+     11.577533,
+     48.135917
+    ],
+    [
+     11.57762,
+     48.135881
+    ],
+    [
+     11.577868,
+     48.136152
+    ],
+    [
+     11.577901,
+     48.136189
+    ],
+    [
+     11.577961,
+     48.136265
+    ],
+    [
+     11.578024,
+     48.136346
+    ],
+    [
+     11.578192,
+     48.136319
+    ],
+    [
+     11.57826,
+     48.136322
+    ],
+    [
+     11.578356,
+     48.13633
+    ],
+    [
+     11.578639,
+     48.136294
+    ],
+    [
+     11.578659,
+     48.136341
+    ],
+    [
+     11.578843,
+     48.136836
+    ],
+    [
+     11.578868,
+     48.136859
+    ],
+    [
+     11.578948,
+     48.136938
+    ],
+    [
+     11.579047,
+     48.13704
+    ],
+    [
+     11.579056,
+     48.137051
+    ],
+    [
+     11.57908,
+     48.137075
+    ],
+    [
+     11.579107,
+     48.137103
+    ],
+    [
+     11.579127,
+     48.137124
+    ],
+    [
+     11.579551,
+     48.137553
+    ],
+    [
+     11.579563,
+     48.137565
+    ],
+    [
+     11.579594,
+     48.137598
+    ],
+    [
+     11.579615,
+     48.137621
+    ],
+    [
+     11.579623,
+     48.137629
+    ],
+    [
+     11.579665,
+     48.137616
+    ],
+    [
+     11.57987,
+     48.137784
+    ],
+    [
+     11.579915,
+     48.13776
+    ],
+    [
+     11.580056,
+     48.137876
+    ],
+    [
+     11.580128,
+     48.137837
+    ],
+    [
+     11.58016,
+     48.13777
+    ]
+   ],
+   "distanceM": 496.6,
+   "durationS": 357.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     11.58016,
+     48.13777
+    ],
+    [
+     11.580128,
+     48.137837
+    ],
+    [
+     11.580168,
+     48.13787
+    ],
+    [
+     11.579989,
+     48.137961
+    ],
+    [
+     11.58003,
+     48.137997
+    ],
+    [
+     11.580014,
+     48.138141
+    ],
+    [
+     11.579929,
+     48.138196
+    ],
+    [
+     11.579674,
+     48.13828
+    ],
+    [
+     11.579233,
+     48.138424
+    ],
+    [
+     11.579137,
+     48.138455
+    ],
+    [
+     11.579159,
+     48.138498
+    ],
+    [
+     11.579048,
+     48.138538
+    ],
+    [
+     11.578618,
+     48.138694
+    ],
+    [
+     11.57854,
+     48.138722
+    ],
+    [
+     11.578527,
+     48.138727
+    ],
+    [
+     11.578495,
+     48.138734
+    ],
+    [
+     11.57844,
+     48.138745
+    ],
+    [
+     11.57873,
+     48.139252
+    ],
+    [
+     11.57877,
+     48.139347
+    ],
+    [
+     11.578805,
+     48.139424
+    ],
+    [
+     11.578547,
+     48.139472
+    ],
+    [
+     11.578451,
+     48.139492
+    ],
+    [
+     11.57854,
+     48.139757
+    ],
+    [
+     11.578535,
+     48.139908
+    ],
+    [
+     11.578493,
+     48.139994
+    ],
+    [
+     11.578396,
+     48.140081
+    ],
+    [
+     11.578201,
+     48.140135
+    ],
+    [
+     11.578258,
+     48.140263
+    ],
+    [
+     11.578265,
+     48.140281
+    ],
+    [
+     11.57828,
+     48.140316
+    ],
+    [
+     11.578366,
+     48.140504
+    ],
+    [
+     11.578413,
+     48.140603
+    ],
+    [
+     11.578358,
+     48.140614
+    ],
+    [
+     11.578399,
+     48.140709
+    ],
+    [
+     11.578448,
+     48.140844
+    ],
+    [
+     11.578526,
+     48.141008
+    ],
+    [
+     11.578544,
+     48.14104
+    ],
+    [
+     11.578571,
+     48.1411
+    ],
+    [
+     11.578229,
+     48.14117
+    ],
+    [
+     11.578098,
+     48.141196
+    ],
+    [
+     11.57806,
+     48.14111
+    ]
+   ],
+   "distanceM": 526,
+   "durationS": 378.7,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 3285.0999999999995,
+  "walkMinutes": 39,
+  "visitMinutes": 160,
+  "tripMinutes": 259,
+  "entryFeesEur": 0,
+  "unverifiedFees": 8,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "Only have one day in Munich? Follow this route.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Munich in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T12:56:03.056Z"
+}
