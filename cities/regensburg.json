@@ -24,7 +24,8 @@
     "url": "https://de.wikipedia.org/wiki/Stiftskirche_zur_Alten_Kapelle",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "It is the oldest church in the city."
+   "spokenFact": "It is the oldest church in the city.",
+   "photo": "File:Kirchenschiff Stift zu Unserer Lieben Frau Alte Kapelle Regensburg 20160925.jpg"
   },
   "Q280268": {
    "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
@@ -33,7 +34,8 @@
     "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Construction of this Gothic landmark began in 1275."
+   "spokenFact": "Construction of this Gothic landmark began in 1275.",
+   "photo": "File:Regensburger Dom St. Peter 1450 - 1869 im gotischen Stil Ansicht Westfassade - Fotos Wolfgang Pehlemann IMG 0240.jpg"
   },
   "Q14523653": {
    "name": "Porta Praetoria",
@@ -43,7 +45,8 @@
     "url": "https://de.wikipedia.org/wiki/Porta_praetoria_(Regensburg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "A Roman gate, rediscovered when a brewery was demolished."
+   "spokenFact": "A Roman gate, rediscovered when a brewery was demolished.",
+   "photo": "File:Regensburg \"Porta Praetoria\".jpg"
   },
   "Q695095": {
    "fact": "Built in the 12th century. For more than 800 years, until the 1930s, it was the city's only bridge across the Danube.",
@@ -52,7 +55,8 @@
     "url": "https://en.wikipedia.org/wiki/Stone_Bridge_(Regensburg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "For over 800 years, it was the city's only bridge across the Danube."
+   "spokenFact": "For over 800 years, it was the city's only bridge across the Danube.",
+   "photo": "File:Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg"
   },
   "Q439447": {
    "name": "Old Town Hall",
@@ -62,7 +66,8 @@
     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Regensburg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Envoys of the Holy Roman Empire once met here."
+   "spokenFact": "Envoys of the Holy Roman Empire once met here.",
+   "photo": "File:2018 Altes Rathaus 1.jpg"
   },
   "Q1981121": {
    "name": "Neupfarrkirche",
@@ -72,7 +77,8 @@
     "url": "https://de.wikipedia.org/wiki/Neupfarrkirche_(Regensburg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Building began after the Jewish quarter was destroyed in 1519."
+   "spokenFact": "Building began after the Jewish quarter was destroyed in 1519.",
+   "photo": "File:Regensburg Neupfarrplatz 06 2006.jpg"
   },
   "Q315413": {
    "name": "St. James's Church",
@@ -82,7 +88,8 @@
     "url": "https://de.wikipedia.org/wiki/St._Jakob_(Regensburg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Its 12th-century portal is famous for mysterious carved figures."
+   "spokenFact": "Its 12th-century portal is famous for mysterious carved figures.",
+   "photo": "File:Schottenportal RB.jpg"
   },
   "Q260633": {
    "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
@@ -91,7 +98,8 @@
     "url": "https://en.wikipedia.org/wiki/Saint_Emmeram%27s_Abbey",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This former monastery was founded around the year 739."
+   "spokenFact": "This former monastery was founded around the year 739.",
+   "photo": "File:SchlossThurnundTaxis2010.JPG"
   }
  }
 }
