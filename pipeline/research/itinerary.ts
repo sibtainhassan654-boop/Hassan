@@ -25,6 +25,8 @@ export interface StopOverride {
   photoSpot?: boolean;
   photoTip?: string;
   coord?: LngLat;
+  coordSource?: SourceRef;
+  kind?: string; // only for sights that discovery does not find
 }
 
 export interface CityOverrides {
@@ -196,7 +198,15 @@ export async function researchCity(opts: {
   const pool = cands.filter((c) => !excluded(c));
   const n = stopCount(opts.length, opts.targetSeconds);
   const forced = (ov.include ?? []).map((k) => pool.find((c) => matches(c, k))).filter(Boolean) as Candidate[];
-  for (const k of ov.include ?? []) if (!pool.some((c) => matches(c, k))) warnings.push(`Override include "${k}" not found in OSM/Wikidata results.`);
+  for (const k of ov.include ?? []) {
+    if (pool.some((c) => matches(c, k))) continue;
+    // A sight that OSM/Wikidata discovery misses can be described fully in cities/<slug>.json (coordinate and fact need a source there).
+    const o = ov.stops?.[k];
+    if (o?.name && o.coord && o.coordSource && o.fact && o.factSource) {
+      forced.push({key: k, name: o.name, coord: o.coord, tags: {}, wikidata: /^Q\d+$/.test(k) ? k : undefined, kind: o.kind ?? 'attraction', score: 99, reasons: [`cities/${slug}.json`]});
+      sources.push(o.coordSource);
+    } else warnings.push(`Override include "${k}" not found in OSM/Wikidata results.`);
+  }
   const selected: Candidate[] = [...forced];
   for (const c of pool) {
     if (selected.length >= n) break;

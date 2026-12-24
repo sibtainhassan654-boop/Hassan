@@ -25,7 +25,8 @@
     "retrieved": "2026-12-24"
    },
    "spokenFact": "It is the oldest church in the city.",
-   "photo": "File:Kirchenschiff Stift zu Unserer Lieben Frau Alte Kapelle Regensburg 20160925.jpg"
+   "photo": "File:Zu Unserer Lieben Frau zur Alten Kapelle von Norden.JPG",
+   "category": "Rococo church"
   },
   "Q280268": {
    "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
@@ -35,7 +36,8 @@
     "retrieved": "2026-12-24"
    },
    "spokenFact": "Construction of this Gothic landmark began in 1275.",
-   "photo": "File:Regensburger Dom St. Peter 1450 - 1869 im gotischen Stil Ansicht Westfassade - Fotos Wolfgang Pehlemann IMG 0240.jpg"
+   "photo": "File:Regensburger Dom St. Peter 1450 - 1869 im gotischen Stil Ansicht Westfassade - Fotos Wolfgang Pehlemann IMG 0240.jpg",
+   "category": "Gothic cathedral"
   },
   "Q14523653": {
    "name": "Porta Praetoria",
@@ -46,7 +48,18 @@
     "retrieved": "2026-12-24"
    },
    "spokenFact": "A Roman gate, rediscovered when a brewery was demolished.",
-   "photo": "File:Regensburg \"Porta Praetoria\".jpg"
+   "photo": "File:Regensburg \"Porta Praetoria\".jpg",
+   "coord": [
+    12.09867,
+    49.02012
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Porta praetoria (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Porta_praetoria_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "kind": "gate",
+   "category": "Roman gate · 2nd century"
   },
   "Q695095": {
    "fact": "Built in the 12th century. For more than 800 years, until the 1930s, it was the city's only bridge across the Danube.",
@@ -89,7 +102,8 @@
     "retrieved": "2026-12-24"
    },
    "spokenFact": "Its 12th-century portal is famous for mysterious carved figures.",
-   "photo": "File:Schottenportal RB.jpg"
+   "photo": "File:Schottenportal RB.jpg",
+   "category": "Romanesque church"
   },
   "Q260633": {
    "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
@@ -99,7 +113,11 @@
     "retrieved": "2026-12-24"
    },
    "spokenFact": "This former monastery was founded around the year 739.",
-   "photo": "File:SchlossThurnundTaxis2010.JPG"
+   "photo": "File:SchlossThurnundTaxis2010.JPG",
+   "category": "Former abbey · Palace"
   }
- }
+ },
+ "exclude": [
+  "Q872592"
+ ]
 }
