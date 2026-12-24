@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q301607",
   "Q157229",
-  "Q25711",
   "Q513214",
-  "Q167314",
-  "Q127097",
   "Q155107",
-  "Q558537"
+  "Q127097",
+  "Q25711",
+  "Q558537",
+  "Q167314",
+  "Q301607"
  ],
+ "stopCount": 7,
  "stops": {
   "Q301607": {
    "name": "Church of the Holy Cross",
@@ -47,7 +48,7 @@
     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Destroyed in 1945, it stood in ruins until the 1990s.",
+   "spokenFact": "Destroyed in 1945, it was rebuilt between 1993 and 2005.",
    "coord": [
     13.74157,
     51.05188

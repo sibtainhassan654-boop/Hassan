@@ -6,15 +6,16 @@
   "Photo overrides replace automatic picks that did not show the sight (an owl figurine for the Stone Bridge, a 1721 engraving for St. Emmeram)."
  ],
  "include": [
-  "Q28805444",
-  "Q280268",
-  "Q14523653",
   "Q695095",
-  "Q439447",
-  "Q1981121",
+  "Q14523653",
+  "Q280268",
   "Q315413",
-  "Q260633"
+  "Q439447",
+  "Q260633",
+  "Q1981121",
+  "Q28805444"
  ],
+ "stopCount": 7,
  "stops": {
   "Q28805444": {
    "name": "Alte Kapelle",
@@ -68,7 +69,7 @@
     "url": "https://en.wikipedia.org/wiki/Stone_Bridge_(Regensburg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "For over 800 years, it was the city's only bridge across the Danube.",
+   "spokenFact": "It was built in the 12th century.",
    "photo": "File:Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg"
   },
   "Q439447": {

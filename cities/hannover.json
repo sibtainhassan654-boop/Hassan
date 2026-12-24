@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q315705",
-  "Q380599",
   "Q573618",
-  "Q450982",
+  "Q380599",
   "Q439391",
   "Q895585",
+  "Q814330",
+  "Q450982",
   "Q104028371",
-  "Q814330"
+  "Q315705"
  ],
+ "stopCount": 6,
  "stops": {
   "Q315705": {
    "name": "Hannover Opera House",
@@ -70,7 +71,7 @@
     "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "It looks like a palace, but it is the town hall.",
+   "spokenFact": "It was finished in 1913 and stands in the middle of a park.",
    "coord": [
     9.7375,
     52.36722

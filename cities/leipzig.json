@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q694286",
-  "Q2308339",
-  "Q435606",
-  "Q439431",
   "Q523117",
   "Q170402",
-  "Q676338",
-  "Q471329"
+  "Q694286",
+  "Q439431",
+  "Q471329",
+  "Q2308339",
+  "Q435606",
+  "Q676338"
  ],
+ "stopCount": 7,
  "stops": {
   "Q694286": {
    "name": "St. Nicholas Church",
@@ -115,7 +116,7 @@
     "url": "https://de.wikipedia.org/wiki/Auerbachs_Keller",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Goethe made this wine tavern world famous.",
+   "spokenFact": "It plays a part in a scene of Faust.",
    "coord": [
     12.37542,
     51.33942

@@ -6,14 +6,15 @@
  ],
  "include": [
   "Q574723",
+  "Q1890718",
   "Q538329",
+  "Q468458",
+  "Q2051338",
   "Q196957",
   "Q1087367",
-  "Q1781768",
-  "Q2051338",
-  "Q1890718",
-  "Q468458"
+  "Q1781768"
  ],
+ "stopCount": 5,
  "stops": {
   "Q574723": {
    "name": "Mannheim Palace",
@@ -25,7 +26,7 @@
     "url": "https://de.wikipedia.org/wiki/Schloss_Mannheim",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This electors' palace is now a university.",
+   "spokenFact": "The Electors of the Palatinate once lived here.",
    "coord": [
     8.46177,
     49.48292

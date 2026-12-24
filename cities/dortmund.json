@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q1153071",
   "Q762922",
-  "Q879916",
-  "Q1438534",
+  "Q1153071",
+  "Q95437",
   "Q438082",
   "Q471310",
   "Q205625",
-  "Q95437"
+  "Q879916",
+  "Q1438534"
  ],
+ "stopCount": 6,
  "stops": {
   "Q1153071": {
    "name": "German Football Museum",
@@ -47,7 +48,7 @@
     "url": "https://de.wikipedia.org/wiki/Dortmunder_U",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "The golden U on this old brewery is nine metres high.",
+   "spokenFact": "It was built in the 1920s for the Union brewery.",
    "coord": [
     7.45362,
     51.515

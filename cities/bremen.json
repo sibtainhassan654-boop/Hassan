@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q1609640",
-  "Q1756463",
   "Q112015",
   "Q19479",
+  "Q538341",
+  "Q531367",
+  "Q1609640",
   "Q695038",
   "Q1245040",
-  "Q531367",
-  "Q538341"
+  "Q1756463"
  ],
+ "stopCount": 7,
  "stops": {
   "Q1609640": {
    "name": "Windmill on the Wall",
@@ -70,7 +71,7 @@
     "url": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Hold the donkey's front legs and make a wish.",
+   "spokenFact": "The four animals come from a fairy tale by the Brothers Grimm.",
    "coord": [
     8.80753,
     53.07618

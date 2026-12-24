@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q1698830",
-  "Q694675",
   "Q2132765",
-  "Q501527",
-  "Q876885",
-  "Q1914284",
+  "Q822071",
+  "Q694675",
   "Q679491",
-  "Q822071"
+  "Q876885",
+  "Q501527",
+  "Q1698830",
+  "Q1914284"
  ],
+ "stopCount": 5,
  "stops": {
   "Q1698830": {
    "name": "St. John's Church",
@@ -70,7 +71,7 @@
     "url": "https://de.wikipedia.org/wiki/Ratinger_Tor",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This is the only city gate still standing.",
+   "spokenFact": "It was built as a customs gate, two hundred years ago.",
    "coord": [
     6.77756,
     51.22977

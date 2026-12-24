@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q2113901",
-  "Q2079687",
   "Q1387313",
-  "Q884093",
+  "Q327265",
+  "Q435416",
   "Q574702",
   "Q1590949",
-  "Q435416",
-  "Q327265"
+  "Q2079687",
+  "Q884093",
+  "Q2113901"
  ],
+ "stopCount": 6,
  "stops": {
   "Q2113901": {
    "name": "Providence Church",
@@ -70,7 +71,7 @@
     "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "The university once locked up its own students here.",
+   "spokenFact": "Today it is part of the university museum.",
    "coord": [
     8.70669,
     49.41136

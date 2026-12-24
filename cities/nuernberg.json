@@ -6,6 +6,14 @@
   "Christkindlesmarkt is excluded automatically outside --christmas mode (seasonal, late Nov – 24 Dec).",
   "Frauenkirche: the automatic sentence from en.wikipedia called it 'brick Gothic', which the German article does not support, so it was replaced with facts both articles state. Dürer's House: replaced a generic sentence with the core fact, worded as the source states it."
  ],
+ "include": [
+  "Q707396",
+  "Q523148",
+  "Q695069",
+  "Q458915",
+  "Q707357"
+ ],
+ "stopCount": 5,
  "stops": {
   "Q458915": {
    "photo": "File:Nürnberg Verkehrsmuseum.jpg",
@@ -22,7 +30,7 @@
     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(N%C3%BCrnberg)",
     "retrieved": "2026-12-18"
    },
-   "spokenFact": "Its clock of 1509 still works today."
+   "spokenFact": "Emperor Charles the Fourth had this church built."
   },
   "Q523148": {
    "fact": "This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528.",

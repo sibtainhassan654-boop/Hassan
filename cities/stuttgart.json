@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
+  "Q384841",
+  "Q1901036",
+  "Q695076",
+  "Q871198",
   "Q14917275",
   "Q17128255",
-  "Q695076",
-  "Q242067",
   "Q317398",
-  "Q871198",
-  "Q384841",
-  "Q1901036"
+  "Q242067"
  ],
+ "stopCount": 6,
  "stops": {
   "Q14917275": {
    "name": "Staatsgalerie",
@@ -159,7 +160,7 @@
     "url": "https://de.wikipedia.org/wiki/Altes_Schloss_Stuttgart",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This was once a castle surrounded by water.",
+   "spokenFact": "Its story begins around the year 1200.",
    "coord": [
     9.17917,
     48.77722

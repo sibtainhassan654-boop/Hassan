@@ -6,15 +6,16 @@
   "Michaelsberg Abbey left out: Wikipedia (en) reports its church closed for repairs."
  ],
  "include": [
-  "Q1655955",
   "Q439335",
   "Q5924",
-  "Q435629",
+  "Q1655955",
   "Q430550",
   "Q2009370",
-  "Q1020170",
-  "Q1527671"
+  "Q435629",
+  "Q1527671",
+  "Q1020170"
  ],
+ "stopCount": 6,
  "stops": {
   "Q1655955": {
    "name": "Little Venice",
@@ -49,7 +50,7 @@
     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This landmark was built right in the middle of the river.",
+   "spokenFact": "Inside there is a large collection of porcelain.",
    "coord": [
     10.88694,
     49.89167

@@ -5,15 +5,16 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q436079",
-  "Q883643",
-  "Q195116",
-  "Q896039",
-  "Q198106",
   "Q195146",
+  "Q436079",
+  "Q198106",
   "Q57341",
-  "Q1313525"
+  "Q896039",
+  "Q1313525",
+  "Q195116",
+  "Q883643"
  ],
+ "stopCount": 7,
  "stops": {
   "Q436079": {
    "name": "Old Opera House",
@@ -25,7 +26,7 @@
     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Bombed in 1944, it stood as a ruin for decades.",
+   "spokenFact": "Rebuilding only ended in 1981.",
    "coord": [
     8.67194,
     50.11583
