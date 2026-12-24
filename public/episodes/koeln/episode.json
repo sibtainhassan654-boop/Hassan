@@ -1,0 +1,1440 @@
+{
+ "slug": "koeln",
+ "city": "Cologne",
+ "cityLocal": "Köln",
+ "region": "North Rhine-Westphalia · Germany",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  6.959974,
+  50.938361
+ ],
+ "bbox": [
+  6.946593,
+  50.93464,
+  6.962002,
+  50.942805
+ ],
+ "tilesPath": "episodes/koeln/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q1954",
+   "number": 0,
+   "kind": "start",
+   "name": "Köln Hauptbahnhof",
+   "coord": [
+    6.9590705,
+    50.9427839
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 2399559029
+   }
+  },
+  {
+   "id": "Q4176",
+   "number": 1,
+   "kind": "sight",
+   "name": "Cologne Cathedral",
+   "localName": "Cologne Cathedral",
+   "coord": [
+    6.95817,
+    50.94129
+   ],
+   "category": "Gothic cathedral",
+   "fact": "One of the largest Gothic cathedrals. At 157 metres it is the fourth-tallest church in the world.",
+   "factSource": {
+    "label": "Wikipedia (de): Kölner Dom",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6lner_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "At 157 metres, it is one of the tallest churches in the world.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q4176"
+  },
+  {
+   "id": "Q703640",
+   "number": 2,
+   "kind": "sight",
+   "name": "Museum Ludwig",
+   "localName": "Museum Ludwig",
+   "coord": [
+    6.96028,
+    50.94083
+   ],
+   "category": "Modern art museum",
+   "fact": "Art of the 20th and 21st centuries, with Europe's largest Pop Art collection and the world's third-largest Picasso collection.",
+   "factSource": {
+    "label": "Wikipedia (de): Museum Ludwig",
+    "url": "https://de.wikipedia.org/wiki/Museum_Ludwig",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It has the largest Pop Art collection in Europe.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q703640",
+   "photo": {
+    "file": "episodes/koeln/photos/02.jpg",
+    "title": "File:Museum Ludwig Köln - Südansicht.jpg",
+    "artist": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museum_Ludwig_K%C3%B6ln_-_S%C3%BCdansicht.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 512
+   }
+  },
+  {
+   "id": "Q564520",
+   "number": 3,
+   "kind": "sight",
+   "name": "Great St. Martin",
+   "localName": "Great St. Martin",
+   "coord": [
+    6.96167,
+    50.93861
+   ],
+   "category": "Romanesque church",
+   "fact": "One of the most important of Cologne's twelve great Romanesque churches, close to the bank of the Rhine.",
+   "factSource": {
+    "label": "Wikipedia (de): Groß St. Martin",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9F_St._Martin",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is one of twelve great Romanesque churches in Cologne.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q564520",
+   "photo": {
+    "file": "episodes/koeln/photos/03.jpg",
+    "title": "File:Fischmarkt.jpg",
+    "artist": "Thomas Robbin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fischmarkt.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 981
+   }
+  },
+  {
+   "id": "Q438083",
+   "number": 4,
+   "kind": "sight",
+   "name": "Alter Markt",
+   "localName": "Alter Markt",
+   "coord": [
+    6.96002,
+    50.93858
+   ],
+   "category": "Old town square",
+   "fact": "A square full of history in the northern part of Cologne's old town.",
+   "factSource": {
+    "label": "Wikipedia (de): Alter Markt (Köln)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This historic square is right in the old town.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q438083",
+   "photo": {
+    "file": "episodes/koeln/photos/04.jpg",
+    "title": "File:Alter Markt, Köln-7847.jpg",
+    "artist": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alter_Markt,_K%C3%B6ln-7847.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 835
+   }
+  },
+  {
+   "id": "Q323556",
+   "number": 5,
+   "kind": "sight",
+   "name": "Cologne Town Hall",
+   "localName": "Cologne Town Hall",
+   "coord": [
+    6.9593,
+    50.93798
+   ],
+   "category": "Germany's oldest town hall",
+   "fact": "Regarded as the oldest town hall in Germany, with a documented building history of 800 years.",
+   "factSource": {
+    "label": "Wikipedia (de): Rathaus Köln",
+    "url": "https://de.wikipedia.org/wiki/Rathaus_K%C3%B6ln",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is considered the oldest town hall in Germany.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q323556",
+   "photo": {
+    "file": "episodes/koeln/photos/05.jpg",
+    "title": "File:Rathaus-Köln.JPG",
+    "artist": "Arminia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathaus-K%C3%B6ln.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1152
+   }
+  },
+  {
+   "id": "Q153450",
+   "number": 6,
+   "kind": "sight",
+   "name": "Gürzenich",
+   "localName": "Gürzenich",
+   "coord": [
+    6.95846,
+    50.93667
+   ],
+   "category": "Festival hall",
+   "fact": "A festival hall built in the 15th century, named after the patrician family who owned the land.",
+   "factSource": {
+    "label": "Wikipedia (de): Gürzenich",
+    "url": "https://de.wikipedia.org/wiki/G%C3%BCrzenich",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This festival hall was built in the 1400s.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q153450",
+   "photo": {
+    "file": "episodes/koeln/photos/06.jpg",
+    "title": "File:Gürzenich (9096-98).jpg",
+    "artist": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCrzenich_(9096-98).jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1920
+   }
+  },
+  {
+   "id": "Q598352",
+   "number": 7,
+   "kind": "sight",
+   "name": "St. Mary's in the Capitol",
+   "localName": "St. Mary's in the Capitol",
+   "coord": [
+    6.95861,
+    50.93464
+   ],
+   "category": "Early Romanesque church",
+   "fact": "The largest of Cologne's twelve Romanesque basilicas, on the site of an earlier Roman temple.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Maria im Kapitol",
+    "url": "https://de.wikipedia.org/wiki/St._Maria_im_Kapitol",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This church stands on the site of a Roman temple.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q598352",
+   "photo": {
+    "file": "episodes/koeln/photos/07.jpg",
+    "title": "File:Köln, St. Maria im Kapitol (Außenansicht) (6).jpg",
+    "artist": "Cmcmcm1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_St._Maria_im_Kapitol_(Au%C3%9Fenansicht)_(6).jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q2179667",
+   "number": 8,
+   "kind": "sight",
+   "name": "Roman Tower",
+   "localName": "Roman Tower",
+   "coord": [
+    6.94662,
+    50.94093
+   ],
+   "category": "Roman watchtower",
+   "fact": "A watchtower of the Roman city wall, decorated with mosaics.",
+   "factSource": {
+    "label": "Wikipedia (de): Römerturm (Köln)",
+    "url": "https://de.wikipedia.org/wiki/R%C3%B6merturm_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This mosaic watchtower was part of the Roman city wall.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q2179667",
+   "photo": {
+    "file": "episodes/koeln/photos/08.jpg",
+    "title": "File:Roemerturm Koeln2007.jpg",
+    "artist": "VollwertBIT",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roemerturm_Koeln2007.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     6.9590705,
+     50.9427839
+    ],
+    [
+     6.959048,
+     50.942805
+    ],
+    [
+     6.958987,
+     50.94278
+    ],
+    [
+     6.958952,
+     50.942766
+    ],
+    [
+     6.958707,
+     50.942663
+    ],
+    [
+     6.958418,
+     50.942543
+    ],
+    [
+     6.958225,
+     50.942463
+    ],
+    [
+     6.958122,
+     50.94242
+    ],
+    [
+     6.958067,
+     50.942396
+    ],
+    [
+     6.958046,
+     50.942384
+    ],
+    [
+     6.95803,
+     50.942372
+    ],
+    [
+     6.957994,
+     50.942324
+    ],
+    [
+     6.957926,
+     50.942233
+    ],
+    [
+     6.958103,
+     50.942003
+    ],
+    [
+     6.958117,
+     50.941891
+    ],
+    [
+     6.958123,
+     50.94177
+    ],
+    [
+     6.958185,
+     50.941777
+    ],
+    [
+     6.958173,
+     50.941658
+    ],
+    [
+     6.95817,
+     50.94129
+    ]
+   ],
+   "distanceM": 175.2,
+   "durationS": 126.1,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     6.95817,
+     50.94129
+    ],
+    [
+     6.958173,
+     50.941658
+    ],
+    [
+     6.958185,
+     50.941777
+    ],
+    [
+     6.958357,
+     50.941795
+    ],
+    [
+     6.958794,
+     50.94182
+    ],
+    [
+     6.959027,
+     50.941707
+    ],
+    [
+     6.959051,
+     50.941695
+    ],
+    [
+     6.959389,
+     50.941556
+    ],
+    [
+     6.959475,
+     50.941492
+    ],
+    [
+     6.959503,
+     50.941408
+    ],
+    [
+     6.959506,
+     50.941218
+    ],
+    [
+     6.959507,
+     50.941151
+    ],
+    [
+     6.959638,
+     50.941163
+    ],
+    [
+     6.959812,
+     50.941164
+    ],
+    [
+     6.959813,
+     50.941134
+    ],
+    [
+     6.959813,
+     50.941114
+    ],
+    [
+     6.959844,
+     50.941093
+    ],
+    [
+     6.959972,
+     50.941094
+    ],
+    [
+     6.959971,
+     50.941111
+    ],
+    [
+     6.960228,
+     50.941114
+    ],
+    [
+     6.960229,
+     50.941097
+    ],
+    [
+     6.960357,
+     50.941099
+    ],
+    [
+     6.960347,
+     50.941002
+    ],
+    [
+     6.960488,
+     50.941004
+    ],
+    [
+     6.960479,
+     50.940907
+    ],
+    [
+     6.96028,
+     50.94083
+    ]
+   ],
+   "distanceM": 256.3,
+   "durationS": 184.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     6.96028,
+     50.94083
+    ],
+    [
+     6.960479,
+     50.940907
+    ],
+    [
+     6.960645,
+     50.940908
+    ],
+    [
+     6.960629,
+     50.940776
+    ],
+    [
+     6.961039,
+     50.940778
+    ],
+    [
+     6.961041,
+     50.940861
+    ],
+    [
+     6.961289,
+     50.940862
+    ],
+    [
+     6.961289,
+     50.940889
+    ],
+    [
+     6.961324,
+     50.940889
+    ],
+    [
+     6.961353,
+     50.940889
+    ],
+    [
+     6.961393,
+     50.94089
+    ],
+    [
+     6.961449,
+     50.94089
+    ],
+    [
+     6.961502,
+     50.940891
+    ],
+    [
+     6.961553,
+     50.940891
+    ],
+    [
+     6.961593,
+     50.940892
+    ],
+    [
+     6.961648,
+     50.940892
+    ],
+    [
+     6.961701,
+     50.940893
+    ],
+    [
+     6.961758,
+     50.940894
+    ],
+    [
+     6.961774,
+     50.940894
+    ],
+    [
+     6.961915,
+     50.940759
+    ],
+    [
+     6.961914,
+     50.9405
+    ],
+    [
+     6.961859,
+     50.94041
+    ],
+    [
+     6.961883,
+     50.940118
+    ],
+    [
+     6.961898,
+     50.939839
+    ],
+    [
+     6.961927,
+     50.93978
+    ],
+    [
+     6.961955,
+     50.939727
+    ],
+    [
+     6.961987,
+     50.939355
+    ],
+    [
+     6.962002,
+     50.93923
+    ],
+    [
+     6.961643,
+     50.939222
+    ],
+    [
+     6.961644,
+     50.939137
+    ],
+    [
+     6.961652,
+     50.939075
+    ],
+    [
+     6.961646,
+     50.938994
+    ],
+    [
+     6.961681,
+     50.938757
+    ],
+    [
+     6.961629,
+     50.938684
+    ],
+    [
+     6.96167,
+     50.93861
+    ]
+   ],
+   "distanceM": 394.9,
+   "durationS": 284.3,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     6.96167,
+     50.93861
+    ],
+    [
+     6.961629,
+     50.938684
+    ],
+    [
+     6.961158,
+     50.938663
+    ],
+    [
+     6.961075,
+     50.938659
+    ],
+    [
+     6.961092,
+     50.938518
+    ],
+    [
+     6.960725,
+     50.938503
+    ],
+    [
+     6.960726,
+     50.938491
+    ],
+    [
+     6.960607,
+     50.938493
+    ],
+    [
+     6.960371,
+     50.938478
+    ],
+    [
+     6.960209,
+     50.938465
+    ],
+    [
+     6.960194,
+     50.938588
+    ],
+    [
+     6.96002,
+     50.93858
+    ]
+   ],
+   "distanceM": 131.9,
+   "durationS": 95,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     6.96002,
+     50.93858
+    ],
+    [
+     6.960194,
+     50.938588
+    ],
+    [
+     6.960209,
+     50.938465
+    ],
+    [
+     6.959773,
+     50.938438
+    ],
+    [
+     6.959758,
+     50.938294
+    ],
+    [
+     6.959675,
+     50.938302
+    ],
+    [
+     6.959661,
+     50.938292
+    ],
+    [
+     6.959641,
+     50.938214
+    ],
+    [
+     6.959638,
+     50.938215
+    ],
+    [
+     6.959602,
+     50.938219
+    ],
+    [
+     6.959582,
+     50.93813
+    ],
+    [
+     6.9593,
+     50.93798
+    ]
+   ],
+   "distanceM": 89.2,
+   "durationS": 64.2,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     6.9593,
+     50.93798
+    ],
+    [
+     6.959582,
+     50.93813
+    ],
+    [
+     6.959602,
+     50.938219
+    ],
+    [
+     6.959638,
+     50.938215
+    ],
+    [
+     6.959641,
+     50.938214
+    ],
+    [
+     6.959661,
+     50.938292
+    ],
+    [
+     6.959675,
+     50.938302
+    ],
+    [
+     6.959758,
+     50.938294
+    ],
+    [
+     6.959754,
+     50.938253
+    ],
+    [
+     6.95983,
+     50.938091
+    ],
+    [
+     6.959815,
+     50.938085
+    ],
+    [
+     6.959796,
+     50.938013
+    ],
+    [
+     6.959805,
+     50.938004
+    ],
+    [
+     6.959805,
+     50.937899
+    ],
+    [
+     6.959703,
+     50.937857
+    ],
+    [
+     6.959579,
+     50.937781
+    ],
+    [
+     6.95948,
+     50.937634
+    ],
+    [
+     6.959458,
+     50.937519
+    ],
+    [
+     6.959436,
+     50.937331
+    ],
+    [
+     6.959493,
+     50.936652
+    ],
+    [
+     6.95913,
+     50.936639
+    ],
+    [
+     6.958898,
+     50.936625
+    ],
+    [
+     6.958896,
+     50.936676
+    ],
+    [
+     6.95846,
+     50.93667
+    ]
+   ],
+   "distanceM": 270,
+   "durationS": 194.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     6.95846,
+     50.93667
+    ],
+    [
+     6.958896,
+     50.936676
+    ],
+    [
+     6.958898,
+     50.936625
+    ],
+    [
+     6.958905,
+     50.936516
+    ],
+    [
+     6.958908,
+     50.93647
+    ],
+    [
+     6.958913,
+     50.936379
+    ],
+    [
+     6.958923,
+     50.936216
+    ],
+    [
+     6.958979,
+     50.936042
+    ],
+    [
+     6.959053,
+     50.935924
+    ],
+    [
+     6.958976,
+     50.935897
+    ],
+    [
+     6.959017,
+     50.935765
+    ],
+    [
+     6.958931,
+     50.935743
+    ],
+    [
+     6.958924,
+     50.935734
+    ],
+    [
+     6.958723,
+     50.93568
+    ],
+    [
+     6.958636,
+     50.935658
+    ],
+    [
+     6.958602,
+     50.935621
+    ],
+    [
+     6.958586,
+     50.935566
+    ],
+    [
+     6.958607,
+     50.935507
+    ],
+    [
+     6.958677,
+     50.935459
+    ],
+    [
+     6.958755,
+     50.935438
+    ],
+    [
+     6.958805,
+     50.935422
+    ],
+    [
+     6.958943,
+     50.935376
+    ],
+    [
+     6.958958,
+     50.935365
+    ],
+    [
+     6.959036,
+     50.935356
+    ],
+    [
+     6.958864,
+     50.93528
+    ],
+    [
+     6.958867,
+     50.935245
+    ],
+    [
+     6.958871,
+     50.935181
+    ],
+    [
+     6.958874,
+     50.935148
+    ],
+    [
+     6.958875,
+     50.935117
+    ],
+    [
+     6.958992,
+     50.935121
+    ],
+    [
+     6.958999,
+     50.935007
+    ],
+    [
+     6.958932,
+     50.935007
+    ],
+    [
+     6.958933,
+     50.934964
+    ],
+    [
+     6.958627,
+     50.934958
+    ],
+    [
+     6.958629,
+     50.934901
+    ],
+    [
+     6.958748,
+     50.9349
+    ],
+    [
+     6.958748,
+     50.93487
+    ],
+    [
+     6.958748,
+     50.934841
+    ],
+    [
+     6.958624,
+     50.93484
+    ],
+    [
+     6.958623,
+     50.93483
+    ],
+    [
+     6.958695,
+     50.934796
+    ],
+    [
+     6.958767,
+     50.934796
+    ],
+    [
+     6.958769,
+     50.934751
+    ],
+    [
+     6.95861,
+     50.93464
+    ]
+   ],
+   "distanceM": 321.3,
+   "durationS": 231.3,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     6.95861,
+     50.93464
+    ],
+    [
+     6.958769,
+     50.934751
+    ],
+    [
+     6.958767,
+     50.934796
+    ],
+    [
+     6.958695,
+     50.934796
+    ],
+    [
+     6.958623,
+     50.93483
+    ],
+    [
+     6.958624,
+     50.93484
+    ],
+    [
+     6.958748,
+     50.934841
+    ],
+    [
+     6.958748,
+     50.93487
+    ],
+    [
+     6.958748,
+     50.9349
+    ],
+    [
+     6.958629,
+     50.934901
+    ],
+    [
+     6.958627,
+     50.934958
+    ],
+    [
+     6.958933,
+     50.934964
+    ],
+    [
+     6.958932,
+     50.935007
+    ],
+    [
+     6.958999,
+     50.935007
+    ],
+    [
+     6.958992,
+     50.935121
+    ],
+    [
+     6.958875,
+     50.935117
+    ],
+    [
+     6.958874,
+     50.935148
+    ],
+    [
+     6.958871,
+     50.935181
+    ],
+    [
+     6.958098,
+     50.935145
+    ],
+    [
+     6.958089,
+     50.935204
+    ],
+    [
+     6.958075,
+     50.935287
+    ],
+    [
+     6.958069,
+     50.935317
+    ],
+    [
+     6.957967,
+     50.935423
+    ],
+    [
+     6.957899,
+     50.935404
+    ],
+    [
+     6.957783,
+     50.935375
+    ],
+    [
+     6.957416,
+     50.935317
+    ],
+    [
+     6.956988,
+     50.935277
+    ],
+    [
+     6.956975,
+     50.935365
+    ],
+    [
+     6.956974,
+     50.9354
+    ],
+    [
+     6.956957,
+     50.935629
+    ],
+    [
+     6.956953,
+     50.935817
+    ],
+    [
+     6.956925,
+     50.936263
+    ],
+    [
+     6.956265,
+     50.936363
+    ],
+    [
+     6.956306,
+     50.936825
+    ],
+    [
+     6.956256,
+     50.937075
+    ],
+    [
+     6.956225,
+     50.937484
+    ],
+    [
+     6.956231,
+     50.937769
+    ],
+    [
+     6.95612,
+     50.937776
+    ],
+    [
+     6.955021,
+     50.937966
+    ],
+    [
+     6.954797,
+     50.938134
+    ],
+    [
+     6.954689,
+     50.938164
+    ],
+    [
+     6.954673,
+     50.938168
+    ],
+    [
+     6.95419,
+     50.938265
+    ],
+    [
+     6.953902,
+     50.938291
+    ],
+    [
+     6.953891,
+     50.938542
+    ],
+    [
+     6.953865,
+     50.938804
+    ],
+    [
+     6.953854,
+     50.938894
+    ],
+    [
+     6.95381,
+     50.938957
+    ],
+    [
+     6.953721,
+     50.938927
+    ],
+    [
+     6.953636,
+     50.938965
+    ],
+    [
+     6.953579,
+     50.938987
+    ],
+    [
+     6.953453,
+     50.939002
+    ],
+    [
+     6.953204,
+     50.939023
+    ],
+    [
+     6.952405,
+     50.939065
+    ],
+    [
+     6.952367,
+     50.939393
+    ],
+    [
+     6.952242,
+     50.939779
+    ],
+    [
+     6.952152,
+     50.939843
+    ],
+    [
+     6.952104,
+     50.940021
+    ],
+    [
+     6.952097,
+     50.940047
+    ],
+    [
+     6.95209,
+     50.940074
+    ],
+    [
+     6.951596,
+     50.940023
+    ],
+    [
+     6.951435,
+     50.939981
+    ],
+    [
+     6.951317,
+     50.939968
+    ],
+    [
+     6.951193,
+     50.939979
+    ],
+    [
+     6.950774,
+     50.940004
+    ],
+    [
+     6.950479,
+     50.940004
+    ],
+    [
+     6.950469,
+     50.940105
+    ],
+    [
+     6.948819,
+     50.940105
+    ],
+    [
+     6.948654,
+     50.940105
+    ],
+    [
+     6.947814,
+     50.940115
+    ],
+    [
+     6.947819,
+     50.94025
+    ],
+    [
+     6.947829,
+     50.940532
+    ],
+    [
+     6.94711,
+     50.940581
+    ],
+    [
+     6.94696,
+     50.940589
+    ],
+    [
+     6.946998,
+     50.940819
+    ],
+    [
+     6.946998,
+     50.941039
+    ],
+    [
+     6.946781,
+     50.941044
+    ],
+    [
+     6.946593,
+     50.941022
+    ],
+    [
+     6.94662,
+     50.94093
+    ]
+   ],
+   "distanceM": 1546.8,
+   "durationS": 1113.7,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 3185.6,
+  "walkMinutes": 38,
+  "visitMinutes": 160,
+  "tripMinutes": 258,
+  "entryFeesEur": 0,
+  "unverifiedFees": 8,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "Only have one day in Cologne? Follow this route.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Cologne in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T15:34:12.034Z"
+}

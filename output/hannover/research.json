@@ -1,0 +1,2445 @@
+{
+ "episode": {
+  "slug": "hannover",
+  "city": "Hannover",
+  "cityLocal": "Hannover",
+  "region": "Lower Saxony · Germany",
+  "language": "en",
+  "mode": "classic",
+  "length": "one-day",
+  "center": [
+   9.7385532,
+   52.3744779
+  ],
+  "bbox": [
+   9.731235,
+   52.36722,
+   9.741679,
+   52.376971
+  ],
+  "tilesPath": "episodes/hannover/tiles",
+  "tilesMaxZoom": 14,
+  "glyphsPath": "map-assets/fonts",
+  "stops": [
+   {
+    "id": "Q703918",
+    "number": 0,
+    "kind": "start",
+    "name": "Hannover Hauptbahnhof",
+    "coord": [
+     9.7416533,
+     52.3769504
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 3059639307
+    }
+   },
+   {
+    "id": "Q315705",
+    "number": 1,
+    "kind": "sight",
+    "name": "Hannover Opera House",
+    "localName": "Hannover Opera House",
+    "coord": [
+     9.74083,
+     52.37333
+    ],
+    "category": "Opera, ballet and concerts",
+    "fact": "Home of opera, ballet and concerts of the Lower Saxony State Theatre in Hannover.",
+    "factSource": {
+     "label": "Wikipedia (de): Opernhaus (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is the city's home of opera and ballet.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q315705",
+    "photo": {
+     "file": "episodes/hannover/photos/01.jpg",
+     "title": "File:Hannoveraner Opernhaus.jpg",
+     "artist": "Guandalug",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannoveraner_Opernhaus.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q439391",
+    "number": 2,
+    "kind": "sight",
+    "name": "Old Town Hall",
+    "localName": "Old Town Hall",
+    "coord": [
+     9.73583,
+     52.37139
+    ],
+    "category": "Brick Gothic town hall",
+    "fact": "The city's first town hall and its oldest secular building, in North German Brick Gothic style.",
+    "factSource": {
+     "label": "Wikipedia (de): Altes Rathaus (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This was the city's very first town hall.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q439391"
+   },
+   {
+    "id": "Q895585",
+    "number": 3,
+    "kind": "sight",
+    "name": "Market Church",
+    "localName": "Market Church",
+    "coord": [
+     9.735,
+     52.37167
+    ],
+    "category": "Landmark brick church",
+    "fact": "The oldest of the three parish churches in the old town. Its 97-metre tower is one of Hannover's landmarks.",
+    "factSource": {
+     "label": "Wikipedia (de): Marktkirche (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Marktkirche_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Its 97 metre tower is one of the city's landmarks.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q895585",
+    "photo": {
+     "file": "episodes/hannover/photos/03.jpg",
+     "title": "File:Marktkirche St Georgii et Jacobi Mitte Hannover Germany.jpg",
+     "artist": "Christian A. Schröder (ChristianSchd)",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marktkirche_St_Georgii_et_Jacobi_Mitte_Hannover_Germany.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q814330",
+    "number": 4,
+    "kind": "sight",
+    "name": "Beguine Tower",
+    "localName": "Beguine Tower",
+    "coord": [
+     9.73133,
+     52.3717
+    ],
+    "category": "Medieval defence tower",
+    "fact": "A defence tower of the old city wall, first mentioned in 1357.",
+    "factSource": {
+     "label": "Wikipedia (de): Beginenturm (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This tower of the city wall dates back to the 1300s.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q814330",
+    "photo": {
+     "file": "episodes/hannover/photos/04.jpg",
+     "title": "File:Altstadt-Flohmarkt in Hannover, Blick in Richtung ehemaliger Sommerbrücke der Leineinsel Klein-Venedig auf Beginenturm, Pferdestraße im Frühling und Marktkirche.jpg",
+     "artist": "Foto: Bernd Schwabe in Hannover",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altstadt-Flohmarkt_in_Hannover,_Blick_in_Richtung_ehemaliger_Sommerbr%C3%BCcke_der_Leineinsel_Klein-Venedig_auf_Beginenturm,_Pferdestra%C3%9Fe_im_Fr%C3%BChling_und_Marktkirche.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1933
+    }
+   },
+   {
+    "id": "Q104028371",
+    "number": 5,
+    "kind": "sight",
+    "name": "Holzmarkt",
+    "localName": "Holzmarkt",
+    "coord": [
+     9.73254,
+     52.37152
+    ],
+    "category": "Historic square",
+    "fact": "A historic square in the old town. The name was already in use in 1593.",
+    "factSource": {
+     "label": "Wikipedia (de): Holzmarkt (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This square already had its name in 1593.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q104028371",
+    "photo": {
+     "file": "episodes/hannover/photos/05.jpg",
+     "title": "File:Holzmarktbrunnen, 5, Mitte, Hannover.jpg",
+     "artist": "GeorgDerReisende",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holzmarktbrunnen,_5,_Mitte,_Hannover.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q450982",
+    "number": 6,
+    "kind": "sight",
+    "name": "Leine Palace",
+    "localName": "Leine Palace",
+    "coord": [
+     9.73361,
+     52.37056
+    ],
+    "category": "Seat of the state parliament",
+    "fact": "The former residence of the electors and kings of Hanover. Rebuilt after the war, it is the seat of Lower Saxony's parliament.",
+    "factSource": {
+     "label": "Wikipedia (de): Leineschloss",
+     "url": "https://de.wikipedia.org/wiki/Leineschloss",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The kings of Hanover once lived here.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q450982",
+    "photo": {
+     "file": "episodes/hannover/photos/06.jpg",
+     "title": "File:Landtag Niedersachsen.jpg",
+     "artist": "Olaf Kosinsky",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landtag_Niedersachsen.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q380599",
+    "number": 7,
+    "kind": "sight",
+    "name": "Aegidien Church",
+    "localName": "Aegidien Church",
+    "coord": [
+     9.73917,
+     52.36944
+    ],
+    "category": "Church ruin",
+    "fact": "A 14th-century church, destroyed by bombs in 1943.",
+    "factSource": {
+     "label": "Wikipedia (de): Aegidienkirche (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This church was destroyed by bombs in 1943.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q380599",
+    "photo": {
+     "file": "episodes/hannover/photos/07.jpg",
+     "title": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg",
+     "artist": "Christian A. Schröder (ChristianSchd)",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aegidienkirche_memorial_Breite_Strasse_Osterstrasse_Mitte_Hannover_Germany_01.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
+    "id": "Q573618",
+    "number": 8,
+    "kind": "sight",
+    "name": "New Town Hall",
+    "localName": "New Town Hall",
+    "coord": [
+     9.7375,
+     52.36722
+    ],
+    "category": "Town hall · 1913",
+    "fact": "Built from 1901 to 1913 in the neo-Renaissance style, in the middle of the ten-hectare Maschpark.",
+    "factSource": {
+     "label": "Wikipedia (de): Neues Rathaus (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It looks like a palace, but it is the town hall.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q573618",
+    "photo": {
+     "file": "episodes/hannover/photos/08.jpg",
+     "title": "File:Neues Rathaus Hannover Luftbild.JPG",
+     "artist": "Matthias104a",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Hannover_Luftbild.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 791
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      9.7416533,
+      52.3769504
+     ],
+     [
+      9.74165,
+      52.376952
+     ],
+     [
+      9.741666,
+      52.376964
+     ],
+     [
+      9.741675,
+      52.376971
+     ],
+     [
+      9.741679,
+      52.376958
+     ],
+     [
+      9.741573,
+      52.376888
+     ],
+     [
+      9.741542,
+      52.376864
+     ],
+     [
+      9.741529,
+      52.376852
+     ],
+     [
+      9.741518,
+      52.376843
+     ],
+     [
+      9.741536,
+      52.37683
+     ],
+     [
+      9.741592,
+      52.376804
+     ],
+     [
+      9.741579,
+      52.376794
+     ],
+     [
+      9.741422,
+      52.376666
+     ],
+     [
+      9.741407,
+      52.376654
+     ],
+     [
+      9.741392,
+      52.376641
+     ],
+     [
+      9.741237,
+      52.376472
+     ],
+     [
+      9.741156,
+      52.376425
+     ],
+     [
+      9.741024,
+      52.376358
+     ],
+     [
+      9.740799,
+      52.376178
+     ],
+     [
+      9.740411,
+      52.375857
+     ],
+     [
+      9.740848,
+      52.3757
+     ],
+     [
+      9.74099,
+      52.375676
+     ],
+     [
+      9.741264,
+      52.375515
+     ],
+     [
+      9.741164,
+      52.375398
+     ],
+     [
+      9.740921,
+      52.374973
+     ],
+     [
+      9.740722,
+      52.374626
+     ],
+     [
+      9.740472,
+      52.374185
+     ],
+     [
+      9.740436,
+      52.374059
+     ],
+     [
+      9.740333,
+      52.373974
+     ],
+     [
+      9.740418,
+      52.373881
+     ],
+     [
+      9.739982,
+      52.373729
+     ],
+     [
+      9.739904,
+      52.37367
+     ],
+     [
+      9.739809,
+      52.373545
+     ],
+     [
+      9.739876,
+      52.373345
+     ],
+     [
+      9.740097,
+      52.373335
+     ],
+     [
+      9.740262,
+      52.373285
+     ],
+     [
+      9.740296,
+      52.373244
+     ],
+     [
+      9.740326,
+      52.373254
+     ],
+     [
+      9.74083,
+      52.37333
+     ]
+    ],
+    "distanceM": 541.6,
+    "durationS": 390,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      9.74083,
+      52.37333
+     ],
+     [
+      9.740326,
+      52.373254
+     ],
+     [
+      9.740296,
+      52.373244
+     ],
+     [
+      9.740262,
+      52.373285
+     ],
+     [
+      9.740097,
+      52.373335
+     ],
+     [
+      9.739876,
+      52.373345
+     ],
+     [
+      9.739809,
+      52.373545
+     ],
+     [
+      9.739904,
+      52.37367
+     ],
+     [
+      9.739832,
+      52.373749
+     ],
+     [
+      9.739873,
+      52.373755
+     ],
+     [
+      9.739837,
+      52.373734
+     ],
+     [
+      9.739789,
+      52.373789
+     ],
+     [
+      9.739585,
+      52.373721
+     ],
+     [
+      9.739421,
+      52.373655
+     ],
+     [
+      9.739384,
+      52.373621
+     ],
+     [
+      9.739356,
+      52.373547
+     ],
+     [
+      9.739145,
+      52.373527
+     ],
+     [
+      9.738118,
+      52.373181
+     ],
+     [
+      9.737803,
+      52.373079
+     ],
+     [
+      9.737767,
+      52.37299
+     ],
+     [
+      9.7377,
+      52.373001
+     ],
+     [
+      9.737685,
+      52.373003
+     ],
+     [
+      9.737575,
+      52.373022
+     ],
+     [
+      9.737514,
+      52.372891
+     ],
+     [
+      9.737465,
+      52.372898
+     ],
+     [
+      9.737456,
+      52.372876
+     ],
+     [
+      9.737298,
+      52.372919
+     ],
+     [
+      9.737221,
+      52.372852
+     ],
+     [
+      9.737113,
+      52.372757
+     ],
+     [
+      9.737202,
+      52.372718
+     ],
+     [
+      9.736819,
+      52.372408
+     ],
+     [
+      9.736186,
+      52.371977
+     ],
+     [
+      9.736036,
+      52.371913
+     ],
+     [
+      9.736078,
+      52.371861
+     ],
+     [
+      9.735946,
+      52.371818
+     ],
+     [
+      9.736133,
+      52.371601
+     ],
+     [
+      9.735959,
+      52.371537
+     ],
+     [
+      9.735815,
+      52.371457
+     ],
+     [
+      9.735767,
+      52.371431
+     ],
+     [
+      9.7358,
+      52.371412
+     ],
+     [
+      9.73583,
+      52.37139
+     ]
+    ],
+    "distanceM": 540.8,
+    "durationS": 389.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      9.73583,
+      52.37139
+     ],
+     [
+      9.7358,
+      52.371412
+     ],
+     [
+      9.735767,
+      52.371431
+     ],
+     [
+      9.735488,
+      52.371263
+     ],
+     [
+      9.735097,
+      52.371511
+     ],
+     [
+      9.734909,
+      52.371591
+     ],
+     [
+      9.735,
+      52.37167
+     ]
+    ],
+    "distanceM": 83.6,
+    "durationS": 60.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      9.735,
+      52.37167
+     ],
+     [
+      9.734909,
+      52.371591
+     ],
+     [
+      9.734614,
+      52.371717
+     ],
+     [
+      9.7345,
+      52.371762
+     ],
+     [
+      9.734311,
+      52.371829
+     ],
+     [
+      9.733541,
+      52.371715
+     ],
+     [
+      9.732623,
+      52.371602
+     ],
+     [
+      9.732543,
+      52.3716
+     ],
+     [
+      9.732332,
+      52.371603
+     ],
+     [
+      9.731389,
+      52.371619
+     ],
+     [
+      9.731275,
+      52.371621
+     ],
+     [
+      9.731235,
+      52.371673
+     ],
+     [
+      9.73133,
+      52.3717
+     ]
+    ],
+    "distanceM": 263.7,
+    "durationS": 189.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      9.73133,
+      52.3717
+     ],
+     [
+      9.731235,
+      52.371673
+     ],
+     [
+      9.731275,
+      52.371621
+     ],
+     [
+      9.731389,
+      52.371619
+     ],
+     [
+      9.732332,
+      52.371603
+     ],
+     [
+      9.732543,
+      52.3716
+     ],
+     [
+      9.732623,
+      52.371602
+     ],
+     [
+      9.732638,
+      52.371528
+     ],
+     [
+      9.73254,
+      52.37152
+     ]
+    ],
+    "distanceM": 106.1,
+    "durationS": 76.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      9.73254,
+      52.37152
+     ],
+     [
+      9.732638,
+      52.371528
+     ],
+     [
+      9.732683,
+      52.37132
+     ],
+     [
+      9.732713,
+      52.37128
+     ],
+     [
+      9.733045,
+      52.371105
+     ],
+     [
+      9.733532,
+      52.370851
+     ],
+     [
+      9.733765,
+      52.370732
+     ],
+     [
+      9.733695,
+      52.370687
+     ],
+     [
+      9.733653,
+      52.370654
+     ],
+     [
+      9.73361,
+      52.37056
+     ]
+    ],
+    "distanceM": 133.6,
+    "durationS": 96.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      9.73361,
+      52.37056
+     ],
+     [
+      9.733653,
+      52.370654
+     ],
+     [
+      9.733695,
+      52.370687
+     ],
+     [
+      9.733765,
+      52.370732
+     ],
+     [
+      9.734244,
+      52.37048
+     ],
+     [
+      9.734314,
+      52.370445
+     ],
+     [
+      9.734841,
+      52.370178
+     ],
+     [
+      9.734986,
+      52.370088
+     ],
+     [
+      9.735198,
+      52.369963
+     ],
+     [
+      9.735499,
+      52.369822
+     ],
+     [
+      9.736027,
+      52.369602
+     ],
+     [
+      9.736325,
+      52.369489
+     ],
+     [
+      9.736662,
+      52.369388
+     ],
+     [
+      9.737036,
+      52.369302
+     ],
+     [
+      9.737151,
+      52.369279
+     ],
+     [
+      9.737324,
+      52.369291
+     ],
+     [
+      9.737608,
+      52.369313
+     ],
+     [
+      9.738204,
+      52.369208
+     ],
+     [
+      9.738236,
+      52.369282
+     ],
+     [
+      9.73836,
+      52.369395
+     ],
+     [
+      9.738437,
+      52.369407
+     ],
+     [
+      9.73857,
+      52.369356
+     ],
+     [
+      9.738793,
+      52.369307
+     ],
+     [
+      9.738859,
+      52.369369
+     ],
+     [
+      9.738954,
+      52.369546
+     ],
+     [
+      9.739141,
+      52.369562
+     ],
+     [
+      9.73917,
+      52.36944
+     ]
+    ],
+    "distanceM": 465.8,
+    "durationS": 335.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      9.73917,
+      52.36944
+     ],
+     [
+      9.739141,
+      52.369562
+     ],
+     [
+      9.738954,
+      52.369546
+     ],
+     [
+      9.738859,
+      52.369369
+     ],
+     [
+      9.738793,
+      52.369307
+     ],
+     [
+      9.73857,
+      52.369356
+     ],
+     [
+      9.738437,
+      52.369407
+     ],
+     [
+      9.73836,
+      52.369395
+     ],
+     [
+      9.738268,
+      52.369196
+     ],
+     [
+      9.738206,
+      52.36906
+     ],
+     [
+      9.738141,
+      52.369073
+     ],
+     [
+      9.737933,
+      52.368502
+     ],
+     [
+      9.737889,
+      52.368408
+     ],
+     [
+      9.737868,
+      52.368364
+     ],
+     [
+      9.737818,
+      52.368256
+     ],
+     [
+      9.737799,
+      52.368215
+     ],
+     [
+      9.73778,
+      52.368175
+     ],
+     [
+      9.737767,
+      52.368146
+     ],
+     [
+      9.737755,
+      52.368122
+     ],
+     [
+      9.737595,
+      52.367778
+     ],
+     [
+      9.73758,
+      52.367745
+     ],
+     [
+      9.737543,
+      52.367667
+     ],
+     [
+      9.737521,
+      52.367619
+     ],
+     [
+      9.737482,
+      52.367537
+     ],
+     [
+      9.7375,
+      52.36722
+     ]
+    ],
+    "distanceM": 293.9,
+    "durationS": 211.6,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "totals": {
+   "stops": 8,
+   "distanceM": 2429.1,
+   "walkMinutes": 29,
+   "visitMinutes": 155,
+   "tripMinutes": 244,
+   "entryFeesEur": 0,
+   "unverifiedFees": 8,
+   "foodEstimateEur": [
+    20,
+    35
+   ]
+  },
+  "strings": {
+   "hook": "Only have one day in Hannover? Follow this route.",
+   "title": "Walking Route",
+   "subtitle": "",
+   "cta": "Save this itinerary for your next Germany trip.",
+   "start": "Start",
+   "stop": "Stop",
+   "walked": "Walked",
+   "minutes": "min",
+   "free": "Free entry",
+   "paid": "Entry",
+   "unknownEntry": "Check entry on site",
+   "visit": "Visit",
+   "summaryTitle": "Hannover in one day",
+   "totalStops": "Stops",
+   "totalDistance": "Distance",
+   "walkingTime": "Walking time",
+   "tripDuration": "Total trip",
+   "budget": "Budget",
+   "photoSpots": "Best photo spots",
+   "routeOverview": "The complete route",
+   "day": "Day",
+   "feesNote": "Only verified entry fees.",
+   "foodNote": "Food: rough estimate."
+  },
+  "attribution": {
+   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+   "routing": "Routes: openrouteservice",
+   "photos": "Photos: Wikimedia Commons"
+  },
+  "targetSeconds": 75,
+  "generatedAt": "2026-12-24T15:11:07.983Z"
+ },
+ "research": {
+  "place": {
+   "name": "Hanover",
+   "nameLocal": "Hannover",
+   "displayName": "Hanover, Region Hannover, Lower Saxony, Germany",
+   "center": [
+    9.7385532,
+    52.3744779
+   ],
+   "bbox": [
+    9.6044487,
+    52.3048933,
+    9.9185652,
+    52.4543349
+   ],
+   "region": "Region Hannover",
+   "state": "Lower Saxony",
+   "wikidata": "Q1715",
+   "osm": {
+    "type": "relation",
+    "id": 59418
+   },
+   "population": 555372
+  },
+  "centre": [
+   9.7385532,
+   52.3744779
+  ],
+  "displayName": "Hannover",
+  "region": "Lower Saxony · Germany",
+  "station": {
+   "name": "Hannover Hauptbahnhof",
+   "coord": [
+    9.7416533,
+    52.3769504
+   ],
+   "osm": "node/3059639307",
+   "wikidata": "Q703918",
+   "usedAsStart": true,
+   "walkToCentreM": 788
+  },
+  "candidates": [],
+  "stops": [
+   {
+    "id": "Q703918",
+    "number": 0,
+    "kind": "start",
+    "name": "Hannover Hauptbahnhof",
+    "coord": [
+     9.7416533,
+     52.3769504
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 3059639307
+    }
+   },
+   {
+    "id": "Q315705",
+    "number": 1,
+    "kind": "sight",
+    "name": "Hannover Opera House",
+    "localName": "Hannover Opera House",
+    "coord": [
+     9.74083,
+     52.37333
+    ],
+    "category": "Opera, ballet and concerts",
+    "fact": "Home of opera, ballet and concerts of the Lower Saxony State Theatre in Hannover.",
+    "factSource": {
+     "label": "Wikipedia (de): Opernhaus (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This is the city's home of opera and ballet.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q315705",
+    "photo": {
+     "file": "episodes/hannover/photos/01.jpg",
+     "title": "File:Hannoveraner Opernhaus.jpg",
+     "artist": "Guandalug",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hannoveraner_Opernhaus.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q439391",
+    "number": 2,
+    "kind": "sight",
+    "name": "Old Town Hall",
+    "localName": "Old Town Hall",
+    "coord": [
+     9.73583,
+     52.37139
+    ],
+    "category": "Brick Gothic town hall",
+    "fact": "The city's first town hall and its oldest secular building, in North German Brick Gothic style.",
+    "factSource": {
+     "label": "Wikipedia (de): Altes Rathaus (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This was the city's very first town hall.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q439391"
+   },
+   {
+    "id": "Q895585",
+    "number": 3,
+    "kind": "sight",
+    "name": "Market Church",
+    "localName": "Market Church",
+    "coord": [
+     9.735,
+     52.37167
+    ],
+    "category": "Landmark brick church",
+    "fact": "The oldest of the three parish churches in the old town. Its 97-metre tower is one of Hannover's landmarks.",
+    "factSource": {
+     "label": "Wikipedia (de): Marktkirche (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Marktkirche_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Its 97 metre tower is one of the city's landmarks.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q895585",
+    "photo": {
+     "file": "episodes/hannover/photos/03.jpg",
+     "title": "File:Marktkirche St Georgii et Jacobi Mitte Hannover Germany.jpg",
+     "artist": "Christian A. Schröder (ChristianSchd)",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marktkirche_St_Georgii_et_Jacobi_Mitte_Hannover_Germany.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
+   },
+   {
+    "id": "Q814330",
+    "number": 4,
+    "kind": "sight",
+    "name": "Beguine Tower",
+    "localName": "Beguine Tower",
+    "coord": [
+     9.73133,
+     52.3717
+    ],
+    "category": "Medieval defence tower",
+    "fact": "A defence tower of the old city wall, first mentioned in 1357.",
+    "factSource": {
+     "label": "Wikipedia (de): Beginenturm (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This tower of the city wall dates back to the 1300s.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q814330",
+    "photo": {
+     "file": "episodes/hannover/photos/04.jpg",
+     "title": "File:Altstadt-Flohmarkt in Hannover, Blick in Richtung ehemaliger Sommerbrücke der Leineinsel Klein-Venedig auf Beginenturm, Pferdestraße im Frühling und Marktkirche.jpg",
+     "artist": "Foto: Bernd Schwabe in Hannover",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altstadt-Flohmarkt_in_Hannover,_Blick_in_Richtung_ehemaliger_Sommerbr%C3%BCcke_der_Leineinsel_Klein-Venedig_auf_Beginenturm,_Pferdestra%C3%9Fe_im_Fr%C3%BChling_und_Marktkirche.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1933
+    }
+   },
+   {
+    "id": "Q104028371",
+    "number": 5,
+    "kind": "sight",
+    "name": "Holzmarkt",
+    "localName": "Holzmarkt",
+    "coord": [
+     9.73254,
+     52.37152
+    ],
+    "category": "Historic square",
+    "fact": "A historic square in the old town. The name was already in use in 1593.",
+    "factSource": {
+     "label": "Wikipedia (de): Holzmarkt (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This square already had its name in 1593.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q104028371",
+    "photo": {
+     "file": "episodes/hannover/photos/05.jpg",
+     "title": "File:Holzmarktbrunnen, 5, Mitte, Hannover.jpg",
+     "artist": "GeorgDerReisende",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holzmarktbrunnen,_5,_Mitte,_Hannover.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q450982",
+    "number": 6,
+    "kind": "sight",
+    "name": "Leine Palace",
+    "localName": "Leine Palace",
+    "coord": [
+     9.73361,
+     52.37056
+    ],
+    "category": "Seat of the state parliament",
+    "fact": "The former residence of the electors and kings of Hanover. Rebuilt after the war, it is the seat of Lower Saxony's parliament.",
+    "factSource": {
+     "label": "Wikipedia (de): Leineschloss",
+     "url": "https://de.wikipedia.org/wiki/Leineschloss",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The kings of Hanover once lived here.",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q450982",
+    "photo": {
+     "file": "episodes/hannover/photos/06.jpg",
+     "title": "File:Landtag Niedersachsen.jpg",
+     "artist": "Olaf Kosinsky",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landtag_Niedersachsen.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q380599",
+    "number": 7,
+    "kind": "sight",
+    "name": "Aegidien Church",
+    "localName": "Aegidien Church",
+    "coord": [
+     9.73917,
+     52.36944
+    ],
+    "category": "Church ruin",
+    "fact": "A 14th-century church, destroyed by bombs in 1943.",
+    "factSource": {
+     "label": "Wikipedia (de): Aegidienkirche (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This church was destroyed by bombs in 1943.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q380599",
+    "photo": {
+     "file": "episodes/hannover/photos/07.jpg",
+     "title": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg",
+     "artist": "Christian A. Schröder (ChristianSchd)",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aegidienkirche_memorial_Breite_Strasse_Osterstrasse_Mitte_Hannover_Germany_01.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920
+    }
+   },
+   {
+    "id": "Q573618",
+    "number": 8,
+    "kind": "sight",
+    "name": "New Town Hall",
+    "localName": "New Town Hall",
+    "coord": [
+     9.7375,
+     52.36722
+    ],
+    "category": "Town hall · 1913",
+    "fact": "Built from 1901 to 1913 in the neo-Renaissance style, in the middle of the ten-hectare Maschpark.",
+    "factSource": {
+     "label": "Wikipedia (de): Neues Rathaus (Hannover)",
+     "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It looks like a palace, but it is the town hall.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q573618",
+    "photo": {
+     "file": "episodes/hannover/photos/08.jpg",
+     "title": "File:Neues Rathaus Hannover Luftbild.JPG",
+     "artist": "Matthias104a",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_Hannover_Luftbild.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 791
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      9.7416533,
+      52.3769504
+     ],
+     [
+      9.74165,
+      52.376952
+     ],
+     [
+      9.741666,
+      52.376964
+     ],
+     [
+      9.741675,
+      52.376971
+     ],
+     [
+      9.741679,
+      52.376958
+     ],
+     [
+      9.741573,
+      52.376888
+     ],
+     [
+      9.741542,
+      52.376864
+     ],
+     [
+      9.741529,
+      52.376852
+     ],
+     [
+      9.741518,
+      52.376843
+     ],
+     [
+      9.741536,
+      52.37683
+     ],
+     [
+      9.741592,
+      52.376804
+     ],
+     [
+      9.741579,
+      52.376794
+     ],
+     [
+      9.741422,
+      52.376666
+     ],
+     [
+      9.741407,
+      52.376654
+     ],
+     [
+      9.741392,
+      52.376641
+     ],
+     [
+      9.741237,
+      52.376472
+     ],
+     [
+      9.741156,
+      52.376425
+     ],
+     [
+      9.741024,
+      52.376358
+     ],
+     [
+      9.740799,
+      52.376178
+     ],
+     [
+      9.740411,
+      52.375857
+     ],
+     [
+      9.740848,
+      52.3757
+     ],
+     [
+      9.74099,
+      52.375676
+     ],
+     [
+      9.741264,
+      52.375515
+     ],
+     [
+      9.741164,
+      52.375398
+     ],
+     [
+      9.740921,
+      52.374973
+     ],
+     [
+      9.740722,
+      52.374626
+     ],
+     [
+      9.740472,
+      52.374185
+     ],
+     [
+      9.740436,
+      52.374059
+     ],
+     [
+      9.740333,
+      52.373974
+     ],
+     [
+      9.740418,
+      52.373881
+     ],
+     [
+      9.739982,
+      52.373729
+     ],
+     [
+      9.739904,
+      52.37367
+     ],
+     [
+      9.739809,
+      52.373545
+     ],
+     [
+      9.739876,
+      52.373345
+     ],
+     [
+      9.740097,
+      52.373335
+     ],
+     [
+      9.740262,
+      52.373285
+     ],
+     [
+      9.740296,
+      52.373244
+     ],
+     [
+      9.740326,
+      52.373254
+     ],
+     [
+      9.74083,
+      52.37333
+     ]
+    ],
+    "distanceM": 541.6,
+    "durationS": 390,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      9.74083,
+      52.37333
+     ],
+     [
+      9.740326,
+      52.373254
+     ],
+     [
+      9.740296,
+      52.373244
+     ],
+     [
+      9.740262,
+      52.373285
+     ],
+     [
+      9.740097,
+      52.373335
+     ],
+     [
+      9.739876,
+      52.373345
+     ],
+     [
+      9.739809,
+      52.373545
+     ],
+     [
+      9.739904,
+      52.37367
+     ],
+     [
+      9.739832,
+      52.373749
+     ],
+     [
+      9.739873,
+      52.373755
+     ],
+     [
+      9.739837,
+      52.373734
+     ],
+     [
+      9.739789,
+      52.373789
+     ],
+     [
+      9.739585,
+      52.373721
+     ],
+     [
+      9.739421,
+      52.373655
+     ],
+     [
+      9.739384,
+      52.373621
+     ],
+     [
+      9.739356,
+      52.373547
+     ],
+     [
+      9.739145,
+      52.373527
+     ],
+     [
+      9.738118,
+      52.373181
+     ],
+     [
+      9.737803,
+      52.373079
+     ],
+     [
+      9.737767,
+      52.37299
+     ],
+     [
+      9.7377,
+      52.373001
+     ],
+     [
+      9.737685,
+      52.373003
+     ],
+     [
+      9.737575,
+      52.373022
+     ],
+     [
+      9.737514,
+      52.372891
+     ],
+     [
+      9.737465,
+      52.372898
+     ],
+     [
+      9.737456,
+      52.372876
+     ],
+     [
+      9.737298,
+      52.372919
+     ],
+     [
+      9.737221,
+      52.372852
+     ],
+     [
+      9.737113,
+      52.372757
+     ],
+     [
+      9.737202,
+      52.372718
+     ],
+     [
+      9.736819,
+      52.372408
+     ],
+     [
+      9.736186,
+      52.371977
+     ],
+     [
+      9.736036,
+      52.371913
+     ],
+     [
+      9.736078,
+      52.371861
+     ],
+     [
+      9.735946,
+      52.371818
+     ],
+     [
+      9.736133,
+      52.371601
+     ],
+     [
+      9.735959,
+      52.371537
+     ],
+     [
+      9.735815,
+      52.371457
+     ],
+     [
+      9.735767,
+      52.371431
+     ],
+     [
+      9.7358,
+      52.371412
+     ],
+     [
+      9.73583,
+      52.37139
+     ]
+    ],
+    "distanceM": 540.8,
+    "durationS": 389.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      9.73583,
+      52.37139
+     ],
+     [
+      9.7358,
+      52.371412
+     ],
+     [
+      9.735767,
+      52.371431
+     ],
+     [
+      9.735488,
+      52.371263
+     ],
+     [
+      9.735097,
+      52.371511
+     ],
+     [
+      9.734909,
+      52.371591
+     ],
+     [
+      9.735,
+      52.37167
+     ]
+    ],
+    "distanceM": 83.6,
+    "durationS": 60.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      9.735,
+      52.37167
+     ],
+     [
+      9.734909,
+      52.371591
+     ],
+     [
+      9.734614,
+      52.371717
+     ],
+     [
+      9.7345,
+      52.371762
+     ],
+     [
+      9.734311,
+      52.371829
+     ],
+     [
+      9.733541,
+      52.371715
+     ],
+     [
+      9.732623,
+      52.371602
+     ],
+     [
+      9.732543,
+      52.3716
+     ],
+     [
+      9.732332,
+      52.371603
+     ],
+     [
+      9.731389,
+      52.371619
+     ],
+     [
+      9.731275,
+      52.371621
+     ],
+     [
+      9.731235,
+      52.371673
+     ],
+     [
+      9.73133,
+      52.3717
+     ]
+    ],
+    "distanceM": 263.7,
+    "durationS": 189.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      9.73133,
+      52.3717
+     ],
+     [
+      9.731235,
+      52.371673
+     ],
+     [
+      9.731275,
+      52.371621
+     ],
+     [
+      9.731389,
+      52.371619
+     ],
+     [
+      9.732332,
+      52.371603
+     ],
+     [
+      9.732543,
+      52.3716
+     ],
+     [
+      9.732623,
+      52.371602
+     ],
+     [
+      9.732638,
+      52.371528
+     ],
+     [
+      9.73254,
+      52.37152
+     ]
+    ],
+    "distanceM": 106.1,
+    "durationS": 76.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      9.73254,
+      52.37152
+     ],
+     [
+      9.732638,
+      52.371528
+     ],
+     [
+      9.732683,
+      52.37132
+     ],
+     [
+      9.732713,
+      52.37128
+     ],
+     [
+      9.733045,
+      52.371105
+     ],
+     [
+      9.733532,
+      52.370851
+     ],
+     [
+      9.733765,
+      52.370732
+     ],
+     [
+      9.733695,
+      52.370687
+     ],
+     [
+      9.733653,
+      52.370654
+     ],
+     [
+      9.73361,
+      52.37056
+     ]
+    ],
+    "distanceM": 133.6,
+    "durationS": 96.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      9.73361,
+      52.37056
+     ],
+     [
+      9.733653,
+      52.370654
+     ],
+     [
+      9.733695,
+      52.370687
+     ],
+     [
+      9.733765,
+      52.370732
+     ],
+     [
+      9.734244,
+      52.37048
+     ],
+     [
+      9.734314,
+      52.370445
+     ],
+     [
+      9.734841,
+      52.370178
+     ],
+     [
+      9.734986,
+      52.370088
+     ],
+     [
+      9.735198,
+      52.369963
+     ],
+     [
+      9.735499,
+      52.369822
+     ],
+     [
+      9.736027,
+      52.369602
+     ],
+     [
+      9.736325,
+      52.369489
+     ],
+     [
+      9.736662,
+      52.369388
+     ],
+     [
+      9.737036,
+      52.369302
+     ],
+     [
+      9.737151,
+      52.369279
+     ],
+     [
+      9.737324,
+      52.369291
+     ],
+     [
+      9.737608,
+      52.369313
+     ],
+     [
+      9.738204,
+      52.369208
+     ],
+     [
+      9.738236,
+      52.369282
+     ],
+     [
+      9.73836,
+      52.369395
+     ],
+     [
+      9.738437,
+      52.369407
+     ],
+     [
+      9.73857,
+      52.369356
+     ],
+     [
+      9.738793,
+      52.369307
+     ],
+     [
+      9.738859,
+      52.369369
+     ],
+     [
+      9.738954,
+      52.369546
+     ],
+     [
+      9.739141,
+      52.369562
+     ],
+     [
+      9.73917,
+      52.36944
+     ]
+    ],
+    "distanceM": 465.8,
+    "durationS": 335.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      9.73917,
+      52.36944
+     ],
+     [
+      9.739141,
+      52.369562
+     ],
+     [
+      9.738954,
+      52.369546
+     ],
+     [
+      9.738859,
+      52.369369
+     ],
+     [
+      9.738793,
+      52.369307
+     ],
+     [
+      9.73857,
+      52.369356
+     ],
+     [
+      9.738437,
+      52.369407
+     ],
+     [
+      9.73836,
+      52.369395
+     ],
+     [
+      9.738268,
+      52.369196
+     ],
+     [
+      9.738206,
+      52.36906
+     ],
+     [
+      9.738141,
+      52.369073
+     ],
+     [
+      9.737933,
+      52.368502
+     ],
+     [
+      9.737889,
+      52.368408
+     ],
+     [
+      9.737868,
+      52.368364
+     ],
+     [
+      9.737818,
+      52.368256
+     ],
+     [
+      9.737799,
+      52.368215
+     ],
+     [
+      9.73778,
+      52.368175
+     ],
+     [
+      9.737767,
+      52.368146
+     ],
+     [
+      9.737755,
+      52.368122
+     ],
+     [
+      9.737595,
+      52.367778
+     ],
+     [
+      9.73758,
+      52.367745
+     ],
+     [
+      9.737543,
+      52.367667
+     ],
+     [
+      9.737521,
+      52.367619
+     ],
+     [
+      9.737482,
+      52.367537
+     ],
+     [
+      9.7375,
+      52.36722
+     ]
+    ],
+    "distanceM": 293.9,
+    "durationS": 211.6,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "food": [
+   {
+    "name": "6 Sinne Riverside",
+    "coord": [
+     9.73108,
+     52.3722821
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Fr 07:00-02:00; Sa-Su 09:00-04:00",
+    "website": "https://6sinne-hannover.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/7066027629",
+    "nearStop": "Beguine Tower"
+   },
+   {
+    "name": "Stadtmauer",
+    "coord": [
+     9.7310022,
+     52.3723918
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 09:00-24:00",
+    "website": "https://stadtmauer-hannover.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/7066027628",
+    "nearStop": "Beguine Tower"
+   },
+   {
+    "name": "[hof:geflüster]",
+    "coord": [
+     9.7320743,
+     52.3724571
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su,PH 10:00-22:00",
+    "website": "http://hofgeflüster.com/",
+    "osmUrl": "https://www.openstreetmap.org/node/2834864213",
+    "nearStop": "Beguine Tower"
+   },
+   {
+    "name": "Broyhan Haus",
+    "coord": [
+     9.734174,
+     52.3717706
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 11:30-22:30+",
+    "website": "https://www.broyhanhaus.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/3689109043",
+    "nearStop": "Beguine Tower"
+   },
+   {
+    "name": "Schorse im Leineschloss",
+    "coord": [
+     9.7337461,
+     52.370042
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo off; Tu-Sa 10:00-14:30,17:30-22:30",
+    "website": "https://schorse-im-leineschloss.de",
+    "osmUrl": "https://www.openstreetmap.org/node/12130631092",
+    "nearStop": "Beguine Tower"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "10:00",
+    "kind": "walk",
+    "text": "Walk to Hannover Opera House (542 m)",
+    "minutes": 7
+   },
+   {
+    "time": "10:07",
+    "kind": "visit",
+    "text": "1. Hannover Opera House",
+    "minutes": 15
+   },
+   {
+    "time": "10:22",
+    "kind": "walk",
+    "text": "Walk to Old Town Hall (541 m)",
+    "minutes": 6
+   },
+   {
+    "time": "10:28",
+    "kind": "photo",
+    "text": "2. Old Town Hall – photo stop",
+    "minutes": 10
+   },
+   {
+    "time": "10:38",
+    "kind": "walk",
+    "text": "Walk to Market Church (84 m)",
+    "minutes": 1
+   },
+   {
+    "time": "10:39",
+    "kind": "photo",
+    "text": "3. Market Church – photo stop",
+    "minutes": 15
+   },
+   {
+    "time": "10:54",
+    "kind": "walk",
+    "text": "Walk to Beguine Tower (264 m)",
+    "minutes": 3
+   },
+   {
+    "time": "10:57",
+    "kind": "visit",
+    "text": "4. Beguine Tower",
+    "minutes": 15
+   },
+   {
+    "time": "11:12",
+    "kind": "walk",
+    "text": "Walk to Holzmarkt (106 m)",
+    "minutes": 1
+   },
+   {
+    "time": "11:13",
+    "kind": "visit",
+    "text": "5. Holzmarkt",
+    "minutes": 15
+   },
+   {
+    "time": "11:28",
+    "kind": "walk",
+    "text": "Walk to Leine Palace (134 m)",
+    "minutes": 2
+   },
+   {
+    "time": "11:30",
+    "kind": "photo",
+    "text": "6. Leine Palace – photo stop",
+    "minutes": 60
+   },
+   {
+    "time": "12:30",
+    "kind": "food",
+    "text": "Optional lunch: 6 Sinne Riverside (regional)",
+    "minutes": 60
+   },
+   {
+    "time": "13:30",
+    "kind": "walk",
+    "text": "Walk to Aegidien Church (466 m)",
+    "minutes": 6
+   },
+   {
+    "time": "13:36",
+    "kind": "visit",
+    "text": "7. Aegidien Church",
+    "minutes": 15
+   },
+   {
+    "time": "13:51",
+    "kind": "walk",
+    "text": "Walk to New Town Hall (294 m)",
+    "minutes": 4
+   },
+   {
+    "time": "13:55",
+    "kind": "photo",
+    "text": "8. New Town Hall – photo stop",
+    "minutes": 10
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenStreetMap / Nominatim: Hanover, Region Hannover, Lower Saxony, Germany",
+    "url": "https://www.openstreetmap.org/relation/59418",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "OpenStreetMap: Hannover Hauptbahnhof station",
+    "url": "https://www.openstreetmap.org/node/3059639307",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Opernhaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Aegidienkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Neues Rathaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Leineschloss",
+    "url": "https://de.wikipedia.org/wiki/Leineschloss",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Altes Rathaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Marktkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Marktkirche_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Holzmarkt (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Beginenturm (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
+    "retrieved": "2026-12-24"
+   }
+  ],
+  "warnings": [
+   "No freely licensed photo found for \"Old Town Hall\" – card shows no photo."
+  ],
+  "routingProvider": "openrouteservice (foot-walking)"
+ }
+}
