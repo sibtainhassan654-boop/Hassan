@@ -16,6 +16,7 @@ import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/rend
 import {loadOverrides, researchCity, slugify} from './research/itinerary';
 import {synthesizeNarration} from './content/tts';
 import {activeVoice, isKnownVoice} from './content/voices';
+import {loadCopy, packageEpisode} from './social/package';
 
 const program = new Command()
   .name('generate')
@@ -37,6 +38,7 @@ const program = new Command()
   .option('--no-render', 'research + assets only, no video render')
   .option('--voiceover', 'add a TTS narration track (cloned voice or Kokoro for English, Piper for German; local and free, see README)')
   .option('--voice <voice>', 'English narration voice: qwen-ryan (or another Qwen voice), a cloned voice, a Kokoro voice (bm_daniel, …) or chatterbox; default: the narrator in voices/active.json', activeVoice())
+  .option('--no-social', 'skip the Instagram / TikTok / YouTube packages')
   .option('--concurrency <n>', 'parallel browser tabs for rendering', '2')
   .parse();
 
@@ -152,6 +154,10 @@ async function main() {
     generatedAt: new Date().toISOString(),
   };
 
+  // An own first line per episode (social/copy/<episode>.json) replaces the standard hook
+  const spokenHook = language === 'en' ? loadCopy(episodeId)?.spokenHook : undefined;
+  if (spokenHook) data.strings.hook = spokenHook;
+
   // 5) Content files
   log('Writing research, route, script, subtitles, caption, hashtags, attribution…');
   let cues = narrationCues(data);
@@ -197,6 +203,7 @@ async function main() {
 
   // 6) Render
   if (o.render === false) {
+    if (o.social !== false) await packageEpisode(episodeId, {video: false, covers: false, log});
     log(`Done (no render). Assets in output/${episodeId}`);
     return;
   }
@@ -237,6 +244,10 @@ async function main() {
       }
     },
   });
+  if (!preview && o.social !== false) {
+    log('Preparing the Instagram, TikTok and YouTube packages…');
+    await packageEpisode(episodeId, {log});
+  }
   log(`Done in ${Math.round((Date.now() - t0) / 1000)} s → ${file}`);
 }
 

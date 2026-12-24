@@ -1,0 +1,61 @@
+{
+ "spokenHook": "Hold the donkey's front legs and make a wish.",
+ "photos": [
+  "Town Hall",
+  "Town Musicians of Bremen",
+  "Schnoor"
+ ],
+ "keywords": [
+  "Bremen walking route",
+  "one day in Bremen",
+  "things to do in Bremen",
+  "Bremen old town",
+  "Bremen day trip"
+ ],
+ "instagram": {
+  "hook": "Hold the donkey’s front legs. Make a wish.",
+  "cover": "Hold both legs",
+  "title": "There is a right way to touch the donkey in Bremen.",
+  "lead": "Hold the front legs and make a wish. Then walk on to a World Heritage town hall and the narrow lanes of the Schnoor.",
+  "cta": "Send this to someone who still believes in wishes.",
+  "pinned": "What did you wish for? You do not have to say.",
+  "tags": [
+   "Bremen",
+   "visit Bremen",
+   "Hanseatic",
+   "Old town",
+   "Germany travel"
+  ],
+  "photo": "Town Musicians of Bremen"
+ },
+ "tiktok": {
+  "hook": "A windmill in the middle of a city.",
+  "cover": "City windmill",
+  "title": "Bremen has a windmill in a park in the city centre.",
+  "lead": "You pass it before you even reach the old town.",
+  "cta": "Have you been? Did you find it?",
+  "pinned": "Windmill or Schnoor for the photo?",
+  "tags": [
+   "Bremen",
+   "Germany travel",
+   "Old town",
+   "day trip"
+  ],
+  "photo": "Windmill on the Wall"
+ },
+ "youtube": {
+  "hook": "Bremen in one day, fairy tale included.",
+  "cover": "Bremen in one day",
+  "title": "Bremen in One Day: Musicians, Town Hall, Schnoor",
+  "titleB": "Bremen Old Town Walk: 8 Stops From the Station",
+  "lead": "A one-day walk through Bremen: the Windmill on the Wall, the Town Musicians, the World Heritage Town Hall, the cathedral, Böttcherstraße and the Schnoor quarter.",
+  "cta": "Subscribe for more of northern Germany.",
+  "pinned": "The lanes of the Schnoor go back to the Middle Ages. How narrow is too narrow?",
+  "tags": [
+   "Bremen",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Town Hall"
+ }
+}

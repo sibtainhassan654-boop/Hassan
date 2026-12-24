@@ -1,0 +1,43 @@
+{
+ "episode": "frankfurt-am-main",
+ "platform": "youtube",
+ "video": "frankfurt-am-main-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Frankfurt has an old side. Walk it.",
+ "cta": "Subscribe for one more German city every week.",
+ "pinned": "4.4 km from start to finish. Which stop fits in a short layover?",
+ "keywords": [
+  "Frankfurt layover",
+  "Frankfurt walking route",
+  "one day in Frankfurt",
+  "things to do in Frankfurt",
+  "Frankfurt old town",
+  "Frankfurt day trip"
+ ],
+ "slot": {
+  "date": "2027-01-21",
+  "time": "19:00"
+ },
+ "title": "Frankfurt in One Day: The Old Side of the City",
+ "titleB": "Frankfurt Layover Walk: 8 Stops From the Main Station",
+ "hashtags": [
+  "#frankfurt",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Frankfurt in One Day: The Old Side of the City",
+ "description": "A one-day walk through old Frankfurt: the Old Opera House, Eschenheim Tower, Goethe House, St. Paul’s Church, the Römer, the cathedral and the Iron Footbridge.\n\nTHE ROUTE (one day, from Frankfurt (Main) Hauptbahnhof)\n1. Old Opera House: Built as an opera house from 1873 to 1880, destroyed in an air raid in 1944 and reopened after rebuilding ended in 1981.\n2. Eschenheim Tower: A gate tower of the medieval city wall, built in the early 15th century and preserved almost entirely in its original state.\n3. Hauptwache: A Baroque guardhouse built in 1729–30. It was taken down for the underground station and reopened in 1968.\n4. Goethe House: The Goethe family lived here until 1795. The house was destroyed in the Second World War and faithfully rebuilt.\n5. St. Paul's Church: The first freely elected parliament for all of Germany met here in 1848 and 1849.\n6. Römer: Frankfurt's town hall since the 15th century. Its stepped-gable front is one of the city's landmarks.\n7. Frankfurt Cathedral: The former election and coronation church of the Holy Roman emperors, and the city's largest church building.\n8. Iron Footbridge: A footbridge over the River Main since 1868. Blown up in the last days of the Second World War, it was rebuilt in 1946.\n\n8 stops · 4.4 km on foot · 53 min walking · 4 h 33 min with visits\nCheck opening hours and entry before you go.\n\nSubscribe for one more German city every week.\n\nPHOTO CREDITS (Wikimedia Commons, cropped and animated)\n1. Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_2019.jpg\n2. Epizentrum, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Frankfurt_Nextower.20130514.jpg\n3. EvaK, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Hauptwache_Wachgebaeude_Cafe_diagonal.jpg\n4. Mylius, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg\n5. Simsalabimbam, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Frankfurter-Paulskirche-vor-Dom-Roemer-Areal-2018-Ffm-10054.jpg\n6. Mylius, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg\n7. Mylius, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg\n8. Mylius, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg\n\nSOURCES\nFacts: Wikipedia (de): Alte Oper; Wikipedia (de): Eschenheimer Turm; Wikipedia (de): Hauptwache (Frankfurt am Main); Wikipedia (de): Goethe-Haus; Wikipedia (de): Paulskirche (Frankfurt am Main); Wikipedia (de): Römer (Frankfurt am Main); Wikipedia (de): Kaiserdom St. Bartholomäus; Wikipedia (de): Eiserner Steg (Frankfurt am Main). Text from Wikipedia: CC BY-SA 4.0.\nMap data © OpenStreetMap contributors (ODbL). Routes: openrouteservice.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\n\n#frankfurt #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 78.1,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

@@ -1,0 +1,61 @@
+{
+ "spokenHook": "This looks like a palace, but it is a town hall.",
+ "photos": [
+  "New Town Hall",
+  "Aegidien Church",
+  "Market Church"
+ ],
+ "keywords": [
+  "Hannover walking route",
+  "one day in Hannover",
+  "things to do in Hannover",
+  "Hannover old town",
+  "Hannover day trip"
+ ],
+ "instagram": {
+  "hook": "This is not a palace. It’s the town hall.",
+  "cover": "Not a palace",
+  "title": "Hannover’s town hall looks like somebody’s palace.",
+  "lead": "A few streets away, a church bombed in 1943 still stands open to the sky. Two very different stops on one walk.",
+  "cta": "Send this to someone who calls Hannover boring.",
+  "pinned": "Is Hannover boring? Let’s settle it here.",
+  "tags": [
+   "Hannover",
+   "visit Hannover",
+   "Lower Saxony",
+   "City trip",
+   "Germany travel"
+  ],
+  "photo": "New Town Hall"
+ },
+ "tiktok": {
+  "hook": "Bombed in 1943. Left open to the sky.",
+  "cover": "Left as a ruin",
+  "title": "Hannover never put the roof back on this church.",
+  "lead": "The Aegidien Church was destroyed by bombs in 1943.",
+  "cta": "Quiet place or sad place?",
+  "pinned": "What did you feel when you saw it?",
+  "tags": [
+   "Hannover",
+   "Germany travel",
+   "City trip",
+   "day trip"
+  ],
+  "photo": "Aegidien Church"
+ },
+ "youtube": {
+  "hook": "Hannover on foot: 8 stops worth leaving the train for.",
+  "cover": "Get off in Hannover",
+  "title": "Hannover in One Day: Town Hall and Old Town",
+  "titleB": "Underrated Hannover: 8 Stops on Foot",
+  "lead": "A one-day walk through Hannover: the Opera House, the Aegidien Church ruin, the New Town Hall, the Leine Palace, the Market Church and the Beguine Tower.",
+  "cta": "Subscribe for the cities people skip.",
+  "pinned": "Which stop would make you leave the train?",
+  "tags": [
+   "Hannover",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Market Church"
+ }
+}

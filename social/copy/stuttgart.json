@@ -1,0 +1,61 @@
+{
+ "spokenHook": "This was once a castle surrounded by water.",
+ "photos": [
+  "New Palace",
+  "Old Castle",
+  "Market Hall"
+ ],
+ "keywords": [
+  "Stuttgart walking route",
+  "one day in Stuttgart",
+  "things to do in Stuttgart",
+  "Stuttgart old town",
+  "Stuttgart day trip"
+ ],
+ "instagram": {
+  "hook": "This castle once had water all around it.",
+  "cover": "The castle that lost its water",
+  "title": "Stuttgart’s Old Castle used to be surrounded by water.",
+  "lead": "Now it sits between a square with a Schiller monument and a food hall from 1914.",
+  "cta": "Save this for a day when it is not about cars.",
+  "pinned": "Stuttgart is more than cars. What would you show first?",
+  "tags": [
+   "Stuttgart",
+   "visit Stuttgart",
+   "Baden Württemberg",
+   "City trip",
+   "Germany travel"
+  ],
+  "photo": "Old Castle"
+ },
+ "tiktok": {
+  "hook": "A food hall from 1914. Still open.",
+  "cover": "Lunch since 1914",
+  "title": "Go to this food hall in Stuttgart hungry.",
+  "lead": "The Market Hall opened in 1914. It is the last stop, on purpose.",
+  "cta": "What is the first thing you would buy?",
+  "pinned": "Hungry already? What is your order?",
+  "tags": [
+   "Stuttgart",
+   "Germany travel",
+   "City trip",
+   "day trip"
+  ],
+  "photo": "Market Hall"
+ },
+ "youtube": {
+  "hook": "Stuttgart without the car museums.",
+  "cover": "Stuttgart on foot",
+  "title": "Stuttgart in One Day: Palaces, Art and Market Hall",
+  "titleB": "Stuttgart City Walk: 8 Stops, No Car Museum",
+  "lead": "A one-day walk through Stuttgart: the Staatsgalerie, the State Theatre, the New Palace, Schlossplatz, the Old Castle and the Market Hall.",
+  "cta": "Subscribe for more of southern Germany.",
+  "pinned": "No car museum on this list. Should there be one?",
+  "tags": [
+   "Stuttgart",
+   "Germany",
+   "travel"
+  ],
+  "photo": "New Palace"
+ }
+}

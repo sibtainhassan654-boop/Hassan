@@ -1,0 +1,40 @@
+{
+ "episode": "frankfurt-am-main",
+ "platform": "tiktok",
+ "video": "frankfurt-am-main-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Your Frankfurt layover can look like this.",
+ "cta": "Layover or real trip: what was Frankfurt for you?",
+ "pinned": "What did you think of Frankfurt before this?",
+ "keywords": [
+  "Frankfurt layover",
+  "Frankfurt walking route",
+  "one day in Frankfurt",
+  "things to do in Frankfurt",
+  "Frankfurt old town",
+  "Frankfurt day trip"
+ ],
+ "slot": {
+  "date": "2027-01-23",
+  "time": "17:00"
+ },
+ "title": "Do not spend your Frankfurt layover at the gate.",
+ "hashtags": [
+  "#frankfurt",
+  "#germanytravel",
+  "#oldtown",
+  "#daytrip"
+ ],
+ "caption": "Do not spend your Frankfurt layover at the gate. 8 stops, from the main station to a footbridge over the Main.\nLayover or real trip: what was Frankfurt for you?\n4.4 km, 8 stops, from the station.\nPhotos: Thomas Wolf, www.foto-tw.de (CC BY-SA 3.0 de); Epizentrum, Mylius (CC BY-SA 3.0); EvaK, Mylius (GFDL 1.2); Simsalabimbam (CC BY-SA 4.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#frankfurt #germanytravel #oldtown #daytrip",
+ "description": "Search phrases to say, show or type: Frankfurt layover | Frankfurt walking route | one day in Frankfurt | things to do in Frankfurt",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 78.1,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

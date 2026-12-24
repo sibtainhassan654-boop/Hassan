@@ -1,0 +1,43 @@
+{
+ "episode": "nuernberg",
+ "platform": "instagram",
+ "video": "nuernberg-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This clock still works. It is from 1509.",
+ "cta": "Send this to your next travel partner.",
+ "pinned": "Would you do the castle first or last? I put it at stop 7 because the walk goes uphill.",
+ "keywords": [
+  "Nuremberg walking route",
+  "one day in Nuremberg",
+  "things to do in Nuremberg",
+  "Nuremberg old town",
+  "Nuremberg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-07",
+  "time": "09:00"
+ },
+ "title": "The clock on this Nuremberg church is from 1509, and it still works.",
+ "hashtags": [
+  "#nuremberg",
+  "#visitnuremberg",
+  "#franconia",
+  "#castle",
+  "#germanytravel"
+ ],
+ "caption": "The clock on this Nuremberg church is from 1509, and it still works.\n\nIt is on the Frauenkirche, stop 3 on a walk that ends up at the castle and the house where Dürer lived.\n\n1. Nuremberg Transport Museum\n2. St. Lawrence\n3. Frauenkirche\n4. Altes Rathaus Nürnberg\n5. St. Sebaldus\n6. Albrecht Dürer's House\n7. Nuremberg Castle\n8. St. Egidien\n\n8 stops · 4.0 km on foot · 48 min walking · 5 h 58 min with visits\n\nSend this to your next travel partner.\n\nCheck opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: Andreas Praefcke (CC BY 3.0); Tilman2007, Keete 37 (CC BY-SA 4.0); jailbird (CC BY-SA 2.0 de); DALIBRI, ArtMechanic (CC BY-SA 3.0); Daderot (CC0). Map © OpenStreetMap contributors.\n\n#nuremberg #visitnuremberg #franconia #castle #germanytravel",
+ "description": "Reel. Alt text: walking route through Nuremberg on a dark map, starting at the railway station, with real photos of Nuremberg Transport Museum, St. Lawrence, Frauenkirche and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 87.3,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

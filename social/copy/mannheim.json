@@ -1,0 +1,61 @@
+{
+ "spokenHook": "This palace is a university now.",
+ "photos": [
+  "Water Tower",
+  "Mannheim Palace",
+  "Jesuit Church"
+ ],
+ "keywords": [
+  "Mannheim walking route",
+  "one day in Mannheim",
+  "things to do in Mannheim",
+  "Mannheim old town",
+  "Mannheim day trip"
+ ],
+ "instagram": {
+  "hook": "Imagine having lectures in this palace.",
+  "cover": "Lectures in a palace",
+  "title": "Mannheim turned its palace into a university.",
+  "lead": "Electors once lived here. Now it is students, books and deadlines.",
+  "cta": "Send this to someone studying in a concrete block.",
+  "pinned": "Best-looking university in Germany: is it this one?",
+  "tags": [
+   "Mannheim",
+   "visit Mannheim",
+   "Kurpfalz",
+   "City trip",
+   "Germany travel"
+  ],
+  "photo": "Mannheim Palace"
+ },
+ "tiktok": {
+  "hook": "This water tower is a city’s landmark.",
+  "cover": "A water tower. Really.",
+  "title": "Mannheim’s landmark is a water tower.",
+  "lead": "And somehow it works. Judge for yourself.",
+  "cta": "Rate it from 1 to 10.",
+  "pinned": "I gave it an 8. You?",
+  "tags": [
+   "Mannheim",
+   "Germany travel",
+   "City trip",
+   "day trip"
+  ],
+  "photo": "Water Tower"
+ },
+ "youtube": {
+  "hook": "Mannheim deserves more than a train change.",
+  "cover": "More than a train change",
+  "title": "Mannheim in One Day: Palace, Tower and Art",
+  "titleB": "Underrated Mannheim: 8 Stops on Foot",
+  "lead": "A one-day walk through Mannheim: the palace, the Jesuit Church, the Zeughaus museum, Paradeplatz, the Water Tower and the Kunsthalle.",
+  "cta": "Subscribe for cities people only change trains in.",
+  "pinned": "Have you ever left the station in Mannheim? Be honest.",
+  "tags": [
+   "Mannheim",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Jesuit Church"
+ }
+}

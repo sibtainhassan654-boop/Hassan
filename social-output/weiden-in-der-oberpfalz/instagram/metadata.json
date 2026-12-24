@@ -1,0 +1,44 @@
+{
+ "episode": "weiden-in-der-oberpfalz",
+ "platform": "instagram",
+ "video": "weiden-in-der-oberpfalz-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "You’ve probably never heard of this town.",
+ "cta": "Send this to someone who has only seen Munich.",
+ "pinned": "Been to Weiden? Ask me anything about the walk.",
+ "keywords": [
+  "Weiden in der Oberpfalz",
+  "Weiden walking route",
+  "one day in Weiden",
+  "things to do in Weiden",
+  "Weiden old town",
+  "Weiden day trip"
+ ],
+ "slot": {
+  "date": "2027-01-12",
+  "time": "18:00"
+ },
+ "title": "Weiden in der Oberpfalz: two town gates, one old town, hardly a tour bus.",
+ "hashtags": [
+  "#weiden",
+  "#visitweiden",
+  "#bavaria",
+  "#smalltowns",
+  "#germanytravel"
+ ],
+ "caption": "Weiden in der Oberpfalz: two town gates, one old town, hardly a tour bus.\n\nThe Old Town Hall in the middle dates from 1539 to 1543. The whole walk is 2.3 km.\n\n1. Oberes Tor\n2. St. Michael\n3. Altes Rathaus\n4. Unteres Tor\n5. St. Sebastian\n6. Flurerturm\n7. International Ceramics Museum\n8. St. Josef\n\n8 stops · 2.3 km on foot · 28 min walking · 3 h 53 min with visits\n\nSend this to someone who has only seen Munich.\n\nFree: Oberes Tor, Unteres Tor. Paid: International Ceramics Museum €4. Check opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: GFreihalter, Weidener Glockenfreund, DALIBRI (CC BY-SA 4.0); Denis Apel, Tilman2007 (CC BY-SA 3.0); crazy.wen at de.wikipedia (Public domain). Map © OpenStreetMap contributors.\n\n#weiden #visitweiden #bavaria #smalltowns #germanytravel",
+ "description": "Reel. Alt text: walking route through Weiden on a dark map, starting at the railway station, with real photos of Oberes Tor, St. Michael, Altes Rathaus and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 85.1,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

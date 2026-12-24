@@ -1,0 +1,61 @@
+{
+ "spokenHook": "There is a Roman tower in the middle of Cologne.",
+ "photos": [
+  "Cologne Cathedral",
+  "Great St. Martin",
+  "Roman Tower"
+ ],
+ "keywords": [
+  "Cologne walking route",
+  "one day in Cologne",
+  "things to do in Cologne",
+  "Cologne old town",
+  "Cologne day trip"
+ ],
+ "instagram": {
+  "hook": "Cologne is much older than its cathedral.",
+  "cover": "Older than the cathedral",
+  "title": "Everyone photographs the cathedral. Then they miss the Roman tower.",
+  "lead": "The mosaic watchtower was part of the city wall. It is the last stop on this walk.",
+  "cta": "Send this to someone going for Karneval.",
+  "pinned": "Kölsch in the old town: which brewery house?",
+  "tags": [
+   "Cologne",
+   "visit Cologne",
+   "Rhineland",
+   "Cathedral",
+   "Germany travel"
+  ],
+  "photo": "Roman Tower"
+ },
+ "tiktok": {
+  "hook": "A church on top of a Roman temple.",
+  "cover": "Church on a temple",
+  "title": "This Cologne church stands where a Roman temple stood.",
+  "lead": "St. Mary’s in the Capitol, one of the stops nobody queues for.",
+  "cta": "What did you see in Cologne besides the cathedral?",
+  "pinned": "Everyone says “the cathedral”. What was your second stop?",
+  "tags": [
+   "Cologne",
+   "Germany travel",
+   "Cathedral",
+   "day trip"
+  ],
+  "photo": "St. Mary's in the Capitol"
+ },
+ "youtube": {
+  "hook": "Cologne beyond the cathedral.",
+  "cover": "Beyond the cathedral",
+  "title": "Cologne in One Day: Cathedral, Romans, Old Town",
+  "titleB": "Cologne Walking Route: 8 Stops Beyond the Cathedral",
+  "lead": "A one-day walk through Cologne: the cathedral, Museum Ludwig, Great St. Martin, Alter Markt, the Town Hall, Gürzenich and the Roman Tower.",
+  "cta": "Subscribe for the next Rhine city.",
+  "pinned": "The cathedral is 157 metres tall. Would you climb the tower?",
+  "tags": [
+   "Cologne",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Cologne Cathedral"
+ }
+}

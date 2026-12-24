@@ -1,0 +1,61 @@
+{
+ "spokenHook": "This is the tallest structure in Germany.",
+ "photos": [
+  "Brandenburg Gate",
+  "Berlin Cathedral",
+  "Berlin TV Tower"
+ ],
+ "keywords": [
+  "Berlin walking route",
+  "one day in Berlin",
+  "things to do in Berlin",
+  "Berlin old town",
+  "Berlin day trip"
+ ],
+ "instagram": {
+  "hook": "Reichstag to TV Tower. On foot.",
+  "cover": "Berlin in 5.2 km",
+  "title": "You can walk from the Reichstag to the TV Tower.",
+  "lead": "5.2 km past the Brandenburg Gate, Museum Island and the largest Protestant church in Germany.",
+  "cta": "Send this to the friend who takes the U-Bahn for one stop.",
+  "pinned": "How much of this would you take the U-Bahn for?",
+  "tags": [
+   "Berlin",
+   "visit Berlin",
+   "Berlin Mitte",
+   "City trip",
+   "Germany travel"
+  ],
+  "photo": "Brandenburg Gate"
+ },
+ "tiktok": {
+  "hook": "This square was rebuilt until 1993.",
+  "cover": "Bombed, then rebuilt",
+  "title": "Gendarmenmarkt looks old. Most of it was rebuilt.",
+  "lead": "Laid out in 1688, destroyed in the war, rebuilt from 1976 to 1993.",
+  "cta": "Did you know that before this video?",
+  "pinned": "What else in Berlin is newer than it looks?",
+  "tags": [
+   "Berlin",
+   "Germany travel",
+   "City trip",
+   "day trip"
+  ],
+  "photo": "Gendarmenmarkt"
+ },
+ "youtube": {
+  "hook": "Berlin’s centre in one straight walk.",
+  "cover": "Berlin in one day",
+  "title": "Berlin in One Day: Reichstag to TV Tower Walk",
+  "titleB": "Berlin Mitte Walking Route: 8 Stops, 5.2 km",
+  "lead": "A one-day route through central Berlin: the Reichstag, the Brandenburg Gate, Gendarmenmarkt, Museum Island, Berlin Cathedral, the Red Town Hall and the TV Tower.",
+  "cta": "Subscribe for German cities, one walk at a time.",
+  "pinned": "The TV Tower is 368 metres high. Would you go up or keep the money for food?",
+  "tags": [
+   "Berlin",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Reichstag Building"
+ }
+}

@@ -2,6 +2,8 @@ import React from 'react';
 import {Composition, Still, staticFile, type CalculateMetadataFunction} from 'remotion';
 import {TravelEpisode, type TravelEpisodeProps} from './compositions/TravelEpisode';
 import {Thumbnail} from './compositions/Thumbnail';
+import {HookOpener, SocialCover} from './compositions/Social';
+import type {CoverProps, OpenerProps} from '../pipeline/social/types';
 import {buildTimeline, FPS, HEIGHT, WIDTH} from './lib/timeline';
 import type {EpisodeData} from './types';
 
@@ -40,5 +42,23 @@ export const RemotionRoot: React.FC = () => (
       calculateMetadata={calcVideo}
     />
     <Still id="Thumbnail" component={Thumbnail as React.FC<RootProps>} width={WIDTH} height={HEIGHT} defaultProps={empty} calculateMetadata={calcStill} />
+    <Still
+      id="SocialCover"
+      component={SocialCover as unknown as React.FC<Record<string, unknown>>}
+      width={WIDTH}
+      height={HEIGHT}
+      defaultProps={{photo: '', focus: '50%', credit: '', headline: '', eyebrow: '', brand: '', variant: 'A', platform: 'instagram'} as CoverProps}
+      calculateMetadata={({props}) => (props.platform === 'landscape' ? {width: 1280, height: 720} : {})}
+    />
+    <Composition
+      id="HookOpener"
+      component={HookOpener as unknown as React.FC<Record<string, unknown>>}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+      durationInFrames={120}
+      defaultProps={{photos: [], hook: '', eyebrow: '', brand: '', frames: 120} as OpenerProps}
+      calculateMetadata={({props}) => ({durationInFrames: Math.max(1, Number(props.frames))})}
+    />
   </>
 );

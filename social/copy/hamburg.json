@@ -1,0 +1,61 @@
+{
+ "spokenHook": "This office block is shaped like a ship.",
+ "photos": [
+  "Speicherstadt",
+  "Elbphilharmonie",
+  "Chilehaus"
+ ],
+ "keywords": [
+  "Hamburg walking route",
+  "one day in Hamburg",
+  "things to do in Hamburg",
+  "Hamburg old town",
+  "Hamburg day trip"
+ ],
+ "instagram": {
+  "hook": "This is an office block. Not a ship.",
+  "cover": "The office shaped like a ship",
+  "title": "Hamburg built an office block with a ship’s bow.",
+  "lead": "The Chilehaus is from the 1920s. A few minutes on, you are in the largest historic warehouse complex in the world.",
+  "cta": "Send this to the person who picks your city trips.",
+  "pinned": "Chilehaus or Elbphilharmonie? One is from the 1920s, one from 2017.",
+  "tags": [
+   "Hamburg",
+   "visit Hamburg",
+   "Hanseatic",
+   "Harbour",
+   "Germany travel"
+  ],
+  "photo": "Chilehaus"
+ },
+ "tiktok": {
+  "hook": "Homes for shopkeepers’ widows, still standing.",
+  "cover": "Hamburg’s hidden courtyard",
+  "title": "Behind a door in Hamburg is a 17th-century courtyard.",
+  "lead": "The Krameramtsstuben were homes for the widows of the shopkeepers’ guild.",
+  "cta": "Would you have walked past it?",
+  "pinned": "Which hidden courtyard should I look for next?",
+  "tags": [
+   "Hamburg",
+   "Germany travel",
+   "Harbour",
+   "day trip"
+  ],
+  "photo": "Krameramtsstuben"
+ },
+ "youtube": {
+  "hook": "Hamburg in one day: 8 stops, 5.6 km.",
+  "cover": "Hamburg in 5.6 km",
+  "title": "Hamburg in One Day: Speicherstadt to the Michel",
+  "titleB": "Hamburg Walking Route: 8 Stops From the Main Station",
+  "lead": "A one-day route through Hamburg: City Hall, the Chilehaus, the Speicherstadt, the Elbphilharmonie, Deichstraße and St. Michael’s Church.",
+  "cta": "Subscribe for more German cities on foot.",
+  "pinned": "5.6 km is the longest walk so far. Would you split it over two days?",
+  "tags": [
+   "Hamburg",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Speicherstadt"
+ }
+}

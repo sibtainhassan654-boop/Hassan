@@ -1,0 +1,65 @@
+{
+ "spokenHook": "You have probably never heard of this Bavarian town.",
+ "photos": [
+  "Altes Rathaus",
+  "Oberes Tor",
+  "Unteres Tor"
+ ],
+ "keywords": [
+  "Weiden in der Oberpfalz",
+  "Weiden walking route",
+  "one day in Weiden",
+  "things to do in Weiden",
+  "Weiden old town",
+  "Weiden day trip"
+ ],
+ "instagram": {
+  "hook": "You’ve probably never heard of this town.",
+  "cover": "The town you skipped",
+  "title": "Weiden in der Oberpfalz: two town gates, one old town, hardly a tour bus.",
+  "lead": "The Old Town Hall in the middle dates from 1539 to 1543. The whole walk is 2.3 km.",
+  "cta": "Send this to someone who has only seen Munich.",
+  "pinned": "Been to Weiden? Ask me anything about the walk.",
+  "tags": [
+   "Weiden",
+   "visit Weiden",
+   "Bavaria",
+   "Small towns",
+   "Germany travel"
+  ],
+  "photo": "Altes Rathaus"
+ },
+ "tiktok": {
+  "hook": "Built in 18 months. Look at the size of it.",
+  "cover": "Built in 18 months",
+  "title": "They built this church in 18 months.",
+  "lead": "St. Josef in Weiden, one of the largest Art Nouveau churches in Bavaria.",
+  "cta": "Tell me a small German town nobody talks about.",
+  "pinned": "Write your town. I will route one from the comments.",
+  "tags": [
+   "Weiden",
+   "Germany travel",
+   "Small towns",
+   "day trip"
+  ],
+  "photo": "St. Josef"
+ },
+ "youtube": {
+  "hook": "Weiden: a Bavarian town most guides skip.",
+  "cover": "Weiden in 2.3 km",
+  "title": "Weiden in der Oberpfalz: One Day in an Underrated Town",
+  "titleB": "Underrated Bavaria: Weiden Old Town Walk, 8 Stops",
+  "lead": "A one-day walk through Weiden in der Oberpfalz in eastern Bavaria: two town gates, the Old Town Hall, St. Michael with its link to composer Max Reger, and the International Ceramics Museum.",
+  "cta": "Subscribe for the towns that guidebooks leave out.",
+  "pinned": "The Ceramics Museum costs €4 and the two gates are free. Which small town should come next?",
+  "tags": [
+   "Weiden",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Unteres Tor"
+ },
+ "focus": {
+  "St. Josef": "90%"
+ }
+}

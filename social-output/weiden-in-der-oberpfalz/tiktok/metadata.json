@@ -1,0 +1,40 @@
+{
+ "episode": "weiden-in-der-oberpfalz",
+ "platform": "tiktok",
+ "video": "weiden-in-der-oberpfalz-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Built in 18 months. Look at the size of it.",
+ "cta": "Tell me a small German town nobody talks about.",
+ "pinned": "Write your town. I will route one from the comments.",
+ "keywords": [
+  "Weiden in der Oberpfalz",
+  "Weiden walking route",
+  "one day in Weiden",
+  "things to do in Weiden",
+  "Weiden old town",
+  "Weiden day trip"
+ ],
+ "slot": {
+  "date": "2027-01-16",
+  "time": "17:00"
+ },
+ "title": "They built this church in 18 months.",
+ "hashtags": [
+  "#weiden",
+  "#germanytravel",
+  "#smalltowns",
+  "#daytrip"
+ ],
+ "caption": "They built this church in 18 months. St. Josef in Weiden, one of the largest Art Nouveau churches in Bavaria.\nTell me a small German town nobody talks about.\n2.3 km, 8 stops, from the station.\nPhotos: GFreihalter, Weidener Glockenfreund, DALIBRI (CC BY-SA 4.0); Denis Apel, Tilman2007 (CC BY-SA 3.0); crazy.wen at de.wikipedia (Public domain), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#weiden #germanytravel #smalltowns #daytrip",
+ "description": "Search phrases to say, show or type: Weiden in der Oberpfalz | Weiden walking route | one day in Weiden | things to do in Weiden",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 85.1,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}
