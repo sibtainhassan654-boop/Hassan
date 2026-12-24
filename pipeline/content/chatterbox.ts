@@ -55,6 +55,19 @@ export interface Job {
  */
 const modelFor = (ref: string | null) => (ref ? 'turbo' : 'standard');
 
+/** Slow-down that brings a line to `pace` characters per second; never faster, never below 0.72 (artefacts). */
+export const tempoFor = (text: string, seconds: number, pace: number) => Math.round(Math.min(1, Math.max(0.72, (pace * seconds) / text.length)) * 1000) / 1000;
+
+const spokenSeconds = (file: string) => {
+  const cut = 'silenceremove=start_periods=1:start_threshold=-45dB';
+  const raw = execFileSync('ffmpeg', ['-loglevel', 'error', '-i', file, '-af', `${cut},areverse,${cut}`, '-ac', '1', '-ar', '8000', '-f', 's16le', '-'], {maxBuffer: 1 << 26});
+  return raw.length / 2 / 8000;
+};
+
+// Rubber Band sounds cleaner than atempo when speech is slowed down; not every FFmpeg build has it.
+const hasRubberband = /rubberband/.test(spawnSync('ffmpeg', ['-hide_banner', '-filters'], {encoding: 'utf8'}).stdout ?? '');
+const STRETCH = (t: number) => (hasRubberband ? `rubberband=tempo=${t}:formant=preserved` : `atempo=${t}`);
+
 /** Render lines. `ref` is the reference WAV, or null for the model's built-in voice. */
 export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Plan, style: Delivery = activeDelivery()): Promise<void> {
   const model = modelFor(ref);
@@ -90,7 +103,8 @@ export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Pla
     ),
   );
   for (const j of keyed) {
-    if (style.speed === 1) copyFileSync(j.cached, j.file);
-    else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', j.cached, '-af', `atempo=${style.speed}`, j.file]);
+    const tempo = style.pace ? tempoFor(j.text, spokenSeconds(j.cached), style.pace) : 1;
+    if (tempo === 1) copyFileSync(j.cached, j.file);
+    else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', j.cached, '-af', STRETCH(tempo), j.file]);
   }
 }

@@ -1,3 +1,8 @@
 {
- "voice": "chatterbox"
+ "voice": "chatterbox",
+ "delivery": {
+  "emotion": 0.8,
+  "cfg": 0.3,
+  "pace": 16.5
+ }
 }

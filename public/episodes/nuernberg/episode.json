@@ -84,7 +84,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 962
-   }
+   },
+   "spokenFact": "It is one of the oldest technical history museums in Europe."
   },
   {
    "id": "Q707357",
@@ -123,7 +124,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 855
-   }
+   },
+   "spokenFact": "It was badly damaged in the Second World War, and later restored."
   },
   {
    "id": "Q695069",
@@ -162,7 +164,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 1707
-   }
+   },
+   "spokenFact": "Built for Emperor Charles IV. Its clock of 1509 still works today."
   },
   {
    "id": "Q461314",
@@ -201,7 +204,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 853
-   }
+   },
+   "spokenFact": "Severely damaged in the Second World War, it was rebuilt in the 1950s."
   },
   {
    "id": "Q368576",
@@ -246,7 +250,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 960
-   }
+   },
+   "spokenFact": "It is one of the city's most important churches, and one of the oldest."
   },
   {
    "id": "Q523148",
@@ -296,7 +301,8 @@
     "attributionRequired": false,
     "width": 1280,
     "height": 1730
-   }
+   },
+   "spokenFact": "The great Renaissance artist lived here from 1509 until his death in 1528."
   },
   {
    "id": "Q707396",
@@ -341,7 +347,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 424
-   }
+   },
+   "spokenFact": "It is considered one of Europe's most formidable medieval fortifications."
   },
   {
    "id": "Q2318048",
@@ -380,7 +387,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 854
-   }
+   },
+   "spokenFact": "This church was once a Benedictine abbey."
   }
  ],
  "legs": [

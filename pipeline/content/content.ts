@@ -107,7 +107,7 @@ export function spokenLines(data: EpisodeData): SpokenLines {
         : `We start at ${station} station.`,
     heads: stops.map(({to, walk}) => `${label(to.number, to.name)}, ${walk} ${de ? (walk === 1 ? 'Minute' : 'Minuten') : walk === 1 ? 'minute' : 'minutes'} ${de ? 'zu Fuß' : 'on foot'}.`),
     shortHeads: stops.map(({to}) => `${label(to.number, to.name)}.`),
-    facts: stops.map(({to}) => firstClause(to.fact)),
+    facts: stops.map(({to}) => to.spokenFact ?? firstClause(to.fact)),
     overview: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.',
     stats: de
       ? `${t.stops} Stopps, ${km(t.distanceM)} zu Fuß, etwa ${dur(t.walkMinutes, true)} Gehzeit und ${dur(t.tripMinutes, true)} insgesamt.`

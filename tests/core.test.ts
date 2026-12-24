@@ -4,7 +4,7 @@ import {isAllowedLicense} from '../pipeline/media/commons';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
 import {spokenLines, voicedCues} from '../pipeline/content/content';
-import {planFor} from '../pipeline/content/chatterbox';
+import {planFor, tempoFor} from '../pipeline/content/chatterbox';
 import {bestWindow} from '../pipeline/content/voices';
 import {buildTimeline} from '../src/lib/timeline';
 
@@ -74,4 +74,10 @@ test('reference picker finds the speech in a longer recording', () => {
   const w = bestWindow(levels, 10);
   assert.ok(w.start >= 19.5 && w.start + w.length <= 35.5, JSON.stringify(w));
   assert.ok(w.voiced > 0.95);
+});
+
+test('pace: fast lines are slowed to the target, calm lines are left alone', () => {
+  assert.equal(tempoFor('x'.repeat(100), 5, 16), 0.8);
+  assert.equal(tempoFor('x'.repeat(100), 10, 16), 1);
+  assert.equal(tempoFor('x'.repeat(100), 2, 16), 0.72);
 });

@@ -34,14 +34,15 @@ export const isKnownVoice = (name: string) => name === 'chatterbox' || isKokoroV
 /**
  * Delivery of the built-in Chatterbox voice, from voices/active.json.
  * emotion: 0.5 neutral, higher = more expressive. cfg: 0.5 default, lower suits higher emotion.
- * speed: 1 = as spoken by the model, 0.93 = 7 % slower (pitch stays the same).
+ * pace: most characters per second the narrator may speak; faster lines are slowed to it, pitch unchanged.
+ *   0 = off. About 15 is calm, 18 lively.
  */
 export interface Delivery {
   emotion: number;
   cfg: number;
-  speed: number;
+  pace: number;
 }
-export const activeDelivery = (): Delivery => ({emotion: 0.5, cfg: 0.5, speed: 1, ...(existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).delivery : {})});
+export const activeDelivery = (): Delivery => ({emotion: 0.5, cfg: 0.5, pace: 0, ...(existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).delivery : {})});
 
 export const activeVoice = (): string => (existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).voice : FALLBACK_VOICE);
 

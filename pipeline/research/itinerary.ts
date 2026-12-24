@@ -16,6 +16,7 @@ export interface StopOverride {
   category?: string;
   fact?: string;
   factSource?: SourceRef;
+  spokenFact?: string; // shorter wording of the fact for the narrator
   visitMinutes?: number;
   entry?: EntryInfo;
   openingHours?: string;
@@ -260,6 +261,7 @@ export async function researchCity(opts: {
       category: o.category ?? categoryLabel(opts.language, c.kind, c.kind === 'museum' ? undefined : c.wd?.inceptionYear),
       fact,
       factSource,
+      spokenFact: o.spokenFact,
       visitMinutes: o.visitMinutes ?? VISIT_MIN[c.kind] ?? 10,
       entry,
       openingHours: o.openingHours ?? c.tags.opening_hours,

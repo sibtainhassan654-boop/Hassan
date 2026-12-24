@@ -56,6 +56,8 @@ export interface Stop {
   /** Short category label, e.g. "Town Hall · 1545" */
   category: string;
   fact?: string;
+  /** Shorter wording of `fact` for the narrator; the card always shows `fact`. */
+  spokenFact?: string;
   factSource?: SourceRef;
   visitMinutes: number;
   entry?: EntryInfo;
