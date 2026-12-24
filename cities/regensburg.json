@@ -1,0 +1,97 @@
+{
+ "displayName": "Regensburg",
+ "region": "Upper Palatinate · Bavaria",
+ "notes": [
+  "Stops chosen by hand (2026-12-24) from OSM/Wikidata results; every fact condensed from the linked article.",
+  "Photo overrides replace automatic picks that did not show the sight (an owl figurine for the Stone Bridge, a 1721 engraving for St. Emmeram)."
+ ],
+ "include": [
+  "Q28805444",
+  "Q280268",
+  "Q14523653",
+  "Q695095",
+  "Q439447",
+  "Q1981121",
+  "Q315413",
+  "Q260633"
+ ],
+ "stops": {
+  "Q28805444": {
+   "name": "Alte Kapelle",
+   "fact": "The oldest church in Regensburg, and one of Bavaria's most important Rococo churches.",
+   "factSource": {
+    "label": "Wikipedia (de): Stiftskirche zur Alten Kapelle",
+    "url": "https://de.wikipedia.org/wiki/Stiftskirche_zur_Alten_Kapelle",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is the oldest church in the city."
+  },
+  "Q280268": {
+   "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
+   "factSource": {
+    "label": "Wikipedia (de): Regensburger Dom",
+    "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Construction of this Gothic landmark began in 1275."
+  },
+  "Q14523653": {
+   "name": "Porta Praetoria",
+   "fact": "Remains of the north gate of a 2nd-century Roman legionary camp, rediscovered in 1885 when a brewery was demolished.",
+   "factSource": {
+    "label": "Wikipedia (de): Porta praetoria (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Porta_praetoria_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "A Roman gate, rediscovered when a brewery was demolished."
+  },
+  "Q695095": {
+   "fact": "Built in the 12th century. For more than 800 years, until the 1930s, it was the city's only bridge across the Danube.",
+   "factSource": {
+    "label": "Wikipedia (en): Stone Bridge (Regensburg)",
+    "url": "https://en.wikipedia.org/wiki/Stone_Bridge_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "For over 800 years, it was the city's only bridge across the Danube."
+  },
+  "Q439447": {
+   "name": "Old Town Hall",
+   "fact": "Its Imperial Hall was the meeting place of the envoys to the Perpetual Imperial Diet of the Holy Roman Empire.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Envoys of the Holy Roman Empire once met here."
+  },
+  "Q1981121": {
+   "name": "Neupfarrkirche",
+   "fact": "Planned as a Catholic pilgrimage church and begun after the destruction of the Jewish quarter in 1519. It later became a Protestant church.",
+   "factSource": {
+    "label": "Wikipedia (de): Neupfarrkirche (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Neupfarrkirche_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Building began after the Jewish quarter was destroyed in 1519."
+  },
+  "Q315413": {
+   "name": "St. James's Church",
+   "fact": "A major Romanesque church, famous for the mysterious carved figures of its 12th-century north portal.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Jakob (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/St._Jakob_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its 12th-century portal is famous for mysterious carved figures."
+  },
+  "Q260633": {
+   "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
+   "factSource": {
+    "label": "Wikipedia (en): Saint Emmeram's Abbey",
+    "url": "https://en.wikipedia.org/wiki/Saint_Emmeram%27s_Abbey",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This former monastery was founded around the year 739."
+  }
+ }
+}
