@@ -1099,7 +1099,7 @@
   ]
  },
  "strings": {
-  "hook": "This palace is a university now.",
+  "hook": "This palace in Mannheim, Germany, is a university now.",
   "title": "Walking Route",
   "subtitle": "",
   "cta": "Stuttgart is up next, with a food hall that opened in 1914.",
@@ -1130,5 +1130,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 63,
- "generatedAt": "2026-12-24T21:22:34.717Z"
+ "generatedAt": "2026-12-24T22:00:03.825Z"
 }

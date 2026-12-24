@@ -1,6 +1,6 @@
 1
 00:00:00,600 --> 00:00:03,600
-This palace is a university now.
+This palace in Mannheim, Germany, is a university now.
 
 2
 00:00:03,720 --> 00:00:06,000

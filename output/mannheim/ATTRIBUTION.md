@@ -1,6 +1,6 @@
 # Sources & attribution – Mannheim
 
-Generated 2026-12-24T21:22:34.717Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T22:00:03.825Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).

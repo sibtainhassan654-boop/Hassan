@@ -11,7 +11,7 @@ import {buildTimeline, FPS, MIN_SECONDS} from '../src/lib/timeline';
 import {attributionMarkdown, caption, hashtags, narrationCues, scriptMarkdown, toSrt, toVtt} from './content/content';
 import {buildStrings} from './content/i18n';
 import {choosePhoto, defaultFocusY, downloadPhoto} from './media/commons';
-import {cacheGlyphs, cacheTiles, padBbox} from './map/tiles';
+import {cacheGlyphs, cacheTiles, padBbox, tilePadKm} from './map/tiles';
 import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
 import {episodeId as episodeName} from './lib/episode';
 import {forMode, loadOverrides, researchCity, slugify} from './research/itinerary';
@@ -124,7 +124,7 @@ async function main() {
   log('Caching OpenFreeMap vector tiles for the route area…');
   const allCoords = r.legs.flatMap((l) => l.coords);
   const routeBbox = turf.bbox(turf.lineString(allCoords.length > 1 ? allCoords : [r.centre, r.centre])) as [number, number, number, number];
-  const tiles = await cacheTiles({bbox: padBbox(routeBbox, 1.2), outDir: join(pubDir, 'tiles')});
+  const tiles = await cacheTiles({bbox: padBbox(routeBbox, tilePadKm(routeBbox)), outDir: join(pubDir, 'tiles')});
   await cacheGlyphs(join(ROOT, 'public', 'map-assets', 'fonts'));
   console.log(`  ✓ ${tiles.count} tiles (z9–${tiles.maxZoom})`);
 

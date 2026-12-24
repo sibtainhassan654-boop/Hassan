@@ -24,6 +24,12 @@ export const padBbox = (b: [number, number, number, number], km: number): [numbe
   return [b[0] - dLon, b[1] - dLat, b[2] + dLon, b[3] + dLat];
 };
 
+/** Map around the route, in km. The opening and closing shots look far past it, further for long routes; too little leaves an empty edge. */
+export const tilePadKm = (b: [number, number, number, number]) => {
+  const width = (b[2] - b[0]) * 111.32 * Math.cos((((b[1] + b[3]) / 2) * Math.PI) / 180);
+  return Math.max(3.5, 1.3 * Math.max(width, (b[3] - b[1]) * 111.32));
+};
+
 export async function cacheTiles(opts: {
   bbox: [number, number, number, number];
   outDir: string; // absolute, e.g. public/episodes/<slug>/tiles
