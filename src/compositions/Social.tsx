@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {theme} from '../theme';
+import {safe, theme} from '../theme';
 import type {CoverProps, OpenerProps} from '../../pipeline/social/types';
 
 const Eyebrow: React.FC<{children: React.ReactNode; size?: number}> = ({children, size = 32}) => (
@@ -75,12 +75,12 @@ export const HookOpener: React.FC<OpenerProps> = ({photos, hook, eyebrow, brand,
     <AbsoluteFill style={{background: theme.navy}}>
       <Img src={staticFile(p.file)} style={{position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${p.focus} 50%`, transform: `scale(${zoom})`}} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(7,11,20,0.88) 0%, rgba(7,11,20,0.7) 26%, rgba(7,11,20,0) 46%)'}} />
-      <div style={{position: 'absolute', left: 70, right: 150, top: 230}}>
+      <div style={{position: 'absolute', left: safe.left, right: safe.right, top: safe.top}}>
         <Eyebrow>{eyebrow}</Eyebrow>
         <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: sizeFor(line, 124), lineHeight: 1.06, color: theme.text, marginTop: 18, textWrap: 'balance' as never, textShadow: '0 4px 30px rgba(0,0,0,0.6)'}}>{line}</div>
       </div>
-      {brand ? <div style={{position: 'absolute', left: 70, top: 1400, fontFamily: theme.fontBody, fontWeight: 700, fontSize: 28, color: theme.text, textShadow: '0 1px 8px rgba(0,0,0,0.9)'}}>{brand}</div> : null}
-      <Credit style={{left: 70, top: 1445}}>{p.credit}</Credit>
+      {brand ? <div style={{position: 'absolute', left: safe.left, top: 1360, fontFamily: theme.fontBody, fontWeight: 700, fontSize: 28, color: theme.text, textShadow: '0 1px 8px rgba(0,0,0,0.9)'}}>{brand}</div> : null}
+      <Credit style={{left: safe.left, top: 1402}}>{p.credit}</Credit>
     </AbsoluteFill>
   );
 };
