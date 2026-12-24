@@ -3,7 +3,7 @@ import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, static
 import type {RouteGeometry} from '../lib/camera';
 import {travelledKm} from '../lib/camera';
 import type {Segment, Timeline} from '../lib/timeline';
-import {theme} from '../theme';
+import {safe, theme} from '../theme';
 import type {EpisodeData, Stop} from '../types';
 import {TrainIcon} from './Markers';
 
@@ -59,7 +59,7 @@ export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, s
   const lineW = interpolate(frame, [10, 44], [0, 320], {...clamp, easing: easeOut});
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', top: 250, left: 80, right: 80, opacity: out}}>
+      <div style={{position: 'absolute', top: safe.top, left: safe.left, right: safe.right, opacity: out}}>
         <Eyebrow style={{opacity: inP, transform: `translateY(${(1 - inP) * 20}px)`}}>
           {data.region.replace(/ · Germany$/, '')}
         </Eyebrow>
@@ -67,7 +67,7 @@ export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, s
           style={{
             fontFamily: theme.fontDisplay,
             fontWeight: 800,
-            fontSize: data.city.length > 14 ? 104 : 132,
+            fontSize: data.city.length > 14 ? 92 : 124,
             lineHeight: 1.0,
             color: theme.text,
             marginTop: 18,
@@ -100,9 +100,9 @@ export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, s
       <div
         style={{
           position: 'absolute',
-          bottom: 330,
-          left: 0,
-          right: 0,
+          bottom: safe.bottom + 60,
+          left: safe.left,
+          right: safe.right,
           display: 'flex',
           justifyContent: 'center',
           opacity: startP * startOut,
@@ -150,6 +150,9 @@ export const Hud: React.FC<{data: EpisodeData; tl: Timeline; geo: RouteGeometry}
     interpolate(frame, [introEnd - 20, introEnd], [0, 1], clamp) *
     interpolate(frame, [outroStart, outroStart + 15], [1, 0], clamp);
   if (vis <= 0) return null;
+  // the counters make room for the stop cards
+  const card = tl.segments.find((s) => s.kind === 'card' && frame >= s.start && frame < s.end);
+  const free = card ? Math.max(interpolate(frame, [card.start, card.start + 8], [1, 0], clamp), interpolate(frame, [card.end - 6, card.end], [0, 1], clamp)) : 1;
   const sights = data.stops.filter((s) => s.kind !== 'start');
   const reached = tl.segments.filter((s) => s.kind === 'arrive' && s.start <= frame).length;
   const km = travelledKm(tl, geo, frame);
@@ -157,8 +160,8 @@ export const Hud: React.FC<{data: EpisodeData; tl: Timeline; geo: RouteGeometry}
   const scale = geo.fullKm > 0 ? data.totals.distanceM / 1000 / geo.fullKm : 1;
   const shownM = km * scale * 1000;
   return (
-    <AbsoluteFill style={{opacity: vis}}>
-      <div style={{position: 'absolute', top: 96, left: 70, right: 70, display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
+    <AbsoluteFill style={{opacity: vis * free}}>
+      <div style={{position: 'absolute', top: safe.top, left: safe.left, right: safe.right, display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
         <div>
           <Eyebrow style={{fontSize: 22, letterSpacing: 6}}>{data.strings.title}</Eyebrow>
           <div style={{fontFamily: theme.fontDisplay, fontWeight: 700, fontSize: 50, color: theme.text, marginTop: 4}}>{data.city}, {country(data)}</div>
@@ -177,7 +180,7 @@ export const Hud: React.FC<{data: EpisodeData; tl: Timeline; geo: RouteGeometry}
           ))}
         </div>
       </div>
-      <div style={{position: 'absolute', bottom: 150, left: 70, right: 70, display: 'flex', gap: 22}}>
+      <div style={{position: 'absolute', bottom: safe.bottom + 20, left: safe.left, right: safe.right, display: 'flex', gap: 22}}>
         <Counter label={data.strings.walked} value={fmtKm(shownM)} />
         <Counter label={data.strings.stop} value={`${reached} / ${sights.length}`} />
       </div>
@@ -239,16 +242,17 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
   const kb = interpolate(frame, [0, len], [1.04, 1.16], clamp);
   const panX = interpolate(frame, [0, len], [-14, 14], clamp) * (stop.number % 2 ? 1 : -1);
   const textP = (d: number) => interpolate(frame, [8 + d, 24 + d], [0, 1], {...clamp, easing: easeOut});
-  const photoH = 820;
+  const long = (stop.fact?.length ?? 0) > 130;
+  const photoH = long ? 600 : 660;
   return (
     <AbsoluteFill style={{opacity: vis}}>
       <AbsoluteFill style={{background: 'rgba(5,8,15,0.55)'}} />
       <div
         style={{
           position: 'absolute',
-          top: 230,
-          left: 60,
-          right: 60,
+          top: safe.top - 26,
+          left: 64,
+          right: 64,
           borderRadius: 40,
           overflow: 'hidden',
           background: theme.navy,
@@ -304,7 +308,7 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
                 position: 'absolute',
                 right: 22,
                 bottom: 16,
-                maxWidth: 700,
+                maxWidth: 780,
                 textAlign: 'right',
                 fontFamily: theme.fontBody,
                 fontSize: 19,
@@ -316,13 +320,13 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
             </div>
           ) : null}
         </div>
-        <div style={{padding: '30px 50px 50px'}}>
+        <div style={{padding: `26px ${safe.right - 64 + 12}px 40px 44px`}}>
           <Eyebrow style={{opacity: textP(0), fontSize: 24}}>{stop.category}</Eyebrow>
           <div
             style={{
               fontFamily: theme.fontDisplay,
               fontWeight: 700,
-              fontSize: stop.name.length > 26 ? 62 : 74,
+              fontSize: stop.name.length > 26 ? 54 : 68,
               lineHeight: 1.06,
               color: theme.text,
               marginTop: 12,
@@ -337,10 +341,10 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
               style={{
                 fontFamily: theme.fontBody,
                 fontWeight: 400,
-                fontSize: 35,
-                lineHeight: 1.38,
+                fontSize: 34,
+                lineHeight: 1.34,
                 color: '#D9DDE6',
-                marginTop: 20,
+                marginTop: 16,
                 opacity: textP(8),
                 transform: `translateY(${(1 - textP(8)) * 20}px)`,
               }}
@@ -348,7 +352,7 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
               {stop.fact}
             </div>
           ) : null}
-          <div style={{display: 'flex', flexWrap: 'wrap', gap: 16, marginTop: 30, opacity: textP(14)}}>
+          <div style={{display: 'flex', flexWrap: 'wrap', gap: 14, marginTop: 24, opacity: textP(14)}}>
             <Chip icon="◷" text={`${data.strings.visit} ${stop.visitMinutes} min`} />
             <EntryChip stop={stop} data={data} />
             {stop.photoSpot ? <Chip icon="◉" text={data.language === 'de' ? 'Fotospot' : 'Photo spot'} /> : null}
@@ -388,13 +392,11 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
     return food ? `${base} + ~€${food[0]}–${food[1]}` : base;
   })();
 
-  const spots = data.stops.filter((s) => s.photoSpot).slice(0, 3);
-
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', top: 110, left: 70, right: 70, opacity: titleP}}>
+      <div style={{position: 'absolute', top: safe.top, left: safe.left, right: safe.right, opacity: titleP}}>
         <Eyebrow>{data.strings.overview ? data.strings.summaryTitle : data.strings.routeOverview}</Eyebrow>
-        <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.strings.overview ? (data.strings.overview.length > 40 ? 62 : 72) : 84, color: theme.text, lineHeight: 1.08, marginTop: 8, textWrap: 'balance' as never}}>
+        <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.strings.overview ? (data.strings.overview.length > 40 ? 58 : 66) : 72, color: theme.text, lineHeight: 1.08, marginTop: 8, textWrap: 'balance' as never}}>
           {data.strings.overview ?? data.strings.summaryTitle}
         </div>
       </div>
@@ -402,10 +404,10 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
         <div
           style={{
             position: 'absolute',
-            left: 60,
-            right: 60,
-            bottom: 120,
-            padding: '40px 44px 36px',
+            left: 64,
+            right: 64,
+            bottom: safe.bottom + 22,
+            padding: `34px ${safe.right - 64 + 12}px 30px 44px`,
             borderRadius: 36,
             background: 'rgba(8,13,25,0.9)',
             border: `2px solid ${theme.panelBorder}`,
@@ -414,38 +416,22 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
             transform: `translateY(${(1 - statsIn) * 80}px)`,
           }}
         >
-          <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', rowGap: 30, columnGap: 30}}>
+          <div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', rowGap: 24, columnGap: 24}}>
             <Stat label={data.strings.totalStops} value={`${Math.round(count(t.stops))}`} />
             <Stat label={data.strings.totalDistance} value={`${(count(t.distanceM / 1000, 4)).toFixed(1)} km`} />
             <Stat label={data.strings.walkingTime} value={fmtDuration(count(t.walkMinutes, 8), lang)} />
             <Stat label={data.strings.tripDuration} value={fmtDuration(count(t.tripMinutes, 12), lang)} />
           </div>
-          <div style={{height: 1.5, background: theme.panelBorder, margin: '30px 0 24px'}} />
+          <div style={{height: 1.5, background: theme.panelBorder, margin: '24px 0 20px'}} />
           <Stat label={data.strings.budget} value={budgetText} small note={`${data.strings.feesNote}${t.foodEstimateEur ? ` ${data.strings.foodNote}` : ''}`} />
-          {spots.length ? (
-            <>
-              <div style={{height: 1.5, background: theme.panelBorder, margin: '24px 0 20px'}} />
-              <div style={{fontFamily: theme.fontBody, fontWeight: 600, fontSize: 22, letterSpacing: 4, textTransform: 'uppercase', color: theme.textDim}}>
-                {data.strings.photoSpots}
-              </div>
-              <div style={{display: 'flex', flexDirection: 'column', gap: 8, marginTop: 12}}>
-                {spots.map((s) => (
-                  <div key={s.id} style={{fontFamily: theme.fontBody, fontWeight: 600, fontSize: 32, color: theme.text}}>
-                    <span style={{color: theme.gold, marginRight: 14}}>◉ {s.number}</span>
-                    {s.name}
-                  </div>
-                ))}
-              </div>
-            </>
-          ) : null}
         </div>
       ) : null}
       {frame >= ctaSeg.start ? (
-        <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: 300, opacity: ctaP}}>
+        <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: safe.bottom + 40, opacity: ctaP}}>
           <div
             style={{
-              margin: '0 70px',
-              padding: '46px 50px',
+              margin: `0 ${safe.right}px 0 ${safe.left}px`,
+              padding: '40px 42px',
               borderRadius: 36,
               background: `linear-gradient(180deg, ${theme.goldBright}, ${theme.gold})`,
               boxShadow: `0 30px 90px rgba(0,0,0,0.6), 0 0 80px ${theme.gold}55`,
@@ -458,7 +444,7 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
             <svg width="86" height="110" viewBox="0 0 24 30" style={{flexShrink: 0}}>
               <path d="M3 2h18v26l-9-6-9 6z" fill={theme.ink} />
             </svg>
-            <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.strings.cta.length > 70 ? 50 : 58, lineHeight: 1.12, color: theme.ink}}>{data.strings.cta}</div>
+            <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.strings.cta.length > 70 ? 44 : 52, lineHeight: 1.12, color: theme.ink}}>{data.strings.cta}</div>
           </div>
         </AbsoluteFill>
       ) : null}
@@ -469,7 +455,7 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
 const Stat: React.FC<{label: string; value: string; small?: boolean; note?: string}> = ({label, value, small, note}) => (
   <div>
     <div style={{fontFamily: theme.fontBody, fontWeight: 600, fontSize: 22, letterSpacing: 4, textTransform: 'uppercase', color: theme.textDim}}>{label}</div>
-    <div style={{fontFamily: theme.fontBody, fontWeight: 800, fontSize: small ? 50 : 64, color: theme.gold, fontVariantNumeric: 'tabular-nums', marginTop: 4}}>{value}</div>
+    <div style={{fontFamily: theme.fontBody, fontWeight: 800, fontSize: small ? 42 : 60, color: theme.gold, fontVariantNumeric: 'tabular-nums', marginTop: 4}}>{value}</div>
     {note ? <div style={{fontFamily: theme.fontBody, fontSize: 22, color: theme.textDim, marginTop: 6}}>{note}</div> : null}
   </div>
 );
@@ -478,12 +464,12 @@ export const AttributionBar: React.FC<{data: EpisodeData}> = ({data}) => (
   <div
     style={{
       position: 'absolute',
-      bottom: 46,
-      left: 40,
-      right: 40,
-      textAlign: 'center',
+      bottom: safe.bottom - 16,
+      left: safe.left,
+      right: safe.right,
+      textAlign: 'left',
       fontFamily: theme.fontBody,
-      fontSize: 19,
+      fontSize: 18,
       color: 'rgba(220,226,240,0.62)',
       textShadow: '0 1px 3px #000',
     }}

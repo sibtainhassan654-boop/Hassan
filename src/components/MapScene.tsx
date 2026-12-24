@@ -123,10 +123,10 @@ export const MapScene: React.FC<{data: EpisodeData; dim?: number}> = ({data}) =>
             [bounds[0], bounds[1]],
             [bounds[2], bounds[3]],
           ],
-          {padding: {top: 520, bottom: 560, left: 110, right: 110}},
+          {padding: {top: 520, bottom: 960, left: 150, right: 230}},
         );
         const c = cam?.center ? maplibregl.LngLat.convert(cam.center) : maplibregl.LngLat.convert(data.center);
-        setOverview({center: [c.lng, c.lat], zoom: Math.min(16, (cam?.zoom ?? 14) + 0.25)});
+        setOverview({center: [c.lng, c.lat], zoom: Math.min(16, (cam?.zoom ?? 14) + 0.1)});
         setMap(m);
         continueRender(loadHandle);
       } catch (err) {

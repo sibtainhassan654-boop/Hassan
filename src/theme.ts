@@ -32,3 +32,10 @@ export const theme = {
     routeGlow: '#F4B43C',
   },
 };
+
+/**
+ * What every phone really shows of a 1080 x 1920 short. Tall phones crop about 45 px on each
+ * side; the apps cover the top 270 px (back, search), the right 160 px (like, comment, share)
+ * and everything below y = 1450 (channel name, title, buttons).
+ */
+export const safe = {top: 296, bottom: 490, left: 84, right: 176};
