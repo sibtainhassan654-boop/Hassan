@@ -1063,60 +1063,119 @@
  "generatedAt": "2026-12-08T01:46:28.443Z",
  "narration": {
   "file": "episodes/weiden-in-der-oberpfalz/narration.wav",
-  "engine": "Chatterbox (default voice)",
+  "engine": "Qwen3-TTS (ryan)",
   "segments": [
    {
-    "startFrame": 18,
+    "startFrame": 15,
     "text": "Only have one day in Weiden? Follow this route."
    },
    {
-    "startFrame": 112,
+    "startFrame": 130,
     "text": "We start at Weiden station."
    },
    {
-    "startFrame": 186,
-    "text": "Stop 1: Oberes Tor, 11 minutes on foot. The western gateway to the old town."
+    "startFrame": 205,
+    "text": "Stop 1: Oberes Tor."
    },
    {
-    "startFrame": 427,
-    "text": "Stop 2: St. Michael, 1 minute on foot. Shared by Catholics and Protestants until 1899."
+    "startFrame": 295,
+    "text": "The western gateway to the old town, rebuilt in 1911."
    },
    {
-    "startFrame": 627,
-    "text": "Stop 3: Altes Rathaus, 1 minute on foot. Built in the early Renaissance between 1539 and 1543, the Old Town Hall is the landmark of Weiden."
+    "startFrame": 452,
+    "text": "Stop 2: St. Michael."
    },
    {
-    "startFrame": 829,
-    "text": "Stop 4: Unteres Tor, 3 minutes on foot. A town gate stood here from around 1350."
+    "startFrame": 531,
+    "text": "The composer Max Reger once played in this church."
    },
    {
-    "startFrame": 1037,
-    "text": "Stop 5: St. Sebastian, 4 minutes on foot. A church first stood here in 1486."
+    "startFrame": 638,
+    "text": "Stop 3: Altes Rathaus."
    },
    {
-    "startFrame": 1249,
-    "text": "Stop 6: Flurerturm, 4 minutes on foot. This round tower with its conical roof is the last surviving piece of Weiden's outer town wall."
+    "startFrame": 717,
+    "text": "The landmark of Weiden, built between 1539 and 1543."
    },
    {
-    "startFrame": 1460,
-    "text": "Stop 7: International Ceramics Museum, 1 minute on foot. Porcelain and ceramics museum (a branch of Die Neue Sammlung, founded 1990) inside the Baroque Waldsassener Kasten of 1739–1742."
+    "startFrame": 923,
+    "text": "Stop 4: Unteres Tor."
    },
    {
-    "startFrame": 1660,
-    "text": "Stop 8: St. Josef, 3 minutes on foot. Built in just 18 months."
+    "startFrame": 1002,
+    "text": "The gate you see today was rebuilt in 1635."
    },
    {
-    "startFrame": 1872,
+    "startFrame": 1133,
+    "text": "Stop 5: St. Sebastian."
+   },
+   {
+    "startFrame": 1225,
+    "text": "This church was destroyed and rebuilt several times."
+   },
+   {
+    "startFrame": 1350,
+    "text": "Stop 6: Flurerturm."
+   },
+   {
+    "startFrame": 1429,
+    "text": "The last surviving piece of the outer town wall."
+   },
+   {
+    "startFrame": 1547,
+    "text": "Stop 7: International Ceramics Museum."
+   },
+   {
+    "startFrame": 1649,
+    "text": "Porcelain and ceramics, inside a Baroque building."
+   },
+   {
+    "startFrame": 1851,
+    "text": "Stop 8: St. Josef."
+   },
+   {
+    "startFrame": 1930,
+    "text": "An Art Nouveau church, built in just 18 months."
+   },
+   {
+    "startFrame": 2061,
     "text": "Here is the complete route."
    },
    {
-    "startFrame": 1962,
-    "text": "8 stops, 2.3 km on foot, about 28 min of walking and 3 h 53 min in total."
+    "startFrame": 2139,
+    "text": "8 stops, 2.3 km on foot, 3 h 53 min in total."
    },
    {
-    "startFrame": 2169,
+    "startFrame": 2374,
     "text": "Save this itinerary for your next Germany trip."
    }
+  ]
+ },
+ "speech": {
+  "hook": 3.485458,
+  "start": 1.909333,
+  "overview": 1.941042,
+  "stats": 7.175208,
+  "cta": 5.303146,
+  "heads": [
+   2.707229,
+   1.901063,
+   2.134271,
+   2.183271,
+   2.781063,
+   1.968417,
+   3.088958,
+   1.979583
+  ],
+  "facts": [
+   4.636063,
+   2.995313,
+   6.290104,
+   3.7815,
+   3.586042,
+   3.355104,
+   6.135167,
+   3.697229
   ]
  }
 }

@@ -1,0 +1,1273 @@
+{
+ "slug": "regensburg",
+ "city": "Regensburg",
+ "cityLocal": "Regensburg",
+ "region": "Upper Palatinate · Bavaria",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  12.0974869,
+  49.0195333
+ ],
+ "bbox": [
+  12.088332,
+  49.0122056,
+  12.100627,
+  49.0226178
+ ],
+ "tilesPath": "episodes/regensburg/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q138888",
+   "number": 0,
+   "kind": "start",
+   "name": "Regensburg Hauptbahnhof",
+   "coord": [
+    12.0997326,
+    49.0122056
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 2703868858
+   }
+  },
+  {
+   "id": "Q28805444",
+   "number": 1,
+   "kind": "sight",
+   "name": "Alte Kapelle",
+   "localName": "Stift zu Unserer Lieben Frau zur Alten Kapelle",
+   "coord": [
+    12.1000708,
+    49.018369
+   ],
+   "category": "Church · 1002",
+   "fact": "The oldest church in Regensburg, and one of Bavaria's most important Rococo churches.",
+   "factSource": {
+    "label": "Wikipedia (de): Stiftskirche zur Alten Kapelle",
+    "url": "https://de.wikipedia.org/wiki/Stiftskirche_zur_Alten_Kapelle",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is the oldest church in the city.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 93484006
+   },
+   "wikidata": "Q28805444",
+   "photo": {
+    "file": "episodes/regensburg/photos/01.jpg",
+    "title": "File:Zu Unserer Lieben Frau zur Alten Kapelle von Norden.JPG",
+    "artist": "The original uploader was DALIBRI at German Wikipedia.",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zu_Unserer_Lieben_Frau_zur_Alten_Kapelle_von_Norden.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q280268",
+   "number": 2,
+   "kind": "sight",
+   "name": "Regensburg Cathedral",
+   "localName": "Dom Sankt Peter",
+   "coord": [
+    12.0983453,
+    49.0194716
+   ],
+   "category": "Church · 1520",
+   "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
+   "factSource": {
+    "label": "Wikipedia (de): Regensburger Dom",
+    "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Construction of this Gothic landmark began in 1275.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 39962246
+   },
+   "wikidata": "Q280268",
+   "photo": {
+    "file": "episodes/regensburg/photos/02.jpg",
+    "title": "File:Regensburger Dom St. Peter 1450 - 1869 im gotischen Stil Ansicht Westfassade - Fotos Wolfgang Pehlemann IMG 0240.jpg",
+    "artist": "Wolfgang Pehlemann",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburger_Dom_St._Peter_1450_-_1869_im_gotischen_Stil_Ansicht_Westfassade_-_Fotos_Wolfgang_Pehlemann_IMG_0240.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1847
+   }
+  },
+  {
+   "id": "Q695095",
+   "number": 3,
+   "kind": "sight",
+   "name": "Stone Bridge",
+   "localName": "Steinerne Brücke",
+   "coord": [
+    12.0971666,
+    49.0226178
+   ],
+   "category": "Bridge",
+   "fact": "Built in the 12th century. For more than 800 years, until the 1930s, it was the city's only bridge across the Danube.",
+   "factSource": {
+    "label": "Wikipedia (en): Stone Bridge (Regensburg)",
+    "url": "https://en.wikipedia.org/wiki/Stone_Bridge_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "For over 800 years, it was the city's only bridge across the Danube.",
+   "visitMinutes": 5,
+   "entry": {
+    "status": "free",
+    "note": "Public outdoor space"
+   },
+   "openingHours": "24/7",
+   "openingHoursSource": {
+    "label": "OpenStreetMap opening_hours",
+    "url": "https://www.openstreetmap.org/way/122082110",
+    "retrieved": "2026-12-24"
+   },
+   "photoSpot": true,
+   "osm": {
+    "type": "way",
+    "id": 122082110
+   },
+   "wikidata": "Q695095",
+   "photo": {
+    "file": "episodes/regensburg/photos/03.jpg",
+    "title": "File:Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg",
+    "artist": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_Cathedral_and_Stone_Bridge,_Germany,_20250430_1809_8235.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 855
+   }
+  },
+  {
+   "id": "Q439447",
+   "number": 4,
+   "kind": "sight",
+   "name": "Old Town Hall",
+   "localName": "Altes Rathaus",
+   "coord": [
+    12.0945628,
+    49.0203571
+   ],
+   "category": "Historic Town Hall",
+   "fact": "Its Imperial Hall was the meeting place of the envoys to the Perpetual Imperial Diet of the Holy Roman Empire.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Envoys of the Holy Roman Empire once met here.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "osm": {
+    "type": "relation",
+    "id": 19064789
+   },
+   "wikidata": "Q439447",
+   "photo": {
+    "file": "episodes/regensburg/photos/04.jpg",
+    "title": "File:2018 Altes Rathaus 1.jpg",
+    "artist": "Bärwinkel,Klaus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Altes_Rathaus_1.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q1981121",
+   "number": 5,
+   "kind": "sight",
+   "name": "Neupfarrkirche",
+   "localName": "Neupfarrkirche",
+   "coord": [
+    12.0963412,
+    49.0183405
+   ],
+   "category": "Church",
+   "fact": "Planned as a Catholic pilgrimage church and begun after the destruction of the Jewish quarter in 1519. It later became a Protestant church.",
+   "factSource": {
+    "label": "Wikipedia (de): Neupfarrkirche (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Neupfarrkirche_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Building began after the Jewish quarter was destroyed in 1519.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 31663142
+   },
+   "wikidata": "Q1981121",
+   "photo": {
+    "file": "episodes/regensburg/photos/05.jpg",
+    "title": "File:Regensburg Neupfarrplatz 06 2006.jpg",
+    "artist": "No machine-readable author provided. Grizurgbg assumed (b…",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_Neupfarrplatz_06_2006.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1396
+   }
+  },
+  {
+   "id": "Q315413",
+   "number": 6,
+   "kind": "sight",
+   "name": "St. James's Church",
+   "localName": "Schottenkirche St. Jakob",
+   "coord": [
+    12.0883717,
+    49.0186286
+   ],
+   "category": "Church",
+   "fact": "A major Romanesque church, famous for the mysterious carved figures of its 12th-century north portal.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Jakob (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/St._Jakob_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its 12th-century portal is famous for mysterious carved figures.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "osm": {
+    "type": "way",
+    "id": 31663143
+   },
+   "wikidata": "Q315413",
+   "photo": {
+    "file": "episodes/regensburg/photos/06.jpg",
+    "title": "File:Schottenportal RB.jpg",
+    "artist": "Richard Bartz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schottenportal_RB.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 823
+   }
+  },
+  {
+   "id": "Q260633",
+   "number": 7,
+   "kind": "sight",
+   "name": "St. Emmeram's Abbey",
+   "localName": "Benediktinerabtei St. Emmeram",
+   "coord": [
+    12.092777777,
+    49.015277777
+   ],
+   "category": "Church · 1295",
+   "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
+   "factSource": {
+    "label": "Wikipedia (en): Saint Emmeram's Abbey",
+    "url": "https://en.wikipedia.org/wiki/Saint_Emmeram%27s_Abbey",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This former monastery was founded around the year 739.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q260633"
+  },
+  {
+   "id": "Q872592",
+   "number": 8,
+   "kind": "sight",
+   "name": "St. Emmeram's Palace",
+   "localName": "Schloss St. Emmeram",
+   "coord": [
+    12.0931496,
+    49.0146292
+   ],
+   "category": "Castle",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "osm": {
+    "type": "way",
+    "id": 93944030
+   },
+   "wikidata": "Q872592"
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     12.0997326,
+     49.0122056
+    ],
+    [
+     12.099703,
+     49.012206
+    ],
+    [
+     12.099702,
+     49.012236
+    ],
+    [
+     12.099701,
+     49.012344
+    ],
+    [
+     12.099702,
+     49.012356
+    ],
+    [
+     12.099702,
+     49.012459
+    ],
+    [
+     12.099702,
+     49.012547
+    ],
+    [
+     12.099701,
+     49.012609
+    ],
+    [
+     12.099707,
+     49.012639
+    ],
+    [
+     12.099714,
+     49.01268
+    ],
+    [
+     12.099572,
+     49.012678
+    ],
+    [
+     12.099577,
+     49.0127
+    ],
+    [
+     12.099694,
+     49.013354
+    ],
+    [
+     12.099692,
+     49.013446
+    ],
+    [
+     12.0997,
+     49.013499
+    ],
+    [
+     12.099727,
+     49.013553
+    ],
+    [
+     12.09986,
+     49.01434
+    ],
+    [
+     12.099874,
+     49.014423
+    ],
+    [
+     12.0999,
+     49.014555
+    ],
+    [
+     12.100037,
+     49.014568
+    ],
+    [
+     12.100061,
+     49.014687
+    ],
+    [
+     12.100154,
+     49.015177
+    ],
+    [
+     12.100209,
+     49.015503
+    ],
+    [
+     12.100383,
+     49.016504
+    ],
+    [
+     12.100387,
+     49.016525
+    ],
+    [
+     12.100392,
+     49.016556
+    ],
+    [
+     12.100458,
+     49.016956
+    ],
+    [
+     12.100604,
+     49.017814
+    ],
+    [
+     12.100609,
+     49.017849
+    ],
+    [
+     12.10061,
+     49.017897
+    ],
+    [
+     12.100627,
+     49.018241
+    ],
+    [
+     12.100615,
+     49.018425
+    ],
+    [
+     12.100603,
+     49.01851
+    ],
+    [
+     12.100533,
+     49.018512
+    ],
+    [
+     12.100081,
+     49.018525
+    ],
+    [
+     12.1000708,
+     49.018369
+    ]
+   ],
+   "distanceM": 762.3,
+   "durationS": 548.8,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     12.1000708,
+     49.018369
+    ],
+    [
+     12.100081,
+     49.018525
+    ],
+    [
+     12.099715,
+     49.018535
+    ],
+    [
+     12.099727,
+     49.018594
+    ],
+    [
+     12.099754,
+     49.018689
+    ],
+    [
+     12.09983,
+     49.018955
+    ],
+    [
+     12.099756,
+     49.018967
+    ],
+    [
+     12.099606,
+     49.018991
+    ],
+    [
+     12.099256,
+     49.018964
+    ],
+    [
+     12.099145,
+     49.018968
+    ],
+    [
+     12.099034,
+     49.018972
+    ],
+    [
+     12.098979,
+     49.018975
+    ],
+    [
+     12.098905,
+     49.018978
+    ],
+    [
+     12.098799,
+     49.018953
+    ],
+    [
+     12.098687,
+     49.018956
+    ],
+    [
+     12.098527,
+     49.018961
+    ],
+    [
+     12.098454,
+     49.018963
+    ],
+    [
+     12.098458,
+     49.019114
+    ],
+    [
+     12.098459,
+     49.019233
+    ],
+    [
+     12.09846,
+     49.019265
+    ],
+    [
+     12.098458,
+     49.019288
+    ],
+    [
+     12.098457,
+     49.019305
+    ],
+    [
+     12.0983453,
+     49.0194716
+    ]
+   ],
+   "distanceM": 213.8,
+   "durationS": 154,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     12.0983453,
+     49.0194716
+    ],
+    [
+     12.098457,
+     49.019305
+    ],
+    [
+     12.098458,
+     49.019288
+    ],
+    [
+     12.09846,
+     49.019265
+    ],
+    [
+     12.098459,
+     49.019233
+    ],
+    [
+     12.098082,
+     49.019238
+    ],
+    [
+     12.098081,
+     49.019154
+    ],
+    [
+     12.097974,
+     49.019161
+    ],
+    [
+     12.097766,
+     49.019188
+    ],
+    [
+     12.097627,
+     49.019249
+    ],
+    [
+     12.097165,
+     49.019493
+    ],
+    [
+     12.097186,
+     49.019579
+    ],
+    [
+     12.09721,
+     49.0197
+    ],
+    [
+     12.097272,
+     49.019684
+    ],
+    [
+     12.097353,
+     49.01998
+    ],
+    [
+     12.097411,
+     49.020189
+    ],
+    [
+     12.09733,
+     49.020202
+    ],
+    [
+     12.097335,
+     49.020242
+    ],
+    [
+     12.097064,
+     49.020255
+    ],
+    [
+     12.097195,
+     49.020901
+    ],
+    [
+     12.096908,
+     49.020951
+    ],
+    [
+     12.096943,
+     49.021188
+    ],
+    [
+     12.096959,
+     49.021243
+    ],
+    [
+     12.097074,
+     49.021415
+    ],
+    [
+     12.097195,
+     49.022193
+    ],
+    [
+     12.097238,
+     49.022615
+    ],
+    [
+     12.0971666,
+     49.0226178
+    ]
+   ],
+   "distanceM": 520.9,
+   "durationS": 375.1,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     12.0971666,
+     49.0226178
+    ],
+    [
+     12.097238,
+     49.022615
+    ],
+    [
+     12.097195,
+     49.022193
+    ],
+    [
+     12.097074,
+     49.021415
+    ],
+    [
+     12.096959,
+     49.021243
+    ],
+    [
+     12.096943,
+     49.021188
+    ],
+    [
+     12.096908,
+     49.020951
+    ],
+    [
+     12.096501,
+     49.021001
+    ],
+    [
+     12.096437,
+     49.021008
+    ],
+    [
+     12.095829,
+     49.021062
+    ],
+    [
+     12.095565,
+     49.021052
+    ],
+    [
+     12.095383,
+     49.021046
+    ],
+    [
+     12.094898,
+     49.02106
+    ],
+    [
+     12.094763,
+     49.021061
+    ],
+    [
+     12.094637,
+     49.020777
+    ],
+    [
+     12.094481,
+     49.020702
+    ],
+    [
+     12.094399,
+     49.020639
+    ],
+    [
+     12.094374,
+     49.020543
+    ],
+    [
+     12.094344,
+     49.020418
+    ],
+    [
+     12.094488,
+     49.020394
+    ],
+    [
+     12.094484,
+     49.020362
+    ],
+    [
+     12.0945628,
+     49.0203571
+    ]
+   ],
+   "distanceM": 440.8,
+   "durationS": 317.3,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     12.0945628,
+     49.0203571
+    ],
+    [
+     12.094484,
+     49.020362
+    ],
+    [
+     12.094482,
+     49.020345
+    ],
+    [
+     12.094473,
+     49.020285
+    ],
+    [
+     12.094706,
+     49.020255
+    ],
+    [
+     12.094757,
+     49.020252
+    ],
+    [
+     12.09476,
+     49.020209
+    ],
+    [
+     12.095051,
+     49.020227
+    ],
+    [
+     12.095044,
+     49.020171
+    ],
+    [
+     12.095071,
+     49.020173
+    ],
+    [
+     12.095043,
+     49.020013
+    ],
+    [
+     12.095516,
+     49.019998
+    ],
+    [
+     12.095513,
+     49.019819
+    ],
+    [
+     12.096298,
+     49.019745
+    ],
+    [
+     12.09595,
+     49.018987
+    ],
+    [
+     12.095953,
+     49.018782
+    ],
+    [
+     12.095965,
+     49.01872
+    ],
+    [
+     12.096026,
+     49.018403
+    ],
+    [
+     12.096022,
+     49.01835
+    ],
+    [
+     12.0963412,
+     49.0183405
+    ]
+   ],
+   "distanceM": 353.3,
+   "durationS": 254.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     12.0963412,
+     49.0183405
+    ],
+    [
+     12.096022,
+     49.01835
+    ],
+    [
+     12.096026,
+     49.018403
+    ],
+    [
+     12.095369,
+     49.018343
+    ],
+    [
+     12.095357,
+     49.018323
+    ],
+    [
+     12.095134,
+     49.018345
+    ],
+    [
+     12.094825,
+     49.018351
+    ],
+    [
+     12.094245,
+     49.018366
+    ],
+    [
+     12.094094,
+     49.01837
+    ],
+    [
+     12.09365,
+     49.018473
+    ],
+    [
+     12.093295,
+     49.018499
+    ],
+    [
+     12.093249,
+     49.018502
+    ],
+    [
+     12.093017,
+     49.018523
+    ],
+    [
+     12.092582,
+     49.018542
+    ],
+    [
+     12.092447,
+     49.018548
+    ],
+    [
+     12.091427,
+     49.018591
+    ],
+    [
+     12.090917,
+     49.018592
+    ],
+    [
+     12.090619,
+     49.018593
+    ],
+    [
+     12.090276,
+     49.018619
+    ],
+    [
+     12.089868,
+     49.018678
+    ],
+    [
+     12.089395,
+     49.018726
+    ],
+    [
+     12.089361,
+     49.018675
+    ],
+    [
+     12.089065,
+     49.01868
+    ],
+    [
+     12.088863,
+     49.018854
+    ],
+    [
+     12.088332,
+     49.018802
+    ],
+    [
+     12.0883717,
+     49.0186286
+    ]
+   ],
+   "distanceM": 586.6,
+   "durationS": 422.3,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     12.0883717,
+     49.0186286
+    ],
+    [
+     12.088332,
+     49.018802
+    ],
+    [
+     12.088863,
+     49.018854
+    ],
+    [
+     12.089065,
+     49.01868
+    ],
+    [
+     12.089361,
+     49.018675
+    ],
+    [
+     12.089318,
+     49.018619
+    ],
+    [
+     12.089186,
+     49.018339
+    ],
+    [
+     12.089094,
+     49.017937
+    ],
+    [
+     12.089077,
+     49.017697
+    ],
+    [
+     12.08905,
+     49.017302
+    ],
+    [
+     12.08909,
+     49.017238
+    ],
+    [
+     12.08975,
+     49.017255
+    ],
+    [
+     12.089915,
+     49.017245
+    ],
+    [
+     12.09023,
+     49.017073
+    ],
+    [
+     12.090488,
+     49.01692
+    ],
+    [
+     12.090664,
+     49.016806
+    ],
+    [
+     12.090697,
+     49.016777
+    ],
+    [
+     12.090829,
+     49.016775
+    ],
+    [
+     12.091182,
+     49.016771
+    ],
+    [
+     12.091228,
+     49.016748
+    ],
+    [
+     12.091262,
+     49.016019
+    ],
+    [
+     12.091305,
+     49.015762
+    ],
+    [
+     12.091878,
+     49.01596
+    ],
+    [
+     12.091963,
+     49.016181
+    ],
+    [
+     12.092738,
+     49.016117
+    ],
+    [
+     12.092932,
+     49.016107
+    ],
+    [
+     12.092912,
+     49.016054
+    ],
+    [
+     12.092905,
+     49.016038
+    ],
+    [
+     12.092829,
+     49.015815
+    ],
+    [
+     12.092786,
+     49.015695
+    ],
+    [
+     12.092774,
+     49.015661
+    ],
+    [
+     12.092759,
+     49.015617
+    ],
+    [
+     12.092626,
+     49.015632
+    ],
+    [
+     12.092541,
+     49.015668
+    ],
+    [
+     12.092488,
+     49.015739
+    ],
+    [
+     12.092411,
+     49.015717
+    ],
+    [
+     12.092307,
+     49.015332
+    ],
+    [
+     12.092777777,
+     49.015277777
+    ]
+   ],
+   "distanceM": 810.5,
+   "durationS": 583.6,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     12.092777777,
+     49.015277777
+    ],
+    [
+     12.092307,
+     49.015332
+    ],
+    [
+     12.092195,
+     49.014916
+    ],
+    [
+     12.092166,
+     49.014766
+    ],
+    [
+     12.092184,
+     49.01469
+    ],
+    [
+     12.092246,
+     49.014623
+    ],
+    [
+     12.092298,
+     49.014604
+    ],
+    [
+     12.092354,
+     49.014592
+    ],
+    [
+     12.092563,
+     49.014575
+    ],
+    [
+     12.092651,
+     49.014586
+    ],
+    [
+     12.092672,
+     49.014703
+    ],
+    [
+     12.093156,
+     49.014657
+    ],
+    [
+     12.0931496,
+     49.0146292
+    ]
+   ],
+   "distanceM": 160.4,
+   "durationS": 115.5,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 3848.6,
+  "walkMinutes": 46,
+  "visitMinutes": 150,
+  "tripMinutes": 256,
+  "entryFeesEur": 0,
+  "unverifiedFees": 7,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "Only have one day in Regensburg? Follow this route.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Regensburg in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T08:46:34.529Z"
+}

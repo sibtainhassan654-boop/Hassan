@@ -5,6 +5,7 @@ jobs.json: {"speaker": "ryan", "style": "Speak with ...", "jobs": [{"text": ...,
 """
 import json
 import os
+import re
 import sys
 import time
 
@@ -24,10 +25,31 @@ print(f"INFO Qwen3-TTS 1.7B on {device}", flush=True)
 # Only the 1.7B model follows a written style, so it is used on every machine.
 model = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", device_map=device, dtype=dtype)
 
+# An excited style sometimes makes the voice laugh after or inside a sentence, so every take is listened to.
+try:
+    import librosa
+    from transformers import pipeline
+
+    asr = pipeline("automatic-speech-recognition", "openai/whisper-base.en")
+except Exception as e:  # narration still works without the check
+    asr = None
+    print(f"WARN laughter check is off: {str(e)[:80]}", flush=True)
+
+
+def laughs(w, sr):
+    if asr is None:
+        return False
+    y = librosa.resample(w, orig_sr=sr, target_sr=16000)
+    # Word timestamps make the recogniser write out sounds that its plain mode silently drops.
+    heard = " ".join(asr(y.copy(), generate_kwargs={"max_new_tokens": 60}, **kw)["text"] for kw in ({}, {"return_timestamps": "word"}))
+    ha = r"(ha|hah|haha|heh|hehe|he)\b"
+    return bool(re.search(rf"\b{ha}[\s,.!-]*\b{ha}", heard, re.I))
+
+
 for job in cfg["jobs"]:
     n = len(job["text"])
     best = None
-    for attempt in range(3):
+    for attempt in range(5):
         torch.manual_seed(job["seed"] + attempt)
         t = time.time()
         # 12 audio tokens per second; the cap stops a runaway take early
@@ -38,12 +60,15 @@ for job in cfg["jobs"]:
         loud = np.flatnonzero(np.sqrt((f**2).mean(1)) > 0.01 * np.abs(w).max())
         sec = (loud[-1] - loud[0] + 1) / 50 if len(loud) else 0
         print(f"{sec:.1f} s speech in {time.time() - t:.1f} s: {job['text'][:50]}", flush=True)
-        ok = n / 26 <= sec <= n / 8 + 2
+        # Digits take longer to say than letters. A full sentence far below the usual speed hides extra sounds.
+        longest = (n + 3 * sum(c.isdigit() for c in job["text"])) / 9.2 if n >= 30 else n / 8 + 2
+        right_length = n / 26 <= sec <= longest
+        ok = right_length and not laughs(w, sr)
         if best is None or ok:
             best = w
         if ok:
             break
-        print(f"  unusual length, retrying ({attempt + 1}/3)", flush=True)
+        print(f"  {'laughter' if right_length else 'unusual length'}, retrying ({attempt + 1}/5)", flush=True)
     else:
         print(f"WARN check this line by ear: {job['text'][:60]}", flush=True)
     # Even loudness from line to line

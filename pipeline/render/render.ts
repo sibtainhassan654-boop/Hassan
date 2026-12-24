@@ -4,7 +4,7 @@ import {renderFrames, renderMedia, renderStill, selectComposition} from '@remoti
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync} from 'node:fs';
-import {join} from 'node:path';
+import {join, resolve} from 'node:path';
 import type {EpisodeData} from '../../src/types';
 import {FPS as FPS_OUT} from '../../src/lib/timeline';
 
@@ -83,7 +83,7 @@ export async function renderEpisode(opts: {
   }
   // Join chunks losslessly and add the narration track
   const list = `${workDir}/list.txt`;
-  writeFileSync(list, files.map((f) => `file '${f}'`).join('\n'));
+  writeFileSync(list, files.map((f) => `file '${resolve(f)}'`).join('\n'));
   const args = ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list];
   if (opts.audioFile && existsSync(opts.audioFile)) {
     args.push('-i', opts.audioFile, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', (total / FPS_OUT).toFixed(3));

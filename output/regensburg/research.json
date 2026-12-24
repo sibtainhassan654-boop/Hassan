@@ -1,0 +1,5072 @@
+{
+ "episode": {
+  "slug": "regensburg",
+  "city": "Regensburg",
+  "cityLocal": "Regensburg",
+  "region": "Upper Palatinate · Bavaria",
+  "language": "en",
+  "mode": "classic",
+  "length": "one-day",
+  "center": [
+   12.0974869,
+   49.0195333
+  ],
+  "bbox": [
+   12.088332,
+   49.0122056,
+   12.100627,
+   49.0226178
+  ],
+  "tilesPath": "episodes/regensburg/tiles",
+  "tilesMaxZoom": 14,
+  "glyphsPath": "map-assets/fonts",
+  "stops": [
+   {
+    "id": "Q138888",
+    "number": 0,
+    "kind": "start",
+    "name": "Regensburg Hauptbahnhof",
+    "coord": [
+     12.0997326,
+     49.0122056
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 2703868858
+    }
+   },
+   {
+    "id": "Q28805444",
+    "number": 1,
+    "kind": "sight",
+    "name": "Alte Kapelle",
+    "localName": "Stift zu Unserer Lieben Frau zur Alten Kapelle",
+    "coord": [
+     12.1000708,
+     49.018369
+    ],
+    "category": "Church · 1002",
+    "fact": "The oldest church in Regensburg, and one of Bavaria's most important Rococo churches.",
+    "factSource": {
+     "label": "Wikipedia (de): Stiftskirche zur Alten Kapelle",
+     "url": "https://de.wikipedia.org/wiki/Stiftskirche_zur_Alten_Kapelle",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It is the oldest church in the city.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 93484006
+    },
+    "wikidata": "Q28805444",
+    "photo": {
+     "file": "episodes/regensburg/photos/01.jpg",
+     "title": "File:Zu Unserer Lieben Frau zur Alten Kapelle von Norden.JPG",
+     "artist": "The original uploader was DALIBRI at German Wikipedia.",
+     "license": "CC BY-SA 2.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zu_Unserer_Lieben_Frau_zur_Alten_Kapelle_von_Norden.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q280268",
+    "number": 2,
+    "kind": "sight",
+    "name": "Regensburg Cathedral",
+    "localName": "Dom Sankt Peter",
+    "coord": [
+     12.0983453,
+     49.0194716
+    ],
+    "category": "Church · 1520",
+    "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
+    "factSource": {
+     "label": "Wikipedia (de): Regensburger Dom",
+     "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Construction of this Gothic landmark began in 1275.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 39962246
+    },
+    "wikidata": "Q280268",
+    "photo": {
+     "file": "episodes/regensburg/photos/02.jpg",
+     "title": "File:Regensburger Dom St. Peter 1450 - 1869 im gotischen Stil Ansicht Westfassade - Fotos Wolfgang Pehlemann IMG 0240.jpg",
+     "artist": "Wolfgang Pehlemann",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburger_Dom_St._Peter_1450_-_1869_im_gotischen_Stil_Ansicht_Westfassade_-_Fotos_Wolfgang_Pehlemann_IMG_0240.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1847
+    }
+   },
+   {
+    "id": "Q695095",
+    "number": 3,
+    "kind": "sight",
+    "name": "Stone Bridge",
+    "localName": "Steinerne Brücke",
+    "coord": [
+     12.0971666,
+     49.0226178
+    ],
+    "category": "Bridge",
+    "fact": "Built in the 12th century. For more than 800 years, until the 1930s, it was the city's only bridge across the Danube.",
+    "factSource": {
+     "label": "Wikipedia (en): Stone Bridge (Regensburg)",
+     "url": "https://en.wikipedia.org/wiki/Stone_Bridge_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "For over 800 years, it was the city's only bridge across the Danube.",
+    "visitMinutes": 5,
+    "entry": {
+     "status": "free",
+     "note": "Public outdoor space"
+    },
+    "openingHours": "24/7",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/way/122082110",
+     "retrieved": "2026-12-24"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "way",
+     "id": 122082110
+    },
+    "wikidata": "Q695095",
+    "photo": {
+     "file": "episodes/regensburg/photos/03.jpg",
+     "title": "File:Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg",
+     "artist": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_Cathedral_and_Stone_Bridge,_Germany,_20250430_1809_8235.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 855
+    }
+   },
+   {
+    "id": "Q439447",
+    "number": 4,
+    "kind": "sight",
+    "name": "Old Town Hall",
+    "localName": "Altes Rathaus",
+    "coord": [
+     12.0945628,
+     49.0203571
+    ],
+    "category": "Historic Town Hall",
+    "fact": "Its Imperial Hall was the meeting place of the envoys to the Perpetual Imperial Diet of the Holy Roman Empire.",
+    "factSource": {
+     "label": "Wikipedia (de): Altes Rathaus (Regensburg)",
+     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Envoys of the Holy Roman Empire once met here.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "relation",
+     "id": 19064789
+    },
+    "wikidata": "Q439447",
+    "photo": {
+     "file": "episodes/regensburg/photos/04.jpg",
+     "title": "File:2018 Altes Rathaus 1.jpg",
+     "artist": "Bärwinkel,Klaus",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Altes_Rathaus_1.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q1981121",
+    "number": 5,
+    "kind": "sight",
+    "name": "Neupfarrkirche",
+    "localName": "Neupfarrkirche",
+    "coord": [
+     12.0963412,
+     49.0183405
+    ],
+    "category": "Church",
+    "fact": "Planned as a Catholic pilgrimage church and begun after the destruction of the Jewish quarter in 1519. It later became a Protestant church.",
+    "factSource": {
+     "label": "Wikipedia (de): Neupfarrkirche (Regensburg)",
+     "url": "https://de.wikipedia.org/wiki/Neupfarrkirche_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Building began after the Jewish quarter was destroyed in 1519.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 31663142
+    },
+    "wikidata": "Q1981121",
+    "photo": {
+     "file": "episodes/regensburg/photos/05.jpg",
+     "title": "File:Regensburg Neupfarrplatz 06 2006.jpg",
+     "artist": "No machine-readable author provided. Grizurgbg assumed (b…",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_Neupfarrplatz_06_2006.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1396
+    }
+   },
+   {
+    "id": "Q315413",
+    "number": 6,
+    "kind": "sight",
+    "name": "St. James's Church",
+    "localName": "Schottenkirche St. Jakob",
+    "coord": [
+     12.0883717,
+     49.0186286
+    ],
+    "category": "Church",
+    "fact": "A major Romanesque church, famous for the mysterious carved figures of its 12th-century north portal.",
+    "factSource": {
+     "label": "Wikipedia (de): St. Jakob (Regensburg)",
+     "url": "https://de.wikipedia.org/wiki/St._Jakob_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Its 12th-century portal is famous for mysterious carved figures.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 31663143
+    },
+    "wikidata": "Q315413",
+    "photo": {
+     "file": "episodes/regensburg/photos/06.jpg",
+     "title": "File:Schottenportal RB.jpg",
+     "artist": "Richard Bartz",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schottenportal_RB.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 823
+    }
+   },
+   {
+    "id": "Q260633",
+    "number": 7,
+    "kind": "sight",
+    "name": "St. Emmeram's Abbey",
+    "localName": "Benediktinerabtei St. Emmeram",
+    "coord": [
+     12.092777777,
+     49.015277777
+    ],
+    "category": "Church · 1295",
+    "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
+    "factSource": {
+     "label": "Wikipedia (en): Saint Emmeram's Abbey",
+     "url": "https://en.wikipedia.org/wiki/Saint_Emmeram%27s_Abbey",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This former monastery was founded around the year 739.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q260633"
+   },
+   {
+    "id": "Q872592",
+    "number": 8,
+    "kind": "sight",
+    "name": "St. Emmeram's Palace",
+    "localName": "Schloss St. Emmeram",
+    "coord": [
+     12.0931496,
+     49.0146292
+    ],
+    "category": "Castle",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "way",
+     "id": 93944030
+    },
+    "wikidata": "Q872592"
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      12.0997326,
+      49.0122056
+     ],
+     [
+      12.099703,
+      49.012206
+     ],
+     [
+      12.099702,
+      49.012236
+     ],
+     [
+      12.099701,
+      49.012344
+     ],
+     [
+      12.099702,
+      49.012356
+     ],
+     [
+      12.099702,
+      49.012459
+     ],
+     [
+      12.099702,
+      49.012547
+     ],
+     [
+      12.099701,
+      49.012609
+     ],
+     [
+      12.099707,
+      49.012639
+     ],
+     [
+      12.099714,
+      49.01268
+     ],
+     [
+      12.099572,
+      49.012678
+     ],
+     [
+      12.099577,
+      49.0127
+     ],
+     [
+      12.099694,
+      49.013354
+     ],
+     [
+      12.099692,
+      49.013446
+     ],
+     [
+      12.0997,
+      49.013499
+     ],
+     [
+      12.099727,
+      49.013553
+     ],
+     [
+      12.09986,
+      49.01434
+     ],
+     [
+      12.099874,
+      49.014423
+     ],
+     [
+      12.0999,
+      49.014555
+     ],
+     [
+      12.100037,
+      49.014568
+     ],
+     [
+      12.100061,
+      49.014687
+     ],
+     [
+      12.100154,
+      49.015177
+     ],
+     [
+      12.100209,
+      49.015503
+     ],
+     [
+      12.100383,
+      49.016504
+     ],
+     [
+      12.100387,
+      49.016525
+     ],
+     [
+      12.100392,
+      49.016556
+     ],
+     [
+      12.100458,
+      49.016956
+     ],
+     [
+      12.100604,
+      49.017814
+     ],
+     [
+      12.100609,
+      49.017849
+     ],
+     [
+      12.10061,
+      49.017897
+     ],
+     [
+      12.100627,
+      49.018241
+     ],
+     [
+      12.100615,
+      49.018425
+     ],
+     [
+      12.100603,
+      49.01851
+     ],
+     [
+      12.100533,
+      49.018512
+     ],
+     [
+      12.100081,
+      49.018525
+     ],
+     [
+      12.1000708,
+      49.018369
+     ]
+    ],
+    "distanceM": 762.3,
+    "durationS": 548.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      12.1000708,
+      49.018369
+     ],
+     [
+      12.100081,
+      49.018525
+     ],
+     [
+      12.099715,
+      49.018535
+     ],
+     [
+      12.099727,
+      49.018594
+     ],
+     [
+      12.099754,
+      49.018689
+     ],
+     [
+      12.09983,
+      49.018955
+     ],
+     [
+      12.099756,
+      49.018967
+     ],
+     [
+      12.099606,
+      49.018991
+     ],
+     [
+      12.099256,
+      49.018964
+     ],
+     [
+      12.099145,
+      49.018968
+     ],
+     [
+      12.099034,
+      49.018972
+     ],
+     [
+      12.098979,
+      49.018975
+     ],
+     [
+      12.098905,
+      49.018978
+     ],
+     [
+      12.098799,
+      49.018953
+     ],
+     [
+      12.098687,
+      49.018956
+     ],
+     [
+      12.098527,
+      49.018961
+     ],
+     [
+      12.098454,
+      49.018963
+     ],
+     [
+      12.098458,
+      49.019114
+     ],
+     [
+      12.098459,
+      49.019233
+     ],
+     [
+      12.09846,
+      49.019265
+     ],
+     [
+      12.098458,
+      49.019288
+     ],
+     [
+      12.098457,
+      49.019305
+     ],
+     [
+      12.0983453,
+      49.0194716
+     ]
+    ],
+    "distanceM": 213.8,
+    "durationS": 154,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      12.0983453,
+      49.0194716
+     ],
+     [
+      12.098457,
+      49.019305
+     ],
+     [
+      12.098458,
+      49.019288
+     ],
+     [
+      12.09846,
+      49.019265
+     ],
+     [
+      12.098459,
+      49.019233
+     ],
+     [
+      12.098082,
+      49.019238
+     ],
+     [
+      12.098081,
+      49.019154
+     ],
+     [
+      12.097974,
+      49.019161
+     ],
+     [
+      12.097766,
+      49.019188
+     ],
+     [
+      12.097627,
+      49.019249
+     ],
+     [
+      12.097165,
+      49.019493
+     ],
+     [
+      12.097186,
+      49.019579
+     ],
+     [
+      12.09721,
+      49.0197
+     ],
+     [
+      12.097272,
+      49.019684
+     ],
+     [
+      12.097353,
+      49.01998
+     ],
+     [
+      12.097411,
+      49.020189
+     ],
+     [
+      12.09733,
+      49.020202
+     ],
+     [
+      12.097335,
+      49.020242
+     ],
+     [
+      12.097064,
+      49.020255
+     ],
+     [
+      12.097195,
+      49.020901
+     ],
+     [
+      12.096908,
+      49.020951
+     ],
+     [
+      12.096943,
+      49.021188
+     ],
+     [
+      12.096959,
+      49.021243
+     ],
+     [
+      12.097074,
+      49.021415
+     ],
+     [
+      12.097195,
+      49.022193
+     ],
+     [
+      12.097238,
+      49.022615
+     ],
+     [
+      12.0971666,
+      49.0226178
+     ]
+    ],
+    "distanceM": 520.9,
+    "durationS": 375.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      12.0971666,
+      49.0226178
+     ],
+     [
+      12.097238,
+      49.022615
+     ],
+     [
+      12.097195,
+      49.022193
+     ],
+     [
+      12.097074,
+      49.021415
+     ],
+     [
+      12.096959,
+      49.021243
+     ],
+     [
+      12.096943,
+      49.021188
+     ],
+     [
+      12.096908,
+      49.020951
+     ],
+     [
+      12.096501,
+      49.021001
+     ],
+     [
+      12.096437,
+      49.021008
+     ],
+     [
+      12.095829,
+      49.021062
+     ],
+     [
+      12.095565,
+      49.021052
+     ],
+     [
+      12.095383,
+      49.021046
+     ],
+     [
+      12.094898,
+      49.02106
+     ],
+     [
+      12.094763,
+      49.021061
+     ],
+     [
+      12.094637,
+      49.020777
+     ],
+     [
+      12.094481,
+      49.020702
+     ],
+     [
+      12.094399,
+      49.020639
+     ],
+     [
+      12.094374,
+      49.020543
+     ],
+     [
+      12.094344,
+      49.020418
+     ],
+     [
+      12.094488,
+      49.020394
+     ],
+     [
+      12.094484,
+      49.020362
+     ],
+     [
+      12.0945628,
+      49.0203571
+     ]
+    ],
+    "distanceM": 440.8,
+    "durationS": 317.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      12.0945628,
+      49.0203571
+     ],
+     [
+      12.094484,
+      49.020362
+     ],
+     [
+      12.094482,
+      49.020345
+     ],
+     [
+      12.094473,
+      49.020285
+     ],
+     [
+      12.094706,
+      49.020255
+     ],
+     [
+      12.094757,
+      49.020252
+     ],
+     [
+      12.09476,
+      49.020209
+     ],
+     [
+      12.095051,
+      49.020227
+     ],
+     [
+      12.095044,
+      49.020171
+     ],
+     [
+      12.095071,
+      49.020173
+     ],
+     [
+      12.095043,
+      49.020013
+     ],
+     [
+      12.095516,
+      49.019998
+     ],
+     [
+      12.095513,
+      49.019819
+     ],
+     [
+      12.096298,
+      49.019745
+     ],
+     [
+      12.09595,
+      49.018987
+     ],
+     [
+      12.095953,
+      49.018782
+     ],
+     [
+      12.095965,
+      49.01872
+     ],
+     [
+      12.096026,
+      49.018403
+     ],
+     [
+      12.096022,
+      49.01835
+     ],
+     [
+      12.0963412,
+      49.0183405
+     ]
+    ],
+    "distanceM": 353.3,
+    "durationS": 254.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      12.0963412,
+      49.0183405
+     ],
+     [
+      12.096022,
+      49.01835
+     ],
+     [
+      12.096026,
+      49.018403
+     ],
+     [
+      12.095369,
+      49.018343
+     ],
+     [
+      12.095357,
+      49.018323
+     ],
+     [
+      12.095134,
+      49.018345
+     ],
+     [
+      12.094825,
+      49.018351
+     ],
+     [
+      12.094245,
+      49.018366
+     ],
+     [
+      12.094094,
+      49.01837
+     ],
+     [
+      12.09365,
+      49.018473
+     ],
+     [
+      12.093295,
+      49.018499
+     ],
+     [
+      12.093249,
+      49.018502
+     ],
+     [
+      12.093017,
+      49.018523
+     ],
+     [
+      12.092582,
+      49.018542
+     ],
+     [
+      12.092447,
+      49.018548
+     ],
+     [
+      12.091427,
+      49.018591
+     ],
+     [
+      12.090917,
+      49.018592
+     ],
+     [
+      12.090619,
+      49.018593
+     ],
+     [
+      12.090276,
+      49.018619
+     ],
+     [
+      12.089868,
+      49.018678
+     ],
+     [
+      12.089395,
+      49.018726
+     ],
+     [
+      12.089361,
+      49.018675
+     ],
+     [
+      12.089065,
+      49.01868
+     ],
+     [
+      12.088863,
+      49.018854
+     ],
+     [
+      12.088332,
+      49.018802
+     ],
+     [
+      12.0883717,
+      49.0186286
+     ]
+    ],
+    "distanceM": 586.6,
+    "durationS": 422.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      12.0883717,
+      49.0186286
+     ],
+     [
+      12.088332,
+      49.018802
+     ],
+     [
+      12.088863,
+      49.018854
+     ],
+     [
+      12.089065,
+      49.01868
+     ],
+     [
+      12.089361,
+      49.018675
+     ],
+     [
+      12.089318,
+      49.018619
+     ],
+     [
+      12.089186,
+      49.018339
+     ],
+     [
+      12.089094,
+      49.017937
+     ],
+     [
+      12.089077,
+      49.017697
+     ],
+     [
+      12.08905,
+      49.017302
+     ],
+     [
+      12.08909,
+      49.017238
+     ],
+     [
+      12.08975,
+      49.017255
+     ],
+     [
+      12.089915,
+      49.017245
+     ],
+     [
+      12.09023,
+      49.017073
+     ],
+     [
+      12.090488,
+      49.01692
+     ],
+     [
+      12.090664,
+      49.016806
+     ],
+     [
+      12.090697,
+      49.016777
+     ],
+     [
+      12.090829,
+      49.016775
+     ],
+     [
+      12.091182,
+      49.016771
+     ],
+     [
+      12.091228,
+      49.016748
+     ],
+     [
+      12.091262,
+      49.016019
+     ],
+     [
+      12.091305,
+      49.015762
+     ],
+     [
+      12.091878,
+      49.01596
+     ],
+     [
+      12.091963,
+      49.016181
+     ],
+     [
+      12.092738,
+      49.016117
+     ],
+     [
+      12.092932,
+      49.016107
+     ],
+     [
+      12.092912,
+      49.016054
+     ],
+     [
+      12.092905,
+      49.016038
+     ],
+     [
+      12.092829,
+      49.015815
+     ],
+     [
+      12.092786,
+      49.015695
+     ],
+     [
+      12.092774,
+      49.015661
+     ],
+     [
+      12.092759,
+      49.015617
+     ],
+     [
+      12.092626,
+      49.015632
+     ],
+     [
+      12.092541,
+      49.015668
+     ],
+     [
+      12.092488,
+      49.015739
+     ],
+     [
+      12.092411,
+      49.015717
+     ],
+     [
+      12.092307,
+      49.015332
+     ],
+     [
+      12.092777777,
+      49.015277777
+     ]
+    ],
+    "distanceM": 810.5,
+    "durationS": 583.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      12.092777777,
+      49.015277777
+     ],
+     [
+      12.092307,
+      49.015332
+     ],
+     [
+      12.092195,
+      49.014916
+     ],
+     [
+      12.092166,
+      49.014766
+     ],
+     [
+      12.092184,
+      49.01469
+     ],
+     [
+      12.092246,
+      49.014623
+     ],
+     [
+      12.092298,
+      49.014604
+     ],
+     [
+      12.092354,
+      49.014592
+     ],
+     [
+      12.092563,
+      49.014575
+     ],
+     [
+      12.092651,
+      49.014586
+     ],
+     [
+      12.092672,
+      49.014703
+     ],
+     [
+      12.093156,
+      49.014657
+     ],
+     [
+      12.0931496,
+      49.0146292
+     ]
+    ],
+    "distanceM": 160.4,
+    "durationS": 115.5,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "totals": {
+   "stops": 8,
+   "distanceM": 3848.6,
+   "walkMinutes": 46,
+   "visitMinutes": 150,
+   "tripMinutes": 256,
+   "entryFeesEur": 0,
+   "unverifiedFees": 7,
+   "foodEstimateEur": [
+    20,
+    35
+   ]
+  },
+  "strings": {
+   "hook": "Only have one day in Regensburg? Follow this route.",
+   "title": "Walking Route",
+   "subtitle": "",
+   "cta": "Save this itinerary for your next Germany trip.",
+   "start": "Start",
+   "stop": "Stop",
+   "walked": "Walked",
+   "minutes": "min",
+   "free": "Free entry",
+   "paid": "Entry",
+   "unknownEntry": "Check entry on site",
+   "visit": "Visit",
+   "summaryTitle": "Regensburg in one day",
+   "totalStops": "Stops",
+   "totalDistance": "Distance",
+   "walkingTime": "Walking time",
+   "tripDuration": "Total trip",
+   "budget": "Budget",
+   "photoSpots": "Best photo spots",
+   "routeOverview": "The complete route",
+   "day": "Day",
+   "feesNote": "Only verified entry fees.",
+   "foodNote": "Food: rough estimate."
+  },
+  "attribution": {
+   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+   "routing": "Routes: openrouteservice",
+   "photos": "Photos: Wikimedia Commons"
+  },
+  "targetSeconds": 75,
+  "generatedAt": "2026-12-24T08:46:34.529Z"
+ },
+ "research": {
+  "place": {
+   "name": "Regensburg",
+   "nameLocal": "Regensburg",
+   "displayName": "Regensburg, Bavaria, Germany",
+   "center": [
+    12.0974869,
+    49.0195333
+   ],
+   "bbox": [
+    12.0290745,
+    48.9667457,
+    12.1916078,
+    49.0764158
+   ],
+   "region": "Bavaria",
+   "state": "Bavaria",
+   "wikidata": "Q2978",
+   "osm": {
+    "type": "relation",
+    "id": 62411
+   },
+   "population": 151517
+  },
+  "centre": [
+   12.0974869,
+   49.0195333
+  ],
+  "displayName": "Regensburg",
+  "region": "Upper Palatinate · Bavaria",
+  "station": {
+   "name": "Regensburg Hauptbahnhof",
+   "coord": [
+    12.0997326,
+    49.0122056
+   ],
+   "osm": "node/2703868858",
+   "wikidata": "Q138888",
+   "usedAsStart": true,
+   "walkToCentreM": 831
+  },
+  "candidates": [
+   {
+    "key": "Q280268",
+    "name": "Dom Sankt Peter",
+    "kind": "church",
+    "score": 44,
+    "reasons": [
+     "kind:church",
+     "sitelinks:30"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q695095",
+    "name": "Steinerne Brücke",
+    "kind": "bridge",
+    "score": 40,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:18"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q315413",
+    "name": "Schottenkirche St. Jakob",
+    "kind": "church",
+    "score": 38,
+    "reasons": [
+     "kind:church",
+     "sitelinks:8"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q260633",
+    "name": "Benediktinerabtei St. Emmeram",
+    "kind": "church",
+    "score": 38,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:15"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q872592",
+    "name": "Schloss St. Emmeram",
+    "kind": "castle",
+    "score": 37,
+    "reasons": [
+     "kind:castle",
+     "sitelinks:8"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q28805444",
+    "name": "Stift zu Unserer Lieben Frau zur Alten Kapelle",
+    "kind": "church",
+    "score": 36.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:7"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q458092",
+    "name": "Kanonissenstift Obermünster, Regensburg",
+    "kind": "church",
+    "score": 33.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:9"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q457320",
+    "name": "Kanonissenstift Niedermünster, Regensburg",
+    "kind": "church",
+    "score": 33.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:9"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q439447",
+    "name": "Altes Rathaus",
+    "kind": "townhall",
+    "score": 33,
+    "reasons": [
+     "kind:townhall",
+     "sitelinks:6"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q18560073",
+    "name": "Goldenes Kreuz",
+    "kind": "castle",
+    "score": 28,
+    "reasons": [
+     "kind:castle",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q179573",
+    "name": "Historisches Museum",
+    "kind": "museum",
+    "score": 27.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1049798",
+    "name": "Castra Regina",
+    "kind": "historic",
+    "score": 27.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:7"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1544738",
+    "name": "Sankt Johann",
+    "kind": "church",
+    "score": 25.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q679796",
+    "name": "Goldener Turm",
+    "kind": "tower",
+    "score": 25.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1620922",
+    "name": "Historische Wurstkuchl",
+    "kind": "historic",
+    "score": 25.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:7"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1257533",
+    "name": "Dreieinigkeitskirche",
+    "kind": "church",
+    "score": 25,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1609618",
+    "name": "Staatstheater Regensburg",
+    "kind": "historic",
+    "score": 24.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41277872",
+    "name": "Baumburger Turm",
+    "kind": "historic",
+    "score": 23.5,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41276709",
+    "name": "Ehemaliges Velodrom des Simon Oberdorfer",
+    "kind": "historic",
+    "score": 23,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1981121",
+    "name": "Neupfarrkirche",
+    "kind": "church",
+    "score": 22.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:3"
+    ],
+    "selected": true
+   },
+   {
+    "key": "Q1237970",
+    "name": "Dominkanerkirche St. Blasius",
+    "kind": "church",
+    "score": 22.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1609301",
+    "name": "document Kepler",
+    "kind": "museum",
+    "score": 22.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2319616",
+    "name": "Karmelitenkirche Sankt Joseph",
+    "kind": "church",
+    "score": 22.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q14411376",
+    "name": "St. Ignaz",
+    "kind": "church",
+    "score": 22.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1709513",
+    "name": "Museum der Bayerischen Geschichte",
+    "kind": "museum",
+    "score": 22.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1240801",
+    "name": "Donau-Schiffahrts-Museum Regensburg",
+    "kind": "museum",
+    "score": 22.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1796150",
+    "name": "Königliche Villa",
+    "kind": "castle",
+    "score": 22,
+    "reasons": [
+     "kind:castle",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1536516",
+    "name": "Goliathhaus",
+    "kind": "historic",
+    "score": 22,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q18881595",
+    "name": "St. Rupert",
+    "kind": "church",
+    "score": 22,
+    "reasons": [
+     "kind:church",
+     "sitelinks:4"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1246833",
+    "name": "Altstadt von Regensburg mit Stadtamhof",
+    "kind": "historic",
+    "score": 22,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:6"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q996622",
+    "name": "Brückturm",
+    "kind": "tower",
+    "score": 21.5,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1410927",
+    "name": "St. Kassian",
+    "kind": "church",
+    "score": 21,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1685209",
+    "name": "St. Oswald",
+    "kind": "church",
+    "score": 21,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15114748",
+    "name": "Herz Jesu",
+    "kind": "church",
+    "score": 21,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15110337",
+    "name": "Emmeramer Tor",
+    "kind": "gate",
+    "score": 20.5,
+    "reasons": [
+     "kind:gate",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q866447",
+    "name": "Bismarckplatz (Regensburg)",
+    "kind": "square",
+    "score": 20.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q992510",
+    "name": "Heilig Kreuz",
+    "kind": "church",
+    "score": 20.4,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q873982",
+    "name": "Herzogspark",
+    "kind": "park",
+    "score": 20.2,
+    "reasons": [
+     "kind:park",
+     "sitelinks:5"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q31839122",
+    "name": "Alte Dechantei",
+    "kind": "historic",
+    "score": 20,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1717898",
+    "name": "Württembergisches Palais",
+    "kind": "historic",
+    "score": 19.6,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15124600",
+    "name": "Peterskirchlein",
+    "kind": "church",
+    "score": 19,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2323419",
+    "name": "Museum Sankt Ulrich",
+    "kind": "museum",
+    "score": 19,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129023",
+    "name": "Spitalkirche St. Katharinen",
+    "kind": "church",
+    "score": 19,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2034990",
+    "name": "Ostentor",
+    "kind": "gate",
+    "score": 19,
+    "reasons": [
+     "kind:gate",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2323806",
+    "name": "St. Ägidien",
+    "kind": "church",
+    "score": 19,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q768532",
+    "name": "Augustinerkloster Regensburg",
+    "kind": "church",
+    "score": 19,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1728819",
+    "name": "Kapuzinerkloster Regensburg",
+    "kind": "church",
+    "score": 19,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41279531",
+    "name": "Evangelischer Zentralfriedhof",
+    "kind": "historic",
+    "score": 18.9,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1749050",
+    "name": "St. Leonhard",
+    "kind": "church",
+    "score": 18.6,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1328893",
+    "name": "Kunstforum Ostdeutsche Galerie",
+    "kind": "museum",
+    "score": 18.6,
+    "reasons": [
+     "wikidata-only",
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q56190955",
+    "name": "Arnulfsplatz",
+    "kind": "square",
+    "score": 18.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q915442",
+    "name": "Haidplatz",
+    "kind": "square",
+    "score": 18.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15804364",
+    "name": "Dachauplatz",
+    "kind": "square",
+    "score": 18.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q55838899",
+    "name": "Alter Kornmarkt",
+    "kind": "square",
+    "score": 18.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q14411388",
+    "name": "Schloss Weichs",
+    "kind": "castle",
+    "score": 18.2,
+    "reasons": [
+     "kind:castle",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129264",
+    "name": "St. Cäcilia",
+    "kind": "church",
+    "score": 17.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2047089",
+    "name": "Palais Löschenkohl",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q18560078",
+    "name": "Thon-Dittmer-Palais",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41276288",
+    "name": "Jakobstor",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q58137427",
+    "name": "Anatomieturm",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41278026",
+    "name": "Ehemalige Gartenvilla des Bankiers Löschenkohl, dann Gaststätte Rosenwirtsgarten",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15934055",
+    "name": "Amberger Stadel",
+    "kind": "historic",
+    "score": 17.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2648535",
+    "name": "Allerheiligenkapelle",
+    "kind": "church",
+    "score": 17,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1447855",
+    "name": "Fürstliche Schatzkammer Thurn und Taxis",
+    "kind": "museum",
+    "score": 17,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1298681",
+    "name": "Justitiabrunnen",
+    "kind": "fountain",
+    "score": 17,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41278175",
+    "name": "Eiserner Steg",
+    "kind": "bridge",
+    "score": 17,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q67462664",
+    "name": "Domplatz",
+    "kind": "square",
+    "score": 17,
+    "reasons": [
+     "kind:square",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1981124",
+    "name": "Neupfarrplatz",
+    "kind": "square",
+    "score": 17,
+    "reasons": [
+     "wikidata-only",
+     "kind:square",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41268750",
+    "name": "Dampflokomotive der Walhallabahn",
+    "kind": "historic",
+    "score": 16.5,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129192",
+    "name": "St. Anton",
+    "kind": "church",
+    "score": 16.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15109877",
+    "name": "Dreifaltigkeitskirche",
+    "kind": "church",
+    "score": 16,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15056015",
+    "name": "Eselsturm",
+    "kind": "tower",
+    "score": 16,
+    "reasons": [
+     "kind:tower",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q98671561",
+    "name": "Sailerdenkmal",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41277048",
+    "name": "Wohn- und Geschäftshaus, 1663–1980 Elefantenapotheke",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15933281",
+    "name": "Neue Waag (Regensburg)",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15116499",
+    "name": "Keplerdenkmal",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15058835",
+    "name": "Predigtsäule",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41277337",
+    "name": "Ehemalige Alte Wache",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41277539",
+    "name": "Wohnhaus, ehemals Ehrenfelser Hof des Klosters Rott",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1433060",
+    "name": "Albertus-Magnus-Gymnasium Regensburg",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q18589579",
+    "name": "Präsidialpalais",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41271120",
+    "name": "Fürst-Anselm-Allee",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41276930",
+    "name": "Erhardikapelle",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41277989",
+    "name": "Stadel für das Braune Brauhaus",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41278104",
+    "name": "Maria-Schnee-Kapelle (Regensburg)",
+    "kind": "historic",
+    "score": 16,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1450359",
+    "name": "Minoritenkirche",
+    "kind": "museum",
+    "score": 15.5,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2320484",
+    "name": "St. Andreas",
+    "kind": "church",
+    "score": 15.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129837",
+    "name": "Sankt Theresia",
+    "kind": "church",
+    "score": 15.4,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1553375",
+    "name": "Justizvollzugsanstalt Regensburg",
+    "kind": "historic",
+    "score": 14.8,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q14859021",
+    "name": "St.-Nikolaus-Kapelle",
+    "kind": "church",
+    "score": 14.3,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2106123",
+    "name": "Posthof (Regensburg)",
+    "kind": "historic",
+    "score": 14,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1775941",
+    "name": "Kloster Sankt Fidelis",
+    "kind": "church",
+    "score": 13.7,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41276678",
+    "name": "Brunnen am Wiedfang",
+    "kind": "fountain",
+    "score": 13.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141504799",
+    "name": "Römerrastplatz",
+    "kind": "square",
+    "score": 13.5,
+    "reasons": [
+     "kind:square",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129905",
+    "name": "St. Wolfgang",
+    "kind": "church",
+    "score": 13.1,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1233978",
+    "name": "document Niedermünster",
+    "kind": "historic",
+    "score": 13,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q41278236",
+    "name": "Maunzsche Gartenbehausung",
+    "kind": "historic",
+    "score": 13,
+    "reasons": [
+     "kind:historic",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q17481954",
+    "name": "Eiserne Brücke",
+    "kind": "bridge",
+    "score": 13,
+    "reasons": [
+     "kind:bridge",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1777013",
+    "name": "Kneitinger",
+    "kind": "historic",
+    "score": 12.5,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:3"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q16715686",
+    "name": "Maria-Schutz-Kirche",
+    "kind": "church",
+    "score": 12.3,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1313170",
+    "name": "Kloster Mittelmünster, Regensburg",
+    "kind": "church",
+    "score": 12,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15116976",
+    "name": "Klarissenkloster St. Maria Magdalena, Regensburg",
+    "kind": "church",
+    "score": 12,
+    "reasons": [
+     "wikidata-only",
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129616",
+    "name": "St. Matthäus",
+    "kind": "church",
+    "score": 11.5,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1715748",
+    "name": "Jüdische Friedhöfe in Regensburg",
+    "kind": "historic",
+    "score": 11,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q18589626",
+    "name": "Dörnbergpalais",
+    "kind": "historic",
+    "score": 10.9,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q18521549",
+    "name": "Salettl Kumpfmühler-Straße 56",
+    "kind": "historic",
+    "score": 10.9,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q137808297",
+    "name": "Neuapostolische Kirche",
+    "kind": "church",
+    "score": 10.7,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q99519735",
+    "name": "Ägidienplatz",
+    "kind": "square",
+    "score": 10.5,
+    "reasons": [
+     "kind:square",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1271305",
+    "name": "Dörnbergpark",
+    "kind": "park",
+    "score": 10.3,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141535525",
+    "name": "Albrecht-Altdorfer-Brunnen",
+    "kind": "fountain",
+    "score": 9.5,
+    "reasons": [
+     "kind:fountain",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/93944034",
+    "name": "Kreuzgang Sankt Emmeram",
+    "kind": "castle",
+    "score": 8,
+    "reasons": [
+     "kind:castle"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q29573093",
+    "name": "Heiliger Geist",
+    "kind": "church",
+    "score": 7.6,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15062093",
+    "name": "Zantkreuz",
+    "kind": "historic",
+    "score": 7.6,
+    "reasons": [
+     "wikidata-only",
+     "kind:historic",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141511218",
+    "name": "Goldener Waller",
+    "kind": "artwork",
+    "score": 7.5,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q18844851",
+    "name": "Misrach",
+    "kind": "monument",
+    "score": 7.5,
+    "reasons": [
+     "kind:monument",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q1912009",
+    "name": "Max-Buchhauser-Garten",
+    "kind": "park",
+    "score": 7.3,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129170",
+    "name": "St. Albertus Magnus",
+    "kind": "church",
+    "score": 7.1,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q76629224",
+    "name": "document Schnupftabakfabrik",
+    "kind": "museum",
+    "score": 7,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9052714001",
+    "name": "Apollonias Garten",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9864339053",
+    "name": "Bio-Donaumarkt",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/112765925",
+    "name": "Krauterermarkt",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q76629243",
+    "name": "Museum Obermünster",
+    "kind": "museum",
+    "score": 7,
+    "reasons": [
+     "kind:museum",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/660300618",
+    "name": "Schwanenplatz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1381844258",
+    "name": "Jesuitenplatz",
+    "kind": "square",
+    "score": 7,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q2327767",
+    "name": "Stadtpark",
+    "kind": "park",
+    "score": 6.9,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q15129720",
+    "name": "St. Paul",
+    "kind": "church",
+    "score": 6.9,
+    "reasons": [
+     "kind:church",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141499024",
+    "name": "Cumulus",
+    "kind": "artwork",
+    "score": 6.1,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141501641",
+    "name": "Stahl I",
+    "kind": "artwork",
+    "score": 6,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:0"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/29184227",
+    "name": "Dultplatz",
+    "kind": "square",
+    "score": 6,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141490158",
+    "name": "Villapark",
+    "kind": "park",
+    "score": 5.4,
+    "reasons": [
+     "kind:park",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141534864",
+    "name": "Großer Kopf, lauschend",
+    "kind": "artwork",
+    "score": 5.3,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141533354",
+    "name": "Bedrohter II",
+    "kind": "artwork",
+    "score": 5.1,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/10967559251",
+    "name": "Nordturm",
+    "kind": "viewpoint",
+    "score": 5,
+    "reasons": [
+     "kind:viewpoint"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/29185967",
+    "name": "Grieser Spitz",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/42335125",
+    "name": "Fürst-Anselm-Park",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/60196371",
+    "name": "Jahninsel",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/113797230",
+    "name": "Horst-Bergschneider-Allee",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/252724387",
+    "name": "Fürst-Anselm-Park",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/298860646",
+    "name": "David-Hof",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/315553790",
+    "name": "Transitiontown Gemeinschaftsgarten",
+    "kind": "park",
+    "score": 4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141501510",
+    "name": "Rettet Luzy",
+    "kind": "artwork",
+    "score": 3.3,
+    "reasons": [
+     "kind:artwork",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/13046580713",
+    "name": "Kreuzkapelle im Bach",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1056079421",
+    "name": "Rathausturm",
+    "kind": "attraction",
+    "score": 3,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "relation/19062475",
+    "name": "Neues Rathaus",
+    "kind": "townhall",
+    "score": 3,
+    "reasons": [
+     "kind:townhall"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/4552605714",
+    "name": "Kumpfmühler Wochenmarkt",
+    "kind": "square",
+    "score": 2.5,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/13411088802",
+    "name": "Pappelallee",
+    "kind": "attraction",
+    "score": 2.4,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/238117661",
+    "name": "Rosarium",
+    "kind": "park",
+    "score": 2.3,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/4643043438",
+    "name": "Dreifaltigkeitsberg",
+    "kind": "viewpoint",
+    "score": 2.2,
+    "reasons": [
+     "kind:viewpoint"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1290145667",
+    "name": "Römermauer (Castra Regina)",
+    "kind": "historic",
+    "score": 2,
+    "reasons": [
+     "kind:historic"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q135703666",
+    "name": "Charlotte-Brandis-Park",
+    "kind": "park",
+    "score": 2,
+    "reasons": [
+     "kind:park",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/385928679",
+    "name": "Renaissancegarten",
+    "kind": "park",
+    "score": 2,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/835672954",
+    "name": "Historischer Hafenkran",
+    "kind": "attraction",
+    "score": 1.6,
+    "reasons": [
+     "kind:attraction"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/677066953",
+    "name": "Regensburger Bauernmarkt",
+    "kind": "square",
+    "score": 1.5,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/398741209",
+    "name": "Rosengarten",
+    "kind": "park",
+    "score": 1.2,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1262262102",
+    "name": "Reichstagsmuseum",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/5366395904",
+    "name": "Diözesanzentrum Obermünster",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/6698830256",
+    "name": "Städtische Galerie im Leeren Beutel",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/6838438669",
+    "name": "Golfmuseum Regensburg",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9033036199",
+    "name": "Galerie Bild & Rahmen",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9105199814",
+    "name": "Kunstkontor Westnerwacht",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9105247723",
+    "name": "Glas 49",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9230170418",
+    "name": "Kuss Künsterlhaus",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9236058934",
+    "name": "Kunstkabinett Galerie Lesmeister",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9376629018",
+    "name": "Art Trafik",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/10047150520",
+    "name": "Ausstellungsraum Neuer Kunstverein Regensburg",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/10832230205",
+    "name": "Dackelmuseum",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/99948244",
+    "name": "Hauskapelle Herz-Jesu",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/100526105",
+    "name": "Campanile der Stiftskirche Obermünster",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/111409636",
+    "name": "Herzogstor",
+    "kind": "gate",
+    "score": 1,
+    "reasons": [
+     "kind:gate"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/320020247",
+    "name": "Schiffsdurchzug",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/330074242",
+    "name": "document Neupfarrplatz",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/374150758",
+    "name": "Sankt Klara",
+    "kind": "church",
+    "score": 1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/433452878",
+    "name": "Thurn und Taxis Schlossmuseum und Marstallmuseum",
+    "kind": "museum",
+    "score": 1,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1378292547",
+    "name": "Pylonentor",
+    "kind": "gate",
+    "score": 1,
+    "reasons": [
+     "kind:gate"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/59785222",
+    "name": "Inselpark",
+    "kind": "park",
+    "score": 0.9,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/355301470",
+    "name": "Biergarten Eisbuckel",
+    "kind": "park",
+    "score": 0.4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1064258705",
+    "name": "Park in Gelb",
+    "kind": "park",
+    "score": 0.3,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/463173528",
+    "name": "Quartiersplatz",
+    "kind": "square",
+    "score": -0.1,
+    "reasons": [
+     "kind:square"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q141490757",
+    "name": "Ostpark",
+    "kind": "park",
+    "score": -0.5,
+    "reasons": [
+     "kind:park",
+     "sitelinks:1"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/11247513590",
+    "name": "Walhalla of Whisky",
+    "kind": "museum",
+    "score": -0.9,
+    "reasons": [
+     "kind:museum"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/232359567",
+    "name": "Karl-Bauer-Park",
+    "kind": "park",
+    "score": -1.4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/134103700",
+    "name": "Kapelle",
+    "kind": "church",
+    "score": -1.5,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/89202951",
+    "name": "Aussegnungshalle",
+    "kind": "church",
+    "score": -2.1,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/113743716",
+    "name": "St. Josef",
+    "kind": "church",
+    "score": -2.9,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1256150290",
+    "name": "Viereimerbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1291329966",
+    "name": "City's Garden",
+    "kind": "market",
+    "score": -3,
+    "reasons": [
+     "kind:market"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1695198084",
+    "name": "Gänsepredigt-Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1699962910",
+    "name": "Erhardibrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1719750003",
+    "name": "Wandbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1731073861",
+    "name": "Abstrakter Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1735078606",
+    "name": "Röhrenbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1735080457",
+    "name": "Albrecht-Altdorfer-Kugel",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1752427305",
+    "name": "Fortitudobrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1786532320",
+    "name": "Albrecht-Altdorfer-Brunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9088098573",
+    "name": "Brunnen am Sankt-Katharinen-Platz",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/334371834",
+    "name": "Lebensbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1244832338",
+    "name": "Reichsstadtbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/1382652230",
+    "name": "Adlerbrunnen",
+    "kind": "fountain",
+    "score": -3,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/7613166920",
+    "name": "Interkultureller Garten Regensburg",
+    "kind": "park",
+    "score": -3.4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1703143947",
+    "name": "Löwenbrunnen",
+    "kind": "fountain",
+    "score": -3.7,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "Q56251829",
+    "name": "Donaupark",
+    "kind": "park",
+    "score": -3.7,
+    "reasons": [
+     "kind:park",
+     "sitelinks:2"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/764396241",
+    "name": "Adventgemeinde Regensburg",
+    "kind": "church",
+    "score": -3.8,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "relation/13135617",
+    "name": "Brixen-Park",
+    "kind": "park",
+    "score": -3.9,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1701761273",
+    "name": "Stobäusbrunnen",
+    "kind": "fountain",
+    "score": -4.4,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/172864365",
+    "name": "Albert-Schweitzer-Park",
+    "kind": "park",
+    "score": -4.5,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1695198082",
+    "name": "Fußwaschende",
+    "kind": "fountain",
+    "score": -4.8,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/8559647554",
+    "name": "Renaissancebrunnen",
+    "kind": "fountain",
+    "score": -5,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/365881111",
+    "name": "As-Siddiq-Moschee - Islamisch Arabischer Kulturverein e.V.",
+    "kind": "church",
+    "score": -5.3,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/161333567",
+    "name": "Kneitinger Weiher",
+    "kind": "park",
+    "score": -5.4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1723332644",
+    "name": "Spiralbrunnen",
+    "kind": "fountain",
+    "score": -5.8,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/9803764316",
+    "name": "Russlanddeutsche",
+    "kind": "monument",
+    "score": -6.1,
+    "reasons": [
+     "kind:monument"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/31107045",
+    "name": "Tempepark",
+    "kind": "park",
+    "score": -6.3,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/23632361",
+    "name": "Königswiesener Park",
+    "kind": "park",
+    "score": -6.4,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/114191684",
+    "name": "St. Lukas",
+    "kind": "church",
+    "score": -8,
+    "reasons": [
+     "kind:church"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/1701761195",
+    "name": "Klinkersteinbrunnen",
+    "kind": "fountain",
+    "score": -8.6,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "node/12944436166",
+    "name": "Brunnen",
+    "kind": "fountain",
+    "score": -8.6,
+    "reasons": [
+     "kind:fountain"
+    ],
+    "selected": false
+   },
+   {
+    "key": "relation/7575715",
+    "name": "Winzerer Höhen",
+    "kind": "park",
+    "score": -9,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   },
+   {
+    "key": "way/23955024",
+    "name": "Ziegetsdorfer Park",
+    "kind": "park",
+    "score": -9.7,
+    "reasons": [
+     "kind:park"
+    ],
+    "selected": false
+   }
+  ],
+  "stops": [
+   {
+    "id": "Q138888",
+    "number": 0,
+    "kind": "start",
+    "name": "Regensburg Hauptbahnhof",
+    "coord": [
+     12.0997326,
+     49.0122056
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 2703868858
+    }
+   },
+   {
+    "id": "Q28805444",
+    "number": 1,
+    "kind": "sight",
+    "name": "Alte Kapelle",
+    "localName": "Stift zu Unserer Lieben Frau zur Alten Kapelle",
+    "coord": [
+     12.1000708,
+     49.018369
+    ],
+    "category": "Church · 1002",
+    "fact": "The oldest church in Regensburg, and one of Bavaria's most important Rococo churches.",
+    "factSource": {
+     "label": "Wikipedia (de): Stiftskirche zur Alten Kapelle",
+     "url": "https://de.wikipedia.org/wiki/Stiftskirche_zur_Alten_Kapelle",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "It is the oldest church in the city.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 93484006
+    },
+    "wikidata": "Q28805444",
+    "photo": {
+     "file": "episodes/regensburg/photos/01.jpg",
+     "title": "File:Zu Unserer Lieben Frau zur Alten Kapelle von Norden.JPG",
+     "artist": "The original uploader was DALIBRI at German Wikipedia.",
+     "license": "CC BY-SA 2.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zu_Unserer_Lieben_Frau_zur_Alten_Kapelle_von_Norden.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q280268",
+    "number": 2,
+    "kind": "sight",
+    "name": "Regensburg Cathedral",
+    "localName": "Dom Sankt Peter",
+    "coord": [
+     12.0983453,
+     49.0194716
+    ],
+    "category": "Church · 1520",
+    "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
+    "factSource": {
+     "label": "Wikipedia (de): Regensburger Dom",
+     "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Construction of this Gothic landmark began in 1275.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 39962246
+    },
+    "wikidata": "Q280268",
+    "photo": {
+     "file": "episodes/regensburg/photos/02.jpg",
+     "title": "File:Regensburger Dom St. Peter 1450 - 1869 im gotischen Stil Ansicht Westfassade - Fotos Wolfgang Pehlemann IMG 0240.jpg",
+     "artist": "Wolfgang Pehlemann",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburger_Dom_St._Peter_1450_-_1869_im_gotischen_Stil_Ansicht_Westfassade_-_Fotos_Wolfgang_Pehlemann_IMG_0240.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1847
+    }
+   },
+   {
+    "id": "Q695095",
+    "number": 3,
+    "kind": "sight",
+    "name": "Stone Bridge",
+    "localName": "Steinerne Brücke",
+    "coord": [
+     12.0971666,
+     49.0226178
+    ],
+    "category": "Bridge",
+    "fact": "Built in the 12th century. For more than 800 years, until the 1930s, it was the city's only bridge across the Danube.",
+    "factSource": {
+     "label": "Wikipedia (en): Stone Bridge (Regensburg)",
+     "url": "https://en.wikipedia.org/wiki/Stone_Bridge_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "For over 800 years, it was the city's only bridge across the Danube.",
+    "visitMinutes": 5,
+    "entry": {
+     "status": "free",
+     "note": "Public outdoor space"
+    },
+    "openingHours": "24/7",
+    "openingHoursSource": {
+     "label": "OpenStreetMap opening_hours",
+     "url": "https://www.openstreetmap.org/way/122082110",
+     "retrieved": "2026-12-24"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "way",
+     "id": 122082110
+    },
+    "wikidata": "Q695095",
+    "photo": {
+     "file": "episodes/regensburg/photos/03.jpg",
+     "title": "File:Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg",
+     "artist": "Jakub Hałun",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_Cathedral_and_Stone_Bridge,_Germany,_20250430_1809_8235.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 855
+    }
+   },
+   {
+    "id": "Q439447",
+    "number": 4,
+    "kind": "sight",
+    "name": "Old Town Hall",
+    "localName": "Altes Rathaus",
+    "coord": [
+     12.0945628,
+     49.0203571
+    ],
+    "category": "Historic Town Hall",
+    "fact": "Its Imperial Hall was the meeting place of the envoys to the Perpetual Imperial Diet of the Holy Roman Empire.",
+    "factSource": {
+     "label": "Wikipedia (de): Altes Rathaus (Regensburg)",
+     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Envoys of the Holy Roman Empire once met here.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "relation",
+     "id": 19064789
+    },
+    "wikidata": "Q439447",
+    "photo": {
+     "file": "episodes/regensburg/photos/04.jpg",
+     "title": "File:2018 Altes Rathaus 1.jpg",
+     "artist": "Bärwinkel,Klaus",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Altes_Rathaus_1.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q1981121",
+    "number": 5,
+    "kind": "sight",
+    "name": "Neupfarrkirche",
+    "localName": "Neupfarrkirche",
+    "coord": [
+     12.0963412,
+     49.0183405
+    ],
+    "category": "Church",
+    "fact": "Planned as a Catholic pilgrimage church and begun after the destruction of the Jewish quarter in 1519. It later became a Protestant church.",
+    "factSource": {
+     "label": "Wikipedia (de): Neupfarrkirche (Regensburg)",
+     "url": "https://de.wikipedia.org/wiki/Neupfarrkirche_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Building began after the Jewish quarter was destroyed in 1519.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 31663142
+    },
+    "wikidata": "Q1981121",
+    "photo": {
+     "file": "episodes/regensburg/photos/05.jpg",
+     "title": "File:Regensburg Neupfarrplatz 06 2006.jpg",
+     "artist": "No machine-readable author provided. Grizurgbg assumed (b…",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_Neupfarrplatz_06_2006.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1396
+    }
+   },
+   {
+    "id": "Q315413",
+    "number": 6,
+    "kind": "sight",
+    "name": "St. James's Church",
+    "localName": "Schottenkirche St. Jakob",
+    "coord": [
+     12.0883717,
+     49.0186286
+    ],
+    "category": "Church",
+    "fact": "A major Romanesque church, famous for the mysterious carved figures of its 12th-century north portal.",
+    "factSource": {
+     "label": "Wikipedia (de): St. Jakob (Regensburg)",
+     "url": "https://de.wikipedia.org/wiki/St._Jakob_(Regensburg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Its 12th-century portal is famous for mysterious carved figures.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "osm": {
+     "type": "way",
+     "id": 31663143
+    },
+    "wikidata": "Q315413",
+    "photo": {
+     "file": "episodes/regensburg/photos/06.jpg",
+     "title": "File:Schottenportal RB.jpg",
+     "artist": "Richard Bartz",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schottenportal_RB.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 823
+    }
+   },
+   {
+    "id": "Q260633",
+    "number": 7,
+    "kind": "sight",
+    "name": "St. Emmeram's Abbey",
+    "localName": "Benediktinerabtei St. Emmeram",
+    "coord": [
+     12.092777777,
+     49.015277777
+    ],
+    "category": "Church · 1295",
+    "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
+    "factSource": {
+     "label": "Wikipedia (en): Saint Emmeram's Abbey",
+     "url": "https://en.wikipedia.org/wiki/Saint_Emmeram%27s_Abbey",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This former monastery was founded around the year 739.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q260633"
+   },
+   {
+    "id": "Q872592",
+    "number": 8,
+    "kind": "sight",
+    "name": "St. Emmeram's Palace",
+    "localName": "Schloss St. Emmeram",
+    "coord": [
+     12.0931496,
+     49.0146292
+    ],
+    "category": "Castle",
+    "visitMinutes": 60,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "osm": {
+     "type": "way",
+     "id": 93944030
+    },
+    "wikidata": "Q872592"
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      12.0997326,
+      49.0122056
+     ],
+     [
+      12.099703,
+      49.012206
+     ],
+     [
+      12.099702,
+      49.012236
+     ],
+     [
+      12.099701,
+      49.012344
+     ],
+     [
+      12.099702,
+      49.012356
+     ],
+     [
+      12.099702,
+      49.012459
+     ],
+     [
+      12.099702,
+      49.012547
+     ],
+     [
+      12.099701,
+      49.012609
+     ],
+     [
+      12.099707,
+      49.012639
+     ],
+     [
+      12.099714,
+      49.01268
+     ],
+     [
+      12.099572,
+      49.012678
+     ],
+     [
+      12.099577,
+      49.0127
+     ],
+     [
+      12.099694,
+      49.013354
+     ],
+     [
+      12.099692,
+      49.013446
+     ],
+     [
+      12.0997,
+      49.013499
+     ],
+     [
+      12.099727,
+      49.013553
+     ],
+     [
+      12.09986,
+      49.01434
+     ],
+     [
+      12.099874,
+      49.014423
+     ],
+     [
+      12.0999,
+      49.014555
+     ],
+     [
+      12.100037,
+      49.014568
+     ],
+     [
+      12.100061,
+      49.014687
+     ],
+     [
+      12.100154,
+      49.015177
+     ],
+     [
+      12.100209,
+      49.015503
+     ],
+     [
+      12.100383,
+      49.016504
+     ],
+     [
+      12.100387,
+      49.016525
+     ],
+     [
+      12.100392,
+      49.016556
+     ],
+     [
+      12.100458,
+      49.016956
+     ],
+     [
+      12.100604,
+      49.017814
+     ],
+     [
+      12.100609,
+      49.017849
+     ],
+     [
+      12.10061,
+      49.017897
+     ],
+     [
+      12.100627,
+      49.018241
+     ],
+     [
+      12.100615,
+      49.018425
+     ],
+     [
+      12.100603,
+      49.01851
+     ],
+     [
+      12.100533,
+      49.018512
+     ],
+     [
+      12.100081,
+      49.018525
+     ],
+     [
+      12.1000708,
+      49.018369
+     ]
+    ],
+    "distanceM": 762.3,
+    "durationS": 548.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      12.1000708,
+      49.018369
+     ],
+     [
+      12.100081,
+      49.018525
+     ],
+     [
+      12.099715,
+      49.018535
+     ],
+     [
+      12.099727,
+      49.018594
+     ],
+     [
+      12.099754,
+      49.018689
+     ],
+     [
+      12.09983,
+      49.018955
+     ],
+     [
+      12.099756,
+      49.018967
+     ],
+     [
+      12.099606,
+      49.018991
+     ],
+     [
+      12.099256,
+      49.018964
+     ],
+     [
+      12.099145,
+      49.018968
+     ],
+     [
+      12.099034,
+      49.018972
+     ],
+     [
+      12.098979,
+      49.018975
+     ],
+     [
+      12.098905,
+      49.018978
+     ],
+     [
+      12.098799,
+      49.018953
+     ],
+     [
+      12.098687,
+      49.018956
+     ],
+     [
+      12.098527,
+      49.018961
+     ],
+     [
+      12.098454,
+      49.018963
+     ],
+     [
+      12.098458,
+      49.019114
+     ],
+     [
+      12.098459,
+      49.019233
+     ],
+     [
+      12.09846,
+      49.019265
+     ],
+     [
+      12.098458,
+      49.019288
+     ],
+     [
+      12.098457,
+      49.019305
+     ],
+     [
+      12.0983453,
+      49.0194716
+     ]
+    ],
+    "distanceM": 213.8,
+    "durationS": 154,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      12.0983453,
+      49.0194716
+     ],
+     [
+      12.098457,
+      49.019305
+     ],
+     [
+      12.098458,
+      49.019288
+     ],
+     [
+      12.09846,
+      49.019265
+     ],
+     [
+      12.098459,
+      49.019233
+     ],
+     [
+      12.098082,
+      49.019238
+     ],
+     [
+      12.098081,
+      49.019154
+     ],
+     [
+      12.097974,
+      49.019161
+     ],
+     [
+      12.097766,
+      49.019188
+     ],
+     [
+      12.097627,
+      49.019249
+     ],
+     [
+      12.097165,
+      49.019493
+     ],
+     [
+      12.097186,
+      49.019579
+     ],
+     [
+      12.09721,
+      49.0197
+     ],
+     [
+      12.097272,
+      49.019684
+     ],
+     [
+      12.097353,
+      49.01998
+     ],
+     [
+      12.097411,
+      49.020189
+     ],
+     [
+      12.09733,
+      49.020202
+     ],
+     [
+      12.097335,
+      49.020242
+     ],
+     [
+      12.097064,
+      49.020255
+     ],
+     [
+      12.097195,
+      49.020901
+     ],
+     [
+      12.096908,
+      49.020951
+     ],
+     [
+      12.096943,
+      49.021188
+     ],
+     [
+      12.096959,
+      49.021243
+     ],
+     [
+      12.097074,
+      49.021415
+     ],
+     [
+      12.097195,
+      49.022193
+     ],
+     [
+      12.097238,
+      49.022615
+     ],
+     [
+      12.0971666,
+      49.0226178
+     ]
+    ],
+    "distanceM": 520.9,
+    "durationS": 375.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      12.0971666,
+      49.0226178
+     ],
+     [
+      12.097238,
+      49.022615
+     ],
+     [
+      12.097195,
+      49.022193
+     ],
+     [
+      12.097074,
+      49.021415
+     ],
+     [
+      12.096959,
+      49.021243
+     ],
+     [
+      12.096943,
+      49.021188
+     ],
+     [
+      12.096908,
+      49.020951
+     ],
+     [
+      12.096501,
+      49.021001
+     ],
+     [
+      12.096437,
+      49.021008
+     ],
+     [
+      12.095829,
+      49.021062
+     ],
+     [
+      12.095565,
+      49.021052
+     ],
+     [
+      12.095383,
+      49.021046
+     ],
+     [
+      12.094898,
+      49.02106
+     ],
+     [
+      12.094763,
+      49.021061
+     ],
+     [
+      12.094637,
+      49.020777
+     ],
+     [
+      12.094481,
+      49.020702
+     ],
+     [
+      12.094399,
+      49.020639
+     ],
+     [
+      12.094374,
+      49.020543
+     ],
+     [
+      12.094344,
+      49.020418
+     ],
+     [
+      12.094488,
+      49.020394
+     ],
+     [
+      12.094484,
+      49.020362
+     ],
+     [
+      12.0945628,
+      49.0203571
+     ]
+    ],
+    "distanceM": 440.8,
+    "durationS": 317.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      12.0945628,
+      49.0203571
+     ],
+     [
+      12.094484,
+      49.020362
+     ],
+     [
+      12.094482,
+      49.020345
+     ],
+     [
+      12.094473,
+      49.020285
+     ],
+     [
+      12.094706,
+      49.020255
+     ],
+     [
+      12.094757,
+      49.020252
+     ],
+     [
+      12.09476,
+      49.020209
+     ],
+     [
+      12.095051,
+      49.020227
+     ],
+     [
+      12.095044,
+      49.020171
+     ],
+     [
+      12.095071,
+      49.020173
+     ],
+     [
+      12.095043,
+      49.020013
+     ],
+     [
+      12.095516,
+      49.019998
+     ],
+     [
+      12.095513,
+      49.019819
+     ],
+     [
+      12.096298,
+      49.019745
+     ],
+     [
+      12.09595,
+      49.018987
+     ],
+     [
+      12.095953,
+      49.018782
+     ],
+     [
+      12.095965,
+      49.01872
+     ],
+     [
+      12.096026,
+      49.018403
+     ],
+     [
+      12.096022,
+      49.01835
+     ],
+     [
+      12.0963412,
+      49.0183405
+     ]
+    ],
+    "distanceM": 353.3,
+    "durationS": 254.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      12.0963412,
+      49.0183405
+     ],
+     [
+      12.096022,
+      49.01835
+     ],
+     [
+      12.096026,
+      49.018403
+     ],
+     [
+      12.095369,
+      49.018343
+     ],
+     [
+      12.095357,
+      49.018323
+     ],
+     [
+      12.095134,
+      49.018345
+     ],
+     [
+      12.094825,
+      49.018351
+     ],
+     [
+      12.094245,
+      49.018366
+     ],
+     [
+      12.094094,
+      49.01837
+     ],
+     [
+      12.09365,
+      49.018473
+     ],
+     [
+      12.093295,
+      49.018499
+     ],
+     [
+      12.093249,
+      49.018502
+     ],
+     [
+      12.093017,
+      49.018523
+     ],
+     [
+      12.092582,
+      49.018542
+     ],
+     [
+      12.092447,
+      49.018548
+     ],
+     [
+      12.091427,
+      49.018591
+     ],
+     [
+      12.090917,
+      49.018592
+     ],
+     [
+      12.090619,
+      49.018593
+     ],
+     [
+      12.090276,
+      49.018619
+     ],
+     [
+      12.089868,
+      49.018678
+     ],
+     [
+      12.089395,
+      49.018726
+     ],
+     [
+      12.089361,
+      49.018675
+     ],
+     [
+      12.089065,
+      49.01868
+     ],
+     [
+      12.088863,
+      49.018854
+     ],
+     [
+      12.088332,
+      49.018802
+     ],
+     [
+      12.0883717,
+      49.0186286
+     ]
+    ],
+    "distanceM": 586.6,
+    "durationS": 422.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      12.0883717,
+      49.0186286
+     ],
+     [
+      12.088332,
+      49.018802
+     ],
+     [
+      12.088863,
+      49.018854
+     ],
+     [
+      12.089065,
+      49.01868
+     ],
+     [
+      12.089361,
+      49.018675
+     ],
+     [
+      12.089318,
+      49.018619
+     ],
+     [
+      12.089186,
+      49.018339
+     ],
+     [
+      12.089094,
+      49.017937
+     ],
+     [
+      12.089077,
+      49.017697
+     ],
+     [
+      12.08905,
+      49.017302
+     ],
+     [
+      12.08909,
+      49.017238
+     ],
+     [
+      12.08975,
+      49.017255
+     ],
+     [
+      12.089915,
+      49.017245
+     ],
+     [
+      12.09023,
+      49.017073
+     ],
+     [
+      12.090488,
+      49.01692
+     ],
+     [
+      12.090664,
+      49.016806
+     ],
+     [
+      12.090697,
+      49.016777
+     ],
+     [
+      12.090829,
+      49.016775
+     ],
+     [
+      12.091182,
+      49.016771
+     ],
+     [
+      12.091228,
+      49.016748
+     ],
+     [
+      12.091262,
+      49.016019
+     ],
+     [
+      12.091305,
+      49.015762
+     ],
+     [
+      12.091878,
+      49.01596
+     ],
+     [
+      12.091963,
+      49.016181
+     ],
+     [
+      12.092738,
+      49.016117
+     ],
+     [
+      12.092932,
+      49.016107
+     ],
+     [
+      12.092912,
+      49.016054
+     ],
+     [
+      12.092905,
+      49.016038
+     ],
+     [
+      12.092829,
+      49.015815
+     ],
+     [
+      12.092786,
+      49.015695
+     ],
+     [
+      12.092774,
+      49.015661
+     ],
+     [
+      12.092759,
+      49.015617
+     ],
+     [
+      12.092626,
+      49.015632
+     ],
+     [
+      12.092541,
+      49.015668
+     ],
+     [
+      12.092488,
+      49.015739
+     ],
+     [
+      12.092411,
+      49.015717
+     ],
+     [
+      12.092307,
+      49.015332
+     ],
+     [
+      12.092777777,
+      49.015277777
+     ]
+    ],
+    "distanceM": 810.5,
+    "durationS": 583.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      12.092777777,
+      49.015277777
+     ],
+     [
+      12.092307,
+      49.015332
+     ],
+     [
+      12.092195,
+      49.014916
+     ],
+     [
+      12.092166,
+      49.014766
+     ],
+     [
+      12.092184,
+      49.01469
+     ],
+     [
+      12.092246,
+      49.014623
+     ],
+     [
+      12.092298,
+      49.014604
+     ],
+     [
+      12.092354,
+      49.014592
+     ],
+     [
+      12.092563,
+      49.014575
+     ],
+     [
+      12.092651,
+      49.014586
+     ],
+     [
+      12.092672,
+      49.014703
+     ],
+     [
+      12.093156,
+      49.014657
+     ],
+     [
+      12.0931496,
+      49.0146292
+     ]
+    ],
+    "distanceM": 160.4,
+    "durationS": 115.5,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "food": [
+   {
+    "name": "Hofbräuhaus",
+    "coord": [
+     12.0944549,
+     49.0199783
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 09:00-01:00",
+    "website": "http://www.hofbraeuhaus-regensburg.de",
+    "osmUrl": "https://www.openstreetmap.org/node/1266354921",
+    "nearStop": "Old Town Hall"
+   },
+   {
+    "name": "Gänsbauer",
+    "coord": [
+     12.0940483,
+     49.0213801
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Mo-Sa 18:00-01:00",
+    "website": "https://www.gaensbauer.de/",
+    "osmUrl": "https://www.openstreetmap.org/relation/4451876",
+    "nearStop": "Old Town Hall"
+   },
+   {
+    "name": "Das Degginger",
+    "coord": [
+     12.0955982,
+     49.0191822
+    ],
+    "amenity": "cafe",
+    "cuisine": "international;regional;burger;german",
+    "openingHours": "Tu-We 11:30-22:00; Th-Sa 11:30-24:00; Mo-Su \"bei Bedarf\"",
+    "website": "https://www.regensburg.de/degginger",
+    "osmUrl": "https://www.openstreetmap.org/node/5149968790",
+    "nearStop": "Old Town Hall"
+   },
+   {
+    "name": "Roter Hahn",
+    "coord": [
+     12.0933826,
+     49.0188468
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Fr,Sa 12:00-16:00, We-Sa 18:30-24:00",
+    "website": "https://www.roter-hahn.com/",
+    "osmUrl": "https://www.openstreetmap.org/way/111137188",
+    "nearStop": "Old Town Hall"
+   },
+   {
+    "name": "Heuport",
+    "coord": [
+     12.096852,
+     49.019462
+    ],
+    "amenity": "restaurant",
+    "cuisine": "bavarian",
+    "openingHours": "Mo-Su 11:30+",
+    "website": "https://www.wirtshaus-heuport.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/283217302",
+    "nearStop": "Old Town Hall"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "10:00",
+    "kind": "walk",
+    "text": "Walk to Alte Kapelle (762 m)",
+    "minutes": 9
+   },
+   {
+    "time": "10:09",
+    "kind": "visit",
+    "text": "1. Alte Kapelle",
+    "minutes": 15
+   },
+   {
+    "time": "10:24",
+    "kind": "walk",
+    "text": "Walk to Regensburg Cathedral (214 m)",
+    "minutes": 3
+   },
+   {
+    "time": "10:27",
+    "kind": "visit",
+    "text": "2. Regensburg Cathedral",
+    "minutes": 15
+   },
+   {
+    "time": "10:42",
+    "kind": "walk",
+    "text": "Walk to Stone Bridge (521 m)",
+    "minutes": 6
+   },
+   {
+    "time": "10:48",
+    "kind": "photo",
+    "text": "3. Stone Bridge – photo stop",
+    "minutes": 5
+   },
+   {
+    "time": "10:53",
+    "kind": "walk",
+    "text": "Walk to Old Town Hall (441 m)",
+    "minutes": 5
+   },
+   {
+    "time": "10:58",
+    "kind": "photo",
+    "text": "4. Old Town Hall – photo stop",
+    "minutes": 10
+   },
+   {
+    "time": "11:08",
+    "kind": "walk",
+    "text": "Walk to Neupfarrkirche (353 m)",
+    "minutes": 4
+   },
+   {
+    "time": "11:12",
+    "kind": "visit",
+    "text": "5. Neupfarrkirche",
+    "minutes": 15
+   },
+   {
+    "time": "11:27",
+    "kind": "walk",
+    "text": "Walk to St. James's Church (587 m)",
+    "minutes": 7
+   },
+   {
+    "time": "11:34",
+    "kind": "visit",
+    "text": "6. St. James's Church",
+    "minutes": 15
+   },
+   {
+    "time": "11:49",
+    "kind": "walk",
+    "text": "Walk to St. Emmeram's Abbey (811 m)",
+    "minutes": 10
+   },
+   {
+    "time": "11:59",
+    "kind": "visit",
+    "text": "7. St. Emmeram's Abbey",
+    "minutes": 15
+   },
+   {
+    "time": "12:14",
+    "kind": "walk",
+    "text": "Walk to St. Emmeram's Palace (160 m)",
+    "minutes": 2
+   },
+   {
+    "time": "12:16",
+    "kind": "photo",
+    "text": "8. St. Emmeram's Palace – photo stop",
+    "minutes": 60
+   },
+   {
+    "time": "13:16",
+    "kind": "food",
+    "text": "Optional lunch: Hofbräuhaus (regional)",
+    "minutes": 60
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenStreetMap / Nominatim: Regensburg, Bavaria, Germany",
+    "url": "https://www.openstreetmap.org/relation/62411",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "OpenStreetMap: Regensburg Hauptbahnhof station",
+    "url": "https://www.openstreetmap.org/node/2703868858",
+    "retrieved": "2026-12-24"
+   }
+  ],
+  "warnings": [
+   "Override include \"Q14523653\" not found in OSM/Wikidata results.",
+   "No sourced fact for \"Schloss St. Emmeram\" – card shows no fact. Add one in cities/regensburg.json.",
+   "No freely licensed photo found for \"St. Emmeram's Abbey\" – card shows no photo.",
+   "No freely licensed photo found for \"St. Emmeram's Palace\" – card shows no photo."
+  ],
+  "routingProvider": "openrouteservice (foot-walking)"
+ }
+}
