@@ -37,7 +37,11 @@ export interface CityOverrides {
   centre?: LngLat;
   radiusM?: number;
   station?: {name?: string; coord?: LngLat; osm?: string};
-  include?: string[]; // keys (QID, "way/123", or exact name) that must be included
+  include?: string[]; // keys (QID, "way/123", or exact name) that must be included, the most interesting first
+  /** Stops of the classic one-day episode (5 to 8) when --stops is not given; the first ones of `include` are used */
+  stopCount?: number;
+  /** Own stop list per tour focus, so a budget or photo episode is not the classic route again */
+  modes?: Partial<Record<TourMode, Pick<CityOverrides, 'include' | 'exclude' | 'order' | 'stopCount'>>>;
   exclude?: string[];
   order?: string[]; // optional fixed order of keys
   stops?: Record<string, StopOverride>;
@@ -96,6 +100,13 @@ export const loadOverrides = (slug: string): CityOverrides => {
   return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')) as CityOverrides) : {};
 };
 
+/** `include`, `order` and `stopCount` belong to the classic tour. Other tours use their own list, or search with their own ranking. */
+export const forMode = (ov: CityOverrides, mode: TourMode): CityOverrides => {
+  if (mode === 'classic') return ov;
+  const own = ov.modes?.[mode];
+  return {...ov, include: own?.include, order: own?.order, stopCount: own?.stopCount, exclude: [...(ov.exclude ?? []), ...(own?.exclude ?? [])]};
+};
+
 const VISIT_MIN: Record<string, number> = {
   museum: 60,
   castle: 60,
@@ -120,7 +131,9 @@ const VISIT_MIN: Record<string, number> = {
 const OUTDOOR_FREE = ['square', 'park', 'gate', 'fountain', 'bridge', 'monument', 'artwork'];
 const PHOTO_KINDS = ['viewpoint', 'gate', 'square', 'townhall', 'bridge', 'tower', 'castle'];
 
-const stopCount = (length: TripLength, targetSeconds: number) => {
+/** `wanted` is an explicit choice (--stops or "stopCount" in the city file) and beats the automatic number. */
+export const stopCount = (length: TripLength, targetSeconds: number, wanted?: number) => {
+  if (wanted) return wanted;
   const byLength = {'half-day': 5, 'one-day': 8, 'two-day': 11}[length];
   const byDuration = Math.floor((targetSeconds - 16) / 6.6);
   return Math.max(3, Math.min(byLength, byDuration));
@@ -145,13 +158,15 @@ export async function researchCity(opts: {
   length: TripLength;
   language: Language;
   targetSeconds: number;
+  /** Fixed number of stops (5 to 8) */
+  stops?: number;
   log: (s: string) => void;
 }): Promise<Research> {
   const {log} = opts;
   const warnings: string[] = [];
   const sources: SourceRef[] = [];
   const slug = slugify(opts.city);
-  const ov = loadOverrides(slug);
+  const ov = forMode(loadOverrides(slug), opts.mode);
 
   log(`Geocoding "${opts.city}" (Nominatim)…`);
   const place = await geocodePlace(ov.query ?? opts.city);
@@ -199,18 +214,18 @@ export async function researchCity(opts: {
     station.usedAsStart = false;
   }
 
+  const n = stopCount(opts.length, opts.targetSeconds, opts.stops);
   // A city file that fully describes enough sights (with sources) needs no discovery; this saves many API calls.
   const described = (k: string) => {
     const o = ov.stops?.[k];
     return Boolean(o?.name && o.coord && o.coordSource && o.fact && o.factSource);
   };
-  const curated = (ov.include ?? []).length >= stopCount(opts.length, opts.targetSeconds) && ov.include!.every(described);
+  const curated = (ov.include ?? []).length >= n && ov.include!.every(described);
   if (curated) log('Using the sights described in the city file…');
   else log(`Discovering attractions within ${radiusM} m (OSM + Wikidata)…`);
   const cands = curated ? [] : await findCandidates({center: centre, radiusM, mode: opts.mode, cityName: place.nameLocal});
   const excluded = (c: Candidate) => (ov.exclude ?? []).some((k) => matches(c, k));
   const pool = cands.filter((c) => !excluded(c));
-  const n = stopCount(opts.length, opts.targetSeconds);
   const forced = (ov.include ?? []).map((k) => pool.find((c) => matches(c, k))).filter(Boolean) as Candidate[];
   for (const k of ov.include ?? []) {
     if (forced.length >= n && curated) break;
@@ -221,6 +236,11 @@ export async function researchCity(opts: {
       forced.push({key: k, name: o.name, coord: o.coord, tags: {}, wikidata: /^Q\d+$/.test(k) ? k : undefined, kind: o.kind ?? 'attraction', score: 99, reasons: [`cities/${slug}.json`]});
       sources.push(o.coordSource);
     } else warnings.push(`Override include "${k}" not found in OSM/Wikidata results.`);
+  }
+  if (opts.stops) {
+    // a fixed number leaves out the end of the list, which is ordered by interest
+    const rank = (c: Candidate) => ov.include!.findIndex((k) => k === c.key || matches(c, k));
+    forced.sort((a, b) => rank(a) - rank(b)).splice(n);
   }
   const selected: Candidate[] = [...forced];
   for (const c of pool) {

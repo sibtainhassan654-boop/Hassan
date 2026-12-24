@@ -7,6 +7,10 @@ export const PLATFORMS: Platform[] = ['instagram', 'tiktok', 'youtube'];
 export interface EpisodeCopy {
   /** Spoken + on-screen first line for the next render of this episode. Must be covered by a sourced fact. */
   spokenHook?: string;
+  /** Said and shown while the whole route appears, instead of "Here is the complete route." Sourced facts only. */
+  spokenOverview?: string;
+  /** Last line: a question about this place or a hint at the next one in calendar.json. Sourced facts only. */
+  spokenCta?: string;
   /** Stop names shown after the hook photo in the opener. */
   photos: string[];
   /** Horizontal crop position of wide photos, e.g. {"Stone Bridge": "0%"}. Default 50%. */

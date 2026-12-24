@@ -7,16 +7,19 @@ import {Command} from 'commander';
 import {mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData, Language, Stop, TourMode, TripLength} from '../src/types';
-import {buildTimeline, FPS} from '../src/lib/timeline';
+import {buildTimeline, FPS, MIN_SECONDS} from '../src/lib/timeline';
 import {attributionMarkdown, caption, hashtags, narrationCues, scriptMarkdown, toSrt, toVtt} from './content/content';
 import {buildStrings} from './content/i18n';
 import {choosePhoto, defaultFocusY, downloadPhoto} from './media/commons';
 import {cacheGlyphs, cacheTiles, padBbox} from './map/tiles';
 import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
-import {loadOverrides, researchCity, slugify} from './research/itinerary';
+import {episodeId as episodeName} from './lib/episode';
+import {forMode, loadOverrides, researchCity, slugify} from './research/itinerary';
 import {synthesizeNarration} from './content/tts';
 import {activeVoice, isKnownVoice} from './content/voices';
 import {loadCopy, packageEpisode} from './social/package';
+import {applySpoken, finalRenderProblem} from './social/spoken';
+import {attachClips} from './media/clips';
 
 const program = new Command()
   .name('generate')
@@ -31,7 +34,8 @@ const program = new Command()
   .option('--photography', 'photography tour')
   .option('--budget', 'budget travel (free sights first)')
   .option('--lang <lang>', 'en | de', 'en')
-  .option('--duration <seconds>', 'target video length, 60–90 s', '75')
+  .option('--stops <n>', 'number of stops, 5 to 8: only as many as are really interesting (half-day and one-day)')
+  .option('--duration <seconds>', 'target video length, 63–90 s (default 75, shorter with fewer stops)')
   .option('--preview', 'render a half-resolution preview MP4 + QA frames instead of the final video')
   .option('--preview-seconds <n>', 'with --preview: render only the first n seconds')
   .option('--frames', 'render QA still frames only')
@@ -46,9 +50,12 @@ const o = program.opts();
 const length: TripLength = o.halfDay ? 'half-day' : o.twoDay ? 'two-day' : o.oneDay ? 'one-day' : o.length;
 const mode: TourMode = o.christmas ? 'christmas' : o.hiddenGems ? 'hidden-gems' : o.photography ? 'photography' : o.budget ? 'budget' : o.mode;
 const language: Language = o.lang === 'de' ? 'de' : 'en';
-const targetSeconds = Math.min(90, Math.max(60, Number(o.duration) || 75));
 if (!['half-day', 'one-day', 'two-day'].includes(length)) throw new Error(`Unknown --length ${length}`);
 if (!['classic', 'hidden-gems', 'photography', 'christmas', 'budget'].includes(mode)) throw new Error(`Unknown --mode ${mode}`);
+
+const wantedStops = o.stops === undefined ? undefined : Number(o.stops);
+if (wantedStops !== undefined && (!Number.isInteger(wantedStops) || wantedStops < 5 || wantedStops > 8)) throw new Error('--stops must be a whole number from 5 to 8.');
+if (wantedStops !== undefined && length === 'two-day') throw new Error('--stops is for half-day and one-day tours. A two-day tour has 11 stops.');
 
 const log = (s: string) => console.log(`\x1b[33m▸\x1b[0m ${s}`);
 const ROOT = process.cwd();
@@ -56,18 +63,27 @@ const ROOT = process.cwd();
 async function main() {
   const t0 = Date.now();
   const citySlug = slugify(o.city);
-  const episodeId = [citySlug, mode !== 'classic' && mode, length !== 'one-day' && length, language !== 'en' && language].filter(Boolean).join('-');
+  const episodeId = episodeName(o.city, mode, length, language);
+  const isFinal = o.render !== false && !o.preview && !o.frames;
+  if (isFinal) {
+    // checked first: nothing is researched or recorded for a video that may not be finished
+    const problem = finalRenderProblem(episodeId, language, loadCopy(episodeId));
+    if (problem) throw new Error(`Final render stopped. ${problem}`);
+  }
   const pubRel = `episodes/${episodeId}`;
   const pubDir = join(ROOT, 'public', pubRel);
   const outDir = join(ROOT, 'output', episodeId);
   mkdirSync(pubDir, {recursive: true});
   mkdirSync(outDir, {recursive: true});
-  const ov = loadOverrides(citySlug);
+  const ov = forMode(loadOverrides(citySlug), mode);
+  const stops = wantedStops ?? (length === 'one-day' ? ov.stopCount : undefined);
+  // about 6 s per stop plus opening and ending
+  const targetSeconds = Math.min(90, Math.max(MIN_SECONDS, Number(o.duration) || (stops ? 27 + 6 * stops : 75)));
 
   if (o.voiceover && language === 'en' && !isKnownVoice(o.voice)) throw new Error(`Voice "${o.voice}" not found. See: npm run voice -- list`);
 
   // 1) Research
-  const r = await researchCity({city: o.city, mode, length, language, targetSeconds, log});
+  const r = await researchCity({city: o.city, mode, length, language, targetSeconds, stops, log});
   for (const w of r.warnings) console.warn(`  ⚠ ${w}`);
 
   // 2) Photos
@@ -156,9 +172,12 @@ async function main() {
     generatedAt: new Date().toISOString(),
   };
 
-  // An own first line per episode (social/copy/<episode>.json) replaces the standard hook
-  const spokenHook = language === 'en' ? loadCopy(episodeId)?.spokenHook : undefined;
-  if (spokenHook) data.strings.hook = spokenHook;
+  // Own hook, overview and ending per episode (social/copy/<episode>.json)
+  applySpoken(data, loadCopy(episodeId));
+
+  // Own footage replaces the photo of its stop
+  const clips = attachClips(data);
+  if (clips) console.log(`  ✓ ${clips} own clip${clips === 1 ? '' : 's'} from public/${pubRel}/own`);
 
   // 5) Content files
   log('Writing research, route, script, subtitles, caption, hashtags, attribution…');
@@ -212,6 +231,7 @@ async function main() {
   log('Rendering thumbnail…');
   await renderThumbnail(data, join(outDir, 'thumbnail.jpg'));
   const tl = buildTimeline(data);
+  if (isFinal && tl.durationInFrames / FPS <= 62) throw new Error(`Final render stopped. The video would be ${(tl.durationInFrames / FPS).toFixed(1)} s long; it must be longer than 62 s. Raise --duration or --stops.`);
   if (o.frames || o.preview) {
     const picks = [
       Math.round(tl.segments[0].end * 0.3),

@@ -7,6 +7,8 @@ import type {EpisodeData, SpeechTiming} from '../types';
 export const FPS = 30;
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
+/** No episode is planned shorter than this, so every finished video stays above 62 seconds. */
+export const MIN_SECONDS = 63;
 
 export type SegmentKind =
   | 'intro'
@@ -62,8 +64,8 @@ const voicedLengths = (legCount: number, sp: SpeechTiming, targetSeconds: number
   const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
   const total = len.intro + sum(len.travel) + legCount * ARRIVE + sum(len.card) + len.overview + len.stats + len.cta;
   // Shorter than requested: give the spare time to the photo cards.
-  const spare = Math.min(90, Math.max(60, targetSeconds || 75)) * FPS - total;
-  if (spare > 0 && legCount) len.card = len.card.map((c) => c + Math.floor(spare / legCount));
+  const spare = Math.min(90, Math.max(MIN_SECONDS, targetSeconds || 75)) * FPS - total;
+  if (spare > 0 && legCount) len.card = len.card.map((c) => c + Math.ceil(spare / legCount));
   return len;
 };
 
@@ -71,7 +73,7 @@ export const buildTimeline = (data: Pick<EpisodeData, 'legs' | 'targetSeconds' |
   const fixed = INTRO + OUTRO_OVERVIEW + OUTRO_STATS + OUTRO_CTA;
   const legs = data.legs;
   const flexBase = legs.reduce((s, l) => s + travelBase(l.distanceM) + ARRIVE + CARD_BASE, 0);
-  const target = Math.min(90, Math.max(60, data.targetSeconds || 75)) * FPS;
+  const target = Math.min(90, Math.max(MIN_SECONDS, data.targetSeconds || 75)) * FPS;
   const scale = flexBase > 0 ? Math.min(1.35, Math.max(0.7, (target - fixed) / flexBase)) : 1;
 
   const segments: Segment[] = [];

@@ -54,6 +54,8 @@ export const speakable = (t: string) =>
     .replace(/€(\d+)/g, '$1 euros')
     .replace(/(\d{4})–(\d{4})/g, '$1 to $2');
 
+const overviewLine = (data: EpisodeData) => data.strings.overview ?? (data.language === 'de' ? 'Hier ist die komplette Route.' : 'Here is the complete route.');
+
 export function narrationCues(data: EpisodeData): Cue[] {
   const de = data.language === 'de';
   const tl = buildTimeline(data);
@@ -80,7 +82,7 @@ export function narrationCues(data: EpisodeData): Cue[] {
       const clause = firstClause(to.fact);
       cues.push({start: s + 0.2, end: sec(card.end) - 0.3, text: clause ? `${head} ${clause}` : head});
     } else if (seg.kind === 'outro-overview') {
-      cues.push({start: s + 0.3, end: e, text: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.'});
+      cues.push({start: s + 0.3, end: e, text: overviewLine(data)});
     } else if (seg.kind === 'outro-stats') {
       const t = data.totals;
       cues.push({
@@ -127,7 +129,7 @@ export function spokenLines(data: EpisodeData): SpokenLines {
     heads: stops.map(({to, walk}) => `${label(to.number, to.name)}, ${walk} ${de ? (walk === 1 ? 'Minute' : 'Minuten') : walk === 1 ? 'minute' : 'minutes'} ${de ? 'zu Fuß' : 'on foot'}.`),
     shortHeads: stops.map(({to}) => `${label(to.number, to.name)}.`),
     facts: stops.map(({to}) => to.spokenFact ?? firstClause(to.fact)),
-    overview: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.',
+    overview: overviewLine(data),
     // walking time is on screen, so it is not read out
     stats: de
       ? `${t.stops} Stopps, ${km(t.distanceM)} zu Fuß, ${dur(t.tripMinutes, true)} insgesamt.`
@@ -251,7 +253,7 @@ export function caption(data: EpisodeData, r: Research): string {
       : `💶 Entry fees: €${t.entryFeesEur}${t.unverifiedFees ? ` (+${t.unverifiedFees} to check on site)` : ''}${t.foodEstimateEur ? ` · food approx. €${t.foodEstimateEur[0]}–${t.foodEstimateEur[1]}` : ''}`,
   );
   lines.push('');
-  lines.push(de ? '🔖 Speichern für deine nächste Deutschlandreise!' : '🔖 Save this itinerary for your next Germany trip!');
+  lines.push(de ? '🔖 Speichern für deine nächste Deutschlandreise!' : `🔖 ${data.strings.cta}`);
   lines.push(de ? 'Öffnungszeiten & Preise vor dem Besuch prüfen.' : 'Opening hours & prices can change – check before you go.');
   lines.push('');
   lines.push(de ? 'Karte © OpenStreetMap-Mitwirkende · Fotos: Wikimedia Commons (Credits im Video)' : 'Map © OpenStreetMap contributors · Photos: Wikimedia Commons (credits in video)');
@@ -297,6 +299,11 @@ export function attributionMarkdown(data: EpisodeData, r: Research): string {
     out.push(`| ${s.number}. ${s.name} | ${p.title.replace('File:', '')} | ${p.artist} | ${p.licenseUrl ? `[${p.license}](${p.licenseUrl})` : p.license} | [Commons](${p.sourceUrl}) |`);
   }
   out.push('');
+  const clips = data.stops.filter((s) => s.clip);
+  if (clips.length) {
+    out.push(`Own footage (no Wikimedia photo in the video): ${clips.map((s) => `${s.number}. ${s.name}`).join(', ')}. A photo listed above for these stops is only used on covers and in the opener.`);
+    out.push('');
+  }
   out.push('Photos are used unmodified except for scaling/cropping and an animated zoom ("Ken Burns" effect) in the video.');
   out.push('');
   out.push('## Facts, opening hours and prices');

@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import type {RouteGeometry} from '../lib/camera';
 import {travelledKm} from '../lib/camera';
 import type {Segment, Timeline} from '../lib/timeline';
@@ -254,7 +254,11 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
         }}
       >
         <div style={{position: 'relative', height: photoH, overflow: 'hidden'}}>
-          {stop.photo ? (
+          {stop.clip ? (
+            <Sequence from={seg.start} layout="none">
+              <OffthreadVideo muted src={staticFile(stop.clip.file)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+            </Sequence>
+          ) : stop.photo ? (
             <Img
               src={staticFile(stop.photo.file)}
               style={{
@@ -290,7 +294,7 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
           >
             {stop.number}
           </div>
-          {stop.photo ? (
+          {stop.photo && !stop.clip ? (
             <div
               style={{
                 position: 'absolute',
@@ -385,9 +389,9 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
   return (
     <AbsoluteFill>
       <div style={{position: 'absolute', top: 110, left: 70, right: 70, opacity: titleP}}>
-        <Eyebrow>{data.strings.routeOverview}</Eyebrow>
-        <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: 84, color: theme.text, lineHeight: 1.05, marginTop: 8}}>
-          {data.strings.summaryTitle}
+        <Eyebrow>{data.strings.overview ? data.strings.summaryTitle : data.strings.routeOverview}</Eyebrow>
+        <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.strings.overview ? (data.strings.overview.length > 40 ? 62 : 72) : 84, color: theme.text, lineHeight: 1.08, marginTop: 8, textWrap: 'balance' as never}}>
+          {data.strings.overview ?? data.strings.summaryTitle}
         </div>
       </div>
       {f >= 0 ? (
@@ -450,7 +454,7 @@ export const Outro: React.FC<{data: EpisodeData; tl: Timeline}> = ({data, tl}) =
             <svg width="86" height="110" viewBox="0 0 24 30" style={{flexShrink: 0}}>
               <path d="M3 2h18v26l-9-6-9 6z" fill={theme.ink} />
             </svg>
-            <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: 58, lineHeight: 1.12, color: theme.ink}}>{data.strings.cta}</div>
+            <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.strings.cta.length > 70 ? 50 : 58, lineHeight: 1.12, color: theme.ink}}>{data.strings.cta}</div>
           </div>
         </AbsoluteFill>
       ) : null}

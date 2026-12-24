@@ -11,3 +11,5 @@ social-output/*/*/*.mp4
 voices/*/
 # secrets
 .env
+# render copies of own clips, rebuilt from own/
+public/episodes/*/clips/

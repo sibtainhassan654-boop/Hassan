@@ -66,6 +66,8 @@ export interface Stop {
   openingHours?: string;
   openingHoursSource?: SourceRef;
   photo?: PhotoCredit;
+  /** Own footage shown muted on the card in place of the photo */
+  clip?: {file: string};
   photoSpot?: boolean;
   photoTip?: string;
   osm?: {type: string; id: number};
@@ -100,6 +102,8 @@ export interface EpisodeStrings {
   title: string;
   subtitle: string;
   cta: string;
+  /** Own line for the route overview (voice, screen, subtitles). Without it the standard line is used. */
+  overview?: string;
   start: string;
   stop: string;
   walked: string;

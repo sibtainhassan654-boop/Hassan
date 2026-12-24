@@ -1,6 +1,7 @@
 // Real photographs from Wikimedia Commons, with licence verification.
 // Only free licences that allow commercial reuse are accepted:
 // Public domain / CC0 / CC BY / CC BY-SA (any version). NC/ND/fair use = rejected.
+// GFDL-only is rejected too: it asks for the full licence text with every copy, which a short video cannot carry.
 import {mkdirSync, writeFileSync} from 'node:fs';
 import {dirname} from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -38,7 +39,7 @@ const stripHtml = (s = '') =>
 export const isAllowedLicense = (lic: string) => {
   const l = lic.toLowerCase();
   if (/\bnc\b|\bnd\b|non-?commercial|no ?deriv|fair use|all rights reserved/.test(l)) return false;
-  return /^(cc0|cc-zero|public domain|pd\b|pd-|cc by(-sa)?( \d(\.\d)?)?|cc-by(-sa)?-\d|attribution|gfdl)/.test(l);
+  return /^(cc0|cc-zero|public domain|pd\b|pd-|cc by(-sa)?( \d(\.\d)?)?|cc-by(-sa)?-\d|attribution)/.test(l);
 };
 
 export async function imageInfo(titles: string[], width = 1280): Promise<CommonsInfo[]> {
