@@ -85,7 +85,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 962
-    }
+    },
+    "spokenFact": "It is one of the oldest technical history museums in Europe."
    },
    {
     "id": "Q707357",
@@ -124,7 +125,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 855
-    }
+    },
+    "spokenFact": "It was badly damaged in the Second World War, and later restored."
    },
    {
     "id": "Q695069",
@@ -163,7 +165,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 1707
-    }
+    },
+    "spokenFact": "Its clock of 1509 still works today."
    },
    {
     "id": "Q461314",
@@ -202,7 +205,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 853
-    }
+    },
+    "spokenFact": "Badly damaged in the Second World War, and rebuilt in the 1950s."
    },
    {
     "id": "Q368576",
@@ -247,7 +251,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 960
-    }
+    },
+    "spokenFact": "One of the city's oldest and most important churches."
    },
    {
     "id": "Q523148",
@@ -297,7 +302,8 @@
      "attributionRequired": false,
      "width": 1280,
      "height": 1730
-    }
+    },
+    "spokenFact": "The great Renaissance artist lived here from 1509 until 1528."
    },
    {
     "id": "Q707396",
@@ -342,7 +348,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 424
-    }
+    },
+    "spokenFact": "It is considered one of Europe's most formidable medieval fortifications."
    },
    {
     "id": "Q2318048",
@@ -381,7 +388,8 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 854
-    }
+    },
+    "spokenFact": "This church was once a Benedictine abbey."
    }
   ],
   "legs": [
@@ -1505,60 +1513,119 @@
   "generatedAt": "2026-12-18T14:58:23.031Z",
   "narration": {
    "file": "episodes/nuernberg/narration.wav",
-   "engine": "Chatterbox (default voice)",
+   "engine": "Qwen3-TTS (ryan)",
    "segments": [
     {
-     "startFrame": 18,
+     "startFrame": 15,
      "text": "Only have one day in Nuremberg? Follow this route."
     },
     {
-     "startFrame": 112,
-     "text": "We start at Nürnberg Hauptbahnhof station."
+     "startFrame": 153,
+     "text": "We start at Nuremberg's main railway station."
     },
     {
-     "startFrame": 186,
-     "text": "Stop 1: Nuremberg Transport Museum, 9 minutes on foot. The Nuremberg Transport Museum is one of the oldest technical history museums in Europe and is a milestone on the European Route of Industrial Heritage."
+     "startFrame": 251,
+     "text": "Stop 1: Nuremberg Transport Museum."
     },
     {
-     "startFrame": 409,
-     "text": "Stop 2: St. Lawrence, 12 minutes on foot. The church was badly damaged during the Second World War and later restored."
+     "startFrame": 338,
+     "text": "It is one of the oldest technical history museums in Europe."
     },
     {
-     "startFrame": 641,
-     "text": "Stop 3: Frauenkirche, 5 minutes on foot. Built 1352–1362 at the behest of Emperor Charles IV. Its 'Männleinlaufen' clock of 1509 still works today."
+     "startFrame": 481,
+     "text": "Stop 2: St. Lawrence."
     },
     {
-     "startFrame": 848,
-     "text": "Stop 4: Altes Rathaus Nürnberg, 3 minutes on foot. It was severely damaged during the Second World War and was rebuilt in the 1950s."
+     "startFrame": 568,
+     "text": "It was badly damaged in the Second World War, and later restored."
     },
     {
-     "startFrame": 1048,
-     "text": "Stop 5: St. Sebaldus, 3 minutes on foot. Along with Frauenkirche and St. Lorenz, it is one of the most important churches of the city, and also one of the oldest."
+     "startFrame": 717,
+     "text": "Stop 3: Frauenkirche."
     },
     {
-     "startFrame": 1247,
-     "text": "Stop 6: Albrecht Dürer's House, 4 minutes on foot. This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528."
+     "startFrame": 797,
+     "text": "Its clock of 1509 still works today."
     },
     {
-     "startFrame": 1451,
-     "text": "Stop 7: Nuremberg Castle, 5 minutes on foot. The castle, together with the city walls, is considered to be one of Europe's most formidable medieval fortifications."
+     "startFrame": 916,
+     "text": "Stop 4: Altes Rathaus Nürnberg."
     },
     {
-     "startFrame": 1659,
-     "text": "Stop 8: St. Egidien, 7 minutes on foot. St Egidien on Egidienplatz is the former Benedictine Abbey of Saint Giles, now a church in the former free imperial city of Nuremberg, southern Germany."
+     "startFrame": 1020,
+     "text": "Badly damaged in the Second World War, and rebuilt in the 1950s."
     },
     {
-     "startFrame": 1878,
+     "startFrame": 1181,
+     "text": "Stop 5: St. Sebaldus."
+    },
+    {
+     "startFrame": 1300,
+     "text": "One of the city's oldest and most important churches."
+    },
+    {
+     "startFrame": 1412,
+     "text": "Stop 6: Albrecht Dürer's House."
+    },
+    {
+     "startFrame": 1503,
+     "text": "The great Renaissance artist lived here from 1509 until 1528."
+    },
+    {
+     "startFrame": 1665,
+     "text": "Stop 7: Nuremberg Castle."
+    },
+    {
+     "startFrame": 1744,
+     "text": "It is considered one of Europe's most formidable medieval fortifications."
+    },
+    {
+     "startFrame": 1892,
+     "text": "Stop 8: St. Egidien."
+    },
+    {
+     "startFrame": 1995,
+     "text": "This church was once a Benedictine abbey."
+    },
+    {
+     "startFrame": 2104,
      "text": "Here is the complete route."
     },
     {
-     "startFrame": 1968,
-     "text": "8 stops, 4.0 km on foot, about 48 min of walking and 5 h 58 min in total."
+     "startFrame": 2182,
+     "text": "8 stops, 4.0 km on foot, 5 h 58 min in total."
     },
     {
-     "startFrame": 2175,
+     "startFrame": 2439,
      "text": "Save this itinerary for your next Germany trip."
     }
+   ]
+  },
+  "speech": {
+   "hook": 4.239229,
+   "start": 2.701854,
+   "overview": 1.941042,
+   "stats": 7.903375,
+   "cta": 5.303146,
+   "heads": [
+    2.601396,
+    2.608479,
+    2.255708,
+    3.15825,
+    3.663854,
+    2.686604,
+    2.210771,
+    3.143354
+   ],
+   "facts": [
+    4.175104,
+    4.422354,
+    3.376229,
+    4.785083,
+    3.176313,
+    4.823896,
+    4.352354,
+    2.966021
    ]
   }
  },

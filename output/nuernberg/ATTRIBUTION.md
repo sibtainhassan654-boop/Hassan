@@ -10,7 +10,7 @@ Generated 2026-12-18T14:58:23.031Z. Mode: classic, length: one-day, language: en
 - Geocoding: [Nominatim](https://nominatim.openstreetmap.org) · POI queries: Overpass API.
 
 ## Narration
-- Synthetic (AI text-to-speech) voice generated offline with [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT), default voice. The audio carries Resemble's inaudible Perth watermark identifying it as AI-generated.
+- Synthetic (AI text-to-speech) voice Qwen3-TTS (ryan) generated offline with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache-2.0).
 
 ## Photographs (Wikimedia Commons)
 

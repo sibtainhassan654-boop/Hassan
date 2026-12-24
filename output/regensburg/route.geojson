@@ -274,9 +274,9 @@
    "properties": {
     "leg": 3,
     "from": "Regensburg Cathedral",
-    "to": "Stone Bridge",
-    "distance_m": 521,
-    "duration_s": 375,
+    "to": "Porta Praetoria",
+    "distance_m": 329,
+    "duration_s": 237,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -303,60 +303,124 @@
       49.019233
      ],
      [
-      12.098082,
-      49.019238
+      12.098602,
+      49.019232
      ],
      [
-      12.098081,
-      49.019154
+      12.098819,
+      49.019231
      ],
      [
-      12.097974,
-      49.019161
+      12.098995,
+      49.01923
      ],
      [
-      12.097766,
-      49.019188
+      12.099012,
+      49.019342
      ],
      [
-      12.097627,
-      49.019249
+      12.09907,
+      49.019448
      ],
      [
-      12.097165,
-      49.019493
+      12.099095,
+      49.01954
      ],
      [
-      12.097186,
-      49.019579
+      12.099143,
+      49.019592
      ],
      [
-      12.09721,
-      49.0197
+      12.099274,
+      49.019614
      ],
      [
-      12.097272,
-      49.019684
+      12.099986,
+      49.01957
      ],
      [
-      12.097353,
-      49.01998
+      12.100095,
+      49.019596
      ],
      [
-      12.097411,
-      49.020189
+      12.100057,
+      49.019638
      ],
      [
-      12.09733,
-      49.020202
+      12.1001,
+      49.019859
      ],
      [
-      12.097335,
-      49.020242
+      12.100138,
+      49.01989
      ],
      [
-      12.097064,
-      49.020255
+      12.100183,
+      49.020097
+     ],
+     [
+      12.099927,
+      49.020124
+     ],
+     [
+      12.099174,
+      49.020174
+     ],
+     [
+      12.099016,
+      49.020173
+     ],
+     [
+      12.098962,
+      49.020172
+     ],
+     [
+      12.098671,
+      49.020175
+     ],
+     [
+      12.09867,
+      49.02012
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "leg": 4,
+    "from": "Porta Praetoria",
+    "to": "Stone Bridge",
+    "distance_m": 397,
+    "duration_s": 286,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      12.09867,
+      49.02012
+     ],
+     [
+      12.098671,
+      49.020175
+     ],
+     [
+      12.098586,
+      49.020175
+     ],
+     [
+      12.098068,
+      49.020199
+     ],
+     [
+      12.097547,
+      49.020227
+     ],
+     [
+      12.097688,
+      49.020843
      ],
      [
       12.097195,
@@ -396,7 +460,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 4,
+    "leg": 5,
     "from": "Stone Bridge",
     "to": "Old Town Hall",
     "distance_m": 441,
@@ -500,7 +564,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 5,
+    "leg": 6,
     "from": "Old Town Hall",
     "to": "Neupfarrkirche",
     "distance_m": 353,
@@ -596,7 +660,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 6,
+    "leg": 7,
     "from": "Neupfarrkirche",
     "to": "St. James's Church",
     "distance_m": 587,
@@ -716,7 +780,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 7,
+    "leg": 8,
     "from": "St. James's Church",
     "to": "St. Emmeram's Abbey",
     "distance_m": 811,
@@ -884,74 +948,6 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 8,
-    "from": "St. Emmeram's Abbey",
-    "to": "St. Emmeram's Palace",
-    "distance_m": 160,
-    "duration_s": 116,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      12.092777777,
-      49.015277777
-     ],
-     [
-      12.092307,
-      49.015332
-     ],
-     [
-      12.092195,
-      49.014916
-     ],
-     [
-      12.092166,
-      49.014766
-     ],
-     [
-      12.092184,
-      49.01469
-     ],
-     [
-      12.092246,
-      49.014623
-     ],
-     [
-      12.092298,
-      49.014604
-     ],
-     [
-      12.092354,
-      49.014592
-     ],
-     [
-      12.092563,
-      49.014575
-     ],
-     [
-      12.092651,
-      49.014586
-     ],
-     [
-      12.092672,
-      49.014703
-     ],
-     [
-      12.093156,
-      49.014657
-     ],
-     [
-      12.0931496,
-      49.0146292
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "number": 0,
     "name": "Regensburg Hauptbahnhof",
     "kind": "start",
@@ -1001,6 +997,22 @@
    "type": "Feature",
    "properties": {
     "number": 3,
+    "name": "Porta Praetoria",
+    "kind": "sight",
+    "visit_min": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.09867,
+     49.02012
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "number": 4,
     "name": "Stone Bridge",
     "kind": "sight",
     "visit_min": 5
@@ -1016,7 +1028,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 4,
+    "number": 5,
     "name": "Old Town Hall",
     "kind": "sight",
     "visit_min": 10
@@ -1032,7 +1044,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 5,
+    "number": 6,
     "name": "Neupfarrkirche",
     "kind": "sight",
     "visit_min": 15
@@ -1048,7 +1060,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 6,
+    "number": 7,
     "name": "St. James's Church",
     "kind": "sight",
     "visit_min": 15
@@ -1064,7 +1076,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 7,
+    "number": 8,
     "name": "St. Emmeram's Abbey",
     "kind": "sight",
     "visit_min": 15
@@ -1074,22 +1086,6 @@
     "coordinates": [
      12.092777777,
      49.015277777
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 8,
-    "name": "St. Emmeram's Palace",
-    "kind": "sight",
-    "visit_min": 60
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.0931496,
-     49.0146292
     ]
    }
   }

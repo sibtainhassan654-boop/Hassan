@@ -46,7 +46,7 @@
     12.1000708,
     49.018369
    ],
-   "category": "Church · 1002",
+   "category": "Rococo church",
    "fact": "The oldest church in Regensburg, and one of Bavaria's most important Rococo churches.",
    "factSource": {
     "label": "Wikipedia (de): Stiftskirche zur Alten Kapelle",
@@ -86,7 +86,7 @@
     12.0983453,
     49.0194716
    ],
-   "category": "Church · 1520",
+   "category": "Gothic cathedral",
    "fact": "One of Germany's most important Gothic cathedrals. Building began in 1275, and the towers were completed in 1859–1869.",
    "factSource": {
     "label": "Wikipedia (de): Regensburger Dom",
@@ -117,8 +117,45 @@
    }
   },
   {
-   "id": "Q695095",
+   "id": "Q14523653",
    "number": 3,
+   "kind": "sight",
+   "name": "Porta Praetoria",
+   "localName": "Porta Praetoria",
+   "coord": [
+    12.09867,
+    49.02012
+   ],
+   "category": "Roman gate · 2nd century",
+   "fact": "Remains of the north gate of a 2nd-century Roman legionary camp, rediscovered in 1885 when a brewery was demolished.",
+   "factSource": {
+    "label": "Wikipedia (de): Porta praetoria (Regensburg)",
+    "url": "https://de.wikipedia.org/wiki/Porta_praetoria_(Regensburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "A Roman gate, rediscovered when a brewery was demolished.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "free",
+    "note": "Public outdoor space"
+   },
+   "photoSpot": true,
+   "wikidata": "Q14523653",
+   "photo": {
+    "file": "episodes/regensburg/photos/03.jpg",
+    "title": "File:Regensburg \"Porta Praetoria\".jpg",
+    "artist": "Rosa-Maria Rinkl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regensburg_%22Porta_Praetoria%22.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1707
+   }
+  },
+  {
+   "id": "Q695095",
+   "number": 4,
    "kind": "sight",
    "name": "Stone Bridge",
    "localName": "Steinerne Brücke",
@@ -152,7 +189,7 @@
    },
    "wikidata": "Q695095",
    "photo": {
-    "file": "episodes/regensburg/photos/03.jpg",
+    "file": "episodes/regensburg/photos/04.jpg",
     "title": "File:Regensburg Cathedral and Stone Bridge, Germany, 20250430 1809 8235.jpg",
     "artist": "Jakub Hałun",
     "license": "CC BY 4.0",
@@ -165,7 +202,7 @@
   },
   {
    "id": "Q439447",
-   "number": 4,
+   "number": 5,
    "kind": "sight",
    "name": "Old Town Hall",
    "localName": "Altes Rathaus",
@@ -192,7 +229,7 @@
    },
    "wikidata": "Q439447",
    "photo": {
-    "file": "episodes/regensburg/photos/04.jpg",
+    "file": "episodes/regensburg/photos/05.jpg",
     "title": "File:2018 Altes Rathaus 1.jpg",
     "artist": "Bärwinkel,Klaus",
     "license": "CC BY-SA 4.0",
@@ -205,7 +242,7 @@
   },
   {
    "id": "Q1981121",
-   "number": 5,
+   "number": 6,
    "kind": "sight",
    "name": "Neupfarrkirche",
    "localName": "Neupfarrkirche",
@@ -232,7 +269,7 @@
    },
    "wikidata": "Q1981121",
    "photo": {
-    "file": "episodes/regensburg/photos/05.jpg",
+    "file": "episodes/regensburg/photos/06.jpg",
     "title": "File:Regensburg Neupfarrplatz 06 2006.jpg",
     "artist": "No machine-readable author provided. Grizurgbg assumed (b…",
     "license": "CC BY-SA 3.0",
@@ -245,7 +282,7 @@
   },
   {
    "id": "Q315413",
-   "number": 6,
+   "number": 7,
    "kind": "sight",
    "name": "St. James's Church",
    "localName": "Schottenkirche St. Jakob",
@@ -253,7 +290,7 @@
     12.0883717,
     49.0186286
    ],
-   "category": "Church",
+   "category": "Romanesque church",
    "fact": "A major Romanesque church, famous for the mysterious carved figures of its 12th-century north portal.",
    "factSource": {
     "label": "Wikipedia (de): St. Jakob (Regensburg)",
@@ -272,7 +309,7 @@
    },
    "wikidata": "Q315413",
    "photo": {
-    "file": "episodes/regensburg/photos/06.jpg",
+    "file": "episodes/regensburg/photos/07.jpg",
     "title": "File:Schottenportal RB.jpg",
     "artist": "Richard Bartz",
     "license": "CC BY-SA 3.0",
@@ -285,7 +322,7 @@
   },
   {
    "id": "Q260633",
-   "number": 7,
+   "number": 8,
    "kind": "sight",
    "name": "St. Emmeram's Abbey",
    "localName": "Benediktinerabtei St. Emmeram",
@@ -293,7 +330,7 @@
     12.092777777,
     49.015277777
    ],
-   "category": "Church · 1295",
+   "category": "Former abbey · Palace",
    "fact": "Founded around 739 as a Benedictine monastery. Its buildings have been the Thurn und Taxis family's main residence since the early 19th century.",
    "factSource": {
     "label": "Wikipedia (en): Saint Emmeram's Abbey",
@@ -306,29 +343,18 @@
     "status": "unknown"
    },
    "photoSpot": false,
-   "wikidata": "Q260633"
-  },
-  {
-   "id": "Q872592",
-   "number": 8,
-   "kind": "sight",
-   "name": "St. Emmeram's Palace",
-   "localName": "Schloss St. Emmeram",
-   "coord": [
-    12.0931496,
-    49.0146292
-   ],
-   "category": "Castle",
-   "visitMinutes": 60,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": true,
-   "osm": {
-    "type": "way",
-    "id": 93944030
-   },
-   "wikidata": "Q872592"
+   "wikidata": "Q260633",
+   "photo": {
+    "file": "episodes/regensburg/photos/08.jpg",
+    "title": "File:Schloss St. Emmeram Regensburg 32.JPG",
+    "artist": "Dr. Bernd Gross",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_32.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 719
+   }
   }
  ],
  "legs": [
@@ -611,60 +637,117 @@
      49.019233
     ],
     [
-     12.098082,
-     49.019238
+     12.098602,
+     49.019232
     ],
     [
-     12.098081,
-     49.019154
+     12.098819,
+     49.019231
     ],
     [
-     12.097974,
-     49.019161
+     12.098995,
+     49.01923
     ],
     [
-     12.097766,
-     49.019188
+     12.099012,
+     49.019342
     ],
     [
-     12.097627,
-     49.019249
+     12.09907,
+     49.019448
     ],
     [
-     12.097165,
-     49.019493
+     12.099095,
+     49.01954
     ],
     [
-     12.097186,
-     49.019579
+     12.099143,
+     49.019592
     ],
     [
-     12.09721,
-     49.0197
+     12.099274,
+     49.019614
     ],
     [
-     12.097272,
-     49.019684
+     12.099986,
+     49.01957
     ],
     [
-     12.097353,
-     49.01998
+     12.100095,
+     49.019596
     ],
     [
-     12.097411,
-     49.020189
+     12.100057,
+     49.019638
     ],
     [
-     12.09733,
-     49.020202
+     12.1001,
+     49.019859
     ],
     [
-     12.097335,
-     49.020242
+     12.100138,
+     49.01989
     ],
     [
-     12.097064,
-     49.020255
+     12.100183,
+     49.020097
+    ],
+    [
+     12.099927,
+     49.020124
+    ],
+    [
+     12.099174,
+     49.020174
+    ],
+    [
+     12.099016,
+     49.020173
+    ],
+    [
+     12.098962,
+     49.020172
+    ],
+    [
+     12.098671,
+     49.020175
+    ],
+    [
+     12.09867,
+     49.02012
+    ]
+   ],
+   "distanceM": 328.5,
+   "durationS": 236.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     12.09867,
+     49.02012
+    ],
+    [
+     12.098671,
+     49.020175
+    ],
+    [
+     12.098586,
+     49.020175
+    ],
+    [
+     12.098068,
+     49.020199
+    ],
+    [
+     12.097547,
+     49.020227
+    ],
+    [
+     12.097688,
+     49.020843
     ],
     [
      12.097195,
@@ -699,13 +782,13 @@
      49.0226178
     ]
    ],
-   "distanceM": 520.9,
-   "durationS": 375.1,
+   "distanceM": 397.3,
+   "durationS": 286.1,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 3,
-   "to": 4,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      12.0971666,
@@ -801,8 +884,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 4,
-   "to": 5,
+   "from": 5,
+   "to": 6,
    "coords": [
     [
      12.0945628,
@@ -890,8 +973,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 5,
-   "to": 6,
+   "from": 6,
+   "to": 7,
    "coords": [
     [
      12.0963412,
@@ -1003,8 +1086,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 6,
-   "to": 7,
+   "from": 7,
+   "to": 8,
    "coords": [
     [
      12.0883717,
@@ -1162,77 +1245,16 @@
    "distanceM": 810.5,
    "durationS": 583.6,
    "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 7,
-   "to": 8,
-   "coords": [
-    [
-     12.092777777,
-     49.015277777
-    ],
-    [
-     12.092307,
-     49.015332
-    ],
-    [
-     12.092195,
-     49.014916
-    ],
-    [
-     12.092166,
-     49.014766
-    ],
-    [
-     12.092184,
-     49.01469
-    ],
-    [
-     12.092246,
-     49.014623
-    ],
-    [
-     12.092298,
-     49.014604
-    ],
-    [
-     12.092354,
-     49.014592
-    ],
-    [
-     12.092563,
-     49.014575
-    ],
-    [
-     12.092651,
-     49.014586
-    ],
-    [
-     12.092672,
-     49.014703
-    ],
-    [
-     12.093156,
-     49.014657
-    ],
-    [
-     12.0931496,
-     49.0146292
-    ]
-   ],
-   "distanceM": 160.4,
-   "durationS": 115.5,
-   "provider": "openrouteservice (foot-walking)"
   }
  ],
  "totals": {
   "stops": 8,
-  "distanceM": 3848.6,
-  "walkMinutes": 46,
-  "visitMinutes": 150,
-  "tripMinutes": 256,
+  "distanceM": 3893.1,
+  "walkMinutes": 47,
+  "visitMinutes": 100,
+  "tripMinutes": 207,
   "entryFeesEur": 0,
-  "unverifiedFees": 7,
+  "unverifiedFees": 6,
   "foodEstimateEur": [
    20,
    35
@@ -1269,5 +1291,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T08:46:34.529Z"
+ "generatedAt": "2026-12-24T09:09:03.333Z"
 }
