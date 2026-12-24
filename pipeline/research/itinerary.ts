@@ -192,13 +192,21 @@ export async function researchCity(opts: {
     station.usedAsStart = false;
   }
 
-  log(`Discovering attractions within ${radiusM} m (OSM + Wikidata)…`);
-  const cands = await findCandidates({center: centre, radiusM, mode: opts.mode, cityName: place.nameLocal});
+  // A city file that fully describes enough sights (with sources) needs no discovery; this saves many API calls.
+  const described = (k: string) => {
+    const o = ov.stops?.[k];
+    return Boolean(o?.name && o.coord && o.coordSource && o.fact && o.factSource);
+  };
+  const curated = (ov.include ?? []).length >= stopCount(opts.length, opts.targetSeconds) && ov.include!.every(described);
+  if (curated) log('Using the sights described in the city file…');
+  else log(`Discovering attractions within ${radiusM} m (OSM + Wikidata)…`);
+  const cands = curated ? [] : await findCandidates({center: centre, radiusM, mode: opts.mode, cityName: place.nameLocal});
   const excluded = (c: Candidate) => (ov.exclude ?? []).some((k) => matches(c, k));
   const pool = cands.filter((c) => !excluded(c));
   const n = stopCount(opts.length, opts.targetSeconds);
   const forced = (ov.include ?? []).map((k) => pool.find((c) => matches(c, k))).filter(Boolean) as Candidate[];
   for (const k of ov.include ?? []) {
+    if (forced.length >= n && curated) break;
     if (pool.some((c) => matches(c, k))) continue;
     // A sight that OSM/Wikidata discovery misses can be described fully in cities/<slug>.json (coordinate and fact need a source there).
     const o = ov.stops?.[k];
