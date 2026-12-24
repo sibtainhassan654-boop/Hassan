@@ -70,7 +70,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920
+     "height": 1920,
+     "focusY": 3
     }
    },
    {
@@ -106,7 +107,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_Rathausmarkt_und_Rathaus.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1280
+     "height": 1280,
+     "focusY": 25
     }
    },
    {
@@ -142,7 +144,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilehaus_Point.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2423
+     "height": 2423,
+     "focusY": 14
     }
    },
    {
@@ -178,7 +181,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Wasserschloss_at_sunset.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1841
+     "height": 1841,
+     "focusY": 40
     }
    },
    {
@@ -286,7 +290,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krameramtsstuben.JPG",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1707
+     "height": 1707,
+     "focusY": 40
     }
    },
    {
@@ -322,7 +327,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankt-Michaelis-Kirche_Hamburg.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2066
+     "height": 2066,
+     "focusY": 10
     }
    }
   ],
@@ -1708,7 +1714,124 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T13:21:16.209Z"
+  "generatedAt": "2026-12-24T13:21:16.209Z",
+  "speech": {
+   "hook": 3.227146,
+   "start": 2.629375,
+   "overview": 1.941042,
+   "stats": 6.805646,
+   "cta": 2.825208,
+   "heads": [
+    2.899417,
+    2.090125,
+    2.104271,
+    1.962646,
+    2.593833,
+    1.782604,
+    1.942438,
+    2.874167
+   ],
+   "facts": [
+    3.943229,
+    2.526417,
+    2.698646,
+    3.990438,
+    3.135854,
+    4.178917,
+    2.895229,
+    2.522292
+   ]
+  },
+  "narration": {
+   "file": "episodes/hamburg/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Only have one day in Hamburg? Follow this route."
+    },
+    {
+     "startFrame": 122,
+     "text": "We start at Hamburg's main railway station."
+    },
+    {
+     "startFrame": 219,
+     "text": "Stop 1: St. Peter's Church."
+    },
+    {
+     "startFrame": 315,
+     "text": "You can climb 544 steps up its tower."
+    },
+    {
+     "startFrame": 452,
+     "text": "Stop 2: Hamburg City Hall."
+    },
+    {
+     "startFrame": 531,
+     "text": "Hamburg's parliament and senate meet here."
+    },
+    {
+     "startFrame": 633,
+     "text": "Stop 3: Chilehaus."
+    },
+    {
+     "startFrame": 712,
+     "text": "Its pointed tip looks like the bow of a ship."
+    },
+    {
+     "startFrame": 813,
+     "text": "Stop 4: Speicherstadt."
+    },
+    {
+     "startFrame": 893,
+     "text": "This is the largest historic warehouse district in the world."
+    },
+    {
+     "startFrame": 1031,
+     "text": "Stop 5: Elbphilharmonie."
+    },
+    {
+     "startFrame": 1118,
+     "text": "This concert hall stands on an old harbour warehouse."
+    },
+    {
+     "startFrame": 1231,
+     "text": "Stop 6: Deichstraße."
+    },
+    {
+     "startFrame": 1310,
+     "text": "These are the last old Hamburg town houses in a row."
+    },
+    {
+     "startFrame": 1453,
+     "text": "Stop 7: Krameramtsstuben."
+    },
+    {
+     "startFrame": 1533,
+     "text": "Widows of the shopkeepers' guild once lived here."
+    },
+    {
+     "startFrame": 1637,
+     "text": "Stop 8: St. Michael's Church."
+    },
+    {
+     "startFrame": 1733,
+     "text": "Locals simply call this church the Michel."
+    },
+    {
+     "startFrame": 1838,
+     "text": "Here is the complete route."
+    },
+    {
+     "startFrame": 1916,
+     "text": "8 stops, 5.6 km on foot, 4 h 2 min in total."
+    },
+    {
+     "startFrame": 2140,
+     "text": "Save this itinerary for your next Germany trip."
+    }
+   ]
+  }
  },
  "research": {
   "place": {

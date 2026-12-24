@@ -1,0 +1,43 @@
+{
+ "episode": "hamburg",
+ "platform": "instagram",
+ "video": "hamburg-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This is an office block. Not a ship.",
+ "cta": "Send this to the person who picks your city trips.",
+ "pinned": "Chilehaus or Elbphilharmonie? One is from the 1920s, one from 2017.",
+ "keywords": [
+  "Hamburg walking route",
+  "one day in Hamburg",
+  "things to do in Hamburg",
+  "Hamburg old town",
+  "Hamburg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-20",
+  "time": "09:00"
+ },
+ "title": "Hamburg built an office block with a ship’s bow.",
+ "hashtags": [
+  "#hamburg",
+  "#visithamburg",
+  "#hanseatic",
+  "#harbour",
+  "#germanytravel"
+ ],
+ "caption": "Hamburg built an office block with a ship’s bow.\n\nThe Chilehaus is from the 1920s. A few minutes on, you are in the largest historic warehouse complex in the world.\n\n1. St. Peter's Church\n2. Hamburg City Hall\n3. Chilehaus\n4. Speicherstadt\n5. Elbphilharmonie\n6. Deichstraße\n7. Krameramtsstuben\n8. St. Michael's Church\n\n8 stops · 5.6 km on foot · 1 h 7 min walking · 4 h 2 min with visits\n\nSend this to the person who picks your city trips.\n\nCheck opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: Jean11, Thomas Wolf, www.foto-tw.de (CC BY-SA 3.0 de); Arnoldius, Vincent Seydel-Winter, Hackercatxxy (CC BY-SA 4.0); Lumu (talk), Robert Breuer (CC BY-SA 3.0); Bärwinkel,Klaus (CC BY 3.0). Map © OpenStreetMap contributors.\n\n#hamburg #visithamburg #hanseatic #harbour #germanytravel",
+ "description": "Reel. Alt text: walking route through Hamburg on a dark map, starting at the railway station, with real photos of St. Peter's Church, Hamburg City Hall, Chilehaus and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 75.1,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}
