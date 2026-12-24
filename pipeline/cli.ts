@@ -10,7 +10,7 @@ import type {EpisodeData, Language, Stop, TourMode, TripLength} from '../src/typ
 import {buildTimeline, FPS} from '../src/lib/timeline';
 import {attributionMarkdown, caption, hashtags, narrationCues, scriptMarkdown, toSrt, toVtt} from './content/content';
 import {buildStrings} from './content/i18n';
-import {choosePhoto, downloadPhoto} from './media/commons';
+import {choosePhoto, defaultFocusY, downloadPhoto} from './media/commons';
 import {cacheGlyphs, cacheTiles, padBbox} from './map/tiles';
 import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
 import {loadOverrides, researchCity, slugify} from './research/itinerary';
@@ -89,6 +89,8 @@ async function main() {
       if (info) {
         const rel = `${pubRel}/photos/${String(s.number).padStart(2, '0')}.jpg`;
         s.photo = await downloadPhoto(info, join(ROOT, 'public', rel), rel);
+        const focusY = hints?.focusY ?? defaultFocusY(s.photo.width, s.photo.height);
+        if (focusY !== undefined) s.photo.focusY = focusY;
         console.log(`  ✓ ${s.number}. ${s.name}: ${info.title} (${info.license}, ${info.artist.slice(0, 40)})`);
       }
     } catch (e) {

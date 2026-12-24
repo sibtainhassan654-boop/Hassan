@@ -35,7 +35,8 @@
     "url": "https://de.wikipedia.org/wiki/Providenzkirche_(Heidelberg)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Heidelberg Providenzkirche Turm 2005-07-30.jpeg"
+   "photo": "File:Heidelberg Providenzkirche Turm 2005-07-30.jpeg",
+   "photoFocus": 5
   },
   "Q2079687": {
    "name": "St. Peter's Church",
@@ -79,7 +80,8 @@
     "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Fassade Barockgebäude Augustinergasse Studentenkarzer IMG 1263.jpg"
+   "photo": "File:Fassade Barockgebäude Augustinergasse Studentenkarzer IMG 1263.jpg",
+   "photoFocus": 55
   },
   "Q884093": {
    "name": "Jesuit Church",
@@ -123,7 +125,8 @@
     "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Heiliggeistkirche Heidelberg.jpg"
+   "photo": "File:Heiliggeistkirche Heidelberg.jpg",
+   "photoFocus": 8
   },
   "Q1590949": {
    "name": "Knight's House",
@@ -145,7 +148,8 @@
     "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Heidelberg-Haus zum Ritter von Norden-20110708.jpg"
+   "photo": "File:Heidelberg-Haus zum Ritter von Norden-20110708.jpg",
+   "photoFocus": 5
   },
   "Q435416": {
    "name": "Old Bridge",

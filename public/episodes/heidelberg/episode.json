@@ -68,7 +68,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg_Providenzkirche_Turm_2005-07-30.jpeg",
     "attributionRequired": false,
     "width": 1280,
-    "height": 1707
+    "height": 1707,
+    "focusY": 5
    }
   },
   {
@@ -140,7 +141,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fassade_Barockgeb%C3%A4ude_Augustinergasse_Studentenkarzer_IMG_1263.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1707
+    "height": 1707,
+    "focusY": 55
    }
   },
   {
@@ -212,7 +214,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-Haus_zum_Ritter_von_Norden-20110708.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1920
+    "height": 1920,
+    "focusY": 5
    }
   },
   {
@@ -248,7 +251,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heiliggeistkirche_Heidelberg.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1707
+    "height": 1707,
+    "focusY": 8
    }
   },
   {

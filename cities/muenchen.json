@@ -57,7 +57,8 @@
     "url": "https://de.wikipedia.org/wiki/St._Michael_(M%C3%BCnchen)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:München Neuhauser Straße 6 Jesuitenkirche St. Michael BW 2017-03-13 17-12-30.jpg"
+   "photo": "File:München Neuhauser Straße 6 Jesuitenkirche St. Michael BW 2017-03-13 17-12-30.jpg",
+   "photoFocus": 0
   },
   "Q167193": {
    "name": "Frauenkirche",
@@ -124,7 +125,8 @@
     "url": "https://de.wikipedia.org/wiki/St._Peter_(M%C3%BCnchen)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Munich - The Alter Peter tower - 7411.jpg"
+   "photo": "File:Munich - The Alter Peter tower - 7411.jpg",
+   "photoFocus": 5
   },
   "Q686629": {
    "name": "Viktualienmarkt",

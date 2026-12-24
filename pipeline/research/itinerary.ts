@@ -22,6 +22,7 @@ export interface StopOverride {
   openingHours?: string;
   openingHoursSource?: SourceRef;
   photo?: string; // "File:...jpg" on Commons
+  photoFocus?: number; // tall photos: 0 = top … 100 = bottom of the picture
   photoSpot?: boolean;
   photoTip?: string;
   coord?: LngLat;
@@ -115,7 +116,8 @@ const VISIT_MIN: Record<string, number> = {
   artwork: 5,
   other: 10,
 };
-const OUTDOOR_FREE = ['square', 'park', 'gate', 'fountain', 'bridge', 'viewpoint', 'monument', 'artwork'];
+// No viewpoints: towers with a platform usually sell tickets.
+const OUTDOOR_FREE = ['square', 'park', 'gate', 'fountain', 'bridge', 'monument', 'artwork'];
 const PHOTO_KINDS = ['viewpoint', 'gate', 'square', 'townhall', 'bridge', 'tower', 'castle'];
 
 const stopCount = (length: TripLength, targetSeconds: number) => {
@@ -292,7 +294,7 @@ export async function researchCity(opts: {
       osm: c.osm,
       wikidata: c.wikidata,
       // stash photo hints for the media step
-      ...({_photo: {override: o.photo, p18: c.wd?.image, category: c.wd?.commonsCategory, hints: [c.name, c.nameEn ?? '', c.tags['x-museum'] ?? '']}} as object),
+      ...({_photo: {override: o.photo, focusY: o.photoFocus, p18: c.wd?.image, category: c.wd?.commonsCategory, hints: [c.name, c.nameEn ?? '', c.tags['x-museum'] ?? '']}} as object),
     });
   }
 

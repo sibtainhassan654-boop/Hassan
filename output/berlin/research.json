@@ -309,8 +309,7 @@
     "spokenFact": "At 368 metres, it is the tallest structure in Germany.",
     "visitMinutes": 10,
     "entry": {
-     "status": "free",
-     "note": "Public outdoor space"
+     "status": "unknown"
     },
     "photoSpot": true,
     "wikidata": "Q151356",
@@ -1644,7 +1643,7 @@
    "visitMinutes": 155,
    "tripMinutes": 278,
    "entryFeesEur": 0,
-   "unverifiedFees": 7,
+   "unverifiedFees": 8,
    "foodEstimateEur": [
     20,
     35
@@ -1681,7 +1680,124 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T13:21:18.827Z"
+  "generatedAt": "2026-12-24T13:21:18.827Z",
+  "speech": {
+   "hook": 3.485917,
+   "start": 2.461063,
+   "overview": 1.941042,
+   "stats": 6.711625,
+   "cta": 2.825208,
+   "heads": [
+    2.620979,
+    1.7675,
+    1.905021,
+    2.668458,
+    1.773167,
+    1.610042,
+    2.310604,
+    2.473583
+   ],
+   "facts": [
+    3.617021,
+    3.562063,
+    5.116229,
+    3.291521,
+    3.852083,
+    3.6105,
+    2.667188,
+    6.372896
+   ]
+  },
+  "narration": {
+   "file": "episodes/berlin/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Only have one day in Berlin? Follow this route."
+    },
+    {
+     "startFrame": 130,
+     "text": "We start at Berlin's main railway station."
+    },
+    {
+     "startFrame": 221,
+     "text": "Stop 1: Reichstag Building."
+    },
+    {
+     "startFrame": 309,
+     "text": "Germany's parliament has met here since 1999."
+    },
+    {
+     "startFrame": 435,
+     "text": "Stop 2: Brandenburg Gate."
+    },
+    {
+     "startFrame": 514,
+     "text": "A Prussian king had this gate built in 1789."
+    },
+    {
+     "startFrame": 638,
+     "text": "Stop 3: Gendarmenmarkt."
+    },
+    {
+     "startFrame": 717,
+     "text": "This square was laid out in 1688 and rebuilt after the war."
+    },
+    {
+     "startFrame": 888,
+     "text": "Stop 4: St. Hedwig's Cathedral."
+    },
+    {
+     "startFrame": 977,
+     "text": "Frederick the Second commissioned this domed cathedral."
+    },
+    {
+     "startFrame": 1093,
+     "text": "Stop 5: Museum Island."
+    },
+    {
+     "startFrame": 1172,
+     "text": "Five museums share one island in the River Spree."
+    },
+    {
+     "startFrame": 1305,
+     "text": "Stop 6: Berlin Cathedral."
+    },
+    {
+     "startFrame": 1384,
+     "text": "This is the largest Protestant church in Germany."
+    },
+    {
+     "startFrame": 1510,
+     "text": "Stop 7: Red Town Hall."
+    },
+    {
+     "startFrame": 1589,
+     "text": "It is named after its red brick front."
+    },
+    {
+     "startFrame": 1690,
+     "text": "Stop 8: Berlin TV Tower."
+    },
+    {
+     "startFrame": 1773,
+     "text": "At 368 metres, it is the tallest structure in Germany."
+    },
+    {
+     "startFrame": 1985,
+     "text": "Here is the complete route."
+    },
+    {
+     "startFrame": 2063,
+     "text": "8 stops, 5.2 km on foot, 4 h 38 min in total."
+    },
+    {
+     "startFrame": 2284,
+     "text": "Save this itinerary for your next Germany trip."
+    }
+   ]
+  }
  },
  "research": {
   "place": {
@@ -2014,8 +2130,7 @@
     "spokenFact": "At 368 metres, it is the tallest structure in Germany.",
     "visitMinutes": 10,
     "entry": {
-     "status": "free",
-     "note": "Public outdoor space"
+     "status": "unknown"
     },
     "photoSpot": true,
     "wikidata": "Q151356",

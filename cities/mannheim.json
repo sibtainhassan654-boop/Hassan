@@ -57,7 +57,8 @@
     "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Mannheim)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Mannheim Jesuitenkirche 20120322.jpg"
+   "photo": "File:Mannheim Jesuitenkirche 20120322.jpg",
+   "photoFocus": 10
   },
   "Q196957": {
    "name": "Zeughaus",
@@ -101,7 +102,8 @@
     "url": "https://de.wikipedia.org/wiki/Christuskirche_(Mannheim)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Christuskirche Mannheim 092024.jpg"
+   "photo": "File:Christuskirche Mannheim 092024.jpg",
+   "photoFocus": 12
   },
   "Q1781768": {
    "name": "Concordia Church",
@@ -123,7 +125,8 @@
     "url": "https://de.wikipedia.org/wiki/Konkordienkirche_(Mannheim)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Mannheim-Konkordienkirche.jpg"
+   "photo": "File:Mannheim-Konkordienkirche.jpg",
+   "photoFocus": 5
   },
   "Q2051338": {
    "name": "Paradeplatz",

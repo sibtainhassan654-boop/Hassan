@@ -57,7 +57,8 @@
     "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg"
+   "photo": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg",
+   "photoFocus": 6
   },
   "Q573618": {
    "name": "New Town Hall",
@@ -191,7 +192,8 @@
     "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Altstadt-Flohmarkt in Hannover, Blick in Richtung ehemaliger Sommerbrücke der Leineinsel Klein-Venedig auf Beginenturm, Pferdestraße im Frühling und Marktkirche.jpg"
+   "photo": "File:Altstadt-Flohmarkt in Hannover, Blick in Richtung ehemaliger Sommerbrücke der Leineinsel Klein-Venedig auf Beginenturm, Pferdestraße im Frühling und Marktkirche.jpg",
+   "photoFocus": 8
   }
  }
 }

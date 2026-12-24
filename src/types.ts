@@ -31,6 +31,8 @@ export interface PhotoCredit {
   attributionRequired: boolean;
   width: number;
   height: number;
+  /** Which part of a tall photo the card shows: 0 = top, 50 = middle (default), 100 = bottom */
+  focusY?: number;
 }
 
 export type EntryStatus = 'free' | 'paid' | 'unknown';

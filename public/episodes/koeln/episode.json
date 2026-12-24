@@ -238,7 +238,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCrzenich_(9096-98).jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1920
+    "height": 1920,
+    "focusY": 40
    }
   },
   {

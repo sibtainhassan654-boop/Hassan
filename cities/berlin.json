@@ -192,7 +192,8 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:Berliner Fernsehturm, Sicht vom Neptunbrunnen - Berlin Mitte.jpg",
-   "photoSpot": true
+   "photoSpot": true,
+   "photoFocus": 13
   }
  }
 }

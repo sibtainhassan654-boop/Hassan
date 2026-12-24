@@ -166,7 +166,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altstadt-Flohmarkt_in_Hannover,_Blick_in_Richtung_ehemaliger_Sommerbr%C3%BCcke_der_Leineinsel_Klein-Venedig_auf_Beginenturm,_Pferdestra%C3%9Fe_im_Fr%C3%BChling_und_Marktkirche.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1933
+    "height": 1933,
+    "focusY": 8
    }
   },
   {
@@ -274,7 +275,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aegidienkirche_memorial_Breite_Strasse_Osterstrasse_Mitte_Hannover_Germany_01.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1920
+    "height": 1920,
+    "focusY": 6
    }
   },
   {

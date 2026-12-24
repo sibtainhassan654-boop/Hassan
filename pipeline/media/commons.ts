@@ -184,6 +184,9 @@ export async function choosePhoto(opts: {
   return tryList(await filesNear(opts.coord), true);
 }
 
+/** Tall photos lose their top and bottom on the card, so keep the upper part: spires and roofs matter most. */
+export const defaultFocusY = (width: number, height: number) => (height / width > 0.95 ? 8 : undefined);
+
 /** Download the scaled image, normalise to a 1600px JPEG with FFmpeg, return credit record. */
 export async function downloadPhoto(info: CommonsInfo, absFile: string, publicRelFile: string): Promise<PhotoCredit> {
   const buf = await fetchBuffer(info.url, {retries: 6});

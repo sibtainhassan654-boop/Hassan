@@ -105,7 +105,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_6_Jesuitenkirche_St._Michael_BW_2017-03-13_17-12-30.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 2166
+    "height": 2166,
+    "focusY": 0
    }
   },
   {
@@ -213,7 +214,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_-_The_Alter_Peter_tower_-_7411.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1937
+    "height": 1937,
+    "focusY": 5
    }
   },
   {

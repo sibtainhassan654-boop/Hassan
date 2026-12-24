@@ -35,7 +35,8 @@
     "url": "https://de.wikipedia.org/wiki/Chilehaus",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Chilehaus Point.jpg"
+   "photo": "File:Chilehaus Point.jpg",
+   "photoFocus": 14
   },
   "Q535443": {
    "name": "St. Peter's Church",
@@ -57,7 +58,8 @@
     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Petri",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Projekt Heißluftballon - Highflyer -IMG-1418.jpg"
+   "photo": "File:Projekt Heißluftballon - Highflyer -IMG-1418.jpg",
+   "photoFocus": 3
   },
   "Q3987": {
    "name": "Hamburg City Hall",
@@ -80,7 +82,8 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:Hamburg Rathausmarkt und Rathaus.jpg",
-   "photoSpot": true
+   "photoSpot": true,
+   "photoFocus": 25
   },
   "Q661881": {
    "name": "Speicherstadt",
@@ -103,7 +106,8 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:The Wasserschloss at sunset.jpg",
-   "photoSpot": true
+   "photoSpot": true,
+   "photoFocus": 40
   },
   "Q673223": {
    "name": "Elbphilharmonie",
@@ -170,7 +174,8 @@
     "url": "https://de.wikipedia.org/wiki/Krameramtsstuben",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Krameramtsstuben.JPG"
+   "photo": "File:Krameramtsstuben.JPG",
+   "photoFocus": 40
   },
   "Q674472": {
    "name": "St. Michael's Church",
@@ -192,7 +197,8 @@
     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Sankt-Michaelis-Kirche Hamburg.jpg"
+   "photo": "File:Sankt-Michaelis-Kirche Hamburg.jpg",
+   "photoFocus": 10
   }
  }
 }

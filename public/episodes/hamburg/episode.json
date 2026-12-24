@@ -69,7 +69,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1920
+    "height": 1920,
+    "focusY": 3
    }
   },
   {
@@ -105,7 +106,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_Rathausmarkt_und_Rathaus.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1280
+    "height": 1280,
+    "focusY": 25
    }
   },
   {
@@ -141,7 +143,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilehaus_Point.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 2423
+    "height": 2423,
+    "focusY": 14
    }
   },
   {
@@ -177,7 +180,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Wasserschloss_at_sunset.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1841
+    "height": 1841,
+    "focusY": 40
    }
   },
   {
@@ -285,7 +289,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krameramtsstuben.JPG",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1707
+    "height": 1707,
+    "focusY": 40
    }
   },
   {
@@ -321,7 +326,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankt-Michaelis-Kirche_Hamburg.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 2066
+    "height": 2066,
+    "focusY": 10
    }
   }
  ],

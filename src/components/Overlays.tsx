@@ -261,6 +261,7 @@ export const StopCard: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg
                 width: '100%',
                 height: '100%',
                 objectFit: 'cover',
+                objectPosition: `50% ${stop.photo.focusY ?? 50}%`,
                 transform: `scale(${kb}) translateX(${panX}px)`,
               }}
             />

@@ -141,7 +141,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christuskirche_Mannheim_092024.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1920
+    "height": 1920,
+    "focusY": 12
    }
   },
   {
@@ -177,7 +178,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim-Konkordienkirche.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1977
+    "height": 1977,
+    "focusY": 5
    }
   },
   {
@@ -284,7 +286,8 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim_Jesuitenkirche_20120322.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1776
+    "height": 1776,
+    "focusY": 10
    }
   },
   {
