@@ -31,12 +31,24 @@ export function loadProfile(name: string): VoiceProfile | null {
 export const isKokoroVoice = (name: string) => existsSync(join(process.cwd(), 'node_modules/kokoro-js/voices', `${name}.bin`));
 export const isKnownVoice = (name: string) => name === 'chatterbox' || isKokoroVoice(name) || loadProfile(name) !== null;
 
+/**
+ * Delivery of the built-in Chatterbox voice, from voices/active.json.
+ * emotion: 0.5 neutral, higher = more expressive. cfg: 0.5 default, lower suits higher emotion.
+ * speed: 1 = as spoken by the model, 0.93 = 7 % slower (pitch stays the same).
+ */
+export interface Delivery {
+  emotion: number;
+  cfg: number;
+  speed: number;
+}
+export const activeDelivery = (): Delivery => ({emotion: 0.5, cfg: 0.5, speed: 1, ...(existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).delivery : {})});
+
 export const activeVoice = (): string => (existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).voice : FALLBACK_VOICE);
 
 export function setActiveVoice(name: string) {
   if (!isKnownVoice(name)) throw new Error(`Unknown voice "${name}".`);
   mkdirSync(DIR, {recursive: true});
-  writeFileSync(ACTIVE, JSON.stringify({voice: name}, null, 1) + '\n');
+  writeFileSync(ACTIVE, JSON.stringify({voice: name, delivery: activeDelivery()}, null, 1) + '\n');
 }
 
 const RATE = 16000;

@@ -4,7 +4,7 @@
   python chatterbox_tts.py run <jobs.json> -> renders lines
 
 jobs.json: {"model": "turbo"|"standard", "device": "cpu"|"cuda"|"mps", "threads": 4,
-            "ref": null | "reference.wav",
+            "ref": null | "reference.wav", "emotion": 0.5, "cfg": 0.5,
             "jobs": [{"text": ..., "file": ..., "seed": 7}, ...]}
 Every output keeps Resemble's inaudible Perth watermark, which marks it as AI-generated.
 """
@@ -53,13 +53,15 @@ def run(path):
         opts = {"norm_loudness": False} if cfg["model"] == "turbo" else {}
         model.prepare_conditionals(cfg["ref"], **opts)
     print(f"model ready in {time.time() - t0:.1f} s", flush=True)
+    # Turbo has no emotion/pacing controls
+    style = {} if cfg["model"] == "turbo" else {"exaggeration": cfg["emotion"], "cfg_weight": cfg["cfg"]}
     for job in cfg["jobs"]:
         best = None
         for attempt in range(3):
             torch.manual_seed(job["seed"] + attempt)  # repeatable takes
             t = time.time()
             with torch.inference_mode():
-                wav = model.generate(job["text"])
+                wav = model.generate(job["text"], **style)
             sec = wav.shape[-1] / model.sr
             print(f"{sec:.1f} s audio in {time.time() - t:.1f} s: {job['text'][:50]}", flush=True)
             best = wav if best is None else best

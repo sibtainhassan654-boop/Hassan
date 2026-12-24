@@ -1,9 +1,10 @@
 // Runs Chatterbox: detects the hardware, picks model/workers, and caches finished lines.
-import {spawn, spawnSync} from 'node:child_process';
-import {createHash} from 'node:crypto';
+import {execFileSync, spawn, spawnSync} from 'node:child_process';
+import {createHash, randomUUID} from 'node:crypto';
 import {copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {availableParallelism, freemem, totalmem} from 'node:os';
 import {join} from 'node:path';
+import {activeDelivery, type Delivery} from './voices';
 
 const SCRIPT = join(process.cwd(), 'pipeline', 'content', 'chatterbox_tts.py');
 const python = () => process.env.CHATTERBOX_PYTHON ?? join(process.cwd(), '.cache', 'venv-cb', 'bin', 'python');
@@ -55,12 +56,12 @@ export interface Job {
 const modelFor = (ref: string | null) => (ref ? 'turbo' : 'standard');
 
 /** Render lines. `ref` is the reference WAV, or null for the model's built-in voice. */
-export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Plan): Promise<void> {
+export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Plan, style: Delivery = activeDelivery()): Promise<void> {
   const model = modelFor(ref);
   const cache = join(process.cwd(), '.cache', 'voices', 'lines');
   mkdirSync(cache, {recursive: true});
   const voiceId = ref ? createHash('sha256').update(readFileSync(ref)).digest('hex') : 'built-in';
-  const keyed = jobs.map((j) => ({...j, cached: join(cache, createHash('sha256').update(JSON.stringify([1, model, voiceId, j.text])).digest('hex').slice(0, 24) + '.wav')}));
+  const keyed = jobs.map((j) => ({...j, cached: join(cache, createHash('sha256').update(JSON.stringify([1, model, voiceId, j.text, ...(model === 'standard' && (style.emotion !== 0.5 || style.cfg !== 0.5) ? [style.emotion, style.cfg] : [])])).digest('hex').slice(0, 24) + '.wav')}));
   const todo = [...new Map(keyed.filter((j) => !existsSync(j.cached)).map((j) => [j.cached, j])).values()].sort((a, b) => b.text.length - a.text.length);
   const workers = Math.min(plan.workers, todo.length);
   // Longest first, always to the least busy worker.
@@ -74,8 +75,8 @@ export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Pla
     buckets.map(
       (b, i) =>
         new Promise<void>((resolve, reject) => {
-          const cfg = join(cache, `jobs-${process.pid}-${i}.json`);
-          writeFileSync(cfg, JSON.stringify({model, device: plan.device, threads: plan.threads, ref, jobs: b.jobs}));
+          const cfg = join(cache, `jobs-${randomUUID()}.json`);
+          writeFileSync(cfg, JSON.stringify({model, device: plan.device, threads: plan.threads, ref, ...style, jobs: b.jobs}));
           // HF_HUB_DISABLE_XET: fetch model files over plain HTTPS. Only the first run needs the network.
           const p = spawn(python(), [SCRIPT, 'run', cfg], {env: {...process.env, HF_HUB_DISABLE_XET: '1', OMP_NUM_THREADS: String(plan.threads), PYTHONWARNINGS: 'ignore'}});
           let err = '';
@@ -88,5 +89,8 @@ export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Pla
         }),
     ),
   );
-  for (const j of keyed) copyFileSync(j.cached, j.file);
+  for (const j of keyed) {
+    if (style.speed === 1) copyFileSync(j.cached, j.file);
+    else execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', j.cached, '-af', `atempo=${style.speed}`, j.file]);
+  }
 }
