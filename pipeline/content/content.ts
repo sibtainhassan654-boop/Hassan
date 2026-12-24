@@ -25,8 +25,24 @@ const firstClause = (f?: string) => {
 };
 
 /** Make text pleasant to hear (TTS) without changing its meaning. */
+const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
+const TENS = 'twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+const twoDigits = (n: number) => (n < 20 ? ONES[n] : TENS[Math.floor(n / 10) - 2] + (n % 10 ? `-${ONES[n % 10]}` : ''));
+
+/** 1944 -> "nineteen forty-four": voices read years more clearly as words than as digits. */
+export function yearInWords(y: number): string {
+  const [a, b] = [Math.floor(y / 100), y % 100];
+  if (y >= 2000 && y < 2010) return b ? `two thousand and ${ONES[b]}` : 'two thousand';
+  return `${twoDigits(a)} ${b === 0 ? 'hundred' : b < 10 ? `oh ${ONES[b]}` : twoDigits(b)}`;
+}
+
 export const speakable = (t: string) =>
   t
+    // years only: digits after "in", "since", ... that are not a measurement
+    .replace(/\b(in|since|until|from|to|by|of|the|around) (1\d{3}|20\d{2})(s?)\b(?! (?:metres|steps|years|people|kilometres))/gi, (_, w, y, s) => {
+      const words = yearInWords(Number(y));
+      return `${w} ${s ? words.replace(/y$/, 'ie') + 's' : words}`;
+    })
     .replace(/\s*\([^)]*\)/g, '')
     .replace(/\bSt\. /g, 'Saint ')
     .replace(/(\d+(?:\.\d)?) km\b/g, '$1 kilometres')

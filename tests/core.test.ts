@@ -3,7 +3,7 @@ import {test} from 'node:test';
 import {isAllowedLicense} from '../pipeline/media/commons';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
-import {spokenLines, voicedCues} from '../pipeline/content/content';
+import {speakable, spokenLines, voicedCues} from '../pipeline/content/content';
 import {planFor} from '../pipeline/content/chatterbox';
 import {tempoFor} from '../pipeline/content/lines';
 import {bestWindow} from '../pipeline/content/voices';
@@ -81,4 +81,10 @@ test('pace: fast lines are slowed to the target, calm lines are left alone', () 
   assert.equal(tempoFor('x'.repeat(100), 5, 16), 0.8);
   assert.equal(tempoFor('x'.repeat(100), 10, 16), 1);
   assert.equal(tempoFor('x'.repeat(100), 2, 16), 0.72);
+});
+
+test('years are spoken as words, measurements stay digits', () => {
+  assert.equal(speakable('Bombed in 1944, it stood.'), 'Bombed in nineteen forty-four, it stood.');
+  assert.equal(speakable('A tower of the 1300s, rebuilt in 2005.'), 'A tower of the thirteen hundreds, rebuilt in two thousand and five.');
+  assert.equal(speakable('It rises to 1234 metres.'), 'It rises to 1234 metres.');
 });
