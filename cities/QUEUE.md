@@ -4,8 +4,8 @@ Narrator for every episode: Ryan (Excited), set in `voices/active.json`.
 
 - [x] Weiden in der Oberpfalz
 - [x] Nürnberg
-- [ ] Regensburg (full render running)
-- [ ] Bamberg (preview first)
+- [x] Regensburg
+- [ ] Bamberg (in progress)
 - [ ] Frankfurt am Main
 - [ ] Berlin
 - [ ] München

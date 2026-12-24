@@ -1291,5 +1291,122 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T09:09:03.333Z"
+ "generatedAt": "2026-12-24T09:09:03.333Z",
+ "speech": {
+  "hook": 3.947542,
+  "start": 2.861229,
+  "overview": 1.941042,
+  "stats": 6.855958,
+  "cta": 2.825208,
+  "heads": [
+   2.454417,
+   2.478771,
+   1.940604,
+   2.098833,
+   2.513208,
+   2.681708,
+   3.211375,
+   2.536813
+  ],
+  "facts": [
+   2.169417,
+   5.536063,
+   4.164,
+   5.066063,
+   3.32775,
+   4.659021,
+   4.182167,
+   4.080083
+  ]
+ },
+ "narration": {
+  "file": "episodes/regensburg/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "Only have one day in Regensburg? Follow this route."
+   },
+   {
+    "startFrame": 144,
+    "text": "We start at Regensburg's main railway station."
+   },
+   {
+    "startFrame": 247,
+    "text": "Stop 1: Alte Kapelle."
+   },
+   {
+    "startFrame": 330,
+    "text": "It is the oldest church in the city."
+   },
+   {
+    "startFrame": 431,
+    "text": "Stop 2: Regensburg Cathedral."
+   },
+   {
+    "startFrame": 514,
+    "text": "Construction of this Gothic landmark began in 1275."
+   },
+   {
+    "startFrame": 698,
+    "text": "Stop 3: Porta Praetoria."
+   },
+   {
+    "startFrame": 777,
+    "text": "A Roman gate, rediscovered when a brewery was demolished."
+   },
+   {
+    "startFrame": 918,
+    "text": "Stop 4: Stone Bridge."
+   },
+   {
+    "startFrame": 998,
+    "text": "For over 800 years, it was the city's only bridge across the Danube."
+   },
+   {
+    "startFrame": 1167,
+    "text": "Stop 5: Old Town Hall."
+   },
+   {
+    "startFrame": 1251,
+    "text": "Envoys of the Holy Roman Empire once met here."
+   },
+   {
+    "startFrame": 1367,
+    "text": "Stop 6: Neupfarrkirche."
+   },
+   {
+    "startFrame": 1457,
+    "text": "Building began after the Jewish quarter was destroyed in 1519."
+   },
+   {
+    "startFrame": 1614,
+    "text": "Stop 7: St. James's Church."
+   },
+   {
+    "startFrame": 1719,
+    "text": "Its 12th-century portal is famous for mysterious carved figures."
+   },
+   {
+    "startFrame": 1862,
+    "text": "Stop 8: St. Emmeram's Abbey."
+   },
+   {
+    "startFrame": 1947,
+    "text": "This former monastery was founded around the year 739."
+   },
+   {
+    "startFrame": 2090,
+    "text": "Here is the complete route."
+   },
+   {
+    "startFrame": 2168,
+    "text": "8 stops, 3.9 km on foot, 3 h 27 min in total."
+   },
+   {
+    "startFrame": 2394,
+    "text": "Save this itinerary for your next Germany trip."
+   }
+  ]
+ }
 }
