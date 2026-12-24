@@ -4,18 +4,14 @@
 - **10:09** 1. Kunsthalle Mannheim _(60 min)_
 - **11:09** Walk to Water Tower (218 m) _(3 min)_
 - **11:12** 2. Water Tower – photo stop _(15 min)_
-- **11:27** Walk to Christ Church (547 m) _(7 min)_
-- **11:34** 3. Christ Church _(15 min)_
-- **11:49** Walk to Concordia Church (1041 m) _(12 min)_
-- **12:01** 4. Concordia Church _(15 min)_
-- **12:16** Optional lunch: Kurfürst Wirtshaus am Markt (german) _(60 min)_
-- **13:16** Walk to Paradeplatz (356 m) _(4 min)_
-- **13:20** 5. Paradeplatz _(15 min)_
-- **13:35** Walk to Zeughaus (563 m) _(7 min)_
-- **13:42** 6. Zeughaus _(60 min)_
-- **14:42** Walk to Jesuit Church (228 m) _(3 min)_
-- **14:45** 7. Jesuit Church _(15 min)_
-- **15:00** Walk to Mannheim Palace (591 m) _(7 min)_
-- **15:07** 8. Mannheim Palace – photo stop _(60 min)_
+- **11:27** Walk to Paradeplatz (846 m) _(10 min)_
+- **11:37** 3. Paradeplatz _(15 min)_
+- **11:52** Walk to Zeughaus (563 m) _(7 min)_
+- **11:59** 4. Zeughaus _(60 min)_
+- **12:59** Optional lunch: Kurfürst Wirtshaus am Markt (german) _(60 min)_
+- **13:59** Walk to Jesuit Church (228 m) _(3 min)_
+- **14:02** 5. Jesuit Church _(15 min)_
+- **14:17** Walk to Mannheim Palace (591 m) _(7 min)_
+- **14:24** 6. Mannheim Palace – photo stop _(60 min)_
 
-Total: 8 stops · 4.3 km · 51 min walking · 366 min incl. stops.
+Total: 6 stops · 3.2 km · 38 min walking · 323 min incl. stops.

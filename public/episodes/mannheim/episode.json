@@ -13,8 +13,8 @@
  "bbox": [
   8.460535,
   49.4792363,
-  8.4807,
-  49.4888
+  8.475679,
+  49.48788
  ],
  "tilesPath": "episodes/mannheim/tiles",
  "tilesMaxZoom": 14,
@@ -109,82 +109,8 @@
    }
   },
   {
-   "id": "Q1087367",
-   "number": 3,
-   "kind": "sight",
-   "name": "Christ Church",
-   "localName": "Christ Church",
-   "coord": [
-    8.4807,
-    49.48465
-   ],
-   "category": "Neo-Baroque church · 1911",
-   "fact": "A Protestant church built between 1907 and 1911. It survived the war with little damage and is almost entirely original.",
-   "factSource": {
-    "label": "Wikipedia (de): Christuskirche (Mannheim)",
-    "url": "https://de.wikipedia.org/wiki/Christuskirche_(Mannheim)",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "This church survived the war almost untouched.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q1087367",
-   "photo": {
-    "file": "episodes/mannheim/photos/03.jpg",
-    "title": "File:Christuskirche Mannheim 092024.jpg",
-    "artist": "Georg Buzin",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christuskirche_Mannheim_092024.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 1920,
-    "focusY": 12
-   }
-  },
-  {
-   "id": "Q1781768",
-   "number": 4,
-   "kind": "sight",
-   "name": "Concordia Church",
-   "localName": "Concordia Church",
-   "coord": [
-    8.46905,
-    49.4888
-   ],
-   "category": "Protestant church · 1717",
-   "fact": "A Protestant church built between 1706 and 1717. Its tower, added in 1893, is the tallest church tower in the city.",
-   "factSource": {
-    "label": "Wikipedia (de): Konkordienkirche (Mannheim)",
-    "url": "https://de.wikipedia.org/wiki/Konkordienkirche_(Mannheim)",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "It has the tallest church tower in the city.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q1781768",
-   "photo": {
-    "file": "episodes/mannheim/photos/04.jpg",
-    "title": "File:Mannheim-Konkordienkirche.jpg",
-    "artist": "Beckstet",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim-Konkordienkirche.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 1977,
-    "focusY": 5
-   }
-  },
-  {
    "id": "Q2051338",
-   "number": 5,
+   "number": 3,
    "kind": "sight",
    "name": "Paradeplatz",
    "localName": "Paradeplatz",
@@ -207,7 +133,7 @@
    "photoSpot": false,
    "wikidata": "Q2051338",
    "photo": {
-    "file": "episodes/mannheim/photos/05.jpg",
+    "file": "episodes/mannheim/photos/03.jpg",
     "title": "File:Paradeplatz Mannheim 2019.jpg",
     "artist": "Hubert Berberich (HubiB)",
     "license": "CC BY-SA 3.0",
@@ -220,7 +146,7 @@
   },
   {
    "id": "Q196957",
-   "number": 6,
+   "number": 4,
    "kind": "sight",
    "name": "Zeughaus",
    "localName": "Zeughaus",
@@ -243,7 +169,7 @@
    "photoSpot": false,
    "wikidata": "Q196957",
    "photo": {
-    "file": "episodes/mannheim/photos/06.jpg",
+    "file": "episodes/mannheim/photos/04.jpg",
     "title": "File:Zeughaus Mannheim 2011-11-20.jpg",
     "artist": "Hubert Berberich (HubiB)",
     "license": "CC BY 3.0",
@@ -256,7 +182,7 @@
   },
   {
    "id": "Q538329",
-   "number": 7,
+   "number": 5,
    "kind": "sight",
    "name": "Jesuit Church",
    "localName": "Jesuit Church",
@@ -279,7 +205,7 @@
    "photoSpot": false,
    "wikidata": "Q538329",
    "photo": {
-    "file": "episodes/mannheim/photos/07.jpg",
+    "file": "episodes/mannheim/photos/05.jpg",
     "title": "File:Mannheim Jesuitenkirche 20120322.jpg",
     "artist": "R. Stricker",
     "license": "Attribution",
@@ -292,7 +218,7 @@
   },
   {
    "id": "Q574723",
-   "number": 8,
+   "number": 6,
    "kind": "sight",
    "name": "Mannheim Palace",
    "localName": "Mannheim Palace",
@@ -307,7 +233,7 @@
     "url": "https://de.wikipedia.org/wiki/Schloss_Mannheim",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This electors' palace is now a university.",
+   "spokenFact": "The Electors of the Palatinate once lived here.",
    "visitMinutes": 60,
    "entry": {
     "status": "unknown"
@@ -315,7 +241,7 @@
    "photoSpot": true,
    "wikidata": "Q574723",
    "photo": {
-    "file": "episodes/mannheim/photos/08.jpg",
+    "file": "episodes/mannheim/photos/06.jpg",
     "title": "File:SchlossEhrenhof 2017.jpg",
     "artist": "Hubert Berberich (HubiB)",
     "license": "CC BY 3.0",
@@ -671,350 +597,76 @@
      49.484174
     ],
     [
-     8.47534,
-     49.484222
+     8.475223,
+     49.484056
     ],
     [
-     8.475505,
-     49.484281
+     8.475231,
+     49.483994
     ],
     [
-     8.475677,
-     49.484283
+     8.474685,
+     49.484214
     ],
     [
-     8.475738,
-     49.48435
+     8.474795,
+     49.484325
     ],
     [
-     8.476079,
-     49.484725
+     8.474721,
+     49.484355
     ],
     [
-     8.476164,
-     49.484694
+     8.474441,
+     49.484467
     ],
     [
-     8.476263,
-     49.484739
+     8.474293,
+     49.484531
     ],
     [
-     8.476302,
-     49.484783
+     8.473993,
+     49.484669
     ],
     [
-     8.477455,
-     49.484334
+     8.472678,
+     49.485176
     ],
     [
-     8.477541,
-     49.484309
+     8.47244,
+     49.485267
     ],
     [
-     8.477579,
-     49.484317
+     8.471953,
+     49.485454
     ],
     [
-     8.477654,
-     49.484293
+     8.471462,
+     49.485689
     ],
     [
-     8.477726,
-     49.484266
+     8.471355,
+     49.485744
     ],
     [
-     8.477747,
-     49.484284
+     8.470818,
+     49.485957
     ],
     [
-     8.477766,
-     49.484276
+     8.47034,
+     49.48614
     ],
     [
-     8.47792,
-     49.484196
+     8.469515,
+     49.486456
     ],
     [
-     8.478071,
-     49.484092
+     8.468739,
+     49.48678
     ],
     [
-     8.478173,
-     49.483984
-    ],
-    [
-     8.478234,
-     49.483885
-    ],
-    [
-     8.47915,
-     49.484141
-    ],
-    [
-     8.479656,
-     49.484284
-    ],
-    [
-     8.479809,
-     49.484443
-    ],
-    [
-     8.479993,
-     49.484649
-    ],
-    [
-     8.48036,
-     49.484509
-    ],
-    [
-     8.480419,
-     49.484577
-    ],
-    [
-     8.480456,
-     49.484619
-    ],
-    [
-     8.480469,
-     49.48468
-    ],
-    [
-     8.480509,
-     49.484724
-    ],
-    [
-     8.4807,
-     49.48465
-    ]
-   ],
-   "distanceM": 546.9,
-   "durationS": 393.8,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 3,
-   "to": 4,
-   "coords": [
-    [
-     8.4807,
-     49.48465
-    ],
-    [
-     8.480509,
-     49.484724
-    ],
-    [
-     8.480532,
-     49.484749
-    ],
-    [
-     8.480382,
-     49.484807
-    ],
-    [
-     8.480351,
-     49.484773
-    ],
-    [
-     8.480315,
-     49.484786
-    ],
-    [
-     8.480166,
-     49.484845
-    ],
-    [
-     8.47868,
-     49.485425
-    ],
-    [
-     8.477338,
-     49.485943
-    ],
-    [
-     8.477144,
-     49.486018
-    ],
-    [
-     8.47679,
-     49.486155
-    ],
-    [
-     8.476557,
-     49.486245
-    ],
-    [
-     8.476285,
-     49.48635
-    ],
-    [
-     8.476156,
-     49.486303
-    ],
-    [
-     8.476137,
-     49.486329
-    ],
-    [
-     8.476011,
-     49.486361
-    ],
-    [
-     8.475952,
-     49.486377
-    ],
-    [
-     8.475928,
-     49.486383
-    ],
-    [
-     8.475904,
-     49.486356
-    ],
-    [
-     8.475782,
-     49.486422
-    ],
-    [
-     8.475775,
-     49.486389
-    ],
-    [
-     8.475714,
-     49.486397
-    ],
-    [
-     8.475603,
-     49.486411
-    ],
-    [
-     8.475453,
-     49.486043
-    ],
-    [
-     8.4754,
-     49.486061
-    ],
-    [
-     8.475384,
-     49.48603
-    ],
-    [
-     8.475152,
-     49.486122
-    ],
-    [
-     8.474285,
-     49.486465
-    ],
-    [
-     8.474172,
-     49.48651
-    ],
-    [
-     8.473878,
-     49.486626
-    ],
-    [
-     8.473728,
-     49.486685
-    ],
-    [
-     8.473613,
-     49.486729
-    ],
-    [
-     8.473498,
-     49.486773
-    ],
-    [
-     8.473285,
-     49.486855
-    ],
-    [
-     8.473006,
-     49.486963
-    ],
-    [
-     8.47256,
-     49.487136
-    ],
-    [
-     8.471622,
-     49.487505
-    ],
-    [
-     8.4708,
-     49.487831
-    ],
-    [
-     8.469971,
-     49.488151
-    ],
-    [
-     8.469161,
-     49.488473
-    ],
-    [
-     8.469334,
-     49.488662
-    ],
-    [
-     8.469153,
-     49.488734
-    ],
-    [
-     8.46917,
-     49.488752
-    ],
-    [
-     8.46905,
-     49.4888
-    ]
-   ],
-   "distanceM": 1041.3,
-   "durationS": 749.7,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "coords": [
-    [
-     8.46905,
-     49.4888
-    ],
-    [
-     8.46917,
-     49.488752
-    ],
-    [
-     8.469153,
-     49.488734
-    ],
-    [
-     8.469334,
-     49.488662
-    ],
-    [
-     8.469161,
-     49.488473
-    ],
-    [
-     8.468487,
-     49.487733
-    ],
-    [
-     8.467655,
-     49.488051
-    ],
-    [
-     8.467322,
-     49.487688
-    ],
-    [
-     8.467094,
-     49.487458
+     8.467922,
+     49.487098
     ],
     [
      8.467067,
@@ -1049,13 +701,13 @@
      49.48715
     ]
    ],
-   "distanceM": 355.9,
-   "durationS": 256.3,
+   "distanceM": 845.5,
+   "durationS": 608.8,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 5,
-   "to": 6,
+   "from": 3,
+   "to": 4,
    "coords": [
     [
      8.46632,
@@ -1219,8 +871,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 6,
-   "to": 7,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      8.46127,
@@ -1272,8 +924,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 7,
-   "to": 8,
+   "from": 5,
+   "to": 6,
    "coords": [
     [
      8.4609,
@@ -1434,13 +1086,13 @@
   }
  ],
  "totals": {
-  "stops": 8,
-  "distanceM": 4263.500000000001,
-  "walkMinutes": 51,
-  "visitMinutes": 255,
-  "tripMinutes": 366,
+  "stops": 6,
+  "distanceM": 3164.9,
+  "walkMinutes": 38,
+  "visitMinutes": 225,
+  "tripMinutes": 323,
   "entryFeesEur": 0,
-  "unverifiedFees": 8,
+  "unverifiedFees": 6,
   "foodEstimateEur": [
    20,
    35
@@ -1450,7 +1102,7 @@
   "hook": "This palace is a university now.",
   "title": "Walking Route",
   "subtitle": "",
-  "cta": "Save this itinerary for your next Germany trip.",
+  "cta": "Stuttgart is up next, with a food hall that opened in 1914.",
   "start": "Start",
   "stop": "Stop",
   "walked": "Walked",
@@ -1469,13 +1121,14 @@
   "routeOverview": "The complete route",
   "day": "Day",
   "feesNote": "Only verified entry fees.",
-  "foodNote": "Food: rough estimate."
+  "foodNote": "Food: rough estimate.",
+  "overview": "A water tower, modern art and a palace full of students."
  },
  "attribution": {
   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
   "routing": "Routes: openrouteservice",
   "photos": "Photos: Wikimedia Commons"
  },
- "targetSeconds": 75,
- "generatedAt": "2026-12-24T15:48:14.991Z"
+ "targetSeconds": 63,
+ "generatedAt": "2026-12-24T21:22:34.717Z"
 }
