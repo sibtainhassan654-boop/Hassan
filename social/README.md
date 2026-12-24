@@ -23,7 +23,7 @@ Platform videos are not committed (about 60 MB each). They are rebuilt from `out
 The generator writes a draft with `"draft": true`. The package stays NOT READY until the draft is rewritten and that line is deleted. Rules:
 
 1. Use only facts that are in `output/<episode>/research.json` with a source. Never add prices, dates or superlatives from memory.
-2. `spokenHook` is read by the narrator and shown on screen in the next render. One sentence, one odd fact, digits for years.
+2. `spokenHook` is read by the narrator and shown on screen in the next render. One sentence, one odd fact, digits for years. Name the town and Germany in it, so someone scrolling knows the place at once.
    `spokenOverview` is said while the whole route appears, `spokenCta` is the last line: a question only this town raises, or a hint at the next town in `calendar.json`.
    Name only stops that are on the route, and no numbers of stops or kilometres, because these can change.
 3. Each platform gets its own hook, at most 13 words.

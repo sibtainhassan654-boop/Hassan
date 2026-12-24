@@ -89,6 +89,8 @@ export function checkPackage(d: EpisodeData, c: EpisodeCopy & {draft?: boolean},
   if (c.draft) block(`Copy is an automatic draft. Rewrite social/copy/${d.slug}.json, then delete "draft".`);
   if (!d.narration) warn('No narration track recorded in the episode data. If the video has an AI voice, keep the AI labels on.');
 
+  if (!/german/i.test(c.spokenHook ?? '')) warn('The spoken hook does not say that this is in Germany. Someone scrolling should know after the first sentence.');
+  if (!/german|bavaria/i.test(t.youtube.title)) warn(`YouTube title does not name Germany: "${t.youtube.title}"`);
   // the video, not only the copy file, has to say its own lines
   out.push(...checkSpoken(d.slug, c, others, [d.city, d.cityLocal, ...places]), ...checkNumbers(d, c));
   const want = applySpoken(structuredClone(d), c).strings;

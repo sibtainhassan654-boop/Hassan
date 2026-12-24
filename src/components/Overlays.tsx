@@ -45,10 +45,13 @@ const Eyebrow: React.FC<{children: React.ReactNode; style?: React.CSSProperties}
   </div>
 );
 
+export const country = (data: EpisodeData) => (data.language === 'de' ? 'Deutschland' : 'Germany');
+
 export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, seg}) => {
   const frame = useCurrentFrame() - seg.start;
   const len = seg.end - seg.start;
-  const inP = interpolate(frame, [4, 30], [0, 1], {...clamp, easing: easeOut});
+  // the place is readable from the first frame: that frame decides whether someone stops scrolling
+  const inP = interpolate(frame, [0, 14], [0.75, 1], {...clamp, easing: easeOut});
   const hookP = interpolate(frame, [26, 50], [0, 1], {...clamp, easing: easeOut});
   const out = interpolate(frame, [len * 0.55, len * 0.7], [1, 0], clamp);
   const startP = interpolate(frame, [len * 0.66, len * 0.78], [0, 1], {...clamp, easing: easeOut});
@@ -58,7 +61,7 @@ export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, s
     <AbsoluteFill>
       <div style={{position: 'absolute', top: 250, left: 80, right: 80, opacity: out}}>
         <Eyebrow style={{opacity: inP, transform: `translateY(${(1 - inP) * 20}px)`}}>
-          {data.region.replace(/ · Germany$/, '')} · Germany
+          {data.region.replace(/ · Germany$/, '')}
         </Eyebrow>
         <div
           style={{
@@ -74,6 +77,7 @@ export const IntroTitle: React.FC<{data: EpisodeData; seg: Segment}> = ({data, s
           }}
         >
           {data.city}
+          <div style={{fontSize: 84, lineHeight: 1.1, marginTop: 10, color: theme.gold}}>{country(data)}</div>
         </div>
         <div style={{height: 4, width: lineW, background: theme.gold, marginTop: 30, borderRadius: 2}} />
         <div
@@ -157,7 +161,7 @@ export const Hud: React.FC<{data: EpisodeData; tl: Timeline; geo: RouteGeometry}
       <div style={{position: 'absolute', top: 96, left: 70, right: 70, display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
         <div>
           <Eyebrow style={{fontSize: 22, letterSpacing: 6}}>{data.strings.title}</Eyebrow>
-          <div style={{fontFamily: theme.fontDisplay, fontWeight: 700, fontSize: 50, color: theme.text, marginTop: 4}}>{data.city}</div>
+          <div style={{fontFamily: theme.fontDisplay, fontWeight: 700, fontSize: 50, color: theme.text, marginTop: 4}}>{data.city}, {country(data)}</div>
         </div>
         <div style={{display: 'flex', gap: 10}}>
           {sights.map((s, i) => (

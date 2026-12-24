@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {theme} from '../theme';
 import type {EpisodeData} from '../types';
-import {fmtKm} from '../components/Overlays';
+import {country, fmtKm} from '../components/Overlays';
 
 /** Static cover image: hero photo + title + route stats. */
 export const Thumbnail: React.FC<{data: EpisodeData}> = ({data}) => {
@@ -23,6 +23,7 @@ export const Thumbnail: React.FC<{data: EpisodeData}> = ({data}) => {
         </div>
         <div style={{fontFamily: theme.fontDisplay, fontWeight: 800, fontSize: data.city.length > 14 ? 120 : 160, lineHeight: 0.98, color: theme.text, marginTop: 14}}>
           {data.city}
+          <div style={{fontSize: 96, lineHeight: 1.1, marginTop: 12, color: theme.gold}}>{country(data)}</div>
         </div>
         <div style={{height: 6, width: 260, background: theme.gold, margin: '36px 0', borderRadius: 3}} />
         <div style={{fontFamily: theme.fontBody, fontWeight: 700, fontSize: 48, color: theme.text}}>

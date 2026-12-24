@@ -1,5 +1,5 @@
 {
- "spokenHook": "This looks like a palace, but it is a town hall.",
+ "spokenHook": "This German city has a town hall that looks like a palace: Hannover.",
  "spokenOverview": "One church ruin, one defence tower and two town halls.",
  "spokenCta": "Dortmund comes next, and football has a national museum there.",
  "photos": [
@@ -46,10 +46,10 @@
   "photo": "Aegidien Church"
  },
  "youtube": {
-  "hook": "Hannover on foot: 8 stops worth leaving the train for.",
+  "hook": "Hannover on foot: worth leaving the train for.",
   "cover": "Get off in Hannover",
-  "title": "Hannover in One Day: Town Hall and Old Town",
-  "titleB": "Underrated Hannover: 8 Stops on Foot",
+  "title": "The German Town Hall That Looks Like a Palace: Hannover",
+  "titleB": "Underrated Germany: Hannover on Foot",
   "lead": "A one-day walk through Hannover: the Opera House, the Aegidien Church ruin, the New Town Hall, the Leine Palace, the Market Church and the Beguine Tower.",
   "cta": "Subscribe for the cities people skip.",
   "pinned": "Which stop would make you leave the train?",
