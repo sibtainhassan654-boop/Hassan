@@ -5,6 +5,194 @@
    "type": "Feature",
    "properties": {
     "leg": 1,
+    "from": "Würzburg Hauptbahnhof",
+    "to": "Stift Haug",
+    "distance_m": 603,
+    "duration_s": 434,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      9.935891,
+      49.8021549
+     ],
+     [
+      9.935854,
+      49.80213
+     ],
+     [
+      9.935845,
+      49.8021
+     ],
+     [
+      9.935831,
+      49.802102
+     ],
+     [
+      9.935789,
+      49.802106
+     ],
+     [
+      9.935741,
+      49.802113
+     ],
+     [
+      9.935689,
+      49.802119
+     ],
+     [
+      9.935644,
+      49.801988
+     ],
+     [
+      9.935639,
+      49.801974
+     ],
+     [
+      9.935593,
+      49.80195
+     ],
+     [
+      9.935619,
+      49.801921
+     ],
+     [
+      9.935587,
+      49.80181
+     ],
+     [
+      9.935546,
+      49.801666
+     ],
+     [
+      9.935535,
+      49.801633
+     ],
+     [
+      9.93551,
+      49.801554
+     ],
+     [
+      9.935707,
+      49.801528
+     ],
+     [
+      9.935675,
+      49.801418
+     ],
+     [
+      9.935667,
+      49.801391
+     ],
+     [
+      9.935659,
+      49.801364
+     ],
+     [
+      9.935623,
+      49.801247
+     ],
+     [
+      9.936055,
+      49.801192
+     ],
+     [
+      9.935945,
+      49.800822
+     ],
+     [
+      9.935852,
+      49.800509
+     ],
+     [
+      9.935803,
+      49.80038
+     ],
+     [
+      9.935793,
+      49.800355
+     ],
+     [
+      9.935771,
+      49.800297
+     ],
+     [
+      9.935747,
+      49.800232
+     ],
+     [
+      9.935632,
+      49.800248
+     ],
+     [
+      9.93552,
+      49.79984
+     ],
+     [
+      9.935486,
+      49.799583
+     ],
+     [
+      9.935443,
+      49.799051
+     ],
+     [
+      9.935377,
+      49.798776
+     ],
+     [
+      9.935299,
+      49.798501
+     ],
+     [
+      9.935251,
+      49.798181
+     ],
+     [
+      9.935214,
+      49.797987
+     ],
+     [
+      9.93519,
+      49.797859
+     ],
+     [
+      9.935237,
+      49.797838
+     ],
+     [
+      9.935258,
+      49.797787
+     ],
+     [
+      9.935477,
+      49.797773
+     ],
+     [
+      9.935718,
+      49.797765
+     ],
+     [
+      9.935781,
+      49.797763
+     ],
+     [
+      9.935929,
+      49.797771
+     ],
+     [
+      9.93591,
+      49.79791
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "leg": 2,
     "from": "Stift Haug",
     "to": "Würzburg Residence",
     "distance_m": 802,
@@ -208,7 +396,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 2,
+    "leg": 3,
     "from": "Würzburg Residence",
     "to": "Würzburg Cathedral",
     "distance_m": 546,
@@ -380,7 +568,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 3,
+    "leg": 4,
     "from": "Würzburg Cathedral",
     "to": "Falcon House",
     "distance_m": 338,
@@ -516,7 +704,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 4,
+    "leg": 5,
     "from": "Falcon House",
     "to": "Marienkapelle",
     "distance_m": 101,
@@ -580,7 +768,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 5,
+    "leg": 6,
     "from": "Marienkapelle",
     "to": "Old Crane",
     "distance_m": 401,
@@ -740,7 +928,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 6,
+    "leg": 7,
     "from": "Old Crane",
     "to": "Old Main Bridge",
     "distance_m": 439,
@@ -844,7 +1032,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 7,
+    "leg": 8,
     "from": "Old Main Bridge",
     "to": "Marienberg Fortress",
     "distance_m": 1165,
@@ -1161,8 +1349,24 @@
    "type": "Feature",
    "properties": {
     "number": 0,
-    "name": "Stift Haug",
+    "name": "Würzburg Hauptbahnhof",
     "kind": "start",
+    "visit_min": 0
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.935891,
+     49.8021549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "number": 1,
+    "name": "Stift Haug",
+    "kind": "sight",
     "visit_min": 15
    },
    "geometry": {
@@ -1176,7 +1380,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 1,
+    "number": 2,
     "name": "Würzburg Residence",
     "kind": "sight",
     "visit_min": 60
@@ -1192,7 +1396,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 2,
+    "number": 3,
     "name": "Würzburg Cathedral",
     "kind": "sight",
     "visit_min": 15
@@ -1208,7 +1412,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 3,
+    "number": 4,
     "name": "Falcon House",
     "kind": "sight",
     "visit_min": 15
@@ -1224,7 +1428,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 4,
+    "number": 5,
     "name": "Marienkapelle",
     "kind": "sight",
     "visit_min": 15
@@ -1240,7 +1444,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 5,
+    "number": 6,
     "name": "Old Crane",
     "kind": "sight",
     "visit_min": 15
@@ -1256,7 +1460,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 6,
+    "number": 7,
     "name": "Old Main Bridge",
     "kind": "sight",
     "visit_min": 15
@@ -1272,7 +1476,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 7,
+    "number": 8,
     "name": "Marienberg Fortress",
     "kind": "sight",
     "visit_min": 60

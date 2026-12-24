@@ -24,7 +24,7 @@
    "id": "Q1097",
    "number": 0,
    "kind": "start",
-   "name": "Berlin Hauptbahnhof (tief)",
+   "name": "Berlin Hauptbahnhof",
    "coord": [
     13.369861,
     52.5246361
@@ -1680,5 +1680,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T12:48:17.926Z"
+ "generatedAt": "2026-12-24T13:21:18.827Z"
 }

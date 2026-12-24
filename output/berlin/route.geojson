@@ -5,7 +5,7 @@
    "type": "Feature",
    "properties": {
     "leg": 1,
-    "from": "Berlin Hauptbahnhof (tief)",
+    "from": "Berlin Hauptbahnhof",
     "to": "Reichstag Building",
     "distance_m": 1050,
     "duration_s": 756,
@@ -1369,7 +1369,7 @@
    "type": "Feature",
    "properties": {
     "number": 0,
-    "name": "Berlin Hauptbahnhof (tief)",
+    "name": "Berlin Hauptbahnhof",
     "kind": "start",
     "visit_min": 0
    },

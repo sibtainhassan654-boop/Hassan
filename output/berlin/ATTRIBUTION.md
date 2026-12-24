@@ -1,6 +1,6 @@
 # Sources & attribution – Berlin
 
-Generated 2026-12-24T12:48:17.926Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T13:21:18.827Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
