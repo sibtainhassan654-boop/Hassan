@@ -66,7 +66,7 @@ Photos are used unmodified except for scaling/cropping and an animated zoom ("Ke
 
 ### 8. Berlin TV Tower
 - Fact: “At 368 metres it is the tallest structure in Germany. It was completed in 1969.” — [Wikipedia (de): Berliner Fernsehturm](https://de.wikipedia.org/wiki/Berliner_Fernsehturm) (retrieved 2026-12-24)
-- Entry: free – Public outdoor space
+- Entry: unknown
 - Wikidata: https://www.wikidata.org/wiki/Q151356
 
 Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

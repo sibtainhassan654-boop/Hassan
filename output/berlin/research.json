@@ -322,7 +322,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berliner_Fernsehturm,_Sicht_vom_Neptunbrunnen_-_Berlin_Mitte.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2895
+     "height": 2895,
+     "focusY": 13
     }
    }
   ],

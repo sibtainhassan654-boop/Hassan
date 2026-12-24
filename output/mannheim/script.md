@@ -2,7 +2,7 @@
 
 | Time | Line |
 |---|---|
-| 00:00. | Only have one day in Mannheim? Follow this route. |
+| 00:00. | This palace is a university now. |
 | 00:03. | We start at Mannheim Hauptbahnhof station. |
 | 00:06. | Stop 1: Kunsthalle Mannheim, 9 minutes on foot. A museum of modern and contemporary art, with works from Édouard Manet to Francis Bacon. |
 | 00:13. | Stop 2: Water Tower, 3 minutes on foot. The city's landmark, built from 1886 to 1889. The tower is 60 metres high. |

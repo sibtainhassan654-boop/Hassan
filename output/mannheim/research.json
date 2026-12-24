@@ -142,7 +142,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christuskirche_Mannheim_092024.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920
+     "height": 1920,
+     "focusY": 12
     }
    },
    {
@@ -178,7 +179,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim-Konkordienkirche.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1977
+     "height": 1977,
+     "focusY": 5
     }
    },
    {
@@ -285,7 +287,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim_Jesuitenkirche_20120322.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1776
+     "height": 1776,
+     "focusY": 10
     }
    },
    {
@@ -311,7 +314,18 @@
      "status": "unknown"
     },
     "photoSpot": true,
-    "wikidata": "Q574723"
+    "wikidata": "Q574723",
+    "photo": {
+     "file": "episodes/mannheim/photos/08.jpg",
+     "title": "File:SchlossEhrenhof 2017.jpg",
+     "artist": "Hubert Berberich (HubiB)",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SchlossEhrenhof_2017.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 640
+    }
    }
   ],
   "legs": [
@@ -1434,7 +1448,7 @@
    ]
   },
   "strings": {
-   "hook": "Only have one day in Mannheim? Follow this route.",
+   "hook": "This palace is a university now.",
    "title": "Walking Route",
    "subtitle": "",
    "cta": "Save this itinerary for your next Germany trip.",
@@ -1464,7 +1478,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T14:10:00.869Z"
+  "generatedAt": "2026-12-24T15:48:14.991Z"
  },
  "research": {
   "place": {
@@ -1630,7 +1644,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christuskirche_Mannheim_092024.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920
+     "height": 1920,
+     "focusY": 12
     }
    },
    {
@@ -1666,7 +1681,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim-Konkordienkirche.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1977
+     "height": 1977,
+     "focusY": 5
     }
    },
    {
@@ -1773,7 +1789,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannheim_Jesuitenkirche_20120322.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1776
+     "height": 1776,
+     "focusY": 10
     }
    },
    {
@@ -1799,7 +1816,18 @@
      "status": "unknown"
     },
     "photoSpot": true,
-    "wikidata": "Q574723"
+    "wikidata": "Q574723",
+    "photo": {
+     "file": "episodes/mannheim/photos/08.jpg",
+     "title": "File:SchlossEhrenhof 2017.jpg",
+     "artist": "Hubert Berberich (HubiB)",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:SchlossEhrenhof_2017.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 640
+    }
    }
   ],
   "legs": [
@@ -3130,9 +3158,7 @@
     "retrieved": "2026-12-24"
    }
   ],
-  "warnings": [
-   "No freely licensed photo found for \"Mannheim Palace\" – card shows no photo."
-  ],
+  "warnings": [],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }

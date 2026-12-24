@@ -313,7 +313,18 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q574723"
+   "wikidata": "Q574723",
+   "photo": {
+    "file": "episodes/mannheim/photos/08.jpg",
+    "title": "File:SchlossEhrenhof 2017.jpg",
+    "artist": "Hubert Berberich (HubiB)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SchlossEhrenhof_2017.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 640
+   }
   }
  ],
  "legs": [
@@ -1436,7 +1447,7 @@
   ]
  },
  "strings": {
-  "hook": "Only have one day in Mannheim? Follow this route.",
+  "hook": "This palace is a university now.",
   "title": "Walking Route",
   "subtitle": "",
   "cta": "Save this itinerary for your next Germany trip.",
@@ -1466,5 +1477,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T14:10:00.869Z"
+ "generatedAt": "2026-12-24T15:48:14.991Z"
 }

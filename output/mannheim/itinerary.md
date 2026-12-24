@@ -19,6 +19,3 @@
 - **15:07** 8. Mannheim Palace – photo stop _(60 min)_
 
 Total: 8 stops · 4.3 km · 51 min walking · 366 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "Mannheim Palace" – card shows no photo.

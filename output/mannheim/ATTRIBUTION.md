@@ -1,6 +1,6 @@
 # Sources & attribution – Mannheim
 
-Generated 2026-12-24T14:10:00.869Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T15:48:14.991Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -20,6 +20,7 @@ Generated 2026-12-24T14:10:00.869Z. Mode: classic, length: one-day, language: en
 | 5. Paradeplatz | Paradeplatz Mannheim 2019.jpg | Hubert Berberich (HubiB) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Paradeplatz_Mannheim_2019.jpg) |
 | 6. Zeughaus | Zeughaus Mannheim 2011-11-20.jpg | Hubert Berberich (HubiB) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Zeughaus_Mannheim_2011-11-20.jpg) |
 | 7. Jesuit Church | Mannheim Jesuitenkirche 20120322.jpg | R. Stricker | Attribution | [Commons](https://commons.wikimedia.org/wiki/File:Mannheim_Jesuitenkirche_20120322.jpg) |
+| 8. Mannheim Palace | SchlossEhrenhof 2017.jpg | Hubert Berberich (HubiB) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:SchlossEhrenhof_2017.jpg) |
 
 Photos are used unmodified except for scaling/cropping and an animated zoom ("Ken Burns" effect) in the video.
 
@@ -85,8 +86,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Paradeplatz (Mannheim)](https://de.wikipedia.org/wiki/Paradeplatz_(Mannheim)) (retrieved 2026-12-24)
 - [Wikipedia (de): Wasserturm (Mannheim)](https://de.wikipedia.org/wiki/Wasserturm_(Mannheim)) (retrieved 2026-12-24)
 - [Wikipedia (de): Kunsthalle Mannheim](https://de.wikipedia.org/wiki/Kunsthalle_Mannheim) (retrieved 2026-12-24)
-
-## Research warnings
-- No freely licensed photo found for "Mannheim Palace" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

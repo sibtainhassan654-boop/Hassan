@@ -1,0 +1,42 @@
+{
+ "episode": "berlin",
+ "platform": "youtube",
+ "video": "berlin-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Berlin’s centre in one straight walk.",
+ "cta": "Subscribe for German cities, one walk at a time.",
+ "pinned": "The TV Tower is 368 metres high. Would you go up or keep the money for food?",
+ "keywords": [
+  "Berlin walking route",
+  "one day in Berlin",
+  "things to do in Berlin",
+  "Berlin old town",
+  "Berlin day trip"
+ ],
+ "slot": {
+  "date": "2027-01-28",
+  "time": "19:00"
+ },
+ "title": "Berlin in One Day: Reichstag to TV Tower Walk",
+ "titleB": "Berlin Mitte Walking Route: 8 Stops, 5.2 km",
+ "hashtags": [
+  "#berlin",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Berlin in One Day: Reichstag to TV Tower Walk",
+ "description": "A one-day route through central Berlin: the Reichstag, the Brandenburg Gate, Gendarmenmarkt, Museum Island, Berlin Cathedral, the Red Town Hall and the TV Tower.\n\nTHE ROUTE (one day, from Berlin Hauptbahnhof)\n1. Reichstag Building: Built from 1884 to 1894 to plans by Paul Wallot. The German parliament, the Bundestag, has met here since 1999.\n2. Brandenburg Gate: An early neoclassical triumphal gate, built from 1789 to 1793 for the Prussian king Frederick William II.\n3. Gendarmenmarkt: A square laid out in 1688, destroyed in the Second World War and rebuilt from 1976 to 1993.\n4. St. Hedwig's Cathedral: Commissioned by Frederick II and built from 1747 to 1773. It is the cathedral of the Archdiocese of Berlin.\n5. Museum Island: Five museums on an island in the River Spree, built between 1830 and 1930. UNESCO World Heritage since 1999.\n6. Berlin Cathedral: Built from 1894 to 1905 for Emperor Wilhelm II. It is the largest Protestant church in Germany.\n7. Red Town Hall: The seat of Berlin's governing mayor, built from 1861 to 1871. It is named after its red brick front.\n8. Berlin TV Tower: At 368 metres it is the tallest structure in Germany. It was completed in 1969.\n\n8 stops · 5.2 km on foot · 1 h 3 min walking · 4 h 38 min with visits\nCheck opening hours and entry before you go.\n\nSubscribe for German cities, one walk at a time.\n\nPHOTO CREDITS (Wikimedia Commons, cropped and animated)\n1. Jörg Braukmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg\n2. Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_nachts.jpg\n3. Ansgar Koreng, CC BY 3.0 de, https://commons.wikimedia.org/wiki/File:150418_Konzerthaus_Berlin_Gendarmenmarkt.jpg\n4. Beek100, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Bebelplatz,_Hedwigskathedrale_02.jpg\n5. Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Berlin_Museumsinsel_Fernsehturm.jpg\n6. Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Berliner_Dom_vor_Sonnenuntergang.jpg\n7. Duden-Dödel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rotes_Rathaus_in_Berlin-Mitte.jpg\n8. Christian Wolf (www.c-w-design.de), CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Berliner_Fernsehturm,_Sicht_vom_Neptunbrunnen_-_Berlin_Mitte.jpg\n\nSOURCES\nFacts: Wikipedia (de): Reichstagsgebäude; Wikipedia (de): Brandenburger Tor; Wikipedia (de): Gendarmenmarkt; Wikipedia (de): St.-Hedwigs-Kathedrale; Wikipedia (de): Museumsinsel (Berlin); Wikipedia (de): Berliner Dom; Wikipedia (de): Rotes Rathaus; Wikipedia (de): Berliner Fernsehturm. Text from Wikipedia: CC BY-SA 4.0.\nMap data © OpenStreetMap contributors (ODbL). Routes: openrouteservice.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\n\n#berlin #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 79.7,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}
