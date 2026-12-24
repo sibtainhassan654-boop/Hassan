@@ -75,7 +75,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 853
-   }
+   },
+   "spokenFact": "The western gateway to the old town, rebuilt in 1911."
   },
   {
    "id": "Q41302414",
@@ -114,7 +115,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 1920
-   }
+   },
+   "spokenFact": "The composer Max Reger once played in this church."
   },
   {
    "id": "Q41302294",
@@ -154,7 +156,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 960
-   }
+   },
+   "spokenFact": "The landmark of Weiden, built between 1539 and 1543."
   },
   {
    "id": "Q41302287",
@@ -194,7 +197,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 848
-   }
+   },
+   "spokenFact": "The gate you see today was rebuilt in 1635."
   },
   {
    "id": "Q41302506",
@@ -233,7 +237,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 960
-   }
+   },
+   "spokenFact": "This church was destroyed and rebuilt several times."
   },
   {
    "id": "Q41302283",
@@ -268,7 +273,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 1933
-   }
+   },
+   "spokenFact": "The last surviving piece of the outer town wall."
   },
   {
    "id": "Q1667774",
@@ -321,7 +327,8 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 853
-   }
+   },
+   "spokenFact": "Porcelain and ceramics, inside a Baroque building."
   },
   {
    "id": "Q1427953",
@@ -359,7 +366,8 @@
     "attributionRequired": false,
     "width": 1280,
     "height": 960
-   }
+   },
+   "spokenFact": "An Art Nouveau church, built in just 18 months."
   }
  ],
  "legs": [

@@ -109,9 +109,10 @@ export function spokenLines(data: EpisodeData): SpokenLines {
     shortHeads: stops.map(({to}) => `${label(to.number, to.name)}.`),
     facts: stops.map(({to}) => to.spokenFact ?? firstClause(to.fact)),
     overview: de ? 'Hier ist die komplette Route.' : 'Here is the complete route.',
+    // walking time is on screen, so it is not read out
     stats: de
-      ? `${t.stops} Stopps, ${km(t.distanceM)} zu Fuß, etwa ${dur(t.walkMinutes, true)} Gehzeit und ${dur(t.tripMinutes, true)} insgesamt.`
-      : `${t.stops} stops, ${km(t.distanceM)} on foot, about ${dur(t.walkMinutes, false)} of walking and ${dur(t.tripMinutes, false)} in total.`,
+      ? `${t.stops} Stopps, ${km(t.distanceM)} zu Fuß, ${dur(t.tripMinutes, true)} insgesamt.`
+      : `${t.stops} stops, ${km(t.distanceM)} on foot, ${dur(t.tripMinutes, false)} in total.`,
     cta: data.strings.cta,
   };
 }

@@ -6,7 +6,7 @@ import {join} from 'node:path';
 import {LINE_CACHE, renderLines, type Job} from './lines';
 import {activeQwenStyle} from './voices';
 
-const SCRIPT = join(process.cwd(), 'pipeline', 'content', 'qwen_tts.py');
+const SCRIPT = join(process.cwd(), 'pipeline', 'content', 'qwen_narrate.py');
 const VENV = join(process.cwd(), 'tools', 'qwen3-tts', '.venv');
 const PYTHON = process.platform === 'win32' ? join(VENV, 'Scripts', 'python.exe') : join(VENV, 'bin', 'python');
 

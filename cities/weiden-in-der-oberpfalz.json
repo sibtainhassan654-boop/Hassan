@@ -34,7 +34,8 @@
       "visitMinutes": 10,
       "photoSpot": true,
       "photoTip": "Shoot from Hinterm Zwinger towards the gate arch.",
-      "photo": "File:Weiden i.d.OPf. Hinterm Zwinger 2, Oberes Tor, Denis Apel 5.JPG"
+      "photo": "File:Weiden i.d.OPf. Hinterm Zwinger 2, Oberes Tor, Denis Apel 5.JPG",
+      "spokenFact": "The western gateway to the old town, rebuilt in 1911."
     },
     "Q41302414": {
       "name": "St. Michael",
@@ -46,7 +47,8 @@
         "retrieved": "2026-12-07"
       },
       "visitMinutes": 15,
-      "photo": "File:Weiden in der Oberpfalz St. Michael 900.jpg"
+      "photo": "File:Weiden in der Oberpfalz St. Michael 900.jpg",
+      "spokenFact": "The composer Max Reger once played in this church."
     },
     "Q41302294": {
       "name": "Altes Rathaus",
@@ -59,7 +61,8 @@
       },
       "visitMinutes": 15,
       "photoSpot": true,
-      "photoTip": "The long market square frames the town hall in the middle."
+      "photoTip": "The long market square frames the town hall in the middle.",
+      "spokenFact": "The landmark of Weiden, built between 1539 and 1543."
     },
     "Q1427953": {
       "name": "St. Josef",
@@ -71,7 +74,8 @@
         "retrieved": "2026-12-07"
       },
       "visitMinutes": 20,
-      "photo": "File:Weiden in der Oberpfalz St.Josef Aussenansicht.jpg"
+      "photo": "File:Weiden in der Oberpfalz St.Josef Aussenansicht.jpg",
+      "spokenFact": "An Art Nouveau church, built in just 18 months."
     },
     "Q1667774": {
       "name": "International Ceramics Museum",
@@ -100,7 +104,8 @@
         "url": "https://museen-in-bayern.de/en/museums/museum-details/internationales-keramik-museum",
         "retrieved": "2026-12-07"
       },
-      "photo": "File:Waldsassener Kasten - Weiden 001.jpg"
+      "photo": "File:Waldsassener Kasten - Weiden 001.jpg",
+      "spokenFact": "Porcelain and ceramics, inside a Baroque building."
     },
     "Q41302283": {
       "name": "Flurerturm",
@@ -112,7 +117,8 @@
         "retrieved": "2026-12-07"
       },
       "visitMinutes": 5,
-      "photoSpot": true
+      "photoSpot": true,
+      "spokenFact": "The last surviving piece of the outer town wall."
     },
     "Q41302287": {
       "name": "Unteres Tor",
@@ -124,7 +130,8 @@
         "retrieved": "2026-12-07"
       },
       "visitMinutes": 10,
-      "photoSpot": true
+      "photoSpot": true,
+      "spokenFact": "The gate you see today was rebuilt in 1635."
     },
     "Q41302506": {
       "name": "St. Sebastian",
@@ -135,7 +142,8 @@
         "url": "https://de.wikipedia.org/wiki/St._Sebastian_(Weiden_in_der_Oberpfalz)",
         "retrieved": "2026-12-07"
       },
-      "visitMinutes": 10
+      "visitMinutes": 10,
+      "spokenFact": "This church was destroyed and rebuilt several times."
     }
   },
   "foodEstimateEur": {

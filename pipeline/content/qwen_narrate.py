@@ -1,6 +1,6 @@
 """Batch narration with Qwen3-TTS 1.7B CustomVoice (Apache-2.0). Local, no API key.
 
-Usage: python qwen_tts.py <jobs.json>   (environment: tools/qwen3-tts/.venv)
+Usage: python qwen_narrate.py <jobs.json>   (environment: tools/qwen3-tts/.venv)
 jobs.json: {"speaker": "ryan", "style": "Speak with ...", "jobs": [{"text": ..., "file": ..., "seed": 7}, ...]}
 """
 import json
