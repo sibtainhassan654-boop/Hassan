@@ -1,0 +1,191 @@
+{
+ "displayName": "Bamberg",
+ "region": "Upper Franconia · Bavaria",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article.",
+  "Michaelsberg Abbey left out: Wikipedia (en) reports its church closed for repairs."
+ ],
+ "include": [
+  "Q1655955",
+  "Q439335",
+  "Q5924",
+  "Q435629",
+  "Q430550",
+  "Q2009370",
+  "Q1020170",
+  "Q1527671"
+ ],
+ "stops": {
+  "Q1655955": {
+   "name": "Little Venice",
+   "category": "Old fishermen's quarter",
+   "kind": "attraction",
+   "fact": "A former fishermen's settlement: a row of 17th-century houses right on the bank of the River Regnitz.",
+   "factSource": {
+    "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "These riverside houses were once home to fishermen.",
+   "coord": [
+    10.88417,
+    49.89333
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photoSpot": true
+  },
+  "Q439335": {
+   "name": "Old Town Hall",
+   "category": "Historic town hall",
+   "kind": "townhall",
+   "fact": "Bamberg's landmark is built right in the River Regnitz. Inside is one of Europe's largest porcelain collections of its kind.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This landmark was built right in the middle of the river.",
+   "coord": [
+    10.88694,
+    49.89167
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photoSpot": true
+  },
+  "Q5924": {
+   "name": "Bamberg Cathedral",
+   "category": "Imperial cathedral · 13th century",
+   "kind": "church",
+   "fact": "Founded in 1002 by the later Emperor Henry II. It holds the only papal grave in Germany, that of Clement II.",
+   "factSource": {
+    "label": "Wikipedia (en): Bamberg Cathedral",
+    "url": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It holds the only papal grave in Germany.",
+   "coord": [
+    10.8825,
+    49.89083
+   ],
+   "coordSource": {
+    "label": "Wikipedia (en): Bamberg Cathedral",
+    "url": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
+    "retrieved": "2026-12-24"
+   }
+  },
+  "Q435629": {
+   "name": "Old Court",
+   "category": "Former bishops' court",
+   "kind": "castle",
+   "fact": "Built from the 15th century on the site of Emperor Henry II's palace, for the court of Bamberg's bishops.",
+   "factSource": {
+    "label": "Wikipedia (de): Alte Hofhaltung (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Hofhaltung_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It was built on the site of an emperor's palace.",
+   "coord": [
+    10.88139,
+    49.89111
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alte Hofhaltung (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Hofhaltung_(Bamberg)",
+    "retrieved": "2026-12-24"
+   }
+  },
+  "Q430550": {
+   "name": "New Residence",
+   "category": "Bishops' palace",
+   "kind": "castle",
+   "fact": "Residence of Bamberg's prince-bishops from 1604. Its rose garden looks out over the roofs of the old town.",
+   "factSource": {
+    "label": "Wikipedia (de): Neue Residenz (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its rose garden looks out over the roofs of the town.",
+   "coord": [
+    10.8825,
+    49.89167
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Neue Residenz (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photoSpot": true
+  },
+  "Q2009370": {
+   "name": "Upper Parish Church",
+   "category": "Gothic church",
+   "kind": "church",
+   "fact": "A Gothic church on the Kaulberg hill. It has a painting of the Assumption of Mary by the Venetian master Tintoretto.",
+   "factSource": {
+    "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Inside this Gothic church hangs a painting by Tintoretto.",
+   "coord": [
+    10.88444,
+    49.88944
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
+    "retrieved": "2026-12-24"
+   }
+  },
+  "Q1020170": {
+   "name": "Böttingerhaus",
+   "category": "Baroque town palace",
+   "kind": "attraction",
+   "fact": "One of the most important Baroque town houses in southern Germany.",
+   "factSource": {
+    "label": "Wikipedia (de): Böttingerhaus",
+    "url": "https://de.wikipedia.org/wiki/B%C3%B6ttingerhaus",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "One of southern Germany's most important Baroque town houses.",
+   "coord": [
+    10.88611,
+    49.88917
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Böttingerhaus",
+    "url": "https://de.wikipedia.org/wiki/B%C3%B6ttingerhaus",
+    "retrieved": "2026-12-24"
+   }
+  },
+  "Q1527671": {
+   "name": "St. Stephen's",
+   "category": "Protestant church",
+   "kind": "church",
+   "fact": "The first church here was consecrated by Pope Benedict VIII at Easter 1020. Today's building is mostly 17th-century.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Stephan (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/St._Stephan_(Bamberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "A pope consecrated the first church here in 1020.",
+   "coord": [
+    10.8862,
+    49.8883
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Stephan (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/St._Stephan_(Bamberg)",
+    "retrieved": "2026-12-24"
+   }
+  }
+ }
+}
