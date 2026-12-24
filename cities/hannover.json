@@ -1,0 +1,197 @@
+{
+ "displayName": "Hannover",
+ "region": "Lower Saxony · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q315705",
+  "Q380599",
+  "Q573618",
+  "Q450982",
+  "Q439391",
+  "Q895585",
+  "Q104028371",
+  "Q814330"
+ ],
+ "stops": {
+  "Q315705": {
+   "name": "Hannover Opera House",
+   "category": "Opera, ballet and concerts",
+   "kind": "attraction",
+   "fact": "Home of opera, ballet and concerts of the Lower Saxony State Theatre in Hannover.",
+   "factSource": {
+    "label": "Wikipedia (de): Opernhaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the city's home of opera and ballet.",
+   "coord": [
+    9.74083,
+    52.37333
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Opernhaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Hannoveraner Opernhaus.jpg"
+  },
+  "Q380599": {
+   "name": "Aegidien Church",
+   "category": "Church ruin",
+   "kind": "church",
+   "fact": "A 14th-century church, destroyed by bombs in 1943.",
+   "factSource": {
+    "label": "Wikipedia (de): Aegidienkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This church was destroyed by bombs in 1943.",
+   "coord": [
+    9.73917,
+    52.36944
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Aegidienkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg"
+  },
+  "Q573618": {
+   "name": "New Town Hall",
+   "category": "Town hall · 1913",
+   "kind": "townhall",
+   "fact": "Built from 1901 to 1913 in the neo-Renaissance style, in the middle of the ten-hectare Maschpark.",
+   "factSource": {
+    "label": "Wikipedia (de): Neues Rathaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It looks like a palace, but it is the town hall.",
+   "coord": [
+    9.7375,
+    52.36722
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Neues Rathaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Neues Rathaus Hannover Luftbild.JPG",
+   "photoSpot": true
+  },
+  "Q450982": {
+   "name": "Leine Palace",
+   "category": "Seat of the state parliament",
+   "kind": "castle",
+   "fact": "The former residence of the electors and kings of Hanover. Rebuilt after the war, it is the seat of Lower Saxony's parliament.",
+   "factSource": {
+    "label": "Wikipedia (de): Leineschloss",
+    "url": "https://de.wikipedia.org/wiki/Leineschloss",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The kings of Hanover once lived here.",
+   "coord": [
+    9.73361,
+    52.37056
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Leineschloss",
+    "url": "https://de.wikipedia.org/wiki/Leineschloss",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Landtag Niedersachsen.jpg"
+  },
+  "Q439391": {
+   "name": "Old Town Hall",
+   "category": "Brick Gothic town hall",
+   "kind": "townhall",
+   "fact": "The city's first town hall and its oldest secular building, in North German Brick Gothic style.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This was the city's very first town hall.",
+   "coord": [
+    9.73583,
+    52.37139
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Altes Rathaus Hannover 2008-08-09.jpg"
+  },
+  "Q895585": {
+   "name": "Market Church",
+   "category": "Landmark brick church",
+   "kind": "church",
+   "fact": "The oldest of the three parish churches in the old town. Its 97-metre tower is one of Hannover's landmarks.",
+   "factSource": {
+    "label": "Wikipedia (de): Marktkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Marktkirche_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its 97 metre tower is one of the city's landmarks.",
+   "coord": [
+    9.735,
+    52.37167
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Marktkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Marktkirche_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Marktkirche St Georgii et Jacobi Mitte Hannover Germany.jpg",
+   "photoSpot": true
+  },
+  "Q104028371": {
+   "name": "Holzmarkt",
+   "category": "Historic square",
+   "kind": "attraction",
+   "fact": "A historic square in the old town. The name was already in use in 1593.",
+   "factSource": {
+    "label": "Wikipedia (de): Holzmarkt (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This square already had its name in 1593.",
+   "coord": [
+    9.73254,
+    52.37152
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Holzmarkt (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Holzmarktbrunnen, 5, Mitte, Hannover.jpg"
+  },
+  "Q814330": {
+   "name": "Beguine Tower",
+   "category": "Medieval defence tower",
+   "kind": "attraction",
+   "fact": "A defence tower of the old city wall, first mentioned in 1357.",
+   "factSource": {
+    "label": "Wikipedia (de): Beginenturm (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This tower of the city wall dates back to the 1300s.",
+   "coord": [
+    9.73133,
+    52.3717
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Beginenturm (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Beginenturm vor rück.jpg"
+  }
+ }
+}

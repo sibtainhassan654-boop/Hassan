@@ -1,0 +1,197 @@
+{
+ "displayName": "Cologne",
+ "region": "North Rhine-Westphalia · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q4176",
+  "Q703640",
+  "Q564520",
+  "Q438083",
+  "Q323556",
+  "Q153450",
+  "Q598352",
+  "Q2179667"
+ ],
+ "stops": {
+  "Q4176": {
+   "name": "Cologne Cathedral",
+   "category": "Gothic cathedral",
+   "kind": "church",
+   "fact": "One of the largest Gothic cathedrals. At 157 metres it is the fourth-tallest church in the world.",
+   "factSource": {
+    "label": "Wikipedia (de): Kölner Dom",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6lner_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "At 157 metres, it is one of the tallest churches in the world.",
+   "coord": [
+    6.95817,
+    50.94129
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Kölner Dom",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6lner_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Kölner Dom nachts 2013.jpg",
+   "photoSpot": true
+  },
+  "Q703640": {
+   "name": "Museum Ludwig",
+   "category": "Modern art museum",
+   "kind": "museum",
+   "fact": "Art of the 20th and 21st centuries, with Europe's largest Pop Art collection and the world's third-largest Picasso collection.",
+   "factSource": {
+    "label": "Wikipedia (de): Museum Ludwig",
+    "url": "https://de.wikipedia.org/wiki/Museum_Ludwig",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It has the largest Pop Art collection in Europe.",
+   "coord": [
+    6.96028,
+    50.94083
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Museum Ludwig",
+    "url": "https://de.wikipedia.org/wiki/Museum_Ludwig",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Museum Ludwig Köln - Südansicht.jpg"
+  },
+  "Q564520": {
+   "name": "Great St. Martin",
+   "category": "Romanesque church",
+   "kind": "church",
+   "fact": "One of the most important of Cologne's twelve great Romanesque churches, close to the bank of the Rhine.",
+   "factSource": {
+    "label": "Wikipedia (de): Groß St. Martin",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9F_St._Martin",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is one of twelve great Romanesque churches in Cologne.",
+   "coord": [
+    6.96167,
+    50.93861
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Groß St. Martin",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9F_St._Martin",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Fischmarkt.jpg",
+   "photoSpot": true
+  },
+  "Q438083": {
+   "name": "Alter Markt",
+   "category": "Old town square",
+   "kind": "attraction",
+   "fact": "A square full of history in the northern part of Cologne's old town.",
+   "factSource": {
+    "label": "Wikipedia (de): Alter Markt (Köln)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This historic square is right in the old town.",
+   "coord": [
+    6.96002,
+    50.93858
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alter Markt (Köln)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Alter Markt, Köln-7847.jpg"
+  },
+  "Q323556": {
+   "name": "Cologne Town Hall",
+   "category": "Germany's oldest town hall",
+   "kind": "townhall",
+   "fact": "Regarded as the oldest town hall in Germany, with a documented building history of 800 years.",
+   "factSource": {
+    "label": "Wikipedia (de): Rathaus Köln",
+    "url": "https://de.wikipedia.org/wiki/Rathaus_K%C3%B6ln",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is considered the oldest town hall in Germany.",
+   "coord": [
+    6.9593,
+    50.93798
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Rathaus Köln",
+    "url": "https://de.wikipedia.org/wiki/Rathaus_K%C3%B6ln",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Rathaus-Köln.JPG"
+  },
+  "Q153450": {
+   "name": "Gürzenich",
+   "category": "Festival hall",
+   "kind": "attraction",
+   "fact": "A festival hall built in the 15th century, named after the patrician family who owned the land.",
+   "factSource": {
+    "label": "Wikipedia (de): Gürzenich",
+    "url": "https://de.wikipedia.org/wiki/G%C3%BCrzenich",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This festival hall was built in the 1400s.",
+   "coord": [
+    6.95846,
+    50.93667
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Gürzenich",
+    "url": "https://de.wikipedia.org/wiki/G%C3%BCrzenich",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Gürzenich (9096-98).jpg"
+  },
+  "Q598352": {
+   "name": "St. Mary's in the Capitol",
+   "category": "Early Romanesque church",
+   "kind": "church",
+   "fact": "The largest of Cologne's twelve Romanesque basilicas, on the site of an earlier Roman temple.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Maria im Kapitol",
+    "url": "https://de.wikipedia.org/wiki/St._Maria_im_Kapitol",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This church stands on the site of a Roman temple.",
+   "coord": [
+    6.95861,
+    50.93464
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Maria im Kapitol",
+    "url": "https://de.wikipedia.org/wiki/St._Maria_im_Kapitol",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Köln, St. Maria im Kapitol (Außenansicht) (6).jpg"
+  },
+  "Q2179667": {
+   "name": "Roman Tower",
+   "category": "Roman watchtower",
+   "kind": "attraction",
+   "fact": "A watchtower of the Roman city wall, decorated with mosaics.",
+   "factSource": {
+    "label": "Wikipedia (de): Römerturm (Köln)",
+    "url": "https://de.wikipedia.org/wiki/R%C3%B6merturm_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This mosaic watchtower was part of the Roman city wall.",
+   "coord": [
+    6.94662,
+    50.94093
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Römerturm (Köln)",
+    "url": "https://de.wikipedia.org/wiki/R%C3%B6merturm_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Roemerturm Koeln2007.jpg"
+  }
+ }
+}

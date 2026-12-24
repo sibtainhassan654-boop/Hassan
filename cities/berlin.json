@@ -1,0 +1,198 @@
+{
+ "displayName": "Berlin",
+ "region": "Capital of Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q151897",
+  "Q82425",
+  "Q170103",
+  "Q170123",
+  "Q151963",
+  "Q154563",
+  "Q155210",
+  "Q151356"
+ ],
+ "stops": {
+  "Q151897": {
+   "name": "Reichstag Building",
+   "category": "Seat of the German parliament",
+   "kind": "attraction",
+   "fact": "Built from 1884 to 1894 to plans by Paul Wallot. The German parliament, the Bundestag, has met here since 1999.",
+   "factSource": {
+    "label": "Wikipedia (de): Reichstagsgebäude",
+    "url": "https://de.wikipedia.org/wiki/Reichstagsgeb%C3%A4ude",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Germany's parliament has met here since 1999.",
+   "coord": [
+    13.37611,
+    52.51861
+   ],
+   "coordSource": {
+    "label": "Wikidata Q151897",
+    "url": "https://www.wikidata.org/wiki/Q151897",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Reichstagsgebäude von Westen.jpg"
+  },
+  "Q82425": {
+   "name": "Brandenburg Gate",
+   "category": "Triumphal gate · 1793",
+   "kind": "attraction",
+   "fact": "An early neoclassical triumphal gate, built from 1789 to 1793 for the Prussian king Frederick William II.",
+   "factSource": {
+    "label": "Wikipedia (de): Brandenburger Tor",
+    "url": "https://de.wikipedia.org/wiki/Brandenburger_Tor",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "A Prussian king had this gate built in 1789.",
+   "coord": [
+    13.37778,
+    52.51639
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Brandenburger Tor",
+    "url": "https://de.wikipedia.org/wiki/Brandenburger_Tor",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Brandenburger Tor nachts.jpg",
+   "photoSpot": true
+  },
+  "Q170103": {
+   "name": "Gendarmenmarkt",
+   "category": "Historic square",
+   "kind": "attraction",
+   "fact": "A square laid out in 1688, destroyed in the Second World War and rebuilt from 1976 to 1993.",
+   "factSource": {
+    "label": "Wikipedia (de): Gendarmenmarkt",
+    "url": "https://de.wikipedia.org/wiki/Gendarmenmarkt",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This square was laid out in 1688 and rebuilt after the war.",
+   "coord": [
+    13.39306,
+    52.51333
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Gendarmenmarkt",
+    "url": "https://de.wikipedia.org/wiki/Gendarmenmarkt",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:150418 Konzerthaus Berlin Gendarmenmarkt.jpg"
+  },
+  "Q170123": {
+   "name": "St. Hedwig's Cathedral",
+   "category": "Catholic cathedral",
+   "kind": "church",
+   "fact": "Commissioned by Frederick II and built from 1747 to 1773. It is the cathedral of the Archdiocese of Berlin.",
+   "factSource": {
+    "label": "Wikipedia (de): St.-Hedwigs-Kathedrale",
+    "url": "https://de.wikipedia.org/wiki/St.-Hedwigs-Kathedrale",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Frederick the Second commissioned this domed cathedral.",
+   "coord": [
+    13.39472,
+    52.51583
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St.-Hedwigs-Kathedrale",
+    "url": "https://de.wikipedia.org/wiki/St.-Hedwigs-Kathedrale",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Berlin, Mitte, Bebelplatz, Hedwigskathedrale 02.jpg"
+  },
+  "Q151963": {
+   "name": "Museum Island",
+   "category": "UNESCO World Heritage",
+   "kind": "museum",
+   "fact": "Five museums on an island in the River Spree, built between 1830 and 1930. UNESCO World Heritage since 1999.",
+   "factSource": {
+    "label": "Wikipedia (de): Museumsinsel (Berlin)",
+    "url": "https://de.wikipedia.org/wiki/Museumsinsel_(Berlin)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Five museums share one island in the River Spree.",
+   "coord": [
+    13.39748,
+    52.52066
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Museumsinsel (Berlin)",
+    "url": "https://de.wikipedia.org/wiki/Museumsinsel_(Berlin)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Berlin Museumsinsel Fernsehturm.jpg",
+   "photoSpot": true
+  },
+  "Q154563": {
+   "name": "Berlin Cathedral",
+   "category": "Protestant cathedral · 1905",
+   "kind": "church",
+   "fact": "Built from 1894 to 1905 for Emperor Wilhelm II. It is the largest Protestant church in Germany.",
+   "factSource": {
+    "label": "Wikipedia (de): Berliner Dom",
+    "url": "https://de.wikipedia.org/wiki/Berliner_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the largest Protestant church in Germany.",
+   "coord": [
+    13.40111,
+    52.51917
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Berliner Dom",
+    "url": "https://de.wikipedia.org/wiki/Berliner_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Berliner Dom vor Sonnenuntergang.jpg"
+  },
+  "Q155210": {
+   "name": "Red Town Hall",
+   "category": "Berlin's town hall",
+   "kind": "townhall",
+   "fact": "The seat of Berlin's governing mayor, built from 1861 to 1871. It is named after its red brick front.",
+   "factSource": {
+    "label": "Wikipedia (de): Rotes Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Rotes_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is named after its red brick front.",
+   "coord": [
+    13.40833,
+    52.51861
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Rotes Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Rotes_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Rotes Rathaus in Berlin-Mitte.jpg"
+  },
+  "Q151356": {
+   "name": "Berlin TV Tower",
+   "category": "Tallest structure in Germany",
+   "kind": "viewpoint",
+   "fact": "At 368 metres it is the tallest structure in Germany. It was completed in 1969.",
+   "factSource": {
+    "label": "Wikipedia (de): Berliner Fernsehturm",
+    "url": "https://de.wikipedia.org/wiki/Berliner_Fernsehturm",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "At 368 metres, it is the tallest structure in Germany.",
+   "coord": [
+    13.40945,
+    52.5208
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Berliner Fernsehturm",
+    "url": "https://de.wikipedia.org/wiki/Berliner_Fernsehturm",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Berliner Fernsehturm, Sicht vom Neptunbrunnen - Berlin Mitte.jpg",
+   "photoSpot": true
+  }
+ }
+}

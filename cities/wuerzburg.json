@@ -1,0 +1,198 @@
+{
+ "displayName": "Würzburg",
+ "region": "Lower Franconia · Bavaria",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q883989",
+  "Q2349038",
+  "Q156316",
+  "Q252166",
+  "Q220038",
+  "Q438057",
+  "Q211304",
+  "Q328352"
+ ],
+ "stops": {
+  "Q883989": {
+   "name": "Stift Haug",
+   "category": "Baroque church · 1691",
+   "kind": "church",
+   "fact": "A former collegiate church completed in 1691 to plans by Antonio Petrini. Its two towers are 75 metres high.",
+   "factSource": {
+    "label": "Wikipedia (de): Stift Haug",
+    "url": "https://de.wikipedia.org/wiki/Stift_Haug",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its two towers rise 75 metres.",
+   "coord": [
+    9.93591,
+    49.79791
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Stift Haug",
+    "url": "https://de.wikipedia.org/wiki/Stift_Haug",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Stifthaug wuerzburg festungsfoto.jpg"
+  },
+  "Q2349038": {
+   "name": "Juliusspital",
+   "category": "Hospital and wine estate",
+   "kind": "attraction",
+   "fact": "A foundation set up in 1579 by Prince-Bishop Julius Echter. It runs a hospital and Germany's second-largest wine estate.",
+   "factSource": {
+    "label": "Wikipedia (de): Stiftung Juliusspital Würzburg",
+    "url": "https://de.wikipedia.org/wiki/Stiftung_Juliusspital_W%C3%BCrzburg",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This old hospital also owns a huge wine estate.",
+   "coord": [
+    9.93144,
+    49.79758
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Stiftung Juliusspital Würzburg",
+    "url": "https://de.wikipedia.org/wiki/Stiftung_Juliusspital_W%C3%BCrzburg",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Juliusspital Stiftung Würzburg 04.JPG"
+  },
+  "Q156316": {
+   "name": "Würzburg Residence",
+   "category": "Baroque palace",
+   "kind": "castle",
+   "fact": "The Baroque palace of the prince-bishops, built from 1720 to 1780 to designs by Balthasar Neumann.",
+   "factSource": {
+    "label": "Wikipedia (de): Würzburger Residenz",
+    "url": "https://de.wikipedia.org/wiki/W%C3%BCrzburger_Residenz",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Balthasar Neumann designed this palace for the prince-bishops.",
+   "coord": [
+    9.93889,
+    49.7928
+   ],
+   "coordSource": {
+    "label": "Wikidata Q156316",
+    "url": "https://www.wikidata.org/wiki/Q156316",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Aerial image of Würzburg Residence (view from the east).jpg",
+   "photoSpot": true
+  },
+  "Q252166": {
+   "name": "Würzburg Cathedral",
+   "category": "Romanesque cathedral",
+   "kind": "church",
+   "fact": "The cathedral of St. Kilian is 105 metres long and is the fourth-largest Romanesque church building in Germany.",
+   "factSource": {
+    "label": "Wikipedia (de): Würzburger Dom",
+    "url": "https://de.wikipedia.org/wiki/W%C3%BCrzburger_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is Germany's fourth largest Romanesque church.",
+   "coord": [
+    9.9324,
+    49.79338
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Würzburger Dom",
+    "url": "https://de.wikipedia.org/wiki/W%C3%BCrzburger_Dom",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Lange Städte in Deutschland Band 1 Nr. 11.jpg"
+  },
+  "Q220038": {
+   "name": "Marienkapelle",
+   "category": "Gothic chapel",
+   "kind": "church",
+   "fact": "A Gothic church of the 14th century on the market square, built by the townspeople. Officially it is only a chapel.",
+   "factSource": {
+    "label": "Wikipedia (de): Marienkapelle (Würzburg)",
+    "url": "https://de.wikipedia.org/wiki/Marienkapelle_(W%C3%BCrzburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It looks like a church, but officially it is only a chapel.",
+   "coord": [
+    9.92958,
+    49.79478
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Marienkapelle (Würzburg)",
+    "url": "https://de.wikipedia.org/wiki/Marienkapelle_(W%C3%BCrzburg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Marienkapelle Würzburg, South-West View 20140107 15.jpg"
+  },
+  "Q438057": {
+   "name": "Old Crane",
+   "category": "Baroque harbour crane · 1773",
+   "kind": "attraction",
+   "fact": "A Baroque harbour crane with two arms, built in 1773 on the bank of the River Main.",
+   "factSource": {
+    "label": "Wikipedia (de): Alter Kranen (Würzburg)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Kranen_(W%C3%BCrzburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This harbour crane was built in 1773.",
+   "coord": [
+    9.926,
+    49.79606
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alter Kranen (Würzburg)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Kranen_(W%C3%BCrzburg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Alter Kranen Würzburg.jpg"
+  },
+  "Q211304": {
+   "name": "Old Main Bridge",
+   "category": "Oldest bridge over the Main",
+   "kind": "attraction",
+   "fact": "Würzburg's oldest bridge over the Main, begun in the 15th century. Until 1886 it was the only river crossing here.",
+   "factSource": {
+    "label": "Wikipedia (de): Alte Mainbrücke",
+    "url": "https://de.wikipedia.org/wiki/Alte_Mainbr%C3%BCcke",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Until 1886, this was the only way across the river.",
+   "coord": [
+    9.92611,
+    49.79306
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alte Mainbrücke",
+    "url": "https://de.wikipedia.org/wiki/Alte_Mainbr%C3%BCcke",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Panorama Alte Mainbrücke Würzburg.jpg",
+   "photoSpot": true
+  },
+  "Q328352": {
+   "name": "Marienberg Fortress",
+   "category": "Fortress above the Main",
+   "kind": "castle",
+   "fact": "A former fortress and palace of the prince-bishops, 100 metres above the River Main.",
+   "factSource": {
+    "label": "Wikipedia (de): Festung Marienberg",
+    "url": "https://de.wikipedia.org/wiki/Festung_Marienberg",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The fortress stands 100 metres above the river.",
+   "coord": [
+    9.92139,
+    49.78972
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Festung Marienberg",
+    "url": "https://de.wikipedia.org/wiki/Festung_Marienberg",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Festung Marienberg - Würzburg - 2013.jpg",
+   "photoSpot": true
+  }
+ }
+}
