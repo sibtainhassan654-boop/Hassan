@@ -7,3 +7,5 @@ public/episodes/*/narration.wav
 output/*/*.chunks/
 # reference recordings are personal voice data
 voices/*/
+# secrets
+.env

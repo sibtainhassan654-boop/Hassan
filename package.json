@@ -7,6 +7,7 @@
   "scripts": {
     "generate": "tsx pipeline/cli.ts",
     "voice": "tsx pipeline/voice.ts",
+    "fish-samples": "tsx tools/fish-audio/make_samples.ts",
     "studio": "remotion studio src/index.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts"
@@ -19,6 +20,7 @@
     "@remotion/renderer": "^4.0.549",
     "@turf/turf": "^7.5.1",
     "commander": "^15.1.0",
+    "fish-audio": "^0.21.0",
     "kokoro-js": "^1.2.1",
     "maplibre-gl": "^5.24.1",
     "p-limit": "^7.3.3",
