@@ -1,0 +1,1180 @@
+{
+ "slug": "dortmund",
+ "city": "Dortmund",
+ "cityLocal": "Dortmund",
+ "region": "North Rhine-Westphalia · Germany",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  7.4652789,
+  51.5142273
+ ],
+ "bbox": [
+  7.453619,
+  51.511084,
+  7.46763,
+  51.5179
+ ],
+ "tilesPath": "episodes/dortmund/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q704394",
+   "number": 0,
+   "kind": "start",
+   "name": "Dortmund Hbf",
+   "coord": [
+    7.4592831,
+    51.5178935
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 1458488633
+   }
+  },
+  {
+   "id": "Q1153071",
+   "number": 1,
+   "kind": "sight",
+   "name": "German Football Museum",
+   "localName": "German Football Museum",
+   "coord": [
+    7.45856,
+    51.51625
+   ],
+   "category": "National football museum",
+   "fact": "The national football museum of the German Football Association, opened in October 2015.",
+   "factSource": {
+    "label": "Wikipedia (de): Deutsches Fußballmuseum",
+    "url": "https://de.wikipedia.org/wiki/Deutsches_Fu%C3%9Fballmuseum",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is Germany's national football museum.",
+   "visitMinutes": 60,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q1153071",
+   "photo": {
+    "file": "episodes/dortmund/photos/01.jpg",
+    "title": "File:DFB Museum Dortmund.jpg",
+    "artist": "Lucas Kaufmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DFB_Museum_Dortmund.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q762922",
+   "number": 2,
+   "kind": "sight",
+   "name": "Dortmunder U",
+   "localName": "Dortmunder U",
+   "coord": [
+    7.45362,
+    51.515
+   ],
+   "category": "Former brewery tower",
+   "fact": "A high-rise built in 1926–27 for the Union brewery. The golden letter U on top is nine metres high.",
+   "factSource": {
+    "label": "Wikipedia (de): Dortmunder U",
+    "url": "https://de.wikipedia.org/wiki/Dortmunder_U",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The golden U on this old brewery is nine metres high.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q762922",
+   "photo": {
+    "file": "episodes/dortmund/photos/02.jpg",
+    "title": "File:Dortmunder U 2007.jpg",
+    "artist": "Mbdortmund",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dortmunder_U_2007.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
+  },
+  {
+   "id": "Q879916",
+   "number": 3,
+   "kind": "sight",
+   "name": "St. Peter's Church",
+   "localName": "St. Peter's Church",
+   "coord": [
+    7.46028,
+    51.51472
+   ],
+   "category": "Gothic hall church",
+   "fact": "A High Gothic hall church with an almost square floor plan, typical of the special style of Westphalia.",
+   "factSource": {
+    "label": "Wikipedia (de): Petrikirche (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Petrikirche_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This Gothic hall church is almost square.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q879916",
+   "photo": {
+    "file": "episodes/dortmund/photos/03.jpg",
+    "title": "File:Dortmund Petrikirche.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dortmund_Petrikirche.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1920,
+    "focusY": 8
+   }
+  },
+  {
+   "id": "Q1438534",
+   "number": 4,
+   "kind": "sight",
+   "name": "Provost Church",
+   "localName": "Provost Church",
+   "coord": [
+    7.46278,
+    51.51361
+   ],
+   "category": "Catholic city church",
+   "fact": "One of the four churches in the city centre, and the only Catholic church inside Dortmund's old ring of walls.",
+   "factSource": {
+    "label": "Wikipedia (de): Propsteikirche St. Johannes Baptist",
+    "url": "https://de.wikipedia.org/wiki/Propsteikirche_St._Johannes_Baptist",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the only Catholic church inside the old city ring.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q1438534",
+   "photo": {
+    "file": "episodes/dortmund/photos/04.jpg",
+    "title": "File:Propsteikirche, Dortmund 2006.jpg",
+    "artist": "Mathias Bigge",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Propsteikirche,_Dortmund_2006.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1857,
+    "focusY": 8
+   }
+  },
+  {
+   "id": "Q438082",
+   "number": 5,
+   "kind": "sight",
+   "name": "Old Market",
+   "localName": "Old Market",
+   "coord": [
+    7.46609,
+    51.51372
+   ],
+   "category": "Historic centre",
+   "fact": "The historic centre of Dortmund and one of its oldest squares, probably laid out in the 9th century.",
+   "factSource": {
+    "label": "Wikipedia (de): Alter Markt (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of the oldest squares in the city.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q438082",
+   "photo": {
+    "file": "episodes/dortmund/photos/05.jpg",
+    "title": "File:Alte Markt Dortmund.JPG",
+    "artist": "Lucas Kaufmann",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alte_Markt_Dortmund.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1707,
+    "focusY": 8
+   }
+  },
+  {
+   "id": "Q471310",
+   "number": 6,
+   "kind": "sight",
+   "name": "St. Reinold's Church",
+   "localName": "St. Reinold's Church",
+   "coord": [
+    7.46763,
+    51.51477
+   ],
+   "category": "Oldest church in the centre",
+   "fact": "The oldest surviving church in the historic centre and a landmark of Dortmund.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Reinoldi (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This landmark is the oldest church in the centre.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q471310",
+   "photo": {
+    "file": "episodes/dortmund/photos/06.jpg",
+    "title": "File:Reinoldikirche Dortmund 03.jpg",
+    "artist": "H.Helmlechner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reinoldikirche_Dortmund_03.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 722
+   }
+  },
+  {
+   "id": "Q205625",
+   "number": 7,
+   "kind": "sight",
+   "name": "St. Mary's Church",
+   "localName": "St. Mary's Church",
+   "coord": [
+    7.4675,
+    51.51417
+   ],
+   "category": "12th-century church",
+   "fact": "A 12th-century church with medieval art treasures, including the altar of Mary by Conrad von Soest.",
+   "factSource": {
+    "label": "Wikipedia (de): Marienkirche (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Marienkirche_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Inside is a famous medieval altar.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q205625"
+  },
+  {
+   "id": "Q95437",
+   "number": 8,
+   "kind": "sight",
+   "name": "Old City Hall",
+   "localName": "Old City Hall",
+   "coord": [
+    7.46712,
+    51.51114
+   ],
+   "category": "Neo-Renaissance building · 1899",
+   "fact": "Built in 1899 in the neo-Renaissance style. The eagle of the city's coat of arms sits on top of the gable.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Stadthaus (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Stadthaus_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Look up: the city's eagle sits on top of the gable.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q95437"
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     7.4592831,
+     51.5178935
+    ],
+    [
+     7.459282,
+     51.517897
+    ],
+    [
+     7.45931,
+     51.5179
+    ],
+    [
+     7.45932,
+     51.517873
+    ],
+    [
+     7.459226,
+     51.51786
+    ],
+    [
+     7.45927,
+     51.517734
+    ],
+    [
+     7.459282,
+     51.517701
+    ],
+    [
+     7.459327,
+     51.517636
+    ],
+    [
+     7.459355,
+     51.517577
+    ],
+    [
+     7.459377,
+     51.517517
+    ],
+    [
+     7.459394,
+     51.517469
+    ],
+    [
+     7.459503,
+     51.517138
+    ],
+    [
+     7.459548,
+     51.517005
+    ],
+    [
+     7.4596,
+     51.516879
+    ],
+    [
+     7.459618,
+     51.516837
+    ],
+    [
+     7.459622,
+     51.516826
+    ],
+    [
+     7.459633,
+     51.516792
+    ],
+    [
+     7.459645,
+     51.516762
+    ],
+    [
+     7.459661,
+     51.516715
+    ],
+    [
+     7.459676,
+     51.516671
+    ],
+    [
+     7.459695,
+     51.516627
+    ],
+    [
+     7.4597,
+     51.516608
+    ],
+    [
+     7.459303,
+     51.516556
+    ],
+    [
+     7.458972,
+     51.516513
+    ],
+    [
+     7.458974,
+     51.5165
+    ],
+    [
+     7.45898,
+     51.516471
+    ],
+    [
+     7.458999,
+     51.516403
+    ],
+    [
+     7.458549,
+     51.516342
+    ],
+    [
+     7.45858,
+     51.516253
+    ],
+    [
+     7.45856,
+     51.51625
+    ]
+   ],
+   "distanceM": 260.8,
+   "durationS": 187.8,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     7.45856,
+     51.51625
+    ],
+    [
+     7.45858,
+     51.516253
+    ],
+    [
+     7.458549,
+     51.516342
+    ],
+    [
+     7.458999,
+     51.516403
+    ],
+    [
+     7.459368,
+     51.516442
+    ],
+    [
+     7.459402,
+     51.516442
+    ],
+    [
+     7.459404,
+     51.516264
+    ],
+    [
+     7.459024,
+     51.516205
+    ],
+    [
+     7.458276,
+     51.516105
+    ],
+    [
+     7.457878,
+     51.516052
+    ],
+    [
+     7.457644,
+     51.516021
+    ],
+    [
+     7.457714,
+     51.515794
+    ],
+    [
+     7.4576,
+     51.515747
+    ],
+    [
+     7.457693,
+     51.515466
+    ],
+    [
+     7.457579,
+     51.515467
+    ],
+    [
+     7.456325,
+     51.515323
+    ],
+    [
+     7.456185,
+     51.515326
+    ],
+    [
+     7.455657,
+     51.515257
+    ],
+    [
+     7.455594,
+     51.515231
+    ],
+    [
+     7.455561,
+     51.515235
+    ],
+    [
+     7.455408,
+     51.515236
+    ],
+    [
+     7.455139,
+     51.515237
+    ],
+    [
+     7.455006,
+     51.515236
+    ],
+    [
+     7.454958,
+     51.515222
+    ],
+    [
+     7.454957,
+     51.515101
+    ],
+    [
+     7.454953,
+     51.51498
+    ],
+    [
+     7.454952,
+     51.514953
+    ],
+    [
+     7.454781,
+     51.514979
+    ],
+    [
+     7.454197,
+     51.514995
+    ],
+    [
+     7.454066,
+     51.515057
+    ],
+    [
+     7.454048,
+     51.515046
+    ],
+    [
+     7.453967,
+     51.514974
+    ],
+    [
+     7.453619,
+     51.514978
+    ],
+    [
+     7.45362,
+     51.515
+    ]
+   ],
+   "distanceM": 604.9,
+   "durationS": 435.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     7.45362,
+     51.515
+    ],
+    [
+     7.453619,
+     51.514978
+    ],
+    [
+     7.453967,
+     51.514974
+    ],
+    [
+     7.454048,
+     51.515046
+    ],
+    [
+     7.454066,
+     51.515057
+    ],
+    [
+     7.454197,
+     51.514995
+    ],
+    [
+     7.454781,
+     51.514979
+    ],
+    [
+     7.454952,
+     51.514953
+    ],
+    [
+     7.454978,
+     51.514932
+    ],
+    [
+     7.455013,
+     51.514892
+    ],
+    [
+     7.455189,
+     51.514913
+    ],
+    [
+     7.455445,
+     51.514939
+    ],
+    [
+     7.455527,
+     51.514946
+    ],
+    [
+     7.455565,
+     51.514949
+    ],
+    [
+     7.455649,
+     51.514621
+    ],
+    [
+     7.455765,
+     51.514566
+    ],
+    [
+     7.45599,
+     51.514587
+    ],
+    [
+     7.457751,
+     51.514838
+    ],
+    [
+     7.457851,
+     51.514855
+    ],
+    [
+     7.457963,
+     51.514871
+    ],
+    [
+     7.459246,
+     51.515043
+    ],
+    [
+     7.459892,
+     51.515128
+    ],
+    [
+     7.459912,
+     51.514996
+    ],
+    [
+     7.45996,
+     51.515002
+    ],
+    [
+     7.459957,
+     51.51492
+    ],
+    [
+     7.460001,
+     51.514912
+    ],
+    [
+     7.460001,
+     51.514867
+    ],
+    [
+     7.460001,
+     51.514854
+    ],
+    [
+     7.46,
+     51.51482
+    ],
+    [
+     7.46,
+     51.514752
+    ],
+    [
+     7.46017,
+     51.514773
+    ],
+    [
+     7.46028,
+     51.514773
+    ],
+    [
+     7.46028,
+     51.51472
+    ]
+   ],
+   "distanceM": 554.1,
+   "durationS": 399,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     7.46028,
+     51.51472
+    ],
+    [
+     7.46028,
+     51.514773
+    ],
+    [
+     7.460352,
+     51.514773
+    ],
+    [
+     7.460561,
+     51.51477
+    ],
+    [
+     7.460729,
+     51.514768
+    ],
+    [
+     7.460831,
+     51.514758
+    ],
+    [
+     7.460849,
+     51.514662
+    ],
+    [
+     7.460838,
+     51.514315
+    ],
+    [
+     7.461706,
+     51.51432
+    ],
+    [
+     7.461615,
+     51.513825
+    ],
+    [
+     7.461608,
+     51.513785
+    ],
+    [
+     7.46169,
+     51.513783
+    ],
+    [
+     7.461803,
+     51.51378
+    ],
+    [
+     7.462343,
+     51.51376
+    ],
+    [
+     7.4624,
+     51.513758
+    ],
+    [
+     7.462792,
+     51.513744
+    ],
+    [
+     7.46278,
+     51.51361
+    ]
+   ],
+   "distanceM": 289.6,
+   "durationS": 208.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     7.46278,
+     51.51361
+    ],
+    [
+     7.462792,
+     51.513744
+    ],
+    [
+     7.462892,
+     51.51374
+    ],
+    [
+     7.463217,
+     51.51371
+    ],
+    [
+     7.463899,
+     51.513647
+    ],
+    [
+     7.46398,
+     51.51364
+    ],
+    [
+     7.463951,
+     51.513546
+    ],
+    [
+     7.463942,
+     51.513515
+    ],
+    [
+     7.465335,
+     51.513393
+    ],
+    [
+     7.465335,
+     51.513445
+    ],
+    [
+     7.465339,
+     51.513732
+    ],
+    [
+     7.465924,
+     51.513745
+    ],
+    [
+     7.466088,
+     51.51375
+    ],
+    [
+     7.46609,
+     51.51372
+    ]
+   ],
+   "distanceM": 284,
+   "durationS": 204.5,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     7.46609,
+     51.51372
+    ],
+    [
+     7.466088,
+     51.51375
+    ],
+    [
+     7.466561,
+     51.513765
+    ],
+    [
+     7.466549,
+     51.513922
+    ],
+    [
+     7.466668,
+     51.514295
+    ],
+    [
+     7.466808,
+     51.5143
+    ],
+    [
+     7.46674,
+     51.514815
+    ],
+    [
+     7.466738,
+     51.514834
+    ],
+    [
+     7.466744,
+     51.514898
+    ],
+    [
+     7.467073,
+     51.514943
+    ],
+    [
+     7.467561,
+     51.514999
+    ],
+    [
+     7.46763,
+     51.51477
+    ]
+   ],
+   "distanceM": 226.7,
+   "durationS": 163.2,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     7.46763,
+     51.51477
+    ],
+    [
+     7.467561,
+     51.514999
+    ],
+    [
+     7.467073,
+     51.514943
+    ],
+    [
+     7.466744,
+     51.514898
+    ],
+    [
+     7.466738,
+     51.514834
+    ],
+    [
+     7.46674,
+     51.514815
+    ],
+    [
+     7.466808,
+     51.5143
+    ],
+    [
+     7.467167,
+     51.514435
+    ],
+    [
+     7.467256,
+     51.514075
+    ],
+    [
+     7.467262,
+     51.514035
+    ],
+    [
+     7.467525,
+     51.514057
+    ],
+    [
+     7.4675,
+     51.51417
+    ]
+   ],
+   "distanceM": 216.8,
+   "durationS": 156.1,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     7.4675,
+     51.51417
+    ],
+    [
+     7.467525,
+     51.514057
+    ],
+    [
+     7.467262,
+     51.514035
+    ],
+    [
+     7.467277,
+     51.513916
+    ],
+    [
+     7.467289,
+     51.513861
+    ],
+    [
+     7.467309,
+     51.513765
+    ],
+    [
+     7.467202,
+     51.51375
+    ],
+    [
+     7.467225,
+     51.513604
+    ],
+    [
+     7.467199,
+     51.51358
+    ],
+    [
+     7.467205,
+     51.513509
+    ],
+    [
+     7.466989,
+     51.513502
+    ],
+    [
+     7.466987,
+     51.513429
+    ],
+    [
+     7.466987,
+     51.513384
+    ],
+    [
+     7.466993,
+     51.513363
+    ],
+    [
+     7.466904,
+     51.513356
+    ],
+    [
+     7.466947,
+     51.513229
+    ],
+    [
+     7.467032,
+     51.512983
+    ],
+    [
+     7.467001,
+     51.512952
+    ],
+    [
+     7.466978,
+     51.512928
+    ],
+    [
+     7.466978,
+     51.512893
+    ],
+    [
+     7.466979,
+     51.512819
+    ],
+    [
+     7.466972,
+     51.512608
+    ],
+    [
+     7.466953,
+     51.512491
+    ],
+    [
+     7.466977,
+     51.512471
+    ],
+    [
+     7.466965,
+     51.512408
+    ],
+    [
+     7.466947,
+     51.512325
+    ],
+    [
+     7.466875,
+     51.512009
+    ],
+    [
+     7.466888,
+     51.511973
+    ],
+    [
+     7.466879,
+     51.511829
+    ],
+    [
+     7.466953,
+     51.511722
+    ],
+    [
+     7.466881,
+     51.511667
+    ],
+    [
+     7.466941,
+     51.511623
+    ],
+    [
+     7.466975,
+     51.511565
+    ],
+    [
+     7.466946,
+     51.511134
+    ],
+    [
+     7.467054,
+     51.511084
+    ],
+    [
+     7.46712,
+     51.51114
+    ]
+   ],
+   "distanceM": 384.7,
+   "durationS": 277,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 2821.6,
+  "walkMinutes": 34,
+  "visitMinutes": 160,
+  "tripMinutes": 254,
+  "entryFeesEur": 0,
+  "unverifiedFees": 8,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "The golden U on this old brewery is nine metres high.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Dortmund in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T19:34:17.945Z"
+}

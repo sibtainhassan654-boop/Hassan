@@ -3,15 +3,23 @@
 | Time | Line |
 |---|---|
 | 00:00. | Only have one day in Würzburg? Follow this route. |
-| 00:03. | We start at Würzburg Hauptbahnhof station. |
-| 00:06. | Stop 1: Stift Haug, 7 minutes on foot. A former collegiate church completed in 1691 to plans by Antonio Petrini. Its two towers are 75 metres high. |
-| 00:13. | Stop 2: Würzburg Residence, 10 minutes on foot. The Baroque palace of the prince-bishops, built from 1720 to 1780 to designs by Balthasar Neumann. |
-| 00:20. | Stop 3: Würzburg Cathedral, 7 minutes on foot. The cathedral of St. Kilian is 105 metres long and is the fourth-largest Romanesque church building in Germany. |
-| 00:27. | Stop 4: Falcon House, 4 minutes on foot. An innkeeper's widow had the stucco Rococo façade added in 1751. Burnt out in 1945, it was rebuilt from old photographs. |
-| 00:34. | Stop 5: Marienkapelle, 1 minute on foot. A Gothic church of the 14th century on the market square, built by the townspeople. Officially it is only a chapel. |
-| 00:41. | Stop 6: Old Crane, 5 minutes on foot. A Baroque harbour crane with two arms, built in 1773 on the bank of the River Main. |
-| 00:47. | Stop 7: Old Main Bridge, 5 minutes on foot. Würzburg's oldest bridge over the Main, begun in the 15th century. Until 1886 it was the only river crossing here. |
-| 00:54. | Stop 8: Marienberg Fortress, 14 minutes on foot. A former fortress and palace of the prince-bishops, 100 metres above the River Main. |
-| 01:02. | Here is the complete route. |
-| 01:05. | 8 stops, 4.4 km on foot, about 53 min of walking and 5 h 23 min in total. |
-| 01:12. | Save this itinerary for your next Germany trip. |
+| 00:04. | We start at Würzburg's main railway station. |
+| 00:07. | Stop 1: Stift Haug. |
+| 00:10. | Its two towers rise 75 metres. |
+| 00:13. | Stop 2: Würzburg Residence. |
+| 00:16. | Balthasar Neumann designed this palace for the prince-bishops. |
+| 00:20. | Stop 3: Würzburg Cathedral. |
+| 00:23. | This is Germany's fourth largest Romanesque church. |
+| 00:27. | Stop 4: Falcon House. |
+| 00:30. | An innkeeper's widow ordered this façade in 1751. |
+| 00:35. | Stop 5: Marienkapelle. |
+| 00:37. | It looks like a church, but officially it is only a chapel. |
+| 00:42. | Stop 6: Old Crane. |
+| 00:44. | This harbour crane was built in 1773. |
+| 00:48. | Stop 7: Old Main Bridge. |
+| 00:51. | Until 1886, this was the only way across the river. |
+| 00:56. | Stop 8: Marienberg Fortress. |
+| 00:59. | The fortress stands 100 metres above the river. |
+| 01:03. | Here is the complete route. |
+| 01:06. | 8 stops, 4.4 km on foot, 5 h 23 min in total. |
+| 01:14. | Save this itinerary for your next Germany trip. |

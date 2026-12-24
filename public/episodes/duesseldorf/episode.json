@@ -1,0 +1,1601 @@
+{
+ "slug": "duesseldorf",
+ "city": "Düsseldorf",
+ "cityLocal": "Düsseldorf",
+ "region": "North Rhine-Westphalia · Germany",
+ "language": "en",
+ "mode": "classic",
+ "length": "one-day",
+ "center": [
+  6.7763137,
+  51.2254018
+ ],
+ "bbox": [
+  6.75771,
+  51.215968,
+  6.7943015,
+  51.229794
+ ],
+ "tilesPath": "episodes/duesseldorf/tiles",
+ "tilesMaxZoom": 14,
+ "glyphsPath": "map-assets/fonts",
+ "stops": [
+  {
+   "id": "Q255951",
+   "number": 0,
+   "kind": "start",
+   "name": "Düsseldorf Hauptbahnhof",
+   "coord": [
+    6.7943015,
+    51.219734
+   ],
+   "category": "Main Railway Station",
+   "visitMinutes": 0,
+   "osm": {
+    "type": "node",
+    "id": 1880180223
+   }
+  },
+  {
+   "id": "Q1698830",
+   "number": 1,
+   "kind": "sight",
+   "name": "St. John's Church",
+   "localName": "St. John's Church",
+   "coord": [
+    6.78244,
+    51.2245
+   ],
+   "category": "Largest Protestant church",
+   "fact": "The largest Protestant church in Düsseldorf, on Martin-Luther-Platz. It is built in the round-arch style.",
+   "factSource": {
+    "label": "Wikipedia (de): Johanneskirche (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Johanneskirche_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the city's largest Protestant church.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q1698830"
+  },
+  {
+   "id": "Q694675",
+   "number": 2,
+   "kind": "sight",
+   "name": "Königsallee",
+   "localName": "Königsallee",
+   "coord": [
+    6.77917,
+    51.22306
+   ],
+   "category": "Luxury shopping boulevard",
+   "fact": "Known as the Kö, this boulevard along a canal is one of Europe's leading luxury shopping streets.",
+   "factSource": {
+    "label": "Wikipedia (de): Königsallee (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6nigsallee_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Locals call this luxury shopping street the Kö.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q694675",
+   "photo": {
+    "file": "episodes/duesseldorf/photos/02.jpg",
+    "title": "File:Düsseldorf, Riesenrad auf der Königsallee, 2016 (02).jpg",
+    "artist": "Kürschner (talk) 16:07, 28 January 2016 (UTC)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BCsseldorf,_Riesenrad_auf_der_K%C3%B6nigsallee,_2016_(02).jpg",
+    "attributionRequired": false,
+    "width": 1280,
+    "height": 909
+   }
+  },
+  {
+   "id": "Q2132765",
+   "number": 3,
+   "kind": "sight",
+   "name": "Ratinger Tor",
+   "localName": "Ratinger Tor",
+   "coord": [
+    6.77756,
+    51.22977
+   ],
+   "category": "Last remaining city gate",
+   "fact": "The only city gate Düsseldorf still has. It was built as a neoclassical customs gate from 1811 to 1815.",
+   "factSource": {
+    "label": "Wikipedia (de): Ratinger Tor",
+    "url": "https://de.wikipedia.org/wiki/Ratinger_Tor",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the only city gate still standing.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q2132765",
+   "photo": {
+    "file": "episodes/duesseldorf/photos/03.jpg",
+    "title": "File:Ddf 11-2011 Ratinger Tor.jpg",
+    "artist": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ddf_11-2011_Ratinger_Tor.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 822
+   }
+  },
+  {
+   "id": "Q501527",
+   "number": 4,
+   "kind": "sight",
+   "name": "St. Andrew's Church",
+   "localName": "St. Andrew's Church",
+   "coord": [
+    6.77526,
+    51.22742
+   ],
+   "category": "Former Jesuit and court church",
+   "fact": "The former Jesuit and court church in the old town. Dominican friars have looked after it since 1972.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Andreas (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/St._Andreas_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This was once the court church.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q501527",
+   "photo": {
+    "file": "episodes/duesseldorf/photos/04.jpg",
+    "title": "File:GraphyArchy - Wikipedia 00582 (cropped).jpg",
+    "artist": "GraphyArchy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GraphyArchy_-_Wikipedia_00582_(cropped).jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1528,
+    "focusY": 8
+   }
+  },
+  {
+   "id": "Q876885",
+   "number": 5,
+   "kind": "sight",
+   "name": "St. Lambertus",
+   "localName": "St. Lambertus",
+   "coord": [
+    6.77139,
+    51.22806
+   ],
+   "category": "Old town parish church",
+   "fact": "One of four Catholic churches in the old town. Its parish festival is the origin of the city's big funfair on the Rhine.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Lambertus (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/St._Lambertus_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its parish festival is behind the big funfair on the Rhine.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q876885",
+   "photo": {
+    "file": "episodes/duesseldorf/photos/05.jpg",
+    "title": "File:Duesseldorf Lambertus Burgplatz.jpg",
+    "artist": "Till Niermann",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duesseldorf_Lambertus_Burgplatz.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 853
+   }
+  },
+  {
+   "id": "Q1914284",
+   "number": 6,
+   "kind": "sight",
+   "name": "Max Church",
+   "localName": "Max Church",
+   "coord": [
+    6.77145,
+    51.22332
+   ],
+   "category": "Late Baroque church",
+   "fact": "A late Baroque church of the 18th century that belonged to a Franciscan monastery until 1804.",
+   "factSource": {
+    "label": "Wikipedia (de): Maxkirche (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Maxkirche_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This church once belonged to a Franciscan monastery.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q1914284"
+  },
+  {
+   "id": "Q679491",
+   "number": 7,
+   "kind": "sight",
+   "name": "Rhine Tower",
+   "localName": "Rhine Tower",
+   "coord": [
+    6.76165,
+    51.21795
+   ],
+   "category": "TV and observation tower",
+   "fact": "At 240.5 metres it is the tallest structure in the city. It was built from 1978 to 1982.",
+   "factSource": {
+    "label": "Wikipedia (de): Rheinturm",
+    "url": "https://de.wikipedia.org/wiki/Rheinturm",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "At 240 metres, it is the tallest structure in the city.",
+   "visitMinutes": 10,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q679491",
+   "photo": {
+    "file": "episodes/duesseldorf/photos/07.jpg",
+    "title": "File:Rheinturm + Medienhafen.JPG",
+    "artist": "Andree Stephan",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rheinturm_%2B_Medienhafen.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 1707,
+    "focusY": 8
+   }
+  },
+  {
+   "id": "Q822071",
+   "number": 8,
+   "kind": "sight",
+   "name": "Neuer Zollhof",
+   "localName": "Neuer Zollhof",
+   "coord": [
+    6.75771,
+    51.2162
+   ],
+   "category": "Buildings by Frank Gehry",
+   "fact": "A group of buildings in the Media Harbour designed by architect Frank Gehry and opened in 1999.",
+   "factSource": {
+    "label": "Wikipedia (de): Neuer Zollhof",
+    "url": "https://de.wikipedia.org/wiki/Neuer_Zollhof",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Architect Frank Gehry designed these buildings.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": true,
+   "wikidata": "Q822071",
+   "photo": {
+    "file": "episodes/duesseldorf/photos/08.jpg",
+    "title": "File:Gehry photo office buildings river bank façade 01 Düsseldorf Germany 2005-07-27.jpg",
+    "artist": "Fundistephan",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gehry_photo_office_buildings_river_bank_fa%C3%A7ade_01_D%C3%BCsseldorf_Germany_2005-07-27.jpg",
+    "attributionRequired": false,
+    "width": 1280,
+    "height": 719
+   }
+  }
+ ],
+ "legs": [
+  {
+   "from": 0,
+   "to": 1,
+   "coords": [
+    [
+     6.7943015,
+     51.219734
+    ],
+    [
+     6.79429,
+     51.219724
+    ],
+    [
+     6.794116,
+     51.219806
+    ],
+    [
+     6.793977,
+     51.219873
+    ],
+    [
+     6.793425,
+     51.220124
+    ],
+    [
+     6.793382,
+     51.220088
+    ],
+    [
+     6.793361,
+     51.220098
+    ],
+    [
+     6.79333,
+     51.220097
+    ],
+    [
+     6.79323,
+     51.220142
+    ],
+    [
+     6.793201,
+     51.220156
+    ],
+    [
+     6.793131,
+     51.220098
+    ],
+    [
+     6.792701,
+     51.220312
+    ],
+    [
+     6.792697,
+     51.220314
+    ],
+    [
+     6.792625,
+     51.22035
+    ],
+    [
+     6.792456,
+     51.220436
+    ],
+    [
+     6.792368,
+     51.220481
+    ],
+    [
+     6.792356,
+     51.220487
+    ],
+    [
+     6.792295,
+     51.220518
+    ],
+    [
+     6.792171,
+     51.220579
+    ],
+    [
+     6.7921,
+     51.220614
+    ],
+    [
+     6.79209,
+     51.220634
+    ],
+    [
+     6.792076,
+     51.22066
+    ],
+    [
+     6.792043,
+     51.220687
+    ],
+    [
+     6.791959,
+     51.220755
+    ],
+    [
+     6.791787,
+     51.220869
+    ],
+    [
+     6.791559,
+     51.220956
+    ],
+    [
+     6.791094,
+     51.221132
+    ],
+    [
+     6.790958,
+     51.221182
+    ],
+    [
+     6.790913,
+     51.221198
+    ],
+    [
+     6.790864,
+     51.221218
+    ],
+    [
+     6.79079,
+     51.221249
+    ],
+    [
+     6.790643,
+     51.221305
+    ],
+    [
+     6.790537,
+     51.221234
+    ],
+    [
+     6.789626,
+     51.221581
+    ],
+    [
+     6.788827,
+     51.221893
+    ],
+    [
+     6.78868,
+     51.221946
+    ],
+    [
+     6.787695,
+     51.222315
+    ],
+    [
+     6.787445,
+     51.22244
+    ],
+    [
+     6.787373,
+     51.222468
+    ],
+    [
+     6.787304,
+     51.222497
+    ],
+    [
+     6.7871,
+     51.222582
+    ],
+    [
+     6.786721,
+     51.222737
+    ],
+    [
+     6.78653,
+     51.222764
+    ],
+    [
+     6.786374,
+     51.222816
+    ],
+    [
+     6.785849,
+     51.222955
+    ],
+    [
+     6.785578,
+     51.222986
+    ],
+    [
+     6.785054,
+     51.222997
+    ],
+    [
+     6.784942,
+     51.223027
+    ],
+    [
+     6.784664,
+     51.223034
+    ],
+    [
+     6.784504,
+     51.223036
+    ],
+    [
+     6.784209,
+     51.223038
+    ],
+    [
+     6.784193,
+     51.223068
+    ],
+    [
+     6.78413,
+     51.223068
+    ],
+    [
+     6.783953,
+     51.223066
+    ],
+    [
+     6.783902,
+     51.223065
+    ],
+    [
+     6.783894,
+     51.223091
+    ],
+    [
+     6.783071,
+     51.223524
+    ],
+    [
+     6.783005,
+     51.223541
+    ],
+    [
+     6.782912,
+     51.223581
+    ],
+    [
+     6.782957,
+     51.223767
+    ],
+    [
+     6.782976,
+     51.223839
+    ],
+    [
+     6.782933,
+     51.223843
+    ],
+    [
+     6.782842,
+     51.223851
+    ],
+    [
+     6.782823,
+     51.223853
+    ],
+    [
+     6.782799,
+     51.223855
+    ],
+    [
+     6.782714,
+     51.223863
+    ],
+    [
+     6.782681,
+     51.223866
+    ],
+    [
+     6.78263,
+     51.223944
+    ],
+    [
+     6.782618,
+     51.223962
+    ],
+    [
+     6.782587,
+     51.224016
+    ],
+    [
+     6.782356,
+     51.224038
+    ],
+    [
+     6.782186,
+     51.224144
+    ],
+    [
+     6.782107,
+     51.224195
+    ],
+    [
+     6.782223,
+     51.224267
+    ],
+    [
+     6.78244,
+     51.2245
+    ]
+   ],
+   "distanceM": 1064.6,
+   "durationS": 766.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "coords": [
+    [
+     6.78244,
+     51.2245
+    ],
+    [
+     6.782223,
+     51.224267
+    ],
+    [
+     6.782107,
+     51.224195
+    ],
+    [
+     6.782186,
+     51.224144
+    ],
+    [
+     6.782356,
+     51.224038
+    ],
+    [
+     6.782361,
+     51.22401
+    ],
+    [
+     6.782415,
+     51.223963
+    ],
+    [
+     6.782297,
+     51.223892
+    ],
+    [
+     6.782003,
+     51.223695
+    ],
+    [
+     6.781175,
+     51.223163
+    ],
+    [
+     6.781146,
+     51.223121
+    ],
+    [
+     6.781141,
+     51.223007
+    ],
+    [
+     6.780793,
+     51.223004
+    ],
+    [
+     6.780216,
+     51.223008
+    ],
+    [
+     6.779605,
+     51.223018
+    ],
+    [
+     6.779454,
+     51.223021
+    ],
+    [
+     6.779274,
+     51.223025
+    ],
+    [
+     6.779168,
+     51.223028
+    ],
+    [
+     6.77917,
+     51.22306
+    ]
+   ],
+   "distanceM": 324.9,
+   "durationS": 233.9,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "coords": [
+    [
+     6.77917,
+     51.22306
+    ],
+    [
+     6.779168,
+     51.223028
+    ],
+    [
+     6.779086,
+     51.22303
+    ],
+    [
+     6.779089,
+     51.223152
+    ],
+    [
+     6.77917,
+     51.224367
+    ],
+    [
+     6.779176,
+     51.225436
+    ],
+    [
+     6.779176,
+     51.225527
+    ],
+    [
+     6.779175,
+     51.225602
+    ],
+    [
+     6.779179,
+     51.225995
+    ],
+    [
+     6.779186,
+     51.226126
+    ],
+    [
+     6.779198,
+     51.226353
+    ],
+    [
+     6.779182,
+     51.226371
+    ],
+    [
+     6.778742,
+     51.226375
+    ],
+    [
+     6.778705,
+     51.226394
+    ],
+    [
+     6.778702,
+     51.226427
+    ],
+    [
+     6.7787,
+     51.226484
+    ],
+    [
+     6.778715,
+     51.226582
+    ],
+    [
+     6.778706,
+     51.227034
+    ],
+    [
+     6.778575,
+     51.227037
+    ],
+    [
+     6.778576,
+     51.227116
+    ],
+    [
+     6.778578,
+     51.227156
+    ],
+    [
+     6.778605,
+     51.227556
+    ],
+    [
+     6.77859,
+     51.227618
+    ],
+    [
+     6.77856,
+     51.22764
+    ],
+    [
+     6.778461,
+     51.227662
+    ],
+    [
+     6.777922,
+     51.22767
+    ],
+    [
+     6.777923,
+     51.227759
+    ],
+    [
+     6.777634,
+     51.227895
+    ],
+    [
+     6.777404,
+     51.228053
+    ],
+    [
+     6.777359,
+     51.228083
+    ],
+    [
+     6.777254,
+     51.228155
+    ],
+    [
+     6.777289,
+     51.229232
+    ],
+    [
+     6.777304,
+     51.229563
+    ],
+    [
+     6.777365,
+     51.229637
+    ],
+    [
+     6.77741,
+     51.229705
+    ],
+    [
+     6.777407,
+     51.229718
+    ],
+    [
+     6.777395,
+     51.229776
+    ],
+    [
+     6.777553,
+     51.229794
+    ],
+    [
+     6.77756,
+     51.22977
+    ]
+   ],
+   "distanceM": 872.3,
+   "durationS": 628,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     6.77756,
+     51.22977
+    ],
+    [
+     6.777553,
+     51.229794
+    ],
+    [
+     6.777395,
+     51.229776
+    ],
+    [
+     6.777407,
+     51.229718
+    ],
+    [
+     6.77741,
+     51.229705
+    ],
+    [
+     6.777365,
+     51.229637
+    ],
+    [
+     6.777252,
+     51.229626
+    ],
+    [
+     6.777181,
+     51.229619
+    ],
+    [
+     6.777104,
+     51.229612
+    ],
+    [
+     6.777004,
+     51.229602
+    ],
+    [
+     6.777001,
+     51.229485
+    ],
+    [
+     6.776956,
+     51.228091
+    ],
+    [
+     6.776954,
+     51.228022
+    ],
+    [
+     6.776951,
+     51.22792
+    ],
+    [
+     6.77695,
+     51.227877
+    ],
+    [
+     6.776832,
+     51.227877
+    ],
+    [
+     6.776673,
+     51.227874
+    ],
+    [
+     6.776549,
+     51.22787
+    ],
+    [
+     6.776161,
+     51.227867
+    ],
+    [
+     6.775333,
+     51.22785
+    ],
+    [
+     6.77537,
+     51.227424
+    ],
+    [
+     6.77526,
+     51.22742
+    ]
+   ],
+   "distanceM": 404.7,
+   "durationS": 291.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "coords": [
+    [
+     6.77526,
+     51.22742
+    ],
+    [
+     6.77537,
+     51.227424
+    ],
+    [
+     6.775333,
+     51.22785
+    ],
+    [
+     6.774997,
+     51.227812
+    ],
+    [
+     6.774595,
+     51.227712
+    ],
+    [
+     6.773605,
+     51.227451
+    ],
+    [
+     6.773545,
+     51.227437
+    ],
+    [
+     6.773485,
+     51.227536
+    ],
+    [
+     6.773398,
+     51.227693
+    ],
+    [
+     6.773383,
+     51.2277
+    ],
+    [
+     6.773334,
+     51.227736
+    ],
+    [
+     6.773201,
+     51.227835
+    ],
+    [
+     6.773137,
+     51.227856
+    ],
+    [
+     6.772323,
+     51.227946
+    ],
+    [
+     6.772172,
+     51.227989
+    ],
+    [
+     6.772103,
+     51.228081
+    ],
+    [
+     6.771491,
+     51.22794
+    ],
+    [
+     6.771381,
+     51.227998
+    ],
+    [
+     6.771344,
+     51.228046
+    ],
+    [
+     6.77139,
+     51.22806
+    ]
+   ],
+   "distanceM": 378.8,
+   "durationS": 272.7,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "coords": [
+    [
+     6.77139,
+     51.22806
+    ],
+    [
+     6.771344,
+     51.228046
+    ],
+    [
+     6.771381,
+     51.227998
+    ],
+    [
+     6.771491,
+     51.22794
+    ],
+    [
+     6.771853,
+     51.227477
+    ],
+    [
+     6.771989,
+     51.227492
+    ],
+    [
+     6.771999,
+     51.227474
+    ],
+    [
+     6.772188,
+     51.227147
+    ],
+    [
+     6.77229,
+     51.226831
+    ],
+    [
+     6.7722,
+     51.226483
+    ],
+    [
+     6.772228,
+     51.226363
+    ],
+    [
+     6.772263,
+     51.226148
+    ],
+    [
+     6.772289,
+     51.226013
+    ],
+    [
+     6.772347,
+     51.225718
+    ],
+    [
+     6.772357,
+     51.225667
+    ],
+    [
+     6.772361,
+     51.225646
+    ],
+    [
+     6.772365,
+     51.225626
+    ],
+    [
+     6.772386,
+     51.225514
+    ],
+    [
+     6.772428,
+     51.225214
+    ],
+    [
+     6.772396,
+     51.225112
+    ],
+    [
+     6.77236,
+     51.225035
+    ],
+    [
+     6.772361,
+     51.224644
+    ],
+    [
+     6.772388,
+     51.224516
+    ],
+    [
+     6.772423,
+     51.224303
+    ],
+    [
+     6.772518,
+     51.224111
+    ],
+    [
+     6.772536,
+     51.224075
+    ],
+    [
+     6.772149,
+     51.223913
+    ],
+    [
+     6.771717,
+     51.223727
+    ],
+    [
+     6.771655,
+     51.2237
+    ],
+    [
+     6.771585,
+     51.223644
+    ],
+    [
+     6.771546,
+     51.223552
+    ],
+    [
+     6.77176,
+     51.223479
+    ],
+    [
+     6.77174,
+     51.22346
+    ],
+    [
+     6.771581,
+     51.223276
+    ],
+    [
+     6.77145,
+     51.22332
+    ]
+   ],
+   "distanceM": 604.8,
+   "durationS": 435.4,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "coords": [
+    [
+     6.77145,
+     51.22332
+    ],
+    [
+     6.771581,
+     51.223276
+    ],
+    [
+     6.771469,
+     51.223146
+    ],
+    [
+     6.771413,
+     51.223165
+    ],
+    [
+     6.771345,
+     51.223083
+    ],
+    [
+     6.771337,
+     51.223023
+    ],
+    [
+     6.771385,
+     51.223015
+    ],
+    [
+     6.771387,
+     51.223001
+    ],
+    [
+     6.7713,
+     51.222956
+    ],
+    [
+     6.771051,
+     51.222634
+    ],
+    [
+     6.770934,
+     51.222481
+    ],
+    [
+     6.770794,
+     51.222306
+    ],
+    [
+     6.770544,
+     51.22238
+    ],
+    [
+     6.77052,
+     51.222388
+    ],
+    [
+     6.770438,
+     51.2223
+    ],
+    [
+     6.769717,
+     51.222519
+    ],
+    [
+     6.769061,
+     51.222743
+    ],
+    [
+     6.768819,
+     51.222816
+    ],
+    [
+     6.768832,
+     51.222835
+    ],
+    [
+     6.768746,
+     51.222857
+    ],
+    [
+     6.768606,
+     51.222894
+    ],
+    [
+     6.768549,
+     51.222908
+    ],
+    [
+     6.768535,
+     51.222887
+    ],
+    [
+     6.768498,
+     51.222829
+    ],
+    [
+     6.768363,
+     51.22286
+    ],
+    [
+     6.767649,
+     51.221804
+    ],
+    [
+     6.767617,
+     51.221759
+    ],
+    [
+     6.76757,
+     51.221766
+    ],
+    [
+     6.767406,
+     51.221551
+    ],
+    [
+     6.767062,
+     51.221238
+    ],
+    [
+     6.766494,
+     51.220781
+    ],
+    [
+     6.765474,
+     51.220032
+    ],
+    [
+     6.765025,
+     51.219697
+    ],
+    [
+     6.764959,
+     51.219567
+    ],
+    [
+     6.764858,
+     51.219526
+    ],
+    [
+     6.76472,
+     51.219527
+    ],
+    [
+     6.764662,
+     51.219549
+    ],
+    [
+     6.764611,
+     51.219598
+    ],
+    [
+     6.76454,
+     51.219576
+    ],
+    [
+     6.763509,
+     51.219219
+    ],
+    [
+     6.762962,
+     51.21907
+    ],
+    [
+     6.76261,
+     51.218974
+    ],
+    [
+     6.7622,
+     51.218886
+    ],
+    [
+     6.762199,
+     51.21888
+    ],
+    [
+     6.762166,
+     51.218776
+    ],
+    [
+     6.762126,
+     51.218653
+    ],
+    [
+     6.762121,
+     51.218591
+    ],
+    [
+     6.761985,
+     51.21845
+    ],
+    [
+     6.761933,
+     51.218333
+    ],
+    [
+     6.761978,
+     51.21831
+    ],
+    [
+     6.762145,
+     51.218041
+    ],
+    [
+     6.762171,
+     51.217873
+    ],
+    [
+     6.762072,
+     51.217887
+    ],
+    [
+     6.762009,
+     51.217896
+    ],
+    [
+     6.761933,
+     51.217909
+    ],
+    [
+     6.76189,
+     51.217916
+    ],
+    [
+     6.761807,
+     51.217924
+    ],
+    [
+     6.76165,
+     51.21795
+    ]
+   ],
+   "distanceM": 1137.2,
+   "durationS": 818.8,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "coords": [
+    [
+     6.76165,
+     51.21795
+    ],
+    [
+     6.761807,
+     51.217924
+    ],
+    [
+     6.76189,
+     51.217916
+    ],
+    [
+     6.761933,
+     51.217909
+    ],
+    [
+     6.762009,
+     51.217896
+    ],
+    [
+     6.762072,
+     51.217887
+    ],
+    [
+     6.762171,
+     51.217873
+    ],
+    [
+     6.762094,
+     51.217775
+    ],
+    [
+     6.761984,
+     51.217723
+    ],
+    [
+     6.761788,
+     51.217646
+    ],
+    [
+     6.761922,
+     51.217502
+    ],
+    [
+     6.761722,
+     51.217432
+    ],
+    [
+     6.761572,
+     51.217379
+    ],
+    [
+     6.761735,
+     51.217194
+    ],
+    [
+     6.761112,
+     51.217046
+    ],
+    [
+     6.761081,
+     51.217035
+    ],
+    [
+     6.760443,
+     51.216797
+    ],
+    [
+     6.760436,
+     51.216771
+    ],
+    [
+     6.760396,
+     51.216757
+    ],
+    [
+     6.759637,
+     51.216498
+    ],
+    [
+     6.759414,
+     51.216419
+    ],
+    [
+     6.759269,
+     51.216404
+    ],
+    [
+     6.759139,
+     51.216357
+    ],
+    [
+     6.759111,
+     51.21639
+    ],
+    [
+     6.75792,
+     51.215968
+    ],
+    [
+     6.75771,
+     51.2162
+    ]
+   ],
+   "distanceM": 438.7,
+   "durationS": 315.8,
+   "provider": "openrouteservice (foot-walking)"
+  }
+ ],
+ "totals": {
+  "stops": 8,
+  "distanceM": 5226,
+  "walkMinutes": 63,
+  "visitMinutes": 115,
+  "tripMinutes": 238,
+  "entryFeesEur": 0,
+  "unverifiedFees": 8,
+  "foodEstimateEur": [
+   20,
+   35
+  ]
+ },
+ "strings": {
+  "hook": "Only one city gate is still standing here.",
+  "title": "Walking Route",
+  "subtitle": "",
+  "cta": "Save this itinerary for your next Germany trip.",
+  "start": "Start",
+  "stop": "Stop",
+  "walked": "Walked",
+  "minutes": "min",
+  "free": "Free entry",
+  "paid": "Entry",
+  "unknownEntry": "Check entry on site",
+  "visit": "Visit",
+  "summaryTitle": "Düsseldorf in one day",
+  "totalStops": "Stops",
+  "totalDistance": "Distance",
+  "walkingTime": "Walking time",
+  "tripDuration": "Total trip",
+  "budget": "Budget",
+  "photoSpots": "Best photo spots",
+  "routeOverview": "The complete route",
+  "day": "Day",
+  "feesNote": "Only verified entry fees.",
+  "foodNote": "Food: rough estimate."
+ },
+ "attribution": {
+  "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+  "routing": "Routes: openrouteservice",
+  "photos": "Photos: Wikimedia Commons"
+ },
+ "targetSeconds": 75,
+ "generatedAt": "2026-12-24T18:39:10.618Z"
+}
