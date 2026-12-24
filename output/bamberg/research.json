@@ -13,7 +13,7 @@
   ],
   "bbox": [
    10.881386,
-   49.8883,
+   49.88944,
    10.89974,
    49.900676
   ],
@@ -54,7 +54,7 @@
      "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "This landmark was built right in the middle of the river.",
+    "spokenFact": "Inside there is a large collection of porcelain.",
     "visitMinutes": 10,
     "entry": {
      "status": "unknown"
@@ -74,75 +74,74 @@
     }
    },
    {
-    "id": "Q1655955",
+    "id": "Q2009370",
     "number": 2,
     "kind": "sight",
-    "name": "Little Venice",
-    "localName": "Little Venice",
+    "name": "Upper Parish Church",
+    "localName": "Upper Parish Church",
     "coord": [
-     10.88417,
-     49.89333
+     10.88444,
+     49.88944
     ],
-    "category": "Old fishermen's quarter",
-    "fact": "A former fishermen's settlement: a row of 17th-century houses right on the bank of the River Regnitz.",
+    "category": "Gothic church",
+    "fact": "A Gothic church on the Kaulberg hill. It has a painting of the Assumption of Mary by the Venetian master Tintoretto.",
     "factSource": {
-     "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
+     "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
+     "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "These riverside houses were once home to fishermen.",
+    "spokenFact": "Inside this Gothic church hangs a painting by Tintoretto.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
-    "photoSpot": true,
-    "wikidata": "Q1655955",
+    "photoSpot": false,
+    "wikidata": "Q2009370",
     "photo": {
      "file": "episodes/bamberg/photos/02.jpg",
-     "title": "File:MK56579 Bamberg.jpg",
-     "artist": "Martin Kraft",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MK56579_Bamberg.jpg",
-     "attributionRequired": true,
+     "title": "File:Bamberg Obere Pfarre BW 4.JPG",
+     "artist": "Berthold Werner",
+     "license": "Public domain",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Obere_Pfarre_BW_4.JPG",
+     "attributionRequired": false,
      "width": 1280,
-     "height": 720
+     "height": 2007,
+     "focusY": 8
     }
    },
    {
-    "id": "Q430550",
+    "id": "Q5924",
     "number": 3,
     "kind": "sight",
-    "name": "New Residence",
-    "localName": "New Residence",
+    "name": "Bamberg Cathedral",
+    "localName": "Bamberg Cathedral",
     "coord": [
      10.8825,
-     49.89167
+     49.89083
     ],
-    "category": "Bishops' palace",
-    "fact": "Residence of Bamberg's prince-bishops from 1604. Its rose garden looks out over the roofs of the old town.",
+    "category": "Imperial cathedral · 13th century",
+    "fact": "Founded in 1002 by the later Emperor Henry II. It holds the only papal grave in Germany, that of Clement II.",
     "factSource": {
-     "label": "Wikipedia (de): Neue Residenz (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
+     "label": "Wikipedia (en): Bamberg Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Its rose garden looks out over the roofs of the town.",
-    "visitMinutes": 60,
+    "spokenFact": "It holds the only papal grave in Germany.",
+    "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
-    "photoSpot": true,
-    "wikidata": "Q430550",
+    "photoSpot": false,
+    "wikidata": "Q5924",
     "photo": {
      "file": "episodes/bamberg/photos/03.jpg",
-     "title": "File:Kaisersaal Neue Residenz Bamberg.jpg",
-     "artist": "Tgel79",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaisersaal_Neue_Residenz_Bamberg.jpg",
-     "attributionRequired": true,
+     "title": "File:Bamberger Dom BW 6.JPG",
+     "artist": "Berthold Werner",
+     "license": "Public domain",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
+     "attributionRequired": false,
      "width": 1280,
-     "height": 853
+     "height": 942
     }
    },
    {
@@ -182,145 +181,75 @@
     }
    },
    {
-    "id": "Q5924",
+    "id": "Q430550",
     "number": 5,
     "kind": "sight",
-    "name": "Bamberg Cathedral",
-    "localName": "Bamberg Cathedral",
+    "name": "New Residence",
+    "localName": "New Residence",
     "coord": [
      10.8825,
-     49.89083
+     49.89167
     ],
-    "category": "Imperial cathedral · 13th century",
-    "fact": "Founded in 1002 by the later Emperor Henry II. It holds the only papal grave in Germany, that of Clement II.",
+    "category": "Bishops' palace",
+    "fact": "Residence of Bamberg's prince-bishops from 1604. Its rose garden looks out over the roofs of the old town.",
     "factSource": {
-     "label": "Wikipedia (en): Bamberg Cathedral",
-     "url": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
+     "label": "Wikipedia (de): Neue Residenz (Bamberg)",
+     "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "It holds the only papal grave in Germany.",
-    "visitMinutes": 15,
+    "spokenFact": "Its rose garden looks out over the roofs of the town.",
+    "visitMinutes": 60,
     "entry": {
      "status": "unknown"
     },
-    "photoSpot": false,
-    "wikidata": "Q5924",
+    "photoSpot": true,
+    "wikidata": "Q430550",
     "photo": {
      "file": "episodes/bamberg/photos/05.jpg",
-     "title": "File:Bamberger Dom BW 6.JPG",
-     "artist": "Berthold Werner",
-     "license": "Public domain",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
-     "attributionRequired": false,
-     "width": 1280,
-     "height": 942
-    }
-   },
-   {
-    "id": "Q2009370",
-    "number": 6,
-    "kind": "sight",
-    "name": "Upper Parish Church",
-    "localName": "Upper Parish Church",
-    "coord": [
-     10.88444,
-     49.88944
-    ],
-    "category": "Gothic church",
-    "fact": "A Gothic church on the Kaulberg hill. It has a painting of the Assumption of Mary by the Venetian master Tintoretto.",
-    "factSource": {
-     "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "Inside this Gothic church hangs a painting by Tintoretto.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q2009370",
-    "photo": {
-     "file": "episodes/bamberg/photos/06.jpg",
-     "title": "File:Bamberg Obere Pfarre BW 4.JPG",
-     "artist": "Berthold Werner",
-     "license": "Public domain",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Obere_Pfarre_BW_4.JPG",
-     "attributionRequired": false,
-     "width": 1280,
-     "height": 2007
-    }
-   },
-   {
-    "id": "Q1020170",
-    "number": 7,
-    "kind": "sight",
-    "name": "Böttingerhaus",
-    "localName": "Böttingerhaus",
-    "coord": [
-     10.88611,
-     49.88917
-    ],
-    "category": "Baroque town palace",
-    "fact": "One of the most important Baroque town houses in southern Germany.",
-    "factSource": {
-     "label": "Wikipedia (de): Böttingerhaus",
-     "url": "https://de.wikipedia.org/wiki/B%C3%B6ttingerhaus",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "One of southern Germany's most important Baroque town houses.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q1020170",
-    "photo": {
-     "file": "episodes/bamberg/photos/07.jpg",
-     "title": "File:Bamberg Judenstraße14 2.jpg",
-     "artist": "Photo: Andreas Praefcke",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Judenstra%C3%9Fe14_2.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 2054
-    }
-   },
-   {
-    "id": "Q1527671",
-    "number": 8,
-    "kind": "sight",
-    "name": "St. Stephen's",
-    "localName": "St. Stephen's",
-    "coord": [
-     10.8862,
-     49.8883
-    ],
-    "category": "Protestant church",
-    "fact": "The first church here was consecrated by Pope Benedict VIII at Easter 1020. Today's building is mostly 17th-century.",
-    "factSource": {
-     "label": "Wikipedia (de): St. Stephan (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/St._Stephan_(Bamberg)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "A pope consecrated the first church here about a thousand years ago.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q1527671",
-    "photo": {
-     "file": "episodes/bamberg/photos/08.jpg",
-     "title": "File:Bamberg St.Stephan Luftbild -20211023-RM-103018.jpg",
-     "artist": "Ermell",
+     "title": "File:Kaisersaal Neue Residenz Bamberg.jpg",
+     "artist": "Tgel79",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_St.Stephan_Luftbild_-20211023-RM-103018.jpg",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaisersaal_Neue_Residenz_Bamberg.jpg",
      "attributionRequired": true,
      "width": 1280,
      "height": 853
+    }
+   },
+   {
+    "id": "Q1655955",
+    "number": 6,
+    "kind": "sight",
+    "name": "Little Venice",
+    "localName": "Little Venice",
+    "coord": [
+     10.88417,
+     49.89333
+    ],
+    "category": "Old fishermen's quarter",
+    "fact": "A former fishermen's settlement: a row of 17th-century houses right on the bank of the River Regnitz.",
+    "factSource": {
+     "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
+     "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "These riverside houses were once home to fishermen.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1655955",
+    "photo": {
+     "file": "episodes/bamberg/photos/06.jpg",
+     "title": "File:MK56579 Bamberg.jpg",
+     "artist": "Martin Kraft",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MK56579_Bamberg.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 720
     }
    }
   ],
@@ -799,484 +728,36 @@
       49.891086
      ],
      [
-      10.885703,
-      49.891112
-     ],
-     [
-      10.885385,
-      49.891445
-     ],
-     [
       10.885345,
-      49.891491
+      49.890977
      ],
      [
-      10.885315,
-      49.891525
+      10.885164,
+      49.890942
      ],
      [
-      10.885158,
-      49.891555
+      10.88528,
+      49.890715
      ],
      [
-      10.885132,
-      49.891562
+      10.885313,
+      49.890505
      ],
      [
-      10.884891,
-      49.891639
+      10.885352,
+      49.89043
      ],
      [
-      10.884673,
-      49.89168
+      10.885232,
+      49.89037
      ],
      [
-      10.884594,
-      49.891692
+      10.885118,
+      49.890313
      ],
      [
-      10.884525,
-      49.891698
-     ],
-     [
-      10.88447,
-      49.891709
-     ],
-     [
-      10.884754,
-      49.892134
-     ],
-     [
-      10.884753,
-      49.892153
-     ],
-     [
-      10.884569,
-      49.892255
-     ],
-     [
-      10.884543,
-      49.892286
-     ],
-     [
-      10.884496,
-      49.892374
-     ],
-     [
-      10.88428,
-      49.892568
-     ],
-     [
-      10.884072,
-      49.892711
-     ],
-     [
-      10.88417,
-      49.892843
-     ],
-     [
-      10.883966,
-      49.892978
-     ],
-     [
-      10.88416,
-      49.893114
-     ],
-     [
-      10.884016,
-      49.893173
-     ],
-     [
-      10.88417,
-      49.89333
-     ]
-    ],
-    "distanceM": 431.1,
-    "durationS": 310.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 2,
-    "to": 3,
-    "coords": [
-     [
-      10.88417,
-      49.89333
-     ],
-     [
-      10.884016,
-      49.893173
-     ],
-     [
-      10.88416,
-      49.893114
-     ],
-     [
-      10.883966,
-      49.892978
-     ],
-     [
-      10.88417,
-      49.892843
-     ],
-     [
-      10.884072,
-      49.892711
-     ],
-     [
-      10.88428,
-      49.892568
-     ],
-     [
-      10.884496,
-      49.892374
-     ],
-     [
-      10.884543,
-      49.892286
-     ],
-     [
-      10.884569,
-      49.892255
-     ],
-     [
-      10.884753,
-      49.892153
-     ],
-     [
-      10.884754,
-      49.892134
-     ],
-     [
-      10.88447,
-      49.891709
-     ],
-     [
-      10.884525,
-      49.891698
-     ],
-     [
-      10.884496,
-      49.891659
-     ],
-     [
-      10.884418,
-      49.891553
-     ],
-     [
-      10.884397,
-      49.891523
-     ],
-     [
-      10.884319,
-      49.891438
-     ],
-     [
-      10.8843,
-      49.891417
-     ],
-     [
-      10.884217,
-      49.891341
-     ],
-     [
-      10.884194,
-      49.891322
-     ],
-     [
-      10.884164,
-      49.891296
-     ],
-     [
-      10.884092,
-      49.891298
-     ],
-     [
-      10.884083,
-      49.891296
-     ],
-     [
-      10.88406,
-      49.891289
-     ],
-     [
-      10.883954,
-      49.891284
-     ],
-     [
-      10.883925,
-      49.891282
-     ],
-     [
-      10.883797,
-      49.891274
-     ],
-     [
-      10.883361,
-      49.891537
-     ],
-     [
-      10.883329,
-      49.891516
-     ],
-     [
-      10.883154,
-      49.891386
-     ],
-     [
-      10.882571,
-      49.891721
-     ],
-     [
-      10.8825,
-      49.89167
-     ]
-    ],
-    "distanceM": 407.6,
-    "durationS": 293.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 3,
-    "to": 4,
-    "coords": [
-     [
-      10.8825,
-      49.89167
-     ],
-     [
-      10.882571,
-      49.891721
-     ],
-     [
-      10.882409,
-      49.891814
-     ],
-     [
-      10.882094,
-      49.891612
-     ],
-     [
-      10.881843,
-      49.891464
-     ],
-     [
-      10.88183,
-      49.891431
-     ],
-     [
-      10.881815,
-      49.891404
-     ],
-     [
-      10.881915,
-      49.891308
-     ],
-     [
-      10.881875,
-      49.891291
-     ],
-     [
-      10.881959,
-      49.891214
-     ],
-     [
-      10.881626,
-      49.891083
-     ],
-     [
-      10.881508,
-      49.891057
-     ],
-     [
-      10.881422,
-      49.891084
-     ],
-     [
-      10.881386,
-      49.891107
-     ],
-     [
-      10.88139,
-      49.89111
-     ]
-    ],
-    "distanceM": 152.9,
-    "durationS": 110.1,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 4,
-    "to": 5,
-    "coords": [
-     [
-      10.88139,
-      49.89111
-     ],
-     [
-      10.881386,
-      49.891107
-     ],
-     [
-      10.881422,
-      49.891084
-     ],
-     [
-      10.881508,
-      49.891057
-     ],
-     [
-      10.881637,
-      49.890952
-     ],
-     [
-      10.881894,
-      49.890873
-     ],
-     [
-      10.881975,
-      49.890788
-     ],
-     [
-      10.88199,
-      49.890772
-     ],
-     [
-      10.88201,
-      49.890752
-     ],
-     [
-      10.882023,
-      49.890758
-     ],
-     [
-      10.88206,
-      49.890723
-     ],
-     [
-      10.882063,
-      49.89072
-     ],
-     [
-      10.882149,
-      49.890758
-     ],
-     [
-      10.88216,
-      49.890747
-     ],
-     [
-      10.882206,
-      49.890759
-     ],
-     [
-      10.882226,
-      49.890741
-     ],
-     [
-      10.882471,
-      49.890847
-     ],
-     [
-      10.8825,
-      49.89083
-     ]
-    ],
-    "distanceM": 104.4,
-    "durationS": 75.2,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 5,
-    "to": 6,
-    "coords": [
-     [
-      10.8825,
-      49.89083
-     ],
-     [
-      10.882471,
-      49.890847
-     ],
-     [
-      10.882461,
-      49.890857
-     ],
-     [
-      10.882513,
-      49.890879
-     ],
-     [
-      10.882567,
-      49.890903
-     ],
-     [
-      10.882577,
-      49.890893
-     ],
-     [
-      10.882806,
-      49.890993
-     ],
-     [
-      10.882789,
-      49.89101
-     ],
-     [
-      10.88292,
-      49.891068
-     ],
-     [
-      10.882964,
-      49.89107
-     ],
-     [
-      10.883075,
-      49.891086
-     ],
-     [
-      10.883271,
-      49.89097
-     ],
-     [
-      10.883301,
-      49.890984
-     ],
-     [
-      10.883715,
-      49.891223
-     ],
-     [
-      10.883937,
-      49.89108
-     ],
-     [
-      10.883988,
-      49.891114
-     ],
-     [
-      10.884188,
-      49.890997
-     ],
-     [
-      10.884329,
-      49.890919
-     ],
-     [
-      10.884439,
-      49.890872
-     ],
-     [
-      10.884525,
-      49.890862
-     ],
-     [
-      10.884758,
-      49.890513
-     ],
-     [
-      10.884788,
-      49.890433
+      10.885002,
+      49.89025
      ],
      [
       10.884969,
@@ -1339,13 +820,13 @@
       49.88944
      ]
     ],
-    "distanceM": 389.4,
-    "durationS": 280.4,
+    "distanceM": 361.4,
+    "durationS": 260.2,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 2,
+    "to": 3,
     "coords": [
      [
       10.88444,
@@ -1364,138 +845,452 @@
       49.889695
      ],
      [
-      10.884849,
-      49.889608
+      10.884718,
+      49.889781
      ],
      [
-      10.88495,
-      49.889472
+      10.884768,
+      49.889807
      ],
      [
-      10.885304,
-      49.889209
+      10.884902,
+      49.889877
      ],
      [
-      10.885616,
-      49.88934
+      10.884973,
+      49.889914
      ],
      [
-      10.886007,
-      49.889527
+      10.885073,
+      49.889965
      ],
      [
-      10.88624,
-      49.889323
+      10.884992,
+      49.890028
      ],
      [
-      10.886335,
-      49.889258
+      10.885028,
+      49.890116
      ],
      [
-      10.886312,
-      49.889185
+      10.885019,
+      49.890173
      ],
      [
-      10.88611,
-      49.88917
+      10.884996,
+      49.890171
+     ],
+     [
+      10.884951,
+      49.89025
+     ],
+     [
+      10.884969,
+      49.890259
+     ],
+     [
+      10.884788,
+      49.890433
+     ],
+     [
+      10.884758,
+      49.890513
+     ],
+     [
+      10.884525,
+      49.890862
+     ],
+     [
+      10.884439,
+      49.890872
+     ],
+     [
+      10.884329,
+      49.890919
+     ],
+     [
+      10.884188,
+      49.890997
+     ],
+     [
+      10.883988,
+      49.891114
+     ],
+     [
+      10.883937,
+      49.89108
+     ],
+     [
+      10.883715,
+      49.891223
+     ],
+     [
+      10.883301,
+      49.890984
+     ],
+     [
+      10.883271,
+      49.89097
+     ],
+     [
+      10.883075,
+      49.891086
+     ],
+     [
+      10.882964,
+      49.89107
+     ],
+     [
+      10.88292,
+      49.891068
+     ],
+     [
+      10.882789,
+      49.89101
+     ],
+     [
+      10.882806,
+      49.890993
+     ],
+     [
+      10.882577,
+      49.890893
+     ],
+     [
+      10.882567,
+      49.890903
+     ],
+     [
+      10.882513,
+      49.890879
+     ],
+     [
+      10.882461,
+      49.890857
+     ],
+     [
+      10.882471,
+      49.890847
+     ],
+     [
+      10.8825,
+      49.89083
      ]
     ],
-    "distanceM": 211.1,
-    "durationS": 152,
+    "distanceM": 389.4,
+    "durationS": 280.4,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
-      10.88611,
-      49.88917
+      10.8825,
+      49.89083
      ],
      [
-      10.886312,
-      49.889185
+      10.882471,
+      49.890847
      ],
      [
-      10.886338,
-      49.889116
+      10.882226,
+      49.890741
      ],
      [
-      10.886497,
-      49.888956
+      10.882206,
+      49.890759
      ],
      [
-      10.886676,
-      49.888816
+      10.88216,
+      49.890747
      ],
      [
-      10.886593,
-      49.888781
+      10.882149,
+      49.890758
      ],
      [
-      10.886566,
-      49.888769
+      10.882063,
+      49.89072
      ],
      [
-      10.886476,
-      49.888731
+      10.88206,
+      49.890723
      ],
      [
-      10.886203,
-      49.88862
+      10.882023,
+      49.890758
      ],
      [
-      10.886138,
-      49.888604
+      10.88201,
+      49.890752
      ],
      [
-      10.886069,
-      49.888556
+      10.88199,
+      49.890772
      ],
      [
-      10.885973,
-      49.888522
+      10.881975,
+      49.890788
      ],
      [
-      10.885881,
-      49.888451
+      10.881894,
+      49.890873
      ],
      [
-      10.885906,
-      49.888395
+      10.881637,
+      49.890952
      ],
      [
-      10.885948,
-      49.888363
+      10.881508,
+      49.891057
      ],
      [
-      10.8862,
-      49.8883
+      10.881422,
+      49.891084
+     ],
+     [
+      10.881386,
+      49.891107
+     ],
+     [
+      10.88139,
+      49.89111
      ]
     ],
-    "distanceM": 130.9,
-    "durationS": 94.3,
+    "distanceM": 104.4,
+    "durationS": 75.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      10.88139,
+      49.89111
+     ],
+     [
+      10.881386,
+      49.891107
+     ],
+     [
+      10.881422,
+      49.891084
+     ],
+     [
+      10.881508,
+      49.891057
+     ],
+     [
+      10.881626,
+      49.891083
+     ],
+     [
+      10.881959,
+      49.891214
+     ],
+     [
+      10.881875,
+      49.891291
+     ],
+     [
+      10.881915,
+      49.891308
+     ],
+     [
+      10.881815,
+      49.891404
+     ],
+     [
+      10.88183,
+      49.891431
+     ],
+     [
+      10.881843,
+      49.891464
+     ],
+     [
+      10.882094,
+      49.891612
+     ],
+     [
+      10.882409,
+      49.891814
+     ],
+     [
+      10.882571,
+      49.891721
+     ],
+     [
+      10.8825,
+      49.89167
+     ]
+    ],
+    "distanceM": 152.9,
+    "durationS": 110.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      10.8825,
+      49.89167
+     ],
+     [
+      10.882571,
+      49.891721
+     ],
+     [
+      10.883154,
+      49.891386
+     ],
+     [
+      10.883329,
+      49.891516
+     ],
+     [
+      10.883361,
+      49.891537
+     ],
+     [
+      10.883797,
+      49.891274
+     ],
+     [
+      10.883925,
+      49.891282
+     ],
+     [
+      10.883954,
+      49.891284
+     ],
+     [
+      10.88406,
+      49.891289
+     ],
+     [
+      10.884083,
+      49.891296
+     ],
+     [
+      10.884092,
+      49.891298
+     ],
+     [
+      10.884164,
+      49.891296
+     ],
+     [
+      10.884194,
+      49.891322
+     ],
+     [
+      10.884217,
+      49.891341
+     ],
+     [
+      10.8843,
+      49.891417
+     ],
+     [
+      10.884319,
+      49.891438
+     ],
+     [
+      10.884397,
+      49.891523
+     ],
+     [
+      10.884418,
+      49.891553
+     ],
+     [
+      10.884496,
+      49.891659
+     ],
+     [
+      10.884525,
+      49.891698
+     ],
+     [
+      10.88447,
+      49.891709
+     ],
+     [
+      10.884754,
+      49.892134
+     ],
+     [
+      10.884753,
+      49.892153
+     ],
+     [
+      10.884569,
+      49.892255
+     ],
+     [
+      10.884543,
+      49.892286
+     ],
+     [
+      10.884496,
+      49.892374
+     ],
+     [
+      10.88428,
+      49.892568
+     ],
+     [
+      10.884072,
+      49.892711
+     ],
+     [
+      10.88417,
+      49.892843
+     ],
+     [
+      10.883966,
+      49.892978
+     ],
+     [
+      10.88416,
+      49.893114
+     ],
+     [
+      10.884016,
+      49.893173
+     ],
+     [
+      10.88417,
+      49.89333
+     ]
+    ],
+    "distanceM": 407.6,
+    "durationS": 293.4,
     "provider": "openrouteservice (foot-walking)"
    }
   ],
   "totals": {
-   "stops": 8,
-   "distanceM": 3415.4,
-   "walkMinutes": 41,
-   "visitMinutes": 205,
-   "tripMinutes": 306,
+   "stops": 6,
+   "distanceM": 3003.7000000000003,
+   "walkMinutes": 36,
+   "visitMinutes": 175,
+   "tripMinutes": 271,
    "entryFeesEur": 0,
-   "unverifiedFees": 8,
+   "unverifiedFees": 6,
    "foodEstimateEur": [
     20,
     35
    ]
   },
   "strings": {
-   "hook": "Only have one day in Bamberg? Follow this route.",
+   "hook": "They built this town hall in the middle of a river.",
    "title": "Walking Route",
    "subtitle": "",
-   "cta": "Save this itinerary for your next Germany trip.",
+   "cta": "Regensburg is next: a Roman gate turned up there when a brewery came down.",
    "start": "Start",
    "stop": "Stop",
    "walked": "Walked",
@@ -1514,132 +1309,16 @@
    "routeOverview": "The complete route",
    "day": "Day",
    "feesNote": "Only verified entry fees.",
-   "foodNote": "Food: rough estimate."
+   "foodNote": "Food: rough estimate.",
+   "overview": "Fishermen, bishops and a pope, all on one walk."
   },
   "attribution": {
    "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
    "routing": "Routes: openrouteservice",
    "photos": "Photos: Wikimedia Commons"
   },
-  "targetSeconds": 75,
-  "generatedAt": "2026-12-24T10:13:12.932Z",
-  "speech": {
-   "hook": 3.461896,
-   "start": 1.700938,
-   "overview": 1.941042,
-   "stats": 8.075104,
-   "cta": 2.825208,
-   "heads": [
-    4.976104,
-    3.760125,
-    3.927125,
-    3.48675,
-    4.470604,
-    4.926104,
-    3.800542,
-    3.672333
-   ],
-   "facts": [
-    3.415083,
-    3.060667,
-    3.207917,
-    3.372375,
-    3.067167,
-    3.835104,
-    3.767938,
-    4.09175
-   ]
-  },
-  "narration": {
-   "file": "episodes/bamberg/narration.wav",
-   "engine": "Qwen3-TTS (ryan)",
-   "segments": [
-    {
-     "startFrame": 15,
-     "text": "Only have one day in Bamberg? Follow this route."
-    },
-    {
-     "startFrame": 129,
-     "text": "We start at Bamberg station."
-    },
-    {
-     "startFrame": 198,
-     "text": "Stop 1: Old Town Hall, 19 minutes on foot."
-    },
-    {
-     "startFrame": 356,
-     "text": "This landmark was built right in the middle of the river."
-    },
-    {
-     "startFrame": 476,
-     "text": "Stop 2: Little Venice, 5 minutes on foot."
-    },
-    {
-     "startFrame": 598,
-     "text": "These riverside houses were once home to fishermen."
-    },
-    {
-     "startFrame": 706,
-     "text": "Stop 3: New Residence, 5 minutes on foot."
-    },
-    {
-     "startFrame": 834,
-     "text": "Its rose garden looks out over the roofs of the town."
-    },
-    {
-     "startFrame": 948,
-     "text": "Stop 4: Old Court, 2 minutes on foot."
-    },
-    {
-     "startFrame": 1062,
-     "text": "It was built on the site of an emperor's palace."
-    },
-    {
-     "startFrame": 1181,
-     "text": "Stop 5: Bamberg Cathedral, 1 minute on foot."
-    },
-    {
-     "startFrame": 1324,
-     "text": "It holds the only papal grave in Germany."
-    },
-    {
-     "startFrame": 1434,
-     "text": "Stop 6: Upper Parish Church, 5 minutes on foot."
-    },
-    {
-     "startFrame": 1591,
-     "text": "Inside this Gothic church hangs a painting by Tintoretto."
-    },
-    {
-     "startFrame": 1723,
-     "text": "Stop 7: Böttingerhaus, 3 minutes on foot."
-    },
-    {
-     "startFrame": 1847,
-     "text": "One of southern Germany's most important Baroque town houses."
-    },
-    {
-     "startFrame": 1978,
-     "text": "Stop 8: St. Stephen's, 2 minutes on foot."
-    },
-    {
-     "startFrame": 2097,
-     "text": "A pope consecrated the first church here about a thousand years ago."
-    },
-    {
-     "startFrame": 2240,
-     "text": "Here is the complete route."
-    },
-    {
-     "startFrame": 2318,
-     "text": "8 stops, 3.4 km on foot, 5 h 6 min in total."
-    },
-    {
-     "startFrame": 2580,
-     "text": "Save this itinerary for your next Germany trip."
-    }
-   ]
-  }
+  "targetSeconds": 63,
+  "generatedAt": "2026-12-24T19:47:37.840Z"
  },
  "research": {
   "place": {
@@ -1680,7 +1359,7 @@
    "osm": "node/2835627177",
    "wikidata": "Q800444",
    "usedAsStart": true,
-   "walkToCentreM": 1364
+   "walkToCentreM": 1565
   },
   "candidates": [],
   "stops": [
@@ -1717,7 +1396,7 @@
      "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "This landmark was built right in the middle of the river.",
+    "spokenFact": "Inside there is a large collection of porcelain.",
     "visitMinutes": 10,
     "entry": {
      "status": "unknown"
@@ -1737,75 +1416,74 @@
     }
    },
    {
-    "id": "Q1655955",
+    "id": "Q2009370",
     "number": 2,
     "kind": "sight",
-    "name": "Little Venice",
-    "localName": "Little Venice",
+    "name": "Upper Parish Church",
+    "localName": "Upper Parish Church",
     "coord": [
-     10.88417,
-     49.89333
+     10.88444,
+     49.88944
     ],
-    "category": "Old fishermen's quarter",
-    "fact": "A former fishermen's settlement: a row of 17th-century houses right on the bank of the River Regnitz.",
+    "category": "Gothic church",
+    "fact": "A Gothic church on the Kaulberg hill. It has a painting of the Assumption of Mary by the Venetian master Tintoretto.",
     "factSource": {
-     "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
+     "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
+     "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "These riverside houses were once home to fishermen.",
+    "spokenFact": "Inside this Gothic church hangs a painting by Tintoretto.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
-    "photoSpot": true,
-    "wikidata": "Q1655955",
+    "photoSpot": false,
+    "wikidata": "Q2009370",
     "photo": {
      "file": "episodes/bamberg/photos/02.jpg",
-     "title": "File:MK56579 Bamberg.jpg",
-     "artist": "Martin Kraft",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MK56579_Bamberg.jpg",
-     "attributionRequired": true,
+     "title": "File:Bamberg Obere Pfarre BW 4.JPG",
+     "artist": "Berthold Werner",
+     "license": "Public domain",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Obere_Pfarre_BW_4.JPG",
+     "attributionRequired": false,
      "width": 1280,
-     "height": 720
+     "height": 2007,
+     "focusY": 8
     }
    },
    {
-    "id": "Q430550",
+    "id": "Q5924",
     "number": 3,
     "kind": "sight",
-    "name": "New Residence",
-    "localName": "New Residence",
+    "name": "Bamberg Cathedral",
+    "localName": "Bamberg Cathedral",
     "coord": [
      10.8825,
-     49.89167
+     49.89083
     ],
-    "category": "Bishops' palace",
-    "fact": "Residence of Bamberg's prince-bishops from 1604. Its rose garden looks out over the roofs of the old town.",
+    "category": "Imperial cathedral · 13th century",
+    "fact": "Founded in 1002 by the later Emperor Henry II. It holds the only papal grave in Germany, that of Clement II.",
     "factSource": {
-     "label": "Wikipedia (de): Neue Residenz (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
+     "label": "Wikipedia (en): Bamberg Cathedral",
+     "url": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Its rose garden looks out over the roofs of the town.",
-    "visitMinutes": 60,
+    "spokenFact": "It holds the only papal grave in Germany.",
+    "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
-    "photoSpot": true,
-    "wikidata": "Q430550",
+    "photoSpot": false,
+    "wikidata": "Q5924",
     "photo": {
      "file": "episodes/bamberg/photos/03.jpg",
-     "title": "File:Kaisersaal Neue Residenz Bamberg.jpg",
-     "artist": "Tgel79",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaisersaal_Neue_Residenz_Bamberg.jpg",
-     "attributionRequired": true,
+     "title": "File:Bamberger Dom BW 6.JPG",
+     "artist": "Berthold Werner",
+     "license": "Public domain",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
+     "attributionRequired": false,
      "width": 1280,
-     "height": 853
+     "height": 942
     }
    },
    {
@@ -1845,145 +1523,75 @@
     }
    },
    {
-    "id": "Q5924",
+    "id": "Q430550",
     "number": 5,
     "kind": "sight",
-    "name": "Bamberg Cathedral",
-    "localName": "Bamberg Cathedral",
+    "name": "New Residence",
+    "localName": "New Residence",
     "coord": [
      10.8825,
-     49.89083
+     49.89167
     ],
-    "category": "Imperial cathedral · 13th century",
-    "fact": "Founded in 1002 by the later Emperor Henry II. It holds the only papal grave in Germany, that of Clement II.",
+    "category": "Bishops' palace",
+    "fact": "Residence of Bamberg's prince-bishops from 1604. Its rose garden looks out over the roofs of the old town.",
     "factSource": {
-     "label": "Wikipedia (en): Bamberg Cathedral",
-     "url": "https://en.wikipedia.org/wiki/Bamberg_Cathedral",
+     "label": "Wikipedia (de): Neue Residenz (Bamberg)",
+     "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "It holds the only papal grave in Germany.",
-    "visitMinutes": 15,
+    "spokenFact": "Its rose garden looks out over the roofs of the town.",
+    "visitMinutes": 60,
     "entry": {
      "status": "unknown"
     },
-    "photoSpot": false,
-    "wikidata": "Q5924",
+    "photoSpot": true,
+    "wikidata": "Q430550",
     "photo": {
      "file": "episodes/bamberg/photos/05.jpg",
-     "title": "File:Bamberger Dom BW 6.JPG",
-     "artist": "Berthold Werner",
-     "license": "Public domain",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberger_Dom_BW_6.JPG",
-     "attributionRequired": false,
-     "width": 1280,
-     "height": 942
-    }
-   },
-   {
-    "id": "Q2009370",
-    "number": 6,
-    "kind": "sight",
-    "name": "Upper Parish Church",
-    "localName": "Upper Parish Church",
-    "coord": [
-     10.88444,
-     49.88944
-    ],
-    "category": "Gothic church",
-    "fact": "A Gothic church on the Kaulberg hill. It has a painting of the Assumption of Mary by the Venetian master Tintoretto.",
-    "factSource": {
-     "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "Inside this Gothic church hangs a painting by Tintoretto.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q2009370",
-    "photo": {
-     "file": "episodes/bamberg/photos/06.jpg",
-     "title": "File:Bamberg Obere Pfarre BW 4.JPG",
-     "artist": "Berthold Werner",
-     "license": "Public domain",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Obere_Pfarre_BW_4.JPG",
-     "attributionRequired": false,
-     "width": 1280,
-     "height": 2007
-    }
-   },
-   {
-    "id": "Q1020170",
-    "number": 7,
-    "kind": "sight",
-    "name": "Böttingerhaus",
-    "localName": "Böttingerhaus",
-    "coord": [
-     10.88611,
-     49.88917
-    ],
-    "category": "Baroque town palace",
-    "fact": "One of the most important Baroque town houses in southern Germany.",
-    "factSource": {
-     "label": "Wikipedia (de): Böttingerhaus",
-     "url": "https://de.wikipedia.org/wiki/B%C3%B6ttingerhaus",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "One of southern Germany's most important Baroque town houses.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q1020170",
-    "photo": {
-     "file": "episodes/bamberg/photos/07.jpg",
-     "title": "File:Bamberg Judenstraße14 2.jpg",
-     "artist": "Photo: Andreas Praefcke",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Judenstra%C3%9Fe14_2.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 2054
-    }
-   },
-   {
-    "id": "Q1527671",
-    "number": 8,
-    "kind": "sight",
-    "name": "St. Stephen's",
-    "localName": "St. Stephen's",
-    "coord": [
-     10.8862,
-     49.8883
-    ],
-    "category": "Protestant church",
-    "fact": "The first church here was consecrated by Pope Benedict VIII at Easter 1020. Today's building is mostly 17th-century.",
-    "factSource": {
-     "label": "Wikipedia (de): St. Stephan (Bamberg)",
-     "url": "https://de.wikipedia.org/wiki/St._Stephan_(Bamberg)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "A pope consecrated the first church here in 1020.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q1527671",
-    "photo": {
-     "file": "episodes/bamberg/photos/08.jpg",
-     "title": "File:Bamberg St.Stephan Luftbild -20211023-RM-103018.jpg",
-     "artist": "Ermell",
+     "title": "File:Kaisersaal Neue Residenz Bamberg.jpg",
+     "artist": "Tgel79",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_St.Stephan_Luftbild_-20211023-RM-103018.jpg",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaisersaal_Neue_Residenz_Bamberg.jpg",
      "attributionRequired": true,
      "width": 1280,
      "height": 853
+    }
+   },
+   {
+    "id": "Q1655955",
+    "number": 6,
+    "kind": "sight",
+    "name": "Little Venice",
+    "localName": "Little Venice",
+    "coord": [
+     10.88417,
+     49.89333
+    ],
+    "category": "Old fishermen's quarter",
+    "fact": "A former fishermen's settlement: a row of 17th-century houses right on the bank of the River Regnitz.",
+    "factSource": {
+     "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
+     "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "These riverside houses were once home to fishermen.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1655955",
+    "photo": {
+     "file": "episodes/bamberg/photos/06.jpg",
+     "title": "File:MK56579 Bamberg.jpg",
+     "artist": "Martin Kraft",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:MK56579_Bamberg.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 720
     }
    }
   ],
@@ -2462,484 +2070,36 @@
       49.891086
      ],
      [
-      10.885703,
-      49.891112
-     ],
-     [
-      10.885385,
-      49.891445
-     ],
-     [
       10.885345,
-      49.891491
+      49.890977
      ],
      [
-      10.885315,
-      49.891525
+      10.885164,
+      49.890942
      ],
      [
-      10.885158,
-      49.891555
+      10.88528,
+      49.890715
      ],
      [
-      10.885132,
-      49.891562
+      10.885313,
+      49.890505
      ],
      [
-      10.884891,
-      49.891639
+      10.885352,
+      49.89043
      ],
      [
-      10.884673,
-      49.89168
+      10.885232,
+      49.89037
      ],
      [
-      10.884594,
-      49.891692
+      10.885118,
+      49.890313
      ],
      [
-      10.884525,
-      49.891698
-     ],
-     [
-      10.88447,
-      49.891709
-     ],
-     [
-      10.884754,
-      49.892134
-     ],
-     [
-      10.884753,
-      49.892153
-     ],
-     [
-      10.884569,
-      49.892255
-     ],
-     [
-      10.884543,
-      49.892286
-     ],
-     [
-      10.884496,
-      49.892374
-     ],
-     [
-      10.88428,
-      49.892568
-     ],
-     [
-      10.884072,
-      49.892711
-     ],
-     [
-      10.88417,
-      49.892843
-     ],
-     [
-      10.883966,
-      49.892978
-     ],
-     [
-      10.88416,
-      49.893114
-     ],
-     [
-      10.884016,
-      49.893173
-     ],
-     [
-      10.88417,
-      49.89333
-     ]
-    ],
-    "distanceM": 431.1,
-    "durationS": 310.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 2,
-    "to": 3,
-    "coords": [
-     [
-      10.88417,
-      49.89333
-     ],
-     [
-      10.884016,
-      49.893173
-     ],
-     [
-      10.88416,
-      49.893114
-     ],
-     [
-      10.883966,
-      49.892978
-     ],
-     [
-      10.88417,
-      49.892843
-     ],
-     [
-      10.884072,
-      49.892711
-     ],
-     [
-      10.88428,
-      49.892568
-     ],
-     [
-      10.884496,
-      49.892374
-     ],
-     [
-      10.884543,
-      49.892286
-     ],
-     [
-      10.884569,
-      49.892255
-     ],
-     [
-      10.884753,
-      49.892153
-     ],
-     [
-      10.884754,
-      49.892134
-     ],
-     [
-      10.88447,
-      49.891709
-     ],
-     [
-      10.884525,
-      49.891698
-     ],
-     [
-      10.884496,
-      49.891659
-     ],
-     [
-      10.884418,
-      49.891553
-     ],
-     [
-      10.884397,
-      49.891523
-     ],
-     [
-      10.884319,
-      49.891438
-     ],
-     [
-      10.8843,
-      49.891417
-     ],
-     [
-      10.884217,
-      49.891341
-     ],
-     [
-      10.884194,
-      49.891322
-     ],
-     [
-      10.884164,
-      49.891296
-     ],
-     [
-      10.884092,
-      49.891298
-     ],
-     [
-      10.884083,
-      49.891296
-     ],
-     [
-      10.88406,
-      49.891289
-     ],
-     [
-      10.883954,
-      49.891284
-     ],
-     [
-      10.883925,
-      49.891282
-     ],
-     [
-      10.883797,
-      49.891274
-     ],
-     [
-      10.883361,
-      49.891537
-     ],
-     [
-      10.883329,
-      49.891516
-     ],
-     [
-      10.883154,
-      49.891386
-     ],
-     [
-      10.882571,
-      49.891721
-     ],
-     [
-      10.8825,
-      49.89167
-     ]
-    ],
-    "distanceM": 407.6,
-    "durationS": 293.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 3,
-    "to": 4,
-    "coords": [
-     [
-      10.8825,
-      49.89167
-     ],
-     [
-      10.882571,
-      49.891721
-     ],
-     [
-      10.882409,
-      49.891814
-     ],
-     [
-      10.882094,
-      49.891612
-     ],
-     [
-      10.881843,
-      49.891464
-     ],
-     [
-      10.88183,
-      49.891431
-     ],
-     [
-      10.881815,
-      49.891404
-     ],
-     [
-      10.881915,
-      49.891308
-     ],
-     [
-      10.881875,
-      49.891291
-     ],
-     [
-      10.881959,
-      49.891214
-     ],
-     [
-      10.881626,
-      49.891083
-     ],
-     [
-      10.881508,
-      49.891057
-     ],
-     [
-      10.881422,
-      49.891084
-     ],
-     [
-      10.881386,
-      49.891107
-     ],
-     [
-      10.88139,
-      49.89111
-     ]
-    ],
-    "distanceM": 152.9,
-    "durationS": 110.1,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 4,
-    "to": 5,
-    "coords": [
-     [
-      10.88139,
-      49.89111
-     ],
-     [
-      10.881386,
-      49.891107
-     ],
-     [
-      10.881422,
-      49.891084
-     ],
-     [
-      10.881508,
-      49.891057
-     ],
-     [
-      10.881637,
-      49.890952
-     ],
-     [
-      10.881894,
-      49.890873
-     ],
-     [
-      10.881975,
-      49.890788
-     ],
-     [
-      10.88199,
-      49.890772
-     ],
-     [
-      10.88201,
-      49.890752
-     ],
-     [
-      10.882023,
-      49.890758
-     ],
-     [
-      10.88206,
-      49.890723
-     ],
-     [
-      10.882063,
-      49.89072
-     ],
-     [
-      10.882149,
-      49.890758
-     ],
-     [
-      10.88216,
-      49.890747
-     ],
-     [
-      10.882206,
-      49.890759
-     ],
-     [
-      10.882226,
-      49.890741
-     ],
-     [
-      10.882471,
-      49.890847
-     ],
-     [
-      10.8825,
-      49.89083
-     ]
-    ],
-    "distanceM": 104.4,
-    "durationS": 75.2,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 5,
-    "to": 6,
-    "coords": [
-     [
-      10.8825,
-      49.89083
-     ],
-     [
-      10.882471,
-      49.890847
-     ],
-     [
-      10.882461,
-      49.890857
-     ],
-     [
-      10.882513,
-      49.890879
-     ],
-     [
-      10.882567,
-      49.890903
-     ],
-     [
-      10.882577,
-      49.890893
-     ],
-     [
-      10.882806,
-      49.890993
-     ],
-     [
-      10.882789,
-      49.89101
-     ],
-     [
-      10.88292,
-      49.891068
-     ],
-     [
-      10.882964,
-      49.89107
-     ],
-     [
-      10.883075,
-      49.891086
-     ],
-     [
-      10.883271,
-      49.89097
-     ],
-     [
-      10.883301,
-      49.890984
-     ],
-     [
-      10.883715,
-      49.891223
-     ],
-     [
-      10.883937,
-      49.89108
-     ],
-     [
-      10.883988,
-      49.891114
-     ],
-     [
-      10.884188,
-      49.890997
-     ],
-     [
-      10.884329,
-      49.890919
-     ],
-     [
-      10.884439,
-      49.890872
-     ],
-     [
-      10.884525,
-      49.890862
-     ],
-     [
-      10.884758,
-      49.890513
-     ],
-     [
-      10.884788,
-      49.890433
+      10.885002,
+      49.89025
      ],
      [
       10.884969,
@@ -3002,13 +2162,13 @@
       49.88944
      ]
     ],
-    "distanceM": 389.4,
-    "durationS": 280.4,
+    "distanceM": 361.4,
+    "durationS": 260.2,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 2,
+    "to": 3,
     "coords": [
      [
       10.88444,
@@ -3027,117 +2187,431 @@
       49.889695
      ],
      [
-      10.884849,
-      49.889608
+      10.884718,
+      49.889781
      ],
      [
-      10.88495,
-      49.889472
+      10.884768,
+      49.889807
      ],
      [
-      10.885304,
-      49.889209
+      10.884902,
+      49.889877
      ],
      [
-      10.885616,
-      49.88934
+      10.884973,
+      49.889914
      ],
      [
-      10.886007,
-      49.889527
+      10.885073,
+      49.889965
      ],
      [
-      10.88624,
-      49.889323
+      10.884992,
+      49.890028
      ],
      [
-      10.886335,
-      49.889258
+      10.885028,
+      49.890116
      ],
      [
-      10.886312,
-      49.889185
+      10.885019,
+      49.890173
      ],
      [
-      10.88611,
-      49.88917
+      10.884996,
+      49.890171
+     ],
+     [
+      10.884951,
+      49.89025
+     ],
+     [
+      10.884969,
+      49.890259
+     ],
+     [
+      10.884788,
+      49.890433
+     ],
+     [
+      10.884758,
+      49.890513
+     ],
+     [
+      10.884525,
+      49.890862
+     ],
+     [
+      10.884439,
+      49.890872
+     ],
+     [
+      10.884329,
+      49.890919
+     ],
+     [
+      10.884188,
+      49.890997
+     ],
+     [
+      10.883988,
+      49.891114
+     ],
+     [
+      10.883937,
+      49.89108
+     ],
+     [
+      10.883715,
+      49.891223
+     ],
+     [
+      10.883301,
+      49.890984
+     ],
+     [
+      10.883271,
+      49.89097
+     ],
+     [
+      10.883075,
+      49.891086
+     ],
+     [
+      10.882964,
+      49.89107
+     ],
+     [
+      10.88292,
+      49.891068
+     ],
+     [
+      10.882789,
+      49.89101
+     ],
+     [
+      10.882806,
+      49.890993
+     ],
+     [
+      10.882577,
+      49.890893
+     ],
+     [
+      10.882567,
+      49.890903
+     ],
+     [
+      10.882513,
+      49.890879
+     ],
+     [
+      10.882461,
+      49.890857
+     ],
+     [
+      10.882471,
+      49.890847
+     ],
+     [
+      10.8825,
+      49.89083
      ]
     ],
-    "distanceM": 211.1,
-    "durationS": 152,
+    "distanceM": 389.4,
+    "durationS": 280.4,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
-      10.88611,
-      49.88917
+      10.8825,
+      49.89083
      ],
      [
-      10.886312,
-      49.889185
+      10.882471,
+      49.890847
      ],
      [
-      10.886338,
-      49.889116
+      10.882226,
+      49.890741
      ],
      [
-      10.886497,
-      49.888956
+      10.882206,
+      49.890759
      ],
      [
-      10.886676,
-      49.888816
+      10.88216,
+      49.890747
      ],
      [
-      10.886593,
-      49.888781
+      10.882149,
+      49.890758
      ],
      [
-      10.886566,
-      49.888769
+      10.882063,
+      49.89072
      ],
      [
-      10.886476,
-      49.888731
+      10.88206,
+      49.890723
      ],
      [
-      10.886203,
-      49.88862
+      10.882023,
+      49.890758
      ],
      [
-      10.886138,
-      49.888604
+      10.88201,
+      49.890752
      ],
      [
-      10.886069,
-      49.888556
+      10.88199,
+      49.890772
      ],
      [
-      10.885973,
-      49.888522
+      10.881975,
+      49.890788
      ],
      [
-      10.885881,
-      49.888451
+      10.881894,
+      49.890873
      ],
      [
-      10.885906,
-      49.888395
+      10.881637,
+      49.890952
      ],
      [
-      10.885948,
-      49.888363
+      10.881508,
+      49.891057
      ],
      [
-      10.8862,
-      49.8883
+      10.881422,
+      49.891084
+     ],
+     [
+      10.881386,
+      49.891107
+     ],
+     [
+      10.88139,
+      49.89111
      ]
     ],
-    "distanceM": 130.9,
-    "durationS": 94.3,
+    "distanceM": 104.4,
+    "durationS": 75.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      10.88139,
+      49.89111
+     ],
+     [
+      10.881386,
+      49.891107
+     ],
+     [
+      10.881422,
+      49.891084
+     ],
+     [
+      10.881508,
+      49.891057
+     ],
+     [
+      10.881626,
+      49.891083
+     ],
+     [
+      10.881959,
+      49.891214
+     ],
+     [
+      10.881875,
+      49.891291
+     ],
+     [
+      10.881915,
+      49.891308
+     ],
+     [
+      10.881815,
+      49.891404
+     ],
+     [
+      10.88183,
+      49.891431
+     ],
+     [
+      10.881843,
+      49.891464
+     ],
+     [
+      10.882094,
+      49.891612
+     ],
+     [
+      10.882409,
+      49.891814
+     ],
+     [
+      10.882571,
+      49.891721
+     ],
+     [
+      10.8825,
+      49.89167
+     ]
+    ],
+    "distanceM": 152.9,
+    "durationS": 110.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      10.8825,
+      49.89167
+     ],
+     [
+      10.882571,
+      49.891721
+     ],
+     [
+      10.883154,
+      49.891386
+     ],
+     [
+      10.883329,
+      49.891516
+     ],
+     [
+      10.883361,
+      49.891537
+     ],
+     [
+      10.883797,
+      49.891274
+     ],
+     [
+      10.883925,
+      49.891282
+     ],
+     [
+      10.883954,
+      49.891284
+     ],
+     [
+      10.88406,
+      49.891289
+     ],
+     [
+      10.884083,
+      49.891296
+     ],
+     [
+      10.884092,
+      49.891298
+     ],
+     [
+      10.884164,
+      49.891296
+     ],
+     [
+      10.884194,
+      49.891322
+     ],
+     [
+      10.884217,
+      49.891341
+     ],
+     [
+      10.8843,
+      49.891417
+     ],
+     [
+      10.884319,
+      49.891438
+     ],
+     [
+      10.884397,
+      49.891523
+     ],
+     [
+      10.884418,
+      49.891553
+     ],
+     [
+      10.884496,
+      49.891659
+     ],
+     [
+      10.884525,
+      49.891698
+     ],
+     [
+      10.88447,
+      49.891709
+     ],
+     [
+      10.884754,
+      49.892134
+     ],
+     [
+      10.884753,
+      49.892153
+     ],
+     [
+      10.884569,
+      49.892255
+     ],
+     [
+      10.884543,
+      49.892286
+     ],
+     [
+      10.884496,
+      49.892374
+     ],
+     [
+      10.88428,
+      49.892568
+     ],
+     [
+      10.884072,
+      49.892711
+     ],
+     [
+      10.88417,
+      49.892843
+     ],
+     [
+      10.883966,
+      49.892978
+     ],
+     [
+      10.88416,
+      49.893114
+     ],
+     [
+      10.884016,
+      49.893173
+     ],
+     [
+      10.88417,
+      49.89333
+     ]
+    ],
+    "distanceM": 407.6,
+    "durationS": 293.4,
     "provider": "openrouteservice (foot-walking)"
    }
   ],
@@ -3153,7 +2627,7 @@
     "openingHours": "12:00-22:00",
     "website": "https://www.hotel-am-dom.com/restaurant/",
     "osmUrl": "https://www.openstreetmap.org/node/445341963",
-    "nearStop": "Old Court"
+    "nearStop": "Bamberg Cathedral"
    },
    {
     "name": "Kachelofen",
@@ -3166,33 +2640,7 @@
     "openingHours": "Mo-Su 10:00-01:00",
     "website": "http://www.zumkachelofen.de/",
     "osmUrl": "https://www.openstreetmap.org/node/445341946",
-    "nearStop": "Old Court"
-   },
-   {
-    "name": "Ambräusianum",
-    "coord": [
-     10.8846347,
-     49.8917724
-    ],
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "openingHours": "Tu-Sa 11:00-23:00; Su 11:00-21:00",
-    "website": "http://www.ambraeusianum.de/",
-    "osmUrl": "https://www.openstreetmap.org/node/776417794",
-    "nearStop": "Old Court"
-   },
-   {
-    "name": "Alt Ringlein",
-    "coord": [
-     10.8847895,
-     49.8915684
-    ],
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "openingHours": "11:00-23:00",
-    "website": "https://www.altringlein.com/restaurant",
-    "osmUrl": "https://www.openstreetmap.org/node/1382974069",
-    "nearStop": "Old Court"
+    "nearStop": "Bamberg Cathedral"
    },
    {
     "name": "Café am Dom",
@@ -3205,7 +2653,33 @@
     "openingHours": "Su,PH 11:00-17:00; Tu-Sa 10:00-17:00",
     "website": "http://www.cafeamdom.de",
     "osmUrl": "https://www.openstreetmap.org/node/1383026679",
-    "nearStop": "Old Court"
+    "nearStop": "Bamberg Cathedral"
+   },
+   {
+    "name": "Alt Ringlein",
+    "coord": [
+     10.8847895,
+     49.8915684
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "11:00-23:00",
+    "website": "https://www.altringlein.com/restaurant",
+    "osmUrl": "https://www.openstreetmap.org/node/1382974069",
+    "nearStop": "Bamberg Cathedral"
+   },
+   {
+    "name": "Ambräusianum",
+    "coord": [
+     10.8846347,
+     49.8917724
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Tu-Sa 11:00-23:00; Su 11:00-21:00",
+    "website": "http://www.ambraeusianum.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/776417794",
+    "nearStop": "Bamberg Cathedral"
    }
   ],
   "schedule": [
@@ -3224,91 +2698,67 @@
    {
     "time": "10:29",
     "kind": "walk",
-    "text": "Walk to Little Venice (431 m)",
-    "minutes": 5
+    "text": "Walk to Upper Parish Church (361 m)",
+    "minutes": 4
    },
    {
-    "time": "10:34",
-    "kind": "photo",
-    "text": "2. Little Venice – photo stop",
+    "time": "10:33",
+    "kind": "visit",
+    "text": "2. Upper Parish Church",
     "minutes": 15
    },
    {
-    "time": "10:49",
+    "time": "10:48",
     "kind": "walk",
-    "text": "Walk to New Residence (408 m)",
+    "text": "Walk to Bamberg Cathedral (389 m)",
     "minutes": 5
    },
    {
-    "time": "10:54",
-    "kind": "photo",
-    "text": "3. New Residence – photo stop",
-    "minutes": 60
+    "time": "10:53",
+    "kind": "visit",
+    "text": "3. Bamberg Cathedral",
+    "minutes": 15
    },
    {
-    "time": "11:54",
+    "time": "11:08",
     "kind": "walk",
-    "text": "Walk to Old Court (153 m)",
-    "minutes": 2
+    "text": "Walk to Old Court (104 m)",
+    "minutes": 1
    },
    {
-    "time": "11:56",
+    "time": "11:09",
     "kind": "photo",
     "text": "4. Old Court – photo stop",
     "minutes": 60
    },
    {
-    "time": "12:56",
+    "time": "12:09",
+    "kind": "walk",
+    "text": "Walk to New Residence (153 m)",
+    "minutes": 2
+   },
+   {
+    "time": "12:11",
+    "kind": "photo",
+    "text": "5. New Residence – photo stop",
+    "minutes": 60
+   },
+   {
+    "time": "13:11",
     "kind": "food",
     "text": "Optional lunch: Scheiners am Dom (regional;pizza)",
     "minutes": 60
    },
    {
-    "time": "13:56",
+    "time": "14:11",
     "kind": "walk",
-    "text": "Walk to Bamberg Cathedral (104 m)",
-    "minutes": 1
-   },
-   {
-    "time": "13:57",
-    "kind": "visit",
-    "text": "5. Bamberg Cathedral",
-    "minutes": 15
-   },
-   {
-    "time": "14:12",
-    "kind": "walk",
-    "text": "Walk to Upper Parish Church (389 m)",
+    "text": "Walk to Little Venice (408 m)",
     "minutes": 5
    },
    {
-    "time": "14:17",
-    "kind": "visit",
-    "text": "6. Upper Parish Church",
-    "minutes": 15
-   },
-   {
-    "time": "14:32",
-    "kind": "walk",
-    "text": "Walk to Böttingerhaus (211 m)",
-    "minutes": 3
-   },
-   {
-    "time": "14:35",
-    "kind": "visit",
-    "text": "7. Böttingerhaus",
-    "minutes": 15
-   },
-   {
-    "time": "14:50",
-    "kind": "walk",
-    "text": "Walk to St. Stephen's (131 m)",
-    "minutes": 2
-   },
-   {
-    "time": "14:52",
-    "kind": "visit",
-    "text": "8. St. Stephen's",
+    "time": "14:16",
+    "kind": "photo",
+    "text": "6. Little Venice – photo stop",
     "minutes": 15
    }
   ],
@@ -3324,11 +2774,6 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
-    "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
-    "retrieved": "2026-12-24"
-   },
-   {
     "label": "Wikipedia (de): Altes Rathaus (Bamberg)",
     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
     "retrieved": "2026-12-24"
@@ -3339,8 +2784,8 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Alte Hofhaltung (Bamberg)",
-    "url": "https://de.wikipedia.org/wiki/Alte_Hofhaltung_(Bamberg)",
+    "label": "Wikipedia (de): Klein-Venedig (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
     "retrieved": "2026-12-24"
    },
    {
@@ -3354,13 +2799,8 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Böttingerhaus",
-    "url": "https://de.wikipedia.org/wiki/B%C3%B6ttingerhaus",
-    "retrieved": "2026-12-24"
-   },
-   {
-    "label": "Wikipedia (de): St. Stephan (Bamberg)",
-    "url": "https://de.wikipedia.org/wiki/St._Stephan_(Bamberg)",
+    "label": "Wikipedia (de): Alte Hofhaltung (Bamberg)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Hofhaltung_(Bamberg)",
     "retrieved": "2026-12-24"
    }
   ],
