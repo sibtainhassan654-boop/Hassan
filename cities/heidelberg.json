@@ -1,0 +1,197 @@
+{
+ "displayName": "Heidelberg",
+ "region": "Baden-Württemberg · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q2113901",
+  "Q2079687",
+  "Q1387313",
+  "Q884093",
+  "Q574702",
+  "Q1590949",
+  "Q435416",
+  "Q327265"
+ ],
+ "stops": {
+  "Q2113901": {
+   "name": "Providence Church",
+   "category": "Protestant church",
+   "kind": "church",
+   "fact": "A Protestant church on the main street. Until 1821 it was the church of Heidelberg's Lutheran community.",
+   "factSource": {
+    "label": "Wikipedia (de): Providenzkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Providenzkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This was the city's Lutheran church until 1821.",
+   "coord": [
+    8.70194,
+    49.41111
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Providenzkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Providenzkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Heidelberg Providenzkirche Turm 2005-07-30.jpeg"
+  },
+  "Q2079687": {
+   "name": "St. Peter's Church",
+   "category": "Oldest church in the old town",
+   "kind": "church",
+   "fact": "The oldest church in Heidelberg's old town, and officially the university church since 1896.",
+   "factSource": {
+    "label": "Wikipedia (de): Peterskirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Peterskirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the oldest church in the old town.",
+   "coord": [
+    8.70583,
+    49.40944
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Peterskirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Peterskirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Peterskirche.JPG"
+  },
+  "Q1387313": {
+   "name": "Student Prison",
+   "category": "Former university prison",
+   "kind": "museum",
+   "fact": "The university once locked up its own students here. Today it is part of the university museum.",
+   "factSource": {
+    "label": "Wikipedia (de): Studentenkarzer (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The university once locked up its own students here.",
+   "coord": [
+    8.70669,
+    49.41136
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Studentenkarzer (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Fassade Barockgebäude Augustinergasse Studentenkarzer IMG 1263.jpg"
+  },
+  "Q884093": {
+   "name": "Jesuit Church",
+   "category": "Church of the old Jesuit quarter",
+   "kind": "church",
+   "fact": "The architectural centre of Heidelberg's former Jesuit quarter. Building work began in 1712.",
+   "factSource": {
+    "label": "Wikipedia (de): Jesuitenkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It was the heart of the old Jesuit quarter.",
+   "coord": [
+    8.70778,
+    49.41111
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Jesuitenkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Heidelberger-Jesuitenkirche.jpg"
+  },
+  "Q574702": {
+   "name": "Church of the Holy Spirit",
+   "category": "Gothic hall church",
+   "kind": "church",
+   "fact": "The largest and most important church in Heidelberg: a Gothic hall church of red sandstone on the market square.",
+   "factSource": {
+    "label": "Wikipedia (de): Heiliggeistkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The city's largest church stands right on the market square.",
+   "coord": [
+    8.70944,
+    49.41222
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Heiliggeistkirche (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Heidelberg 20060420 021.jpg"
+  },
+  "Q1590949": {
+   "name": "Knight's House",
+   "category": "Oldest surviving town house",
+   "kind": "attraction",
+   "fact": "The oldest surviving residential house in Heidelberg's old town.",
+   "factSource": {
+    "label": "Wikipedia (de): Haus zum Ritter (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the oldest surviving house in the old town.",
+   "coord": [
+    8.70917,
+    49.41167
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Haus zum Ritter (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Heidelberg-Haus zum Ritter von Norden-20110708.jpg"
+  },
+  "Q435416": {
+   "name": "Old Bridge",
+   "category": "Sandstone bridge · 1788",
+   "kind": "attraction",
+   "fact": "Built of red sandstone in 1788 under Elector Karl Theodor. It is the ninth bridge on this spot.",
+   "factSource": {
+    "label": "Wikipedia (de): Alte Brücke (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Br%C3%BCcke_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It is the ninth bridge on this very spot.",
+   "coord": [
+    8.70955,
+    49.41425
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alte Brücke (Heidelberg)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Br%C3%BCcke_(Heidelberg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Alte Brücke Heidelberg.JPG",
+   "photoSpot": true
+  },
+  "Q327265": {
+   "name": "Heidelberg Castle",
+   "category": "Famous castle ruin",
+   "kind": "castle",
+   "fact": "One of the most famous ruins in Germany and the landmark of Heidelberg, built of red Neckar valley sandstone.",
+   "factSource": {
+    "label": "Wikipedia (de): Heidelberger Schloss",
+    "url": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of the most famous ruins in Germany.",
+   "coord": [
+    8.716,
+    49.41
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Heidelberger Schloss",
+    "url": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Heidelberg-2726936.jpg",
+   "photoSpot": true
+  }
+ }
+}

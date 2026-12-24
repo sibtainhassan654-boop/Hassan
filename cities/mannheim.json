@@ -1,0 +1,196 @@
+{
+ "displayName": "Mannheim",
+ "region": "Baden-Württemberg · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q574723",
+  "Q538329",
+  "Q196957",
+  "Q33100732",
+  "Q1781768",
+  "Q2051338",
+  "Q1890718",
+  "Q468458"
+ ],
+ "stops": {
+  "Q574723": {
+   "name": "Mannheim Palace",
+   "category": "Baroque palace",
+   "kind": "castle",
+   "fact": "The former residence of the Electors of the Palatinate, built from 1720. It has housed the University of Mannheim since 1967.",
+   "factSource": {
+    "label": "Wikipedia (de): Schloss Mannheim",
+    "url": "https://de.wikipedia.org/wiki/Schloss_Mannheim",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This electors' palace is now a university.",
+   "coord": [
+    8.46177,
+    49.48292
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schloss Mannheim",
+    "url": "https://de.wikipedia.org/wiki/Schloss_Mannheim",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:SchlossEhrenhof 2017.jpg"
+  },
+  "Q538329": {
+   "name": "Jesuit Church",
+   "category": "Baroque church · 1760",
+   "kind": "church",
+   "fact": "Built from 1738 to 1760. The art historian Georg Dehio called it the most important Baroque church in south-west Germany.",
+   "factSource": {
+    "label": "Wikipedia (de): Jesuitenkirche (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "A famous art historian called it the region's most important Baroque church.",
+   "coord": [
+    8.4609,
+    49.48624
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Jesuitenkirche (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Jesuitenkirche_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Mannheim Jesuitenkirche 20120322.jpg"
+  },
+  "Q196957": {
+   "name": "Zeughaus",
+   "category": "Reiss-Engelhorn Museums",
+   "kind": "museum",
+   "fact": "The old armoury now holds part of the Reiss-Engelhorn Museums. It reopened in 2007 after a major renovation.",
+   "factSource": {
+    "label": "Wikipedia (de): Zeughaus (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Zeughaus_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The old armoury is now a museum.",
+   "coord": [
+    8.46127,
+    49.48788
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Zeughaus (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Zeughaus_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Zeughaus Mannheim 2011-11-20.jpg"
+  },
+  "Q33100732": {
+   "name": "Old Town Hall",
+   "category": "Baroque twin building",
+   "kind": "townhall",
+   "fact": "Built in the early 18th century as a pair with St. Sebastian's Church, with one bell tower between them.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The town hall and a church share one bell tower.",
+   "coord": [
+    8.46714,
+    49.48914
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Joseph Maximilian Kolb Mannheim 1840.jpg"
+  },
+  "Q1781768": {
+   "name": "Concordia Church",
+   "category": "Protestant church · 1717",
+   "kind": "church",
+   "fact": "A Protestant church built between 1706 and 1717. Its tower, added in 1893, is the tallest church tower in the city.",
+   "factSource": {
+    "label": "Wikipedia (de): Konkordienkirche (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Konkordienkirche_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It has the tallest church tower in the city.",
+   "coord": [
+    8.46905,
+    49.4888
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Konkordienkirche (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Konkordienkirche_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Mannheim-Konkordienkirche.jpg"
+  },
+  "Q2051338": {
+   "name": "Paradeplatz",
+   "category": "Central square",
+   "kind": "attraction",
+   "fact": "A central square named after the troops who paraded here in the time of the Electors.",
+   "factSource": {
+    "label": "Wikipedia (de): Paradeplatz (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Paradeplatz_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The electors once paraded their troops here.",
+   "coord": [
+    8.46632,
+    49.48715
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Paradeplatz (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Paradeplatz_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Paradeplatz Mannheim 2019.jpg"
+  },
+  "Q1890718": {
+   "name": "Water Tower",
+   "category": "Mannheim's landmark · 1889",
+   "kind": "attraction",
+   "fact": "The city's landmark, built from 1886 to 1889. The tower is 60 metres high.",
+   "factSource": {
+    "label": "Wikipedia (de): Wasserturm (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Wasserturm_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This water tower is the city's landmark.",
+   "coord": [
+    8.47561,
+    49.48406
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Wasserturm (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Wasserturm_(Mannheim)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Mannheim Wasserturm Friedrichsplatz 1.jpg",
+   "photoSpot": true
+  },
+  "Q468458": {
+   "name": "Kunsthalle Mannheim",
+   "category": "Modern art museum",
+   "kind": "museum",
+   "fact": "A museum of modern and contemporary art, with works from Édouard Manet to Francis Bacon.",
+   "factSource": {
+    "label": "Wikipedia (de): Kunsthalle Mannheim",
+    "url": "https://de.wikipedia.org/wiki/Kunsthalle_Mannheim",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Inside are works from Manet to Francis Bacon.",
+   "coord": [
+    8.47532,
+    49.48275
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Kunsthalle Mannheim",
+    "url": "https://de.wikipedia.org/wiki/Kunsthalle_Mannheim",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Mannheim-2014-Kunsthalle-MA-051-053.jpg"
+  }
+ }
+}

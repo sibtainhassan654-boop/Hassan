@@ -1,0 +1,196 @@
+{
+ "displayName": "Munich",
+ "region": "Bavaria · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q567400",
+  "Q265745",
+  "Q167193",
+  "Q152979",
+  "Q707645",
+  "Q686629",
+  "Q152971",
+  "Q686548"
+ ],
+ "stops": {
+  "Q567400": {
+   "name": "Karlstor",
+   "category": "Medieval city gate",
+   "kind": "attraction",
+   "fact": "The western gate of Munich's old town, built around 1300. Only the two side towers are original.",
+   "factSource": {
+    "label": "Wikipedia (de): Karlstor (München)",
+    "url": "https://de.wikipedia.org/wiki/Karlstor_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This gate has guarded the old town since around 1300.",
+   "coord": [
+    11.56677,
+    48.13902
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Karlstor (München)",
+    "url": "https://de.wikipedia.org/wiki/Karlstor_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Karlstor 2014-08-02.JPG"
+  },
+  "Q265745": {
+   "name": "St. Michael's Church",
+   "category": "Jesuit church · 1597",
+   "kind": "church",
+   "fact": "A Jesuit church built between 1583 and 1597, at the turn from Renaissance to Baroque.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Michael (München)",
+    "url": "https://de.wikipedia.org/wiki/St._Michael_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This Jesuit church was finished in 1597.",
+   "coord": [
+    11.57053,
+    48.13885
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Michael (München)",
+    "url": "https://de.wikipedia.org/wiki/St._Michael_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:München Neuhauser Straße 6 Jesuitenkirche St. Michael BW 2017-03-13 17-12-30.jpg"
+  },
+  "Q167193": {
+   "name": "Frauenkirche",
+   "category": "Cathedral · landmark",
+   "kind": "church",
+   "fact": "Munich's cathedral and one of the city's landmarks. The brick church was begun in 1468 and consecrated in 1494.",
+   "factSource": {
+    "label": "Wikipedia (de): Frauenkirche (München)",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Munich's landmark cathedral was begun in 1468.",
+   "coord": [
+    11.57389,
+    48.13861
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Frauenkirche (München)",
+    "url": "https://de.wikipedia.org/wiki/Frauenkirche_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Frauenkirche Munich - View from Peterskirche Tower.jpg"
+  },
+  "Q152979": {
+   "name": "New Town Hall",
+   "category": "Neo-Gothic town hall",
+   "kind": "townhall",
+   "fact": "The neo-Gothic town hall on Marienplatz was built from 1867 to 1905 by Georg von Hauberrisser.",
+   "factSource": {
+    "label": "Wikipedia (de): Neues Rathaus (München)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "It looks medieval, but it was only finished in 1905.",
+   "coord": [
+    11.57583,
+    48.1375
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Neues Rathaus (München)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Neues Rathaus München 2018 (cropped).jpg",
+   "photoSpot": true
+  },
+  "Q707645": {
+   "name": "St. Peter's Church",
+   "category": "Munich's oldest parish church",
+   "kind": "church",
+   "fact": "Munich's oldest parish church. Locals call its 91-metre tower Alter Peter, or Old Peter.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Peter (München)",
+    "url": "https://de.wikipedia.org/wiki/St._Peter_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Locals call its 91 metre tower Old Peter.",
+   "coord": [
+    11.57593,
+    48.13645
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Peter (München)",
+    "url": "https://de.wikipedia.org/wiki/St._Peter_(M%C3%BCnchen)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Munich - The Alter Peter tower - 7411.jpg"
+  },
+  "Q686629": {
+   "name": "Viktualienmarkt",
+   "category": "Food market since 1807",
+   "kind": "attraction",
+   "fact": "A permanent food market held since 1807, every day except Sundays and public holidays.",
+   "factSource": {
+    "label": "Wikipedia (de): Viktualienmarkt",
+    "url": "https://de.wikipedia.org/wiki/Viktualienmarkt",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This food market has been running since 1807.",
+   "coord": [
+    11.57611,
+    48.13528
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Viktualienmarkt",
+    "url": "https://de.wikipedia.org/wiki/Viktualienmarkt",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Viktualienmarkt 2016.jpg"
+  },
+  "Q152971": {
+   "name": "Hofbräuhaus",
+   "category": "Historic beer hall",
+   "kind": "attraction",
+   "fact": "Munich's beer palace belonged to Bavaria's dukes, electors and kings until it passed to the Bavarian state in 1852.",
+   "factSource": {
+    "label": "Wikipedia (de): Hofbräuhaus am Platzl",
+    "url": "https://de.wikipedia.org/wiki/Hofbr%C3%A4uhaus_am_Platzl",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This beer hall once belonged to Bavaria's rulers.",
+   "coord": [
+    11.58016,
+    48.13777
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Hofbräuhaus am Platzl",
+    "url": "https://de.wikipedia.org/wiki/Hofbr%C3%A4uhaus_am_Platzl",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Hofbrauhaus.JPG"
+  },
+  "Q686548": {
+   "name": "Munich Residence",
+   "category": "Royal palace",
+   "kind": "castle",
+   "fact": "The seat of Bavaria's dukes, electors and kings from the House of Wittelsbach from 1508 to 1918.",
+   "factSource": {
+    "label": "Wikipedia (de): Münchner Residenz",
+    "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Residenz",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Bavaria's rulers lived here for four hundred years.",
+   "coord": [
+    11.57806,
+    48.14111
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Münchner Residenz",
+    "url": "https://de.wikipedia.org/wiki/M%C3%BCnchner_Residenz",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Aerial image of Munich Residenz.jpg"
+  }
+ }
+}
