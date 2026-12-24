@@ -1,0 +1,39 @@
+{
+ "episode": "heidelberg",
+ "platform": "tiktok",
+ "video": "heidelberg-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This is the ninth bridge on this spot.",
+ "cta": "Castle first or bridge first?",
+ "pinned": "Castle first or bridge first? Wrong answers welcome.",
+ "keywords": [
+  "Heidelberg walking route",
+  "one day in Heidelberg",
+  "things to do in Heidelberg",
+  "Heidelberg old town",
+  "Heidelberg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-18",
+  "time": "13:00"
+ },
+ "title": "Eight bridges stood here before this one.",
+ "hashtags": [
+  "#heidelberg",
+  "#germanytravel",
+  "#castle",
+  "#daytrip"
+ ],
+ "caption": "Eight bridges stood here before this one. The Old Bridge in Heidelberg is from 1788, built of red sandstone.\nCastle first or bridge first?\n4.5 km, 6 stops, from the station.\nPhotos: BishkekRocks (CC BY-SA 3.0); Ribax, Holger Uwe Schmitt, Motatcho (CC BY-SA 4.0); Memorino (CC BY 3.0), Wikimedia Commons. Map © OpenStreetMap contributors.\n#heidelberg #germanytravel #castle #daytrip",
+ "description": "Search phrases to say, show or type: Heidelberg walking route | one day in Heidelberg | things to do in Heidelberg | Heidelberg old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 63.5,
+ "aiDisclosure": {
+  "required": false,
+  "how": "No AI voice in this episode."
+ },
+ "madeForKids": false
+}
