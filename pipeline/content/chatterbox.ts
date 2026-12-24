@@ -49,11 +49,8 @@ export interface Job {
   file: string;
 }
 
-/**
- * The model depends on the voice, never on the machine, so a narrator sounds the same everywhere.
- * Built-in voice: the standard model. Cloned voices: the faster Turbo model.
- */
-const modelFor = (ref: string | null) => (ref ? 'turbo' : 'standard');
+/** One model on every machine, so a narrator always sounds the same. (Turbo is faster but has no emotion control.) */
+const MODEL = 'standard';
 
 /** Slow-down that brings a line to `pace` characters per second; never faster, never below 0.72 (artefacts). */
 export const tempoFor = (text: string, seconds: number, pace: number) => Math.round(Math.min(1, Math.max(0.72, (pace * seconds) / text.length)) * 1000) / 1000;
@@ -70,11 +67,11 @@ const STRETCH = (t: number) => (hasRubberband ? `rubberband=tempo=${t}:formant=p
 
 /** Render lines. `ref` is the reference WAV, or null for the model's built-in voice. */
 export async function chatterboxSpeak(jobs: Job[], ref: string | null, plan: Plan, style: Delivery = activeDelivery()): Promise<void> {
-  const model = modelFor(ref);
+  const model = MODEL;
   const cache = join(process.cwd(), '.cache', 'voices', 'lines');
   mkdirSync(cache, {recursive: true});
   const voiceId = ref ? createHash('sha256').update(readFileSync(ref)).digest('hex') : 'built-in';
-  const keyed = jobs.map((j) => ({...j, cached: join(cache, createHash('sha256').update(JSON.stringify([1, model, voiceId, j.text, ...(model === 'standard' && (style.emotion !== 0.5 || style.cfg !== 0.5) ? [style.emotion, style.cfg] : [])])).digest('hex').slice(0, 24) + '.wav')}));
+  const keyed = jobs.map((j) => ({...j, cached: join(cache, createHash('sha256').update(JSON.stringify([1, model, voiceId, j.text, ...(style.emotion !== 0.5 || style.cfg !== 0.5 ? [style.emotion, style.cfg] : [])])).digest('hex').slice(0, 24) + '.wav')}));
   const todo = [...new Map(keyed.filter((j) => !existsSync(j.cached)).map((j) => [j.cached, j])).values()].sort((a, b) => b.text.length - a.text.length);
   const workers = Math.min(plan.workers, todo.length);
   // Longest first, always to the least busy worker.

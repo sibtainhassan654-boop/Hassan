@@ -49,7 +49,7 @@ def run(path):
     model = load(cfg["model"], cfg["device"])
     if cfg.get("ref"):
         # Analyse the reference once; every line then uses the identical voice.
-        # voices.ts already normalised it to -27 LUFS; Turbo's own step breaks on float64 audio.
+        # voices.ts already normalised it; Turbo's own step breaks on float64 audio.
         opts = {"norm_loudness": False} if cfg["model"] == "turbo" else {}
         model.prepare_conditionals(cfg["ref"], **opts)
     print(f"model ready in {time.time() - t0:.1f} s", flush=True)

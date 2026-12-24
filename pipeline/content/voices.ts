@@ -115,7 +115,7 @@ export function createProfile(o: {name: string; file: string; authorization: str
 
   mkdirSync(profileDir(o.name), {recursive: true});
   const ref = referenceFile(o.name);
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(win.start), '-t', String(win.length), '-i', o.file, '-map', '0:a:0', '-af', 'highpass=f=60,loudnorm=I=-27:TP=-2', '-ac', '1', '-ar', '24000', ref]);
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', String(win.start), '-t', String(win.length), '-i', o.file, '-map', '0:a:0', '-af', 'highpass=f=60,loudnorm=I=-20:TP=-2', '-ac', '1', '-ar', '24000', ref]);
   const profile: VoiceProfile = {
     name: o.name,
     authorization: o.authorization.trim(),
