@@ -4,18 +4,16 @@
 - **10:02** 1. Cologne Cathedral – photo stop _(15 min)_
 - **10:17** Walk to Museum Ludwig (256 m) _(3 min)_
 - **10:20** 2. Museum Ludwig _(60 min)_
-- **11:20** Walk to Great St. Martin (395 m) _(5 min)_
-- **11:25** 3. Great St. Martin – photo stop _(15 min)_
-- **11:40** Walk to Alter Markt (132 m) _(2 min)_
-- **11:42** 4. Alter Markt _(15 min)_
-- **11:57** Walk to Cologne Town Hall (89 m) _(1 min)_
-- **11:58** 5. Cologne Town Hall – photo stop _(10 min)_
-- **12:08** Walk to Gürzenich (270 m) _(3 min)_
-- **12:11** 6. Gürzenich _(15 min)_
-- **12:26** Optional lunch: Brauhaus zum Prinzen (german;regional) _(60 min)_
-- **13:26** Walk to St. Mary's in the Capitol (321 m) _(4 min)_
-- **13:30** 7. St. Mary's in the Capitol _(15 min)_
-- **13:45** Walk to Roman Tower (1547 m) _(19 min)_
-- **14:04** 8. Roman Tower _(15 min)_
+- **11:20** Walk to Hohenzollern Bridge (444 m) _(5 min)_
+- **11:25** 3. Hohenzollern Bridge – photo stop _(5 min)_
+- **11:30** Walk to Great St. Martin (668 m) _(8 min)_
+- **11:38** 4. Great St. Martin – photo stop _(15 min)_
+- **11:53** Walk to Cologne Town Hall (194 m) _(2 min)_
+- **11:55** 5. Cologne Town Hall – photo stop _(10 min)_
+- **12:05** Walk to St. Mary's in the Capitol (580 m) _(7 min)_
+- **12:12** 6. St. Mary's in the Capitol _(15 min)_
+- **12:27** Optional lunch: Lint No. 7 (regional;coffee_shop;german;bistro;wine;specialties;breakfast) _(60 min)_
+- **13:27** Walk to Roman Tower (1547 m) _(19 min)_
+- **13:46** 7. Roman Tower _(15 min)_
 
-Total: 8 stops · 3.2 km · 38 min walking · 258 min incl. stops.
+Total: 7 stops · 3.9 km · 46 min walking · 241 min incl. stops.

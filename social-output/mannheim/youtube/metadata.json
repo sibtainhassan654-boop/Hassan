@@ -1,0 +1,42 @@
+{
+ "episode": "mannheim",
+ "platform": "youtube",
+ "video": "mannheim-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Mannheim deserves more than a train change.",
+ "cta": "Subscribe for cities people only change trains in.",
+ "pinned": "Have you ever left the station in Mannheim? Be honest.",
+ "keywords": [
+  "Mannheim walking route",
+  "one day in Mannheim",
+  "things to do in Mannheim",
+  "Mannheim old town",
+  "Mannheim day trip"
+ ],
+ "slot": {
+  "date": "2027-02-11",
+  "time": "19:00"
+ },
+ "title": "Mannheim, Germany in One Day: Palace, Tower and Art",
+ "titleB": "Underrated Germany: 6 Stops in Mannheim",
+ "hashtags": [
+  "#mannheim",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Mannheim, Germany in One Day: Palace, Tower and Art",
+ "description": "A one-day walk through Mannheim: the palace, the Jesuit Church, the Zeughaus museum, Paradeplatz, the Water Tower and the Kunsthalle.\n\nTHE ROUTE (one day, from Mannheim Hauptbahnhof)\n1. Kunsthalle Mannheim: A museum of modern and contemporary art, with works from Édouard Manet to Francis Bacon.\n2. Water Tower: The city's landmark, built from 1886 to 1889. The tower is 60 metres high.\n3. Paradeplatz: A central square named after the troops who paraded here in the time of the Electors.\n4. Zeughaus: The old armoury now holds part of the Reiss-Engelhorn Museums. It reopened in 2007 after a major renovation.\n5. Jesuit Church: Built from 1738 to 1760. The art historian Georg Dehio called it the most important Baroque church in south-west Germany.\n6. Mannheim Palace: The former residence of the Electors of the Palatinate, built from 1720. It has housed the University of Mannheim since 1967.\n\n6 stops · 3.2 km on foot · 38 min walking · 5 h 23 min with visits\nCheck opening hours and entry before you go.\n\nSubscribe for cities people only change trains in.\n\nPHOTO CREDITS (Wikimedia Commons, cropped and animated)\n1. Simsalabimbam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mannheim-2014-Kunsthalle-MA-051-053.jpg\n2. Oberlausitzerin64, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mannheim_Wasserturm_Friedrichsplatz_1.jpg\n3. Hubert Berberich (HubiB), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Paradeplatz_Mannheim_2019.jpg\n4. Hubert Berberich (HubiB), CC BY 3.0, https://commons.wikimedia.org/wiki/File:Zeughaus_Mannheim_2011-11-20.jpg\n5. R. Stricker, Attribution, https://commons.wikimedia.org/wiki/File:Mannheim_Jesuitenkirche_20120322.jpg\n6. Hubert Berberich (HubiB), CC BY 3.0, https://commons.wikimedia.org/wiki/File:SchlossEhrenhof_2017.jpg\n\nSOURCES\nFacts: Wikipedia (de): Kunsthalle Mannheim; Wikipedia (de): Wasserturm (Mannheim); Wikipedia (de): Paradeplatz (Mannheim); Wikipedia (de): Zeughaus (Mannheim); Wikipedia (de): Jesuitenkirche (Mannheim); Wikipedia (de): Schloss Mannheim. Text from Wikipedia: CC BY-SA 4.0.\nMap data © OpenStreetMap contributors (ODbL). Routes: openrouteservice.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\n\n#mannheim #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

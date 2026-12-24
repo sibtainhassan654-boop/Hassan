@@ -1,6 +1,6 @@
 # Sources & attribution – Mannheim
 
-Generated 2026-12-24T22:00:03.825Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T21:22:34.717Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -8,6 +8,9 @@ Generated 2026-12-24T22:00:03.825Z. Mode: classic, length: one-day, language: en
 - Map rendering: [MapLibre GL JS](https://maplibre.org) (BSD-3-Clause). Map style: original "Night Gold" style (this project).
 - Walking routes: [openrouteservice](https://openrouteservice.org) © HeiGIT gGmbH, routing data © OpenStreetMap contributors.
 - Geocoding: [Nominatim](https://nominatim.openstreetmap.org) · POI queries: Overpass API.
+
+## Narration
+- Synthetic (AI text-to-speech) voice Qwen3-TTS (ryan) generated offline with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache-2.0).
 
 ## Photographs (Wikimedia Commons)
 

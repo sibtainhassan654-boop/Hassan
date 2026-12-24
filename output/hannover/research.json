@@ -172,44 +172,8 @@
     }
    },
    {
-    "id": "Q104028371",
-    "number": 5,
-    "kind": "sight",
-    "name": "Holzmarkt",
-    "localName": "Holzmarkt",
-    "coord": [
-     9.73254,
-     52.37152
-    ],
-    "category": "Historic square",
-    "fact": "A historic square in the old town. The name was already in use in 1593.",
-    "factSource": {
-     "label": "Wikipedia (de): Holzmarkt (Hannover)",
-     "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "This square already had its name in 1593.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q104028371",
-    "photo": {
-     "file": "episodes/hannover/photos/05.jpg",
-     "title": "File:Holzmarktbrunnen, 5, Mitte, Hannover.jpg",
-     "artist": "GeorgDerReisende",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holzmarktbrunnen,_5,_Mitte,_Hannover.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
-    }
-   },
-   {
     "id": "Q450982",
-    "number": 6,
+    "number": 5,
     "kind": "sight",
     "name": "Leine Palace",
     "localName": "Leine Palace",
@@ -232,7 +196,7 @@
     "photoSpot": true,
     "wikidata": "Q450982",
     "photo": {
-     "file": "episodes/hannover/photos/06.jpg",
+     "file": "episodes/hannover/photos/05.jpg",
      "title": "File:Landtag Niedersachsen.jpg",
      "artist": "Olaf Kosinsky",
      "license": "CC BY-SA 3.0",
@@ -245,7 +209,7 @@
    },
    {
     "id": "Q380599",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Aegidien Church",
     "localName": "Aegidien Church",
@@ -268,7 +232,7 @@
     "photoSpot": false,
     "wikidata": "Q380599",
     "photo": {
-     "file": "episodes/hannover/photos/07.jpg",
+     "file": "episodes/hannover/photos/06.jpg",
      "title": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg",
      "artist": "Christian A. Schröder (ChristianSchd)",
      "license": "CC BY-SA 4.0",
@@ -282,7 +246,7 @@
    },
    {
     "id": "Q573618",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "New Town Hall",
     "localName": "New Town Hall",
@@ -297,7 +261,7 @@
      "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "It looks like a palace, but it is the town hall.",
+    "spokenFact": "It was finished in 1913 and stands in the middle of a park.",
     "visitMinutes": 10,
     "entry": {
      "status": "unknown"
@@ -305,7 +269,7 @@
     "photoSpot": true,
     "wikidata": "Q573618",
     "photo": {
-     "file": "episodes/hannover/photos/08.jpg",
+     "file": "episodes/hannover/photos/07.jpg",
      "title": "File:Neues Rathaus Hannover Luftbild.JPG",
      "artist": "Matthias104a",
      "license": "CC BY-SA 3.0",
@@ -787,31 +751,6 @@
       52.371602
      ],
      [
-      9.732638,
-      52.371528
-     ],
-     [
-      9.73254,
-      52.37152
-     ]
-    ],
-    "distanceM": 106.1,
-    "durationS": 76.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 5,
-    "to": 6,
-    "coords": [
-     [
-      9.73254,
-      52.37152
-     ],
-     [
-      9.732638,
-      52.371528
-     ],
-     [
       9.732683,
       52.37132
      ],
@@ -844,13 +783,13 @@
       52.37056
      ]
     ],
-    "distanceM": 133.6,
-    "durationS": 96.2,
+    "distanceM": 239.8,
+    "durationS": 172.6,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       9.73361,
@@ -966,8 +905,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       9.73917,
@@ -1076,23 +1015,23 @@
    }
   ],
   "totals": {
-   "stops": 8,
-   "distanceM": 2429.1,
+   "stops": 7,
+   "distanceM": 2429.2000000000003,
    "walkMinutes": 29,
-   "visitMinutes": 155,
-   "tripMinutes": 244,
+   "visitMinutes": 140,
+   "tripMinutes": 229,
    "entryFeesEur": 0,
-   "unverifiedFees": 8,
+   "unverifiedFees": 7,
    "foodEstimateEur": [
     20,
     35
    ]
   },
   "strings": {
-   "hook": "This looks like a palace, but it is a town hall.",
+   "hook": "This German city has a town hall that looks like a palace: Hannover.",
    "title": "Walking Route",
    "subtitle": "",
-   "cta": "Save this itinerary for your next Germany trip.",
+   "cta": "Dortmund comes next, and football has a national museum there.",
    "start": "Start",
    "stop": "Stop",
    "walked": "Walked",
@@ -1111,15 +1050,16 @@
    "routeOverview": "The complete route",
    "day": "Day",
    "feesNote": "Only verified entry fees.",
-   "foodNote": "Food: rough estimate."
+   "foodNote": "Food: rough estimate.",
+   "overview": "One church ruin, one defence tower and two town halls."
   },
   "attribution": {
    "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
    "routing": "Routes: openrouteservice",
    "photos": "Photos: Wikimedia Commons"
   },
-  "targetSeconds": 75,
-  "generatedAt": "2026-12-24T17:54:55.501Z"
+  "targetSeconds": 69,
+  "generatedAt": "2026-12-24T23:14:23.713Z"
  },
  "research": {
   "place": {
@@ -1315,44 +1255,8 @@
     }
    },
    {
-    "id": "Q104028371",
-    "number": 5,
-    "kind": "sight",
-    "name": "Holzmarkt",
-    "localName": "Holzmarkt",
-    "coord": [
-     9.73254,
-     52.37152
-    ],
-    "category": "Historic square",
-    "fact": "A historic square in the old town. The name was already in use in 1593.",
-    "factSource": {
-     "label": "Wikipedia (de): Holzmarkt (Hannover)",
-     "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "This square already had its name in 1593.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q104028371",
-    "photo": {
-     "file": "episodes/hannover/photos/05.jpg",
-     "title": "File:Holzmarktbrunnen, 5, Mitte, Hannover.jpg",
-     "artist": "GeorgDerReisende",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holzmarktbrunnen,_5,_Mitte,_Hannover.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
-    }
-   },
-   {
     "id": "Q450982",
-    "number": 6,
+    "number": 5,
     "kind": "sight",
     "name": "Leine Palace",
     "localName": "Leine Palace",
@@ -1375,7 +1279,7 @@
     "photoSpot": true,
     "wikidata": "Q450982",
     "photo": {
-     "file": "episodes/hannover/photos/06.jpg",
+     "file": "episodes/hannover/photos/05.jpg",
      "title": "File:Landtag Niedersachsen.jpg",
      "artist": "Olaf Kosinsky",
      "license": "CC BY-SA 3.0",
@@ -1388,7 +1292,7 @@
    },
    {
     "id": "Q380599",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Aegidien Church",
     "localName": "Aegidien Church",
@@ -1411,7 +1315,7 @@
     "photoSpot": false,
     "wikidata": "Q380599",
     "photo": {
-     "file": "episodes/hannover/photos/07.jpg",
+     "file": "episodes/hannover/photos/06.jpg",
      "title": "File:Aegidienkirche memorial Breite Strasse Osterstrasse Mitte Hannover Germany 01.jpg",
      "artist": "Christian A. Schröder (ChristianSchd)",
      "license": "CC BY-SA 4.0",
@@ -1425,7 +1329,7 @@
    },
    {
     "id": "Q573618",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "New Town Hall",
     "localName": "New Town Hall",
@@ -1440,7 +1344,7 @@
      "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "It looks like a palace, but it is the town hall.",
+    "spokenFact": "It was finished in 1913 and stands in the middle of a park.",
     "visitMinutes": 10,
     "entry": {
      "status": "unknown"
@@ -1448,7 +1352,7 @@
     "photoSpot": true,
     "wikidata": "Q573618",
     "photo": {
-     "file": "episodes/hannover/photos/08.jpg",
+     "file": "episodes/hannover/photos/07.jpg",
      "title": "File:Neues Rathaus Hannover Luftbild.JPG",
      "artist": "Matthias104a",
      "license": "CC BY-SA 3.0",
@@ -1930,31 +1834,6 @@
       52.371602
      ],
      [
-      9.732638,
-      52.371528
-     ],
-     [
-      9.73254,
-      52.37152
-     ]
-    ],
-    "distanceM": 106.1,
-    "durationS": 76.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 5,
-    "to": 6,
-    "coords": [
-     [
-      9.73254,
-      52.37152
-     ],
-     [
-      9.732638,
-      52.371528
-     ],
-     [
       9.732683,
       52.37132
      ],
@@ -1987,13 +1866,13 @@
       52.37056
      ]
     ],
-    "distanceM": 133.6,
-    "durationS": 96.2,
+    "distanceM": 239.8,
+    "durationS": 172.6,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       9.73361,
@@ -2109,8 +1988,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       9.73917,
@@ -2337,55 +2216,43 @@
    {
     "time": "11:12",
     "kind": "walk",
-    "text": "Walk to Holzmarkt (106 m)",
-    "minutes": 1
+    "text": "Walk to Leine Palace (240 m)",
+    "minutes": 3
    },
    {
-    "time": "11:13",
-    "kind": "visit",
-    "text": "5. Holzmarkt",
-    "minutes": 15
-   },
-   {
-    "time": "11:28",
-    "kind": "walk",
-    "text": "Walk to Leine Palace (134 m)",
-    "minutes": 2
-   },
-   {
-    "time": "11:30",
+    "time": "11:15",
     "kind": "photo",
-    "text": "6. Leine Palace – photo stop",
+    "text": "5. Leine Palace – photo stop",
     "minutes": 60
    },
    {
-    "time": "12:30",
+    "time": "12:15",
     "kind": "food",
     "text": "Optional lunch: 6 Sinne Riverside (regional)",
     "minutes": 60
    },
    {
-    "time": "13:30",
+    "time": "13:15",
     "kind": "walk",
     "text": "Walk to Aegidien Church (466 m)",
     "minutes": 6
    },
    {
-    "time": "13:36",
+    "time": "13:21",
     "kind": "visit",
-    "text": "7. Aegidien Church",
+    "text": "6. Aegidien Church",
     "minutes": 15
    },
    {
-    "time": "13:51",
+    "time": "13:36",
     "kind": "walk",
     "text": "Walk to New Town Hall (294 m)",
     "minutes": 4
    },
    {
-    "time": "13:55",
+    "time": "13:40",
     "kind": "photo",
-    "text": "8. New Town Hall – photo stop",
+    "text": "7. New Town Hall – photo stop",
     "minutes": 10
    }
   ],
@@ -2401,23 +2268,13 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Opernhaus (Hannover)",
-    "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
-    "retrieved": "2026-12-24"
-   },
-   {
-    "label": "Wikipedia (de): Aegidienkirche (Hannover)",
-    "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
-    "retrieved": "2026-12-24"
-   },
-   {
     "label": "Wikipedia (de): Neues Rathaus (Hannover)",
     "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)",
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Leineschloss",
-    "url": "https://de.wikipedia.org/wiki/Leineschloss",
+    "label": "Wikipedia (de): Aegidienkirche (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)",
     "retrieved": "2026-12-24"
    },
    {
@@ -2431,13 +2288,18 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Holzmarkt (Hannover)",
-    "url": "https://de.wikipedia.org/wiki/Holzmarkt_(Hannover)",
+    "label": "Wikipedia (de): Beginenturm (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Beginenturm (Hannover)",
-    "url": "https://de.wikipedia.org/wiki/Beginenturm_(Hannover)",
+    "label": "Wikipedia (de): Opernhaus (Hannover)",
+    "url": "https://de.wikipedia.org/wiki/Opernhaus_(Hannover)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Leineschloss",
+    "url": "https://de.wikipedia.org/wiki/Leineschloss",
     "retrieved": "2026-12-24"
    }
   ],

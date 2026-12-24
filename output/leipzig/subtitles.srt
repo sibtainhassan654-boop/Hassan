@@ -1,83 +1,79 @@
 1
 00:00:00,600 --> 00:00:03,600
-Goethe made this wine tavern world famous.
+Goethe made this wine tavern in Leipzig, Germany, world famous.
 
 2
 00:00:03,720 --> 00:00:06,000
 We start at Leipzig Hauptbahnhof station.
 
 3
-00:00:06,200 --> 00:00:11,795
-Stop 1: St. Nicholas Church, 8 minutes on foot. The oldest and largest church in
+00:00:06,200 --> 00:00:12,098
+Stop 1: St. Nicholas Church, 13 minutes on foot. The oldest and largest church in
 
 4
-00:00:11,795 --> 00:00:13,333
+00:00:12,098 --> 00:00:13,700
 Leipzig's city centre.
 
 5
-00:00:13,833 --> 00:00:17,963
+00:00:14,200 --> 00:00:18,329
 Stop 2: Specks Hof, 1 minute on foot. A trade-fair building with the oldest
 
 6
-00:00:17,963 --> 00:00:20,000
+00:00:18,329 --> 00:00:20,367
 surviving shopping arcade in Leipzig.
 
 7
-00:00:20,500 --> 00:00:24,106
-Stop 3: Old Stock Exchange, 2 minutes on foot. Leipzig's oldest assembly building
+00:00:20,867 --> 00:00:23,829
+Stop 3: Old Town Hall, 2 minutes on foot. It fills the east side of the market
 
 8
-00:00:24,106 --> 00:00:26,733
-for merchants, and the oldest Baroque building in the city.
+00:00:23,829 --> 00:00:26,754
+square and is regarded as one of Germany's most important Renaissance secular
 
 9
-00:00:27,233 --> 00:00:30,305
-Stop 4: Old Town Hall, 1 minute on foot. It fills the east side of the market square
+00:00:26,754 --> 00:00:27,133
+buildings.
 
 10
-00:00:30,305 --> 00:00:33,267
-and is regarded as one of Germany's most important Renaissance secular buildings.
+00:00:27,633 --> 00:00:31,553
+Stop 4: Auerbachs Keller, 1 minute on foot. Leipzig's best-known restaurant became
 
 11
-00:00:33,767 --> 00:00:37,687
-Stop 5: Auerbachs Keller, 1 minute on foot. Leipzig's best-known restaurant became
-
-12
-00:00:37,687 --> 00:00:39,933
+00:00:31,553 --> 00:00:33,800
 world famous through a scene in Goethe's Faust.
 
-13
-00:00:40,433 --> 00:00:43,804
-Stop 6: St. Thomas Church, 4 minutes on foot. Known around the world as the place
+12
+00:00:34,300 --> 00:00:37,688
+Stop 5: St. Thomas Church, 4 minutes on foot. Known around the world as the place
 
-14
-00:00:43,804 --> 00:00:46,967
+13
+00:00:37,688 --> 00:00:40,867
 where Johann Sebastian Bach worked, and as the home of the St. Thomas Choir.
 
-15
-00:00:47,467 --> 00:00:51,403
-Stop 7: New Town Hall, 7 minutes on foot. Built between 1899 and 1905 to plans by
+14
+00:00:41,367 --> 00:00:45,303
+Stop 6: New Town Hall, 7 minutes on foot. Built between 1899 and 1905 to plans by
 
-16
-00:00:51,403 --> 00:00:54,367
+15
+00:00:45,303 --> 00:00:48,267
 Hugo Licht. It is the seat of the mayor and the city council.
 
-17
-00:00:54,867 --> 00:00:59,080
-Stop 8: City-Hochhaus, 7 minutes on foot. A 34-storey tower and city landmark. At
+16
+00:00:48,767 --> 00:00:52,980
+Stop 7: City-Hochhaus, 7 minutes on foot. A 34-storey tower and city landmark. At
 
-18
-00:00:59,080 --> 00:01:01,733
+17
+00:00:52,980 --> 00:00:55,633
 142.5 metres it is the tallest building in Leipzig.
 
+18
+00:00:56,233 --> 00:00:58,933
+This walk connects Bach's church with Goethe's tavern.
+
 19
-00:01:02,333 --> 00:01:05,033
-Here is the complete route.
+00:00:59,233 --> 00:01:05,933
+7 stops, 2.9 km on foot, about 34 min of walking and 2 h 54 min in total.
 
 20
-00:01:05,333 --> 00:01:12,033
-8 stops, 2.6 km on foot, about 31 min of walking and 3 h 21 min in total.
-
-21
-00:01:12,233 --> 00:01:15,433
-Save this itinerary for your next Germany trip.
+00:01:06,133 --> 00:01:09,333
+After this comes Dresden, and a picture on about 23,000 porcelain tiles.

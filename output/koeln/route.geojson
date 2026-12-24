@@ -218,9 +218,9 @@
    "properties": {
     "leg": 3,
     "from": "Museum Ludwig",
-    "to": "Great St. Martin",
-    "distance_m": 395,
-    "duration_s": 284,
+    "to": "Hohenzollern Bridge",
+    "distance_m": 444,
+    "duration_s": 320,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -253,6 +253,106 @@
      [
       6.961289,
       50.940862
+     ],
+     [
+      6.961289,
+      50.940889
+     ],
+     [
+      6.961279,
+      50.941184
+     ],
+     [
+      6.961228,
+      50.941191
+     ],
+     [
+      6.961176,
+      50.941198
+     ],
+     [
+      6.961178,
+      50.941261
+     ],
+     [
+      6.962406,
+      50.941271
+     ],
+     [
+      6.962407,
+      50.941299
+     ],
+     [
+      6.962744,
+      50.941299
+     ],
+     [
+      6.962744,
+      50.941288
+     ],
+     [
+      6.965558,
+      50.941273
+     ],
+     [
+      6.96556,
+      50.94139
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "leg": 4,
+    "from": "Hohenzollern Bridge",
+    "to": "Great St. Martin",
+    "distance_m": 668,
+    "duration_s": 481,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      6.96556,
+      50.94139
+     ],
+     [
+      6.965558,
+      50.941273
+     ],
+     [
+      6.962744,
+      50.941288
+     ],
+     [
+      6.962744,
+      50.941299
+     ],
+     [
+      6.962407,
+      50.941299
+     ],
+     [
+      6.962406,
+      50.941271
+     ],
+     [
+      6.961178,
+      50.941261
+     ],
+     [
+      6.961176,
+      50.941198
+     ],
+     [
+      6.961228,
+      50.941191
+     ],
+     [
+      6.961279,
+      50.941184
      ],
      [
       6.961289,
@@ -372,11 +472,11 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 4,
+    "leg": 5,
     "from": "Great St. Martin",
-    "to": "Alter Markt",
-    "distance_m": 132,
-    "duration_s": 95,
+    "to": "Cologne Town Hall",
+    "distance_m": 194,
+    "duration_s": 140,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -417,42 +517,6 @@
      [
       6.960371,
       50.938478
-     ],
-     [
-      6.960209,
-      50.938465
-     ],
-     [
-      6.960194,
-      50.938588
-     ],
-     [
-      6.96002,
-      50.93858
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 5,
-    "from": "Alter Markt",
-    "to": "Cologne Town Hall",
-    "distance_m": 89,
-    "duration_s": 64,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      6.96002,
-      50.93858
-     ],
-     [
-      6.960194,
-      50.938588
      ],
      [
       6.960209,
@@ -502,9 +566,9 @@
    "properties": {
     "leg": 6,
     "from": "Cologne Town Hall",
-    "to": "Gürzenich",
-    "distance_m": 270,
-    "duration_s": 194,
+    "to": "St. Mary's in the Capitol",
+    "distance_m": 580,
+    "duration_s": 417,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -593,42 +657,6 @@
      [
       6.95913,
       50.936639
-     ],
-     [
-      6.958898,
-      50.936625
-     ],
-     [
-      6.958896,
-      50.936676
-     ],
-     [
-      6.95846,
-      50.93667
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 7,
-    "from": "Gürzenich",
-    "to": "St. Mary's in the Capitol",
-    "distance_m": 321,
-    "duration_s": 231,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      6.95846,
-      50.93667
-     ],
-     [
-      6.958896,
-      50.936676
      ],
      [
       6.958898,
@@ -804,7 +832,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 8,
+    "leg": 7,
     "from": "St. Mary's in the Capitol",
     "to": "Roman Tower",
     "distance_m": 1547,
@@ -1185,6 +1213,22 @@
    "type": "Feature",
    "properties": {
     "number": 3,
+    "name": "Hohenzollern Bridge",
+    "kind": "sight",
+    "visit_min": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.96556,
+     50.94139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "number": 4,
     "name": "Great St. Martin",
     "kind": "sight",
     "visit_min": 15
@@ -1194,22 +1238,6 @@
     "coordinates": [
      6.96167,
      50.93861
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 4,
-    "name": "Alter Markt",
-    "kind": "sight",
-    "visit_min": 15
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.96002,
-     50.93858
     ]
    }
   },
@@ -1233,22 +1261,6 @@
    "type": "Feature",
    "properties": {
     "number": 6,
-    "name": "Gürzenich",
-    "kind": "sight",
-    "visit_min": 15
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     6.95846,
-     50.93667
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 7,
     "name": "St. Mary's in the Capitol",
     "kind": "sight",
     "visit_min": 15
@@ -1264,7 +1276,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 8,
+    "number": 7,
     "name": "Roman Tower",
     "kind": "sight",
     "visit_min": 15

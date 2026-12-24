@@ -1,87 +1,79 @@
 1
 00:00:00,600 --> 00:00:03,600
-This looks like a palace, but it is a town hall.
+This German city has a town hall that looks like a palace: Hannover.
 
 2
 00:00:03,720 --> 00:00:06,000
 We start at Hannover Hauptbahnhof station.
 
 3
-00:00:06,200 --> 00:00:10,618
+00:00:06,200 --> 00:00:10,682
 Stop 1: Hannover Opera House, 7 minutes on foot. Home of opera, ballet and concerts
 
 4
-00:00:10,618 --> 00:00:13,067
+00:00:10,682 --> 00:00:13,167
 of the Lower Saxony State Theatre in Hannover.
 
 5
-00:00:13,567 --> 00:00:17,757
+00:00:13,667 --> 00:00:17,918
 Stop 2: Old Town Hall, 6 minutes on foot. The city's first town hall and its oldest
 
 6
-00:00:17,757 --> 00:00:20,433
+00:00:17,918 --> 00:00:20,633
 secular building, in North German Brick Gothic style.
 
 7
-00:00:20,933 --> 00:00:24,396
+00:00:21,133 --> 00:00:24,653
 Stop 3: Market Church, 1 minute on foot. The oldest of the three parish churches in
 
 8
-00:00:24,396 --> 00:00:27,067
+00:00:24,653 --> 00:00:27,367
 the old town. Its 97-metre tower is one of Hannover's landmarks.
 
 9
-00:00:27,567 --> 00:00:32,501
+00:00:27,867 --> 00:00:32,878
 Stop 4: Beguine Tower, 3 minutes on foot. A defence tower of the old city wall,
 
 10
-00:00:32,501 --> 00:00:34,000
+00:00:32,878 --> 00:00:34,400
 first mentioned in 1357.
 
 11
-00:00:34,500 --> 00:00:39,341
-Stop 5: Holzmarkt, 1 minute on foot. A historic square in the old town. The name was
+00:00:34,900 --> 00:00:38,075
+Stop 5: Leine Palace, 3 minutes on foot. The former residence of the electors and
 
 12
-00:00:39,341 --> 00:00:40,667
-already in use in 1593.
-
-13
-00:00:41,167 --> 00:00:44,210
-Stop 6: Leine Palace, 2 minutes on foot. The former residence of the electors and
-
-14
-00:00:44,210 --> 00:00:46,953
+00:00:38,075 --> 00:00:40,936
 kings of Hanover. Rebuilt after the war, it is the seat of Lower Saxony's
 
-15
-00:00:46,953 --> 00:00:47,367
+13
+00:00:40,936 --> 00:00:41,367
 parliament.
 
-16
-00:00:47,867 --> 00:00:53,615
-Stop 7: Aegidien Church, 6 minutes on foot. A 14th-century church, destroyed by
+14
+00:00:41,867 --> 00:00:47,700
+Stop 6: Aegidien Church, 6 minutes on foot. A 14th-century church, destroyed by
 
-17
-00:00:53,615 --> 00:00:54,633
+15
+00:00:47,700 --> 00:00:48,733
 bombs in 1943.
 
-18
-00:00:55,133 --> 00:00:58,507
-Stop 8: New Town Hall, 4 minutes on foot. Built from 1901 to 1913 in the
+16
+00:00:49,233 --> 00:00:52,659
+Stop 7: New Town Hall, 4 minutes on foot. Built from 1901 to 1913 in the
 
-19
-00:00:58,507 --> 00:01:01,600
+17
+00:00:52,659 --> 00:00:55,800
 neo-Renaissance style, in the middle of the ten-hectare Maschpark.
 
+18
+00:00:56,400 --> 00:00:59,100
+One church ruin, one defence tower and two town halls.
+
+19
+00:00:59,400 --> 00:01:06,100
+7 stops, 2.4 km on foot, about 29 min of walking and 3 h 49 min in total.
+
 20
-00:01:02,200 --> 00:01:04,900
-Here is the complete route.
-
-21
-00:01:05,200 --> 00:01:11,900
-8 stops, 2.4 km on foot, about 29 min of walking and 4 h 4 min in total.
-
-22
-00:01:12,100 --> 00:01:15,300
-Save this itinerary for your next Germany trip.
+00:01:06,300 --> 00:01:09,500
+Dortmund comes next, and football has a national museum there.

@@ -470,9 +470,9 @@
    "properties": {
     "leg": 5,
     "from": "Beguine Tower",
-    "to": "Holzmarkt",
-    "distance_m": 106,
-    "duration_s": 76,
+    "to": "Leine Palace",
+    "distance_m": 240,
+    "duration_s": 173,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -505,38 +505,6 @@
      [
       9.732623,
       52.371602
-     ],
-     [
-      9.732638,
-      52.371528
-     ],
-     [
-      9.73254,
-      52.37152
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 6,
-    "from": "Holzmarkt",
-    "to": "Leine Palace",
-    "distance_m": 134,
-    "duration_s": 96,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      9.73254,
-      52.37152
-     ],
-     [
-      9.732638,
-      52.371528
      ],
      [
       9.732683,
@@ -576,7 +544,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 7,
+    "leg": 6,
     "from": "Leine Palace",
     "to": "Aegidien Church",
     "distance_m": 466,
@@ -700,7 +668,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 8,
+    "leg": 7,
     "from": "Aegidien Church",
     "to": "New Town Hall",
     "distance_m": 294,
@@ -897,22 +865,6 @@
    "type": "Feature",
    "properties": {
     "number": 5,
-    "name": "Holzmarkt",
-    "kind": "sight",
-    "visit_min": 15
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     9.73254,
-     52.37152
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 6,
     "name": "Leine Palace",
     "kind": "sight",
     "visit_min": 60
@@ -928,7 +880,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 7,
+    "number": 6,
     "name": "Aegidien Church",
     "kind": "sight",
     "visit_min": 15
@@ -944,7 +896,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 8,
+    "number": 7,
     "name": "New Town Hall",
     "kind": "sight",
     "visit_min": 10

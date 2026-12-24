@@ -6,9 +6,9 @@
    "properties": {
     "leg": 1,
     "from": "Dresden Hbf",
-    "to": "Church of the Holy Cross",
-    "distance_m": 1302,
-    "duration_s": 937,
+    "to": "Frauenkirche",
+    "distance_m": 1676,
+    "duration_s": 1207,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -191,76 +191,28 @@
       51.0476
      ],
      [
-      13.73865,
-      51.047871
+      13.739254,
+      51.047604
      ],
      [
-      13.738724,
-      51.048404
+      13.739311,
+      51.04785
      ],
      [
-      13.7386,
-      51.048415
+      13.739402,
+      51.048213
      ],
      [
-      13.738635,
-      51.048589
+      13.739431,
+      51.048339
      ],
      [
-      13.738671,
-      51.048817
+      13.73963,
+      51.048432
      ],
      [
-      13.738695,
-      51.049073
-     ],
-     [
-      13.738844,
-      51.04902
-     ],
-     [
-      13.739233,
-      51.04898
-     ],
-     [
-      13.739222,
-      51.048937
-     ],
-     [
-      13.73936,
-      51.04878
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 2,
-    "from": "Church of the Holy Cross",
-    "to": "Frauenkirche",
-    "distance_m": 460,
-    "duration_s": 331,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      13.73936,
-      51.04878
-     ],
-     [
-      13.739222,
-      51.048937
-     ],
-     [
-      13.739233,
-      51.04898
-     ],
-     [
-      13.73966,
-      51.048925
+      13.739836,
+      51.048699
      ],
      [
       13.73988,
@@ -364,7 +316,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 3,
+    "leg": 2,
     "from": "Frauenkirche",
     "to": "Brühl's Terrace",
     "distance_m": 293,
@@ -448,7 +400,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 4,
+    "leg": 3,
     "from": "Brühl's Terrace",
     "to": "Procession of Princes",
     "distance_m": 141,
@@ -500,7 +452,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 5,
+    "leg": 4,
     "from": "Procession of Princes",
     "to": "Dresden Castle",
     "distance_m": 270,
@@ -612,7 +564,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 6,
+    "leg": 5,
     "from": "Dresden Castle",
     "to": "Zwinger",
     "distance_m": 491,
@@ -752,7 +704,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 7,
+    "leg": 6,
     "from": "Zwinger",
     "to": "Semperoper",
     "distance_m": 203,
@@ -856,7 +808,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 8,
+    "leg": 7,
     "from": "Semperoper",
     "to": "Golden Rider",
     "distance_m": 876,
@@ -1073,22 +1025,6 @@
    "type": "Feature",
    "properties": {
     "number": 1,
-    "name": "Church of the Holy Cross",
-    "kind": "sight",
-    "visit_min": 15
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     13.73936,
-     51.04878
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 2,
     "name": "Frauenkirche",
     "kind": "sight",
     "visit_min": 15
@@ -1104,7 +1040,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 3,
+    "number": 2,
     "name": "Brühl's Terrace",
     "kind": "sight",
     "visit_min": 10
@@ -1120,7 +1056,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 4,
+    "number": 3,
     "name": "Procession of Princes",
     "kind": "sight",
     "visit_min": 15
@@ -1136,7 +1072,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 5,
+    "number": 4,
     "name": "Dresden Castle",
     "kind": "sight",
     "visit_min": 60
@@ -1152,7 +1088,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 6,
+    "number": 5,
     "name": "Zwinger",
     "kind": "sight",
     "visit_min": 60
@@ -1168,7 +1104,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 7,
+    "number": 6,
     "name": "Semperoper",
     "kind": "sight",
     "visit_min": 15
@@ -1184,7 +1120,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 8,
+    "number": 7,
     "name": "Golden Rider",
     "kind": "sight",
     "visit_min": 15

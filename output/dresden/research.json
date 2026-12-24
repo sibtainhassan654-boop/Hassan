@@ -38,44 +38,8 @@
     }
    },
    {
-    "id": "Q301607",
-    "number": 1,
-    "kind": "sight",
-    "name": "Church of the Holy Cross",
-    "localName": "Church of the Holy Cross",
-    "coord": [
-     13.73936,
-     51.04878
-    ],
-    "category": "Main Protestant church",
-    "fact": "Dresden's main Protestant church on the Altmarkt, and the home of the Dresden Kreuzchor choir.",
-    "factSource": {
-     "label": "Wikipedia (de): Kreuzkirche (Dresden)",
-     "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Dresden)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "This is the home of a famous Dresden choir.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q301607",
-    "photo": {
-     "file": "episodes/dresden/photos/01.jpg",
-     "title": "File:Dresden Kreuzkirche 2008.jpg",
-     "artist": "Jynto (talk)",
-     "license": "Public domain",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_Kreuzkirche_2008.jpg",
-     "attributionRequired": false,
-     "width": 1280,
-     "height": 1733,
-     "focusY": 8
-    }
-   },
-   {
     "id": "Q157229",
-    "number": 2,
+    "number": 1,
     "kind": "sight",
     "name": "Frauenkirche",
     "localName": "Frauenkirche",
@@ -90,7 +54,7 @@
      "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Destroyed in 1945, it stood in ruins until the 1990s.",
+    "spokenFact": "Destroyed in 1945, it was rebuilt between 1993 and 2005.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
@@ -98,7 +62,7 @@
     "photoSpot": true,
     "wikidata": "Q157229",
     "photo": {
-     "file": "episodes/dresden/photos/02.jpg",
+     "file": "episodes/dresden/photos/01.jpg",
      "title": "File:20120914210DR Dresden Neumarkt Frauenkirche von Süden.jpg",
      "artist": "Jörg Blobelt",
      "license": "CC BY-SA 4.0",
@@ -111,7 +75,7 @@
    },
    {
     "id": "Q25711",
-    "number": 3,
+    "number": 2,
     "kind": "sight",
     "name": "Brühl's Terrace",
     "localName": "Brühl's Terrace",
@@ -134,7 +98,7 @@
     "photoSpot": true,
     "wikidata": "Q25711",
     "photo": {
-     "file": "episodes/dresden/photos/03.jpg",
+     "file": "episodes/dresden/photos/02.jpg",
      "title": "File:DD-BrühlscheTerrasse.JPG",
      "artist": "Dr. Meierhofer from de wiki",
      "license": "CC BY-SA 3.0",
@@ -147,7 +111,7 @@
    },
    {
     "id": "Q513214",
-    "number": 4,
+    "number": 3,
     "kind": "sight",
     "name": "Procession of Princes",
     "localName": "Procession of Princes",
@@ -170,7 +134,7 @@
     "photoSpot": true,
     "wikidata": "Q513214",
     "photo": {
-     "file": "episodes/dresden/photos/04.jpg",
+     "file": "episodes/dresden/photos/03.jpg",
      "title": "File:Fürstenzug in der Augustusstraße in Dresden...IMG 7478OB1.JPG",
      "artist": "Kora27",
      "license": "CC BY-SA 4.0",
@@ -183,7 +147,7 @@
    },
    {
     "id": "Q167314",
-    "number": 5,
+    "number": 4,
     "kind": "sight",
     "name": "Dresden Castle",
     "localName": "Dresden Castle",
@@ -206,7 +170,7 @@
     "photoSpot": true,
     "wikidata": "Q167314",
     "photo": {
-     "file": "episodes/dresden/photos/05.jpg",
+     "file": "episodes/dresden/photos/04.jpg",
      "title": "File:DD-Schloss-gp.jpg",
      "artist": "User:Kolossos",
      "license": "CC BY-SA 3.0",
@@ -219,7 +183,7 @@
    },
    {
     "id": "Q155107",
-    "number": 6,
+    "number": 5,
     "kind": "sight",
     "name": "Zwinger",
     "localName": "Zwinger",
@@ -242,7 +206,7 @@
     "photoSpot": true,
     "wikidata": "Q155107",
     "photo": {
-     "file": "episodes/dresden/photos/06.jpg",
+     "file": "episodes/dresden/photos/05.jpg",
      "title": "File:Dresden Germany Zwinger-01.jpg",
      "artist": "CEphoto, Uwe Aranas",
      "license": "CC BY-SA 3.0",
@@ -255,7 +219,7 @@
    },
    {
     "id": "Q127097",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Semperoper",
     "localName": "Semperoper",
@@ -278,7 +242,7 @@
     "photoSpot": false,
     "wikidata": "Q127097",
     "photo": {
-     "file": "episodes/dresden/photos/07.jpg",
+     "file": "episodes/dresden/photos/06.jpg",
      "title": "File:Semperoper at night.jpg",
      "artist": "Sebastian Terfloth User:Sese_Ingolstadt",
      "license": "CC BY-SA 3.0",
@@ -291,7 +255,7 @@
    },
    {
     "id": "Q558537",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "Golden Rider",
     "localName": "Golden Rider",
@@ -312,7 +276,18 @@
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q558537"
+    "wikidata": "Q558537",
+    "photo": {
+     "file": "episodes/dresden/photos/07.jpg",
+     "title": "File:Dresden Germany Golden-Rider-01.jpg",
+     "artist": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_Germany_Golden-Rider-01.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
    }
   ],
   "legs": [
@@ -497,69 +472,28 @@
       51.0476
      ],
      [
-      13.73865,
-      51.047871
+      13.739254,
+      51.047604
      ],
      [
-      13.738724,
-      51.048404
+      13.739311,
+      51.04785
      ],
      [
-      13.7386,
-      51.048415
+      13.739402,
+      51.048213
      ],
      [
-      13.738635,
-      51.048589
+      13.739431,
+      51.048339
      ],
      [
-      13.738671,
-      51.048817
+      13.73963,
+      51.048432
      ],
      [
-      13.738695,
-      51.049073
-     ],
-     [
-      13.738844,
-      51.04902
-     ],
-     [
-      13.739233,
-      51.04898
-     ],
-     [
-      13.739222,
-      51.048937
-     ],
-     [
-      13.73936,
-      51.04878
-     ]
-    ],
-    "distanceM": 1302,
-    "durationS": 937.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 1,
-    "to": 2,
-    "coords": [
-     [
-      13.73936,
-      51.04878
-     ],
-     [
-      13.739222,
-      51.048937
-     ],
-     [
-      13.739233,
-      51.04898
-     ],
-     [
-      13.73966,
-      51.048925
+      13.739836,
+      51.048699
      ],
      [
       13.73988,
@@ -658,13 +592,13 @@
       51.05188
      ]
     ],
-    "distanceM": 459.9,
-    "durationS": 331.1,
+    "distanceM": 1675.9,
+    "durationS": 1206.7,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 2,
-    "to": 3,
+    "from": 1,
+    "to": 2,
     "coords": [
      [
       13.74157,
@@ -740,8 +674,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 3,
-    "to": 4,
+    "from": 2,
+    "to": 3,
     "coords": [
      [
       13.74019,
@@ -785,8 +719,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 4,
-    "to": 5,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
       13.73918,
@@ -890,8 +824,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 5,
-    "to": 6,
+    "from": 4,
+    "to": 5,
     "coords": [
      [
       13.73692,
@@ -1023,8 +957,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       13.73389,
@@ -1120,8 +1054,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       13.73517,
@@ -1314,23 +1248,23 @@
    }
   ],
   "totals": {
-   "stops": 8,
-   "distanceM": 4037.4,
-   "walkMinutes": 48,
-   "visitMinutes": 205,
-   "tripMinutes": 313,
+   "stops": 7,
+   "distanceM": 3951.4,
+   "walkMinutes": 47,
+   "visitMinutes": 190,
+   "tripMinutes": 297,
    "entryFeesEur": 0,
-   "unverifiedFees": 8,
+   "unverifiedFees": 7,
    "foodEstimateEur": [
     20,
     35
    ]
   },
   "strings": {
-   "hook": "This church lay in ruins until the 1990s.",
+   "hook": "This church in Dresden, Germany, lay in ruins until the 1990s.",
    "title": "Walking Route",
    "subtitle": "",
-   "cta": "Save this itinerary for your next Germany trip.",
+   "cta": "Would you have rebuilt the Frauenkirche, or left the ruin standing?",
    "start": "Start",
    "stop": "Stop",
    "walked": "Walked",
@@ -1349,15 +1283,16 @@
    "routeOverview": "The complete route",
    "day": "Day",
    "feesNote": "Only verified entry fees.",
-   "foodNote": "Food: rough estimate."
+   "foodNote": "Food: rough estimate.",
+   "overview": "Palaces, porcelain and a church that came back."
   },
   "attribution": {
    "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
    "routing": "Routes: openrouteservice",
    "photos": "Photos: Wikimedia Commons"
   },
-  "targetSeconds": 75,
-  "generatedAt": "2026-12-24T18:12:04.282Z"
+  "targetSeconds": 69,
+  "generatedAt": "2026-12-24T22:48:46.217Z"
  },
  "research": {
   "place": {
@@ -1419,44 +1354,8 @@
     }
    },
    {
-    "id": "Q301607",
-    "number": 1,
-    "kind": "sight",
-    "name": "Church of the Holy Cross",
-    "localName": "Church of the Holy Cross",
-    "coord": [
-     13.73936,
-     51.04878
-    ],
-    "category": "Main Protestant church",
-    "fact": "Dresden's main Protestant church on the Altmarkt, and the home of the Dresden Kreuzchor choir.",
-    "factSource": {
-     "label": "Wikipedia (de): Kreuzkirche (Dresden)",
-     "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Dresden)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "This is the home of a famous Dresden choir.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q301607",
-    "photo": {
-     "file": "episodes/dresden/photos/01.jpg",
-     "title": "File:Dresden Kreuzkirche 2008.jpg",
-     "artist": "Jynto (talk)",
-     "license": "Public domain",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_Kreuzkirche_2008.jpg",
-     "attributionRequired": false,
-     "width": 1280,
-     "height": 1733,
-     "focusY": 8
-    }
-   },
-   {
     "id": "Q157229",
-    "number": 2,
+    "number": 1,
     "kind": "sight",
     "name": "Frauenkirche",
     "localName": "Frauenkirche",
@@ -1471,7 +1370,7 @@
      "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Destroyed in 1945, it stood in ruins until the 1990s.",
+    "spokenFact": "Destroyed in 1945, it was rebuilt between 1993 and 2005.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
@@ -1479,7 +1378,7 @@
     "photoSpot": true,
     "wikidata": "Q157229",
     "photo": {
-     "file": "episodes/dresden/photos/02.jpg",
+     "file": "episodes/dresden/photos/01.jpg",
      "title": "File:20120914210DR Dresden Neumarkt Frauenkirche von Süden.jpg",
      "artist": "Jörg Blobelt",
      "license": "CC BY-SA 4.0",
@@ -1492,7 +1391,7 @@
    },
    {
     "id": "Q25711",
-    "number": 3,
+    "number": 2,
     "kind": "sight",
     "name": "Brühl's Terrace",
     "localName": "Brühl's Terrace",
@@ -1515,7 +1414,7 @@
     "photoSpot": true,
     "wikidata": "Q25711",
     "photo": {
-     "file": "episodes/dresden/photos/03.jpg",
+     "file": "episodes/dresden/photos/02.jpg",
      "title": "File:DD-BrühlscheTerrasse.JPG",
      "artist": "Dr. Meierhofer from de wiki",
      "license": "CC BY-SA 3.0",
@@ -1528,7 +1427,7 @@
    },
    {
     "id": "Q513214",
-    "number": 4,
+    "number": 3,
     "kind": "sight",
     "name": "Procession of Princes",
     "localName": "Procession of Princes",
@@ -1551,7 +1450,7 @@
     "photoSpot": true,
     "wikidata": "Q513214",
     "photo": {
-     "file": "episodes/dresden/photos/04.jpg",
+     "file": "episodes/dresden/photos/03.jpg",
      "title": "File:Fürstenzug in der Augustusstraße in Dresden...IMG 7478OB1.JPG",
      "artist": "Kora27",
      "license": "CC BY-SA 4.0",
@@ -1564,7 +1463,7 @@
    },
    {
     "id": "Q167314",
-    "number": 5,
+    "number": 4,
     "kind": "sight",
     "name": "Dresden Castle",
     "localName": "Dresden Castle",
@@ -1587,7 +1486,7 @@
     "photoSpot": true,
     "wikidata": "Q167314",
     "photo": {
-     "file": "episodes/dresden/photos/05.jpg",
+     "file": "episodes/dresden/photos/04.jpg",
      "title": "File:DD-Schloss-gp.jpg",
      "artist": "User:Kolossos",
      "license": "CC BY-SA 3.0",
@@ -1600,7 +1499,7 @@
    },
    {
     "id": "Q155107",
-    "number": 6,
+    "number": 5,
     "kind": "sight",
     "name": "Zwinger",
     "localName": "Zwinger",
@@ -1623,7 +1522,7 @@
     "photoSpot": true,
     "wikidata": "Q155107",
     "photo": {
-     "file": "episodes/dresden/photos/06.jpg",
+     "file": "episodes/dresden/photos/05.jpg",
      "title": "File:Dresden Germany Zwinger-01.jpg",
      "artist": "CEphoto, Uwe Aranas",
      "license": "CC BY-SA 3.0",
@@ -1636,7 +1535,7 @@
    },
    {
     "id": "Q127097",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Semperoper",
     "localName": "Semperoper",
@@ -1659,7 +1558,7 @@
     "photoSpot": false,
     "wikidata": "Q127097",
     "photo": {
-     "file": "episodes/dresden/photos/07.jpg",
+     "file": "episodes/dresden/photos/06.jpg",
      "title": "File:Semperoper at night.jpg",
      "artist": "Sebastian Terfloth User:Sese_Ingolstadt",
      "license": "CC BY-SA 3.0",
@@ -1672,7 +1571,7 @@
    },
    {
     "id": "Q558537",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "Golden Rider",
     "localName": "Golden Rider",
@@ -1693,7 +1592,18 @@
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q558537"
+    "wikidata": "Q558537",
+    "photo": {
+     "file": "episodes/dresden/photos/07.jpg",
+     "title": "File:Dresden Germany Golden-Rider-01.jpg",
+     "artist": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dresden_Germany_Golden-Rider-01.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 853
+    }
    }
   ],
   "legs": [
@@ -1878,69 +1788,28 @@
       51.0476
      ],
      [
-      13.73865,
-      51.047871
+      13.739254,
+      51.047604
      ],
      [
-      13.738724,
-      51.048404
+      13.739311,
+      51.04785
      ],
      [
-      13.7386,
-      51.048415
+      13.739402,
+      51.048213
      ],
      [
-      13.738635,
-      51.048589
+      13.739431,
+      51.048339
      ],
      [
-      13.738671,
-      51.048817
+      13.73963,
+      51.048432
      ],
      [
-      13.738695,
-      51.049073
-     ],
-     [
-      13.738844,
-      51.04902
-     ],
-     [
-      13.739233,
-      51.04898
-     ],
-     [
-      13.739222,
-      51.048937
-     ],
-     [
-      13.73936,
-      51.04878
-     ]
-    ],
-    "distanceM": 1302,
-    "durationS": 937.4,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 1,
-    "to": 2,
-    "coords": [
-     [
-      13.73936,
-      51.04878
-     ],
-     [
-      13.739222,
-      51.048937
-     ],
-     [
-      13.739233,
-      51.04898
-     ],
-     [
-      13.73966,
-      51.048925
+      13.739836,
+      51.048699
      ],
      [
       13.73988,
@@ -2039,13 +1908,13 @@
       51.05188
      ]
     ],
-    "distanceM": 459.9,
-    "durationS": 331.1,
+    "distanceM": 1675.9,
+    "durationS": 1206.7,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 2,
-    "to": 3,
+    "from": 1,
+    "to": 2,
     "coords": [
      [
       13.74157,
@@ -2121,8 +1990,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 3,
-    "to": 4,
+    "from": 2,
+    "to": 3,
     "coords": [
      [
       13.74019,
@@ -2166,8 +2035,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 4,
-    "to": 5,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
       13.73918,
@@ -2271,8 +2140,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 5,
-    "to": 6,
+    "from": 4,
+    "to": 5,
     "coords": [
      [
       13.73692,
@@ -2404,8 +2273,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       13.73389,
@@ -2501,8 +2370,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       13.73517,
@@ -2705,46 +2574,7 @@
     "cuisine": "german",
     "website": "https://www.augustusgarten.de",
     "osmUrl": "https://www.openstreetmap.org/way/232769145",
-    "nearStop": "Procession of Princes"
-   },
-   {
-    "name": "Bierhaus Dampfschiff",
-    "coord": [
-     13.7411519,
-     51.0530905
-    ],
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "openingHours": "Mo-Su 12:00-22:00",
-    "website": "http://www.restaurants-muenzgasse.de/",
-    "osmUrl": "https://www.openstreetmap.org/node/1404812528",
-    "nearStop": "Procession of Princes"
-   },
-   {
-    "name": "Kutscherschänke",
-    "coord": [
-     13.741449,
-     51.0530636
-    ],
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "openingHours": "Mo-Su,PH 10:00-24:00",
-    "website": "https://www.kutscherschaenke-dresden.de/",
-    "osmUrl": "https://www.openstreetmap.org/node/5552917614",
-    "nearStop": "Procession of Princes"
-   },
-   {
-    "name": "ALEX",
-    "coord": [
-     13.7372623,
-     51.0515037
-    ],
-    "amenity": "restaurant",
-    "cuisine": "regional;breakfast;bowl;tarte_flambee",
-    "openingHours": "Mo-Th 08:00-01:00, Fr,Sa 08:00-02:00, Su,PH 09:00-01:00",
-    "website": "https://www.dein-alex.de",
-    "osmUrl": "https://www.openstreetmap.org/node/1249591726",
-    "nearStop": "Procession of Princes"
+    "nearStop": "Dresden Castle"
    },
    {
     "name": "Paulaner's",
@@ -2757,110 +2587,137 @@
     "openingHours": "Mo-Su 12:00-22:00",
     "website": "http://cms.paulaners-dresden.de/opencms/opencms/paulaners/de/_header/ueber_uns/index.html",
     "osmUrl": "https://www.openstreetmap.org/node/1404812555",
-    "nearStop": "Procession of Princes"
+    "nearStop": "Dresden Castle"
+   },
+   {
+    "name": "Café Vestibül",
+    "coord": [
+     13.7359983,
+     51.0521135
+    ],
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "openingHours": "10:00-19:00",
+    "website": "https://www.kempinski.com/de/dresden/hotel-taschenbergpalais/restaurants/bar-and-cafe/cafe-vestibul/",
+    "osmUrl": "https://www.openstreetmap.org/node/2559452071",
+    "nearStop": "Dresden Castle"
+   },
+   {
+    "name": "ALEX",
+    "coord": [
+     13.7372623,
+     51.0515037
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional;breakfast;bowl;tarte_flambee",
+    "openingHours": "Mo-Th 08:00-01:00, Fr,Sa 08:00-02:00, Su,PH 09:00-01:00",
+    "website": "https://www.dein-alex.de",
+    "osmUrl": "https://www.openstreetmap.org/node/1249591726",
+    "nearStop": "Dresden Castle"
+   },
+   {
+    "name": "Wiener Feinbäcker Heberer",
+    "coord": [
+     13.7372279,
+     51.0513983
+    ],
+    "amenity": "cafe",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 08:00-18:00",
+    "website": "https://www.heberer.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1249591721",
+    "nearStop": "Dresden Castle"
    }
   ],
   "schedule": [
    {
     "time": "10:00",
     "kind": "walk",
-    "text": "Walk to Church of the Holy Cross (1302 m)",
-    "minutes": 16
+    "text": "Walk to Frauenkirche (1676 m)",
+    "minutes": 20
    },
    {
-    "time": "10:16",
-    "kind": "visit",
-    "text": "1. Church of the Holy Cross",
-    "minutes": 15
-   },
-   {
-    "time": "10:31",
-    "kind": "walk",
-    "text": "Walk to Frauenkirche (460 m)",
-    "minutes": 6
-   },
-   {
-    "time": "10:37",
+    "time": "10:20",
     "kind": "photo",
-    "text": "2. Frauenkirche – photo stop",
+    "text": "1. Frauenkirche – photo stop",
     "minutes": 15
    },
    {
-    "time": "10:52",
+    "time": "10:35",
     "kind": "walk",
     "text": "Walk to Brühl's Terrace (293 m)",
     "minutes": 4
    },
    {
-    "time": "10:56",
+    "time": "10:39",
     "kind": "photo",
-    "text": "3. Brühl's Terrace – photo stop",
+    "text": "2. Brühl's Terrace – photo stop",
     "minutes": 10
    },
    {
-    "time": "11:06",
+    "time": "10:49",
     "kind": "walk",
     "text": "Walk to Procession of Princes (141 m)",
     "minutes": 2
    },
    {
-    "time": "11:08",
+    "time": "10:51",
     "kind": "photo",
-    "text": "4. Procession of Princes – photo stop",
+    "text": "3. Procession of Princes – photo stop",
     "minutes": 15
    },
    {
-    "time": "11:23",
+    "time": "11:06",
     "kind": "walk",
     "text": "Walk to Dresden Castle (270 m)",
     "minutes": 3
    },
    {
-    "time": "11:26",
+    "time": "11:09",
     "kind": "photo",
-    "text": "5. Dresden Castle – photo stop",
+    "text": "4. Dresden Castle – photo stop",
     "minutes": 60
    },
    {
-    "time": "12:26",
-    "kind": "food",
-    "text": "Optional lunch: Augustus Garten (german)",
-    "minutes": 60
-   },
-   {
-    "time": "13:26",
+    "time": "12:09",
     "kind": "walk",
     "text": "Walk to Zwinger (491 m)",
     "minutes": 6
    },
    {
-    "time": "13:32",
+    "time": "12:15",
     "kind": "photo",
-    "text": "6. Zwinger – photo stop",
+    "text": "5. Zwinger – photo stop",
     "minutes": 60
    },
    {
-    "time": "14:32",
+    "time": "13:15",
+    "kind": "food",
+    "text": "Optional lunch: Augustus Garten (german)",
+    "minutes": 60
+   },
+   {
+    "time": "14:15",
     "kind": "walk",
     "text": "Walk to Semperoper (203 m)",
     "minutes": 2
    },
    {
-    "time": "14:34",
+    "time": "14:17",
     "kind": "visit",
-    "text": "7. Semperoper",
+    "text": "6. Semperoper",
     "minutes": 15
    },
    {
-    "time": "14:49",
+    "time": "14:32",
     "kind": "walk",
     "text": "Walk to Golden Rider (876 m)",
     "minutes": 11
    },
    {
-    "time": "15:00",
+    "time": "14:43",
     "kind": "visit",
-    "text": "8. Golden Rider",
+    "text": "7. Golden Rider",
     "minutes": 15
    }
   ],
@@ -2876,18 +2733,8 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Kreuzkirche (Dresden)",
-    "url": "https://de.wikipedia.org/wiki/Kreuzkirche_(Dresden)",
-    "retrieved": "2026-12-24"
-   },
-   {
     "label": "Wikipedia (de): Frauenkirche (Dresden)",
     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Dresden)",
-    "retrieved": "2026-12-24"
-   },
-   {
-    "label": "Wikipedia (de): Brühlsche Terrasse",
-    "url": "https://de.wikipedia.org/wiki/Br%C3%BChlsche_Terrasse",
     "retrieved": "2026-12-24"
    },
    {
@@ -2896,8 +2743,8 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Residenzschloss Dresden",
-    "url": "https://de.wikipedia.org/wiki/Residenzschloss_Dresden",
+    "label": "Wikipedia (de): Zwinger (Dresden)",
+    "url": "https://de.wikipedia.org/wiki/Zwinger_(Dresden)",
     "retrieved": "2026-12-24"
    },
    {
@@ -2906,8 +2753,13 @@
     "retrieved": "2026-12-24"
    },
    {
-    "label": "Wikipedia (de): Zwinger (Dresden)",
-    "url": "https://de.wikipedia.org/wiki/Zwinger_(Dresden)",
+    "label": "Wikipedia (de): Residenzschloss Dresden",
+    "url": "https://de.wikipedia.org/wiki/Residenzschloss_Dresden",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Brühlsche Terrasse",
+    "url": "https://de.wikipedia.org/wiki/Br%C3%BChlsche_Terrasse",
     "retrieved": "2026-12-24"
    },
    {
@@ -2916,9 +2768,7 @@
     "retrieved": "2026-12-24"
    }
   ],
-  "warnings": [
-   "No freely licensed photo found for \"Golden Rider\" – card shows no photo."
-  ],
+  "warnings": [],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }

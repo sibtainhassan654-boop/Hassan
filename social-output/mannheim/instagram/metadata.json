@@ -1,0 +1,43 @@
+{
+ "episode": "mannheim",
+ "platform": "instagram",
+ "video": "mannheim-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Imagine having lectures in this palace.",
+ "cta": "Send this to someone studying in a concrete block.",
+ "pinned": "Best-looking university in Germany: is it this one?",
+ "keywords": [
+  "Mannheim walking route",
+  "one day in Mannheim",
+  "things to do in Mannheim",
+  "Mannheim old town",
+  "Mannheim day trip"
+ ],
+ "slot": {
+  "date": "2027-02-09",
+  "time": "18:00"
+ },
+ "title": "Mannheim turned its palace into a university.",
+ "hashtags": [
+  "#mannheim",
+  "#visitmannheim",
+  "#kurpfalz",
+  "#citytrip",
+  "#germanytravel"
+ ],
+ "caption": "Mannheim turned its palace into a university.\n\nElectors once lived here. Now it is students, books and deadlines.\n\n1. Kunsthalle Mannheim\n2. Water Tower\n3. Paradeplatz\n4. Zeughaus\n5. Jesuit Church\n6. Mannheim Palace\n\n6 stops · 3.2 km on foot · 38 min walking · 5 h 23 min with visits\n\nSend this to someone studying in a concrete block.\n\nCheck opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: Simsalabimbam, Hubert Berberich (HubiB) (CC BY-SA 3.0); Oberlausitzerin64 (CC BY-SA 4.0); Hubert Berberich (HubiB) (CC BY 3.0); R. Stricker (Attribution). Map © OpenStreetMap contributors.\n\n#mannheim #visitmannheim #kurpfalz #citytrip #germanytravel",
+ "description": "Reel. Alt text: walking route through Mannheim on a dark map, starting at the railway station, with real photos of Kunsthalle Mannheim, Water Tower, Paradeplatz and 3 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

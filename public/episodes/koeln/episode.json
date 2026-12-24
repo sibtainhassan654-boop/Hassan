@@ -13,7 +13,7 @@
  "bbox": [
   6.946593,
   50.93464,
-  6.962002,
+  6.96556,
   50.942805
  ],
  "tilesPath": "episodes/koeln/tiles",
@@ -109,8 +109,45 @@
    }
   },
   {
-   "id": "Q564520",
+   "id": "Q696762",
    "number": 3,
+   "kind": "sight",
+   "name": "Hohenzollern Bridge",
+   "localName": "Hohenzollern Bridge",
+   "coord": [
+    6.96556,
+    50.94139
+   ],
+   "category": "Railway bridge over the Rhine",
+   "fact": "Germany's busiest railway bridge, with 1,500 trains a day. Walkways run along both sides of the tracks.",
+   "factSource": {
+    "label": "Wikipedia (de): Hohenzollernbrücke (Köln)",
+    "url": "https://de.wikipedia.org/wiki/Hohenzollernbr%C3%BCcke_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "About 1,500 trains cross this bridge every day.",
+   "visitMinutes": 5,
+   "entry": {
+    "status": "free",
+    "note": "Public outdoor space"
+   },
+   "photoSpot": true,
+   "wikidata": "Q696762",
+   "photo": {
+    "file": "episodes/koeln/photos/03.jpg",
+    "title": "File:Cologne Cathedral and Hohenzollern Bridge at blue hour.jpg",
+    "artist": "Sandeepdattaraju",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_and_Hohenzollern_Bridge_at_blue_hour.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 853
+   }
+  },
+  {
+   "id": "Q564520",
+   "number": 4,
    "kind": "sight",
    "name": "Great St. Martin",
    "localName": "Great St. Martin",
@@ -133,7 +170,7 @@
    "photoSpot": true,
    "wikidata": "Q564520",
    "photo": {
-    "file": "episodes/koeln/photos/03.jpg",
+    "file": "episodes/koeln/photos/04.jpg",
     "title": "File:Fischmarkt.jpg",
     "artist": "Thomas Robbin",
     "license": "CC BY-SA 3.0",
@@ -142,42 +179,6 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 981
-   }
-  },
-  {
-   "id": "Q438083",
-   "number": 4,
-   "kind": "sight",
-   "name": "Alter Markt",
-   "localName": "Alter Markt",
-   "coord": [
-    6.96002,
-    50.93858
-   ],
-   "category": "Old town square",
-   "fact": "A square full of history in the northern part of Cologne's old town.",
-   "factSource": {
-    "label": "Wikipedia (de): Alter Markt (Köln)",
-    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(K%C3%B6ln)",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "This historic square is right in the old town.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q438083",
-   "photo": {
-    "file": "episodes/koeln/photos/04.jpg",
-    "title": "File:Alter Markt, Köln-7847.jpg",
-    "artist": "Raimond Spekking",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alter_Markt,_K%C3%B6ln-7847.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 835
    }
   },
   {
@@ -217,45 +218,8 @@
    }
   },
   {
-   "id": "Q153450",
-   "number": 6,
-   "kind": "sight",
-   "name": "Gürzenich",
-   "localName": "Gürzenich",
-   "coord": [
-    6.95846,
-    50.93667
-   ],
-   "category": "Festival hall",
-   "fact": "A festival hall built in the 15th century, named after the patrician family who owned the land.",
-   "factSource": {
-    "label": "Wikipedia (de): Gürzenich",
-    "url": "https://de.wikipedia.org/wiki/G%C3%BCrzenich",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "This festival hall was built in the 1400s.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q153450",
-   "photo": {
-    "file": "episodes/koeln/photos/06.jpg",
-    "title": "File:Gürzenich (9096-98).jpg",
-    "artist": "Raimond Spekking",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%BCrzenich_(9096-98).jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 1920,
-    "focusY": 40
-   }
-  },
-  {
    "id": "Q598352",
-   "number": 7,
+   "number": 6,
    "kind": "sight",
    "name": "St. Mary's in the Capitol",
    "localName": "St. Mary's in the Capitol",
@@ -278,7 +242,7 @@
    "photoSpot": false,
    "wikidata": "Q598352",
    "photo": {
-    "file": "episodes/koeln/photos/07.jpg",
+    "file": "episodes/koeln/photos/06.jpg",
     "title": "File:Köln, St. Maria im Kapitol (Außenansicht) (6).jpg",
     "artist": "Cmcmcm1",
     "license": "CC BY-SA 4.0",
@@ -291,7 +255,7 @@
   },
   {
    "id": "Q2179667",
-   "number": 8,
+   "number": 7,
    "kind": "sight",
    "name": "Roman Tower",
    "localName": "Roman Tower",
@@ -314,7 +278,7 @@
    "photoSpot": false,
    "wikidata": "Q2179667",
    "photo": {
-    "file": "episodes/koeln/photos/08.jpg",
+    "file": "episodes/koeln/photos/07.jpg",
     "title": "File:Roemerturm Koeln2007.jpg",
     "artist": "VollwertBIT",
     "license": "CC BY-SA 2.5",
@@ -562,6 +526,99 @@
      50.940889
     ],
     [
+     6.961279,
+     50.941184
+    ],
+    [
+     6.961228,
+     50.941191
+    ],
+    [
+     6.961176,
+     50.941198
+    ],
+    [
+     6.961178,
+     50.941261
+    ],
+    [
+     6.962406,
+     50.941271
+    ],
+    [
+     6.962407,
+     50.941299
+    ],
+    [
+     6.962744,
+     50.941299
+    ],
+    [
+     6.962744,
+     50.941288
+    ],
+    [
+     6.965558,
+     50.941273
+    ],
+    [
+     6.96556,
+     50.94139
+    ]
+   ],
+   "distanceM": 443.9,
+   "durationS": 319.6,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     6.96556,
+     50.94139
+    ],
+    [
+     6.965558,
+     50.941273
+    ],
+    [
+     6.962744,
+     50.941288
+    ],
+    [
+     6.962744,
+     50.941299
+    ],
+    [
+     6.962407,
+     50.941299
+    ],
+    [
+     6.962406,
+     50.941271
+    ],
+    [
+     6.961178,
+     50.941261
+    ],
+    [
+     6.961176,
+     50.941198
+    ],
+    [
+     6.961228,
+     50.941191
+    ],
+    [
+     6.961279,
+     50.941184
+    ],
+    [
+     6.961289,
+     50.940889
+    ],
+    [
      6.961324,
      50.940889
     ],
@@ -670,13 +727,13 @@
      50.93861
     ]
    ],
-   "distanceM": 394.9,
-   "durationS": 284.3,
+   "distanceM": 667.9,
+   "durationS": 480.9,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 3,
-   "to": 4,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      6.96167,
@@ -719,35 +776,6 @@
      50.938465
     ],
     [
-     6.960194,
-     50.938588
-    ],
-    [
-     6.96002,
-     50.93858
-    ]
-   ],
-   "distanceM": 131.9,
-   "durationS": 95,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "coords": [
-    [
-     6.96002,
-     50.93858
-    ],
-    [
-     6.960194,
-     50.938588
-    ],
-    [
-     6.960209,
-     50.938465
-    ],
-    [
      6.959773,
      50.938438
     ],
@@ -784,8 +812,8 @@
      50.93798
     ]
    ],
-   "distanceM": 89.2,
-   "durationS": 64.2,
+   "distanceM": 193.7,
+   "durationS": 139.5,
    "provider": "openrouteservice (foot-walking)"
   },
   {
@@ -875,35 +903,6 @@
     [
      6.95913,
      50.936639
-    ],
-    [
-     6.958898,
-     50.936625
-    ],
-    [
-     6.958896,
-     50.936676
-    ],
-    [
-     6.95846,
-     50.93667
-    ]
-   ],
-   "distanceM": 270,
-   "durationS": 194.4,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 6,
-   "to": 7,
-   "coords": [
-    [
-     6.95846,
-     50.93667
-    ],
-    [
-     6.958896,
-     50.936676
     ],
     [
      6.958898,
@@ -1074,13 +1073,13 @@
      50.93464
     ]
    ],
-   "distanceM": 321.3,
-   "durationS": 231.3,
+   "distanceM": 579.5,
+   "durationS": 417.3,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 7,
-   "to": 8,
+   "from": 6,
+   "to": 7,
    "coords": [
     [
      6.95861,
@@ -1405,23 +1404,23 @@
   }
  ],
  "totals": {
-  "stops": 8,
-  "distanceM": 3185.6,
-  "walkMinutes": 38,
-  "visitMinutes": 160,
-  "tripMinutes": 258,
+  "stops": 7,
+  "distanceM": 3863.3,
+  "walkMinutes": 46,
+  "visitMinutes": 135,
+  "tripMinutes": 241,
   "entryFeesEur": 0,
-  "unverifiedFees": 8,
+  "unverifiedFees": 6,
   "foodEstimateEur": [
    20,
    35
   ]
  },
  "strings": {
-  "hook": "There is a Roman tower in the middle of Cologne.",
+  "hook": "There is a Roman tower in the middle of Cologne, Germany.",
   "title": "Walking Route",
   "subtitle": "",
-  "cta": "Save this itinerary for your next Germany trip.",
+  "cta": "Would you start at the cathedral, or keep it for the end?",
   "start": "Start",
   "stop": "Stop",
   "walked": "Walked",
@@ -1440,13 +1439,14 @@
   "routeOverview": "The complete route",
   "day": "Day",
   "feesNote": "Only verified entry fees.",
-  "foodNote": "Food: rough estimate."
+  "foodNote": "Food: rough estimate.",
+  "overview": "Roman stones, Gothic towers, Picasso: that is the whole route."
  },
  "attribution": {
   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
   "routing": "Routes: openrouteservice",
   "photos": "Photos: Wikimedia Commons"
  },
- "targetSeconds": 75,
- "generatedAt": "2026-12-24T16:13:35.198Z"
+ "targetSeconds": 69,
+ "generatedAt": "2026-12-24T22:05:05.659Z"
 }

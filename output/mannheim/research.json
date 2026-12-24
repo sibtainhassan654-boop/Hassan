@@ -1131,7 +1131,104 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 63,
-  "generatedAt": "2026-12-24T22:00:03.825Z"
+  "generatedAt": "2026-12-24T21:22:34.717Z",
+  "speech": {
+   "hook": 3.865063,
+   "start": 2.938125,
+   "overview": 4.590688,
+   "stats": 6.721542,
+   "cta": 4.283313,
+   "heads": [
+    4.259229,
+    4.396438,
+    3.999375,
+    3.898417,
+    3.863438,
+    4.581063
+   ],
+   "facts": [
+    4.204,
+    2.780938,
+    2.645833,
+    2.306375,
+    5.399188,
+    2.822604
+   ]
+  },
+  "narration": {
+   "file": "episodes/mannheim/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "This palace in Mannheim, Germany, is a university now."
+    },
+    {
+     "startFrame": 141,
+     "text": "We start at Mannheim's main railway station."
+    },
+    {
+     "startFrame": 247,
+     "text": "Stop 1: Kunsthalle Mannheim, 9 minutes on foot."
+    },
+    {
+     "startFrame": 384,
+     "text": "Inside are works from Manet to Francis Bacon."
+    },
+    {
+     "startFrame": 528,
+     "text": "Stop 2: Water Tower, 3 minutes on foot."
+    },
+    {
+     "startFrame": 669,
+     "text": "This water tower is the city's landmark."
+    },
+    {
+     "startFrame": 770,
+     "text": "Stop 3: Paradeplatz, 10 minutes on foot."
+    },
+    {
+     "startFrame": 899,
+     "text": "The electors once paraded their troops here."
+    },
+    {
+     "startFrame": 999,
+     "text": "Stop 4: Zeughaus, 7 minutes on foot."
+    },
+    {
+     "startFrame": 1126,
+     "text": "The old armoury is now a museum."
+    },
+    {
+     "startFrame": 1227,
+     "text": "Stop 5: Jesuit Church, 3 minutes on foot."
+    },
+    {
+     "startFrame": 1352,
+     "text": "A famous art historian called it the region's most important Baroque church."
+    },
+    {
+     "startFrame": 1531,
+     "text": "Stop 6: Mannheim Palace, 7 minutes on foot."
+    },
+    {
+     "startFrame": 1677,
+     "text": "The Electors of the Palatinate once lived here."
+    },
+    {
+     "startFrame": 1782,
+     "text": "A water tower, modern art and a palace full of students."
+    },
+    {
+     "startFrame": 1940,
+     "text": "6 stops, 3.2 km on foot, 5 h 23 min in total."
+    },
+    {
+     "startFrame": 2162,
+     "text": "Stuttgart is up next, with a food hall that opened in 1914."
+    }
+   ]
+  }
  },
  "research": {
   "place": {

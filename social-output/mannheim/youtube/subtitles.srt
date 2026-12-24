@@ -1,0 +1,67 @@
+1
+00:00:00,500 --> 00:00:04,365
+This palace in Mannheim, Germany, is a university now.
+
+2
+00:00:04,715 --> 00:00:07,653
+We start at Mannheim's main railway station.
+
+3
+00:00:08,217 --> 00:00:12,476
+Stop 1: Kunsthalle Mannheim, 9 minutes on foot.
+
+4
+00:00:12,800 --> 00:00:17,004
+Inside are works from Manet to Francis Bacon.
+
+5
+00:00:17,583 --> 00:00:21,980
+Stop 2: Water Tower, 3 minutes on foot.
+
+6
+00:00:22,300 --> 00:00:25,081
+This water tower is the city's landmark.
+
+7
+00:00:25,650 --> 00:00:29,649
+Stop 3: Paradeplatz, 10 minutes on foot.
+
+8
+00:00:29,967 --> 00:00:32,612
+The electors once paraded their troops here.
+
+9
+00:00:33,317 --> 00:00:37,215
+Stop 4: Zeughaus, 7 minutes on foot.
+
+10
+00:00:37,533 --> 00:00:39,840
+The old armoury is now a museum.
+
+11
+00:00:40,883 --> 00:00:44,747
+Stop 5: Jesuit Church, 3 minutes on foot.
+
+12
+00:00:45,067 --> 00:00:50,466
+A famous art historian called it the region's most important Baroque church.
+
+13
+00:00:51,017 --> 00:00:55,598
+Stop 6: Mannheim Palace, 7 minutes on foot.
+
+14
+00:00:55,900 --> 00:00:58,723
+The Electors of the Palatinate once lived here.
+
+15
+00:00:59,383 --> 00:01:03,974
+A water tower, modern art and a palace full of students.
+
+16
+00:01:04,650 --> 00:01:11,372
+6 stops, 3.2 km on foot, 5 h 23 min in total.
+
+17
+00:01:12,050 --> 00:01:16,333
+Stuttgart is up next, with a food hall that opened in 1914.

@@ -1,0 +1,39 @@
+{
+ "episode": "mannheim",
+ "platform": "tiktok",
+ "video": "mannheim-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This water tower is a city’s landmark.",
+ "cta": "Rate it from 1 to 10.",
+ "pinned": "I gave it an 8. You?",
+ "keywords": [
+  "Mannheim walking route",
+  "one day in Mannheim",
+  "things to do in Mannheim",
+  "Mannheim old town",
+  "Mannheim day trip"
+ ],
+ "slot": {
+  "date": "2027-02-13",
+  "time": "17:00"
+ },
+ "title": "Mannheim’s landmark is a water tower.",
+ "hashtags": [
+  "#mannheim",
+  "#germanytravel",
+  "#citytrip",
+  "#daytrip"
+ ],
+ "caption": "Mannheim’s landmark is a water tower. And somehow it works. Judge for yourself.\nRate it from 1 to 10.\n3.2 km, 6 stops, from the station.\nPhotos: Simsalabimbam, Hubert Berberich (HubiB) (CC BY-SA 3.0); Oberlausitzerin64 (CC BY-SA 4.0); Hubert Berberich (HubiB) (CC BY 3.0); R. Stricker (Attribution), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#mannheim #germanytravel #citytrip #daytrip",
+ "description": "Search phrases to say, show or type: Mannheim walking route | one day in Mannheim | things to do in Mannheim | Mannheim old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}
