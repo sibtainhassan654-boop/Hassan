@@ -1,6 +1,6 @@
 # Sources & attribution – Heidelberg
 
-Generated 2026-12-24T13:39:46.804Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T13:43:25.086Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).

@@ -90,14 +90,18 @@ export async function renderEpisode(opts: {
   } else {
     args.push('-c', 'copy');
   }
-  args.push('-movflags', '+faststart', opts.outFile);
+  // Built inside the work folder, so the output folder only ever holds finished videos
+  let done = `${workDir}/joined.mp4`;
+  args.push('-movflags', '+faststart', done);
   execFileSync('ffmpeg', args);
-  // Keep the deliverable under GitHub's 100 MB file limit (e.g. when reusing older high-bitrate chunks)
-  if (statSync(opts.outFile).size > 95e6) {
-    const tmp = opts.outFile.replace(/\.mp4$/, '.small.mp4');
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', opts.outFile, '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', tmp]);
-    renameSync(tmp, opts.outFile);
+  // Keep the deliverable under GitHub's 100 MB file limit
+  if (statSync(done).size > 95e6) {
+    const small = `${workDir}/small.mp4`;
+    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', done, '-c:v', 'libx264', '-preset', 'slow', '-crf', '21', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', small]);
+    rmSync(done);
+    done = small;
   }
+  renameSync(done, opts.outFile);
   return total;
 }
 
