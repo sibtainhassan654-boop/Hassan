@@ -121,7 +121,9 @@ const distM = (a: [number, number], b: [number, number]) => {
   return Math.sqrt(x * x + y * y) * 6371000;
 };
 /** Photos whose geotag puts the camera far from the sight show something else (wrong town, a replica …). */
-const nearSight = (i: CommonsInfo, coord: [number, number]) => !i.gps || distM(i.gps, coord) <= 800;
+const nearSight = (i: CommonsInfo, coord: [number, number], maxM = 800) => !i.gps || distM(i.gps, coord) <= maxM;
+/** Hand-picked photos may be taken from further away, e.g. a cathedral seen from the other river bank. */
+const OVERRIDE_MAX_M = 1500;
 /** Exterior views read best on a small card. */
 const EXTERIOR = /außen|aussen|exterior|fassade|façade|facade|front|ansicht|view|von (nord|süd|ost|west|n|s|o|w)|panorama|skyline/i;
 
@@ -145,7 +147,7 @@ export async function choosePhoto(opts: {
     const m = title.replace(/\.[a-z]+$/i, '').match(/\bin ((?:Sankt |St\. |Bad )?[A-ZÄÖÜ][\wäöüß-]+)/);
     return m ? !okPlaces.some((p) => fold(m[1]).includes(p.slice(0, 6)) || p.includes(fold(m[1]).slice(0, 6))) : false;
   };
-  const tryList = async (titles: string[], filterName: boolean) => {
+  const tryList = async (titles: string[], filterName: boolean, maxM?: number) => {
     if (!titles.length) return null;
     const infos = (await imageInfo(titles)).filter((i) => {
       if (!usable(i)) return false;
@@ -153,7 +155,7 @@ export async function choosePhoto(opts: {
         console.warn(`  photo rejected (title names another place): ${i.title}`);
         return false;
       }
-      if (!nearSight(i, opts.coord)) {
+      if (!nearSight(i, opts.coord, maxM)) {
         console.warn(`  photo rejected (geotag ${Math.round(distM(i.gps!, opts.coord))} m from the sight): ${i.title}`);
         return false;
       }
@@ -167,7 +169,7 @@ export async function choosePhoto(opts: {
     return cand[0] ?? null;
   };
   if (opts.override) {
-    const r = await tryList([opts.override], false);
+    const r = await tryList([opts.override], false, OVERRIDE_MAX_M);
     if (r) return r;
     console.warn(`  override photo ${opts.override} rejected (licence/size/type)`);
   }
