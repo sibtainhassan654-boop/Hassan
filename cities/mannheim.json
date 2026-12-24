@@ -8,7 +8,7 @@
   "Q574723",
   "Q538329",
   "Q196957",
-  "Q33100732",
+  "Q1087367",
   "Q1781768",
   "Q2051338",
   "Q1890718",
@@ -81,27 +81,27 @@
    },
    "photo": "File:Zeughaus Mannheim 2011-11-20.jpg"
   },
-  "Q33100732": {
-   "name": "Old Town Hall",
-   "category": "Baroque twin building",
-   "kind": "townhall",
-   "fact": "Built in the early 18th century as a pair with St. Sebastian's Church, with one bell tower between them.",
+  "Q1087367": {
+   "name": "Christ Church",
+   "category": "Neo-Baroque church · 1911",
+   "kind": "church",
+   "fact": "A Protestant church built between 1907 and 1911. It survived the war with little damage and is almost entirely original.",
    "factSource": {
-    "label": "Wikipedia (de): Altes Rathaus (Mannheim)",
-    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Mannheim)",
+    "label": "Wikipedia (de): Christuskirche (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Christuskirche_(Mannheim)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "The town hall and a church share one bell tower.",
+   "spokenFact": "This church survived the war almost untouched.",
    "coord": [
-    8.46714,
-    49.48914
+    8.4807,
+    49.48465
    ],
    "coordSource": {
-    "label": "Wikipedia (de): Altes Rathaus (Mannheim)",
-    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Mannheim)",
+    "label": "Wikipedia (de): Christuskirche (Mannheim)",
+    "url": "https://de.wikipedia.org/wiki/Christuskirche_(Mannheim)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Joseph Maximilian Kolb Mannheim 1840.jpg"
+   "photo": "File:Christuskirche Mannheim 092024.jpg"
   },
   "Q1781768": {
    "name": "Concordia Church",

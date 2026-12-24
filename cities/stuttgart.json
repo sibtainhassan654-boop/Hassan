@@ -1,0 +1,197 @@
+{
+ "displayName": "Stuttgart",
+ "region": "Baden-Württemberg · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q14917275",
+  "Q17128255",
+  "Q695076",
+  "Q242067",
+  "Q317398",
+  "Q871198",
+  "Q384841",
+  "Q1901036"
+ ],
+ "stops": {
+  "Q14917275": {
+   "name": "Staatsgalerie",
+   "category": "Major art museum",
+   "kind": "museum",
+   "fact": "One of the most important art collections in Germany. Its first building opened in 1843.",
+   "factSource": {
+    "label": "Wikipedia (de): Staatsgalerie Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Staatsgalerie_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of Germany's most important art collections.",
+   "coord": [
+    9.18688,
+    48.78023
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Staatsgalerie Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Staatsgalerie_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Alte Staatsgalerie Stuttgart 2013 02.jpg"
+  },
+  "Q17128255": {
+   "name": "State Theatre",
+   "category": "Opera and ballet",
+   "kind": "attraction",
+   "fact": "Home of the Stuttgart State Opera and the Stuttgart Ballet, in a theatre built from 1909 to 1912.",
+   "factSource": {
+    "label": "Wikipedia (de): Württembergische Staatstheater Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/W%C3%BCrttembergische_Staatstheater_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the home of the Stuttgart Ballet.",
+   "coord": [
+    9.185,
+    48.78028
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Württembergische Staatstheater Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/W%C3%BCrttembergische_Staatstheater_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Stuttgart Staatsoper.jpg"
+  },
+  "Q695076": {
+   "name": "New Palace",
+   "category": "Baroque palace · 1807",
+   "kind": "castle",
+   "fact": "The former residence of the dukes and kings of Württemberg, begun in 1746 and completed in 1807.",
+   "factSource": {
+    "label": "Wikipedia (de): Neues Schloss Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The kings of Württemberg once lived here.",
+   "coord": [
+    9.18194,
+    48.77806
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Neues Schloss Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Neues_Schloss_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Neues Schloss Schlossplatz Stuttgart 2015 03.jpg",
+   "photoSpot": true
+  },
+  "Q242067": {
+   "name": "Schlossplatz",
+   "category": "Largest central square",
+   "kind": "attraction",
+   "fact": "The largest square in the centre of Stuttgart, in front of the New Palace.",
+   "factSource": {
+    "label": "Wikipedia (de): Schlossplatz (Stuttgart)",
+    "url": "https://de.wikipedia.org/wiki/Schlossplatz_(Stuttgart)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the largest square in the city centre.",
+   "coord": [
+    9.17991,
+    48.77855
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schlossplatz (Stuttgart)",
+    "url": "https://de.wikipedia.org/wiki/Schlossplatz_(Stuttgart)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 02.jpg",
+   "photoSpot": true
+  },
+  "Q317398": {
+   "name": "Kunstmuseum",
+   "category": "Art museum · 2005",
+   "kind": "museum",
+   "fact": "An art museum opened in March 2005, with works from the 19th century to the present.",
+   "factSource": {
+    "label": "Wikipedia (de): Kunstmuseum Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Kunstmuseum_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This art museum opened in 2005.",
+   "coord": [
+    9.17775,
+    48.77827
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Kunstmuseum Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Kunstmuseum_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Kunstmuseum Stuttgart 2013 01.jpg"
+  },
+  "Q871198": {
+   "name": "Schillerplatz",
+   "category": "Square of the poet Schiller",
+   "kind": "attraction",
+   "fact": "A square named after the poet Friedrich Schiller. His monument has stood in the middle since 1839.",
+   "factSource": {
+    "label": "Wikipedia (de): Schillerplatz (Stuttgart)",
+    "url": "https://de.wikipedia.org/wiki/Schillerplatz_(Stuttgart)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The poet Schiller has stood here since 1839.",
+   "coord": [
+    9.17847,
+    48.77716
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schillerplatz (Stuttgart)",
+    "url": "https://de.wikipedia.org/wiki/Schillerplatz_(Stuttgart)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Schillerplatz und Stiftskirche Stuttgart 2013 Panorama.jpg"
+  },
+  "Q384841": {
+   "name": "Old Castle",
+   "category": "Former moated castle",
+   "kind": "castle",
+   "fact": "A moated castle from its beginnings around 1200 until the 18th century.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Schloss Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Altes_Schloss_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This was once a castle surrounded by water.",
+   "coord": [
+    9.17917,
+    48.77722
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Altes Schloss Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Altes_Schloss_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Aerial image of the Old Castle Stuttgart (view from the east).jpg"
+  },
+  "Q1901036": {
+   "name": "Market Hall",
+   "category": "Food hall since 1914",
+   "kind": "attraction",
+   "fact": "A market hall opened in 1914. Today it is an upmarket food market.",
+   "factSource": {
+    "label": "Wikipedia (de): Markthalle Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Markthalle_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This food hall opened in 1914.",
+   "coord": [
+    9.17944,
+    48.77627
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Markthalle Stuttgart",
+    "url": "https://de.wikipedia.org/wiki/Markthalle_Stuttgart",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Stuttgart Markhalle.jpg"
+  }
+ }
+}

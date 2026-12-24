@@ -1,0 +1,197 @@
+{
+ "displayName": "Leipzig",
+ "region": "Saxony · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q694286",
+  "Q2308339",
+  "Q435606",
+  "Q439431",
+  "Q523117",
+  "Q170402",
+  "Q676338",
+  "Q471329"
+ ],
+ "stops": {
+  "Q694286": {
+   "name": "St. Nicholas Church",
+   "category": "Oldest church in the centre",
+   "kind": "church",
+   "fact": "The oldest and largest church in Leipzig's city centre.",
+   "factSource": {
+    "label": "Wikipedia (de): Nikolaikirche (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Nikolaikirche_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the oldest church in the city centre.",
+   "coord": [
+    12.37856,
+    51.34026
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Nikolaikirche (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Nikolaikirche_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Nicolaikirche Leipzig.jpg"
+  },
+  "Q2308339": {
+   "name": "Specks Hof",
+   "category": "Historic arcade",
+   "kind": "attraction",
+   "fact": "A trade-fair building with the oldest surviving shopping arcade in Leipzig.",
+   "factSource": {
+    "label": "Wikipedia (de): Specks Hof",
+    "url": "https://de.wikipedia.org/wiki/Specks_Hof",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Inside is the city's oldest surviving shopping arcade.",
+   "coord": [
+    12.3774,
+    51.34037
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Specks Hof",
+    "url": "https://de.wikipedia.org/wiki/Specks_Hof",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Leipzig - Nikolaistraße - Specks Hof 01 ies cropped.jpg"
+  },
+  "Q435606": {
+   "name": "Old Stock Exchange",
+   "category": "Baroque merchants' hall",
+   "kind": "attraction",
+   "fact": "Leipzig's oldest assembly building for merchants, and the oldest Baroque building in the city.",
+   "factSource": {
+    "label": "Wikipedia (de): Alte Handelsbörse (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Handelsb%C3%B6rse_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the oldest Baroque building in the city.",
+   "coord": [
+    12.37573,
+    51.34063
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alte Handelsbörse (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Alte_Handelsb%C3%B6rse_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:20090908220DR Leipzig Alte Handelsbörse am Naschmarkt.jpg"
+  },
+  "Q439431": {
+   "name": "Old Town Hall",
+   "category": "Renaissance town hall",
+   "kind": "townhall",
+   "fact": "It fills the east side of the market square and is regarded as one of Germany's most important Renaissance secular buildings.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of Germany's great Renaissance buildings.",
+   "coord": [
+    12.37538,
+    51.34031
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Altes Rathaus (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Old city hall of Leipzig (20).jpg",
+   "photoSpot": true
+  },
+  "Q523117": {
+   "name": "Auerbachs Keller",
+   "category": "Wine tavern since the 16th century",
+   "kind": "attraction",
+   "fact": "Leipzig's best-known restaurant became world famous through a scene in Goethe's Faust.",
+   "factSource": {
+    "label": "Wikipedia (de): Auerbachs Keller",
+    "url": "https://de.wikipedia.org/wiki/Auerbachs_Keller",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Goethe made this wine tavern world famous.",
+   "coord": [
+    12.37542,
+    51.33942
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Auerbachs Keller",
+    "url": "https://de.wikipedia.org/wiki/Auerbachs_Keller",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Schilder an Auerbachs Keller 2013.jpg"
+  },
+  "Q170402": {
+   "name": "St. Thomas Church",
+   "category": "Church of J. S. Bach",
+   "kind": "church",
+   "fact": "Known around the world as the place where Johann Sebastian Bach worked, and as the home of the St. Thomas Choir.",
+   "factSource": {
+    "label": "Wikipedia (de): Thomaskirche (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Thomaskirche_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Johann Sebastian Bach worked in this church.",
+   "coord": [
+    12.37259,
+    51.33929
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Thomaskirche (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Thomaskirche_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Saint Thomas church in Leipzig (18).jpg"
+  },
+  "Q676338": {
+   "name": "New Town Hall",
+   "category": "Town hall · 1905",
+   "kind": "townhall",
+   "fact": "Built between 1899 and 1905 to plans by Hugo Licht. It is the seat of the mayor and the city council.",
+   "factSource": {
+    "label": "Wikipedia (de): Neues Rathaus (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The mayor and the city council work here.",
+   "coord": [
+    12.3725,
+    51.33583
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Neues Rathaus (Leipzig)",
+    "url": "https://de.wikipedia.org/wiki/Neues_Rathaus_(Leipzig)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Neues Rathaus Leipzig 2011.jpg"
+  },
+  "Q471329": {
+   "name": "City-Hochhaus",
+   "category": "Leipzig's tallest building",
+   "kind": "attraction",
+   "fact": "A 34-storey tower and city landmark. At 142.5 metres it is the tallest building in Leipzig.",
+   "factSource": {
+    "label": "Wikipedia (de): City-Hochhaus Leipzig",
+    "url": "https://de.wikipedia.org/wiki/City-Hochhaus_Leipzig",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "At 142 metres, this is Leipzig's tallest building.",
+   "coord": [
+    12.37908,
+    51.33787
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): City-Hochhaus Leipzig",
+    "url": "https://de.wikipedia.org/wiki/City-Hochhaus_Leipzig",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Leipzig City-Hochhaus.jpg",
+   "photoSpot": true
+  }
+ }
+}

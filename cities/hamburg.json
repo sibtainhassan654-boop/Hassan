@@ -1,0 +1,198 @@
+{
+ "displayName": "Hamburg",
+ "region": "Free and Hanseatic City",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q564532",
+  "Q535443",
+  "Q3987",
+  "Q661881",
+  "Q673223",
+  "Q1183151",
+  "Q877252",
+  "Q674472"
+ ],
+ "stops": {
+  "Q564532": {
+   "name": "St. James's Church",
+   "category": "Medieval main church",
+   "kind": "church",
+   "fact": "The easternmost of Hamburg's five main churches, and one of the few medieval buildings left in the city centre.",
+   "factSource": {
+    "label": "Wikipedia (de): Hauptkirche Sankt Jacobi",
+    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Jacobi",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of the few medieval buildings left here.",
+   "coord": [
+    10.00056,
+    53.55028
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Hauptkirche Sankt Jacobi",
+    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Jacobi",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:St. Jacobi (Hamburg-Altstadt).11866.ajb.jpg"
+  },
+  "Q535443": {
+   "name": "St. Peter's Church",
+   "category": "Oldest main church",
+   "kind": "church",
+   "fact": "The oldest of Hamburg's five main churches. 544 steps lead up its tower to a height of 123 metres.",
+   "factSource": {
+    "label": "Wikipedia (de): Hauptkirche Sankt Petri",
+    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Petri",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "You can climb 544 steps up its tower.",
+   "coord": [
+    9.99639,
+    53.55028
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Hauptkirche Sankt Petri",
+    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Petri",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Projekt Heißluftballon - Highflyer -IMG-1418.jpg"
+  },
+  "Q3987": {
+   "name": "Hamburg City Hall",
+   "category": "Neo-Renaissance city hall",
+   "kind": "townhall",
+   "fact": "The seat of Hamburg's parliament and senate, built from 1886 to 1897. Its tower is 112 metres high.",
+   "factSource": {
+    "label": "Wikipedia (de): Hamburger Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Hamburger_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Hamburg's parliament and senate meet here.",
+   "coord": [
+    9.99222,
+    53.55028
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Hamburger Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Hamburger_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Hamburg Rathausmarkt und Rathaus.jpg",
+   "photoSpot": true
+  },
+  "Q661881": {
+   "name": "Speicherstadt",
+   "category": "UNESCO World Heritage",
+   "kind": "attraction",
+   "fact": "The largest historic warehouse complex in the world. It has been UNESCO World Heritage since 2015.",
+   "factSource": {
+    "label": "Wikipedia (de): Speicherstadt",
+    "url": "https://de.wikipedia.org/wiki/Speicherstadt",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the largest historic warehouse district in the world.",
+   "coord": [
+    9.99194,
+    53.54333
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Speicherstadt",
+    "url": "https://de.wikipedia.org/wiki/Speicherstadt",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:The Wasserschloss at sunset.jpg",
+   "photoSpot": true
+  },
+  "Q673223": {
+   "name": "Elbphilharmonie",
+   "category": "Concert hall · 2017",
+   "kind": "attraction",
+   "fact": "A concert hall opened in January 2017. The 110-metre building stands on the shell of an old harbour warehouse.",
+   "factSource": {
+    "label": "Wikipedia (de): Elbphilharmonie",
+    "url": "https://de.wikipedia.org/wiki/Elbphilharmonie",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This concert hall stands on an old harbour warehouse.",
+   "coord": [
+    9.98419,
+    53.54142
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Elbphilharmonie",
+    "url": "https://de.wikipedia.org/wiki/Elbphilharmonie",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Elbphilharmonie, Hamburg.jpg",
+   "photoSpot": true
+  },
+  "Q1183151": {
+   "name": "Deichstraße",
+   "category": "Old town houses",
+   "kind": "attraction",
+   "fact": "A street with the last surviving group of old Hamburg town houses.",
+   "factSource": {
+    "label": "Wikipedia (de): Deichstraße (Hamburg)",
+    "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "These are the last old Hamburg town houses in a row.",
+   "coord": [
+    9.98731,
+    53.54611
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Deichstraße (Hamburg)",
+    "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Fleet an der Deichstraße.JPG"
+  },
+  "Q877252": {
+   "name": "Krameramtsstuben",
+   "category": "17th-century courtyard",
+   "kind": "attraction",
+   "fact": "Half-timbered houses built around 1620 to 1700, once homes for the widows of the shopkeepers' guild.",
+   "factSource": {
+    "label": "Wikipedia (de): Krameramtsstuben",
+    "url": "https://de.wikipedia.org/wiki/Krameramtsstuben",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Widows of the shopkeepers' guild once lived here.",
+   "coord": [
+    9.98028,
+    53.54806
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Krameramtsstuben",
+    "url": "https://de.wikipedia.org/wiki/Krameramtsstuben",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Krameramtsstuben.JPG"
+  },
+  "Q674472": {
+   "name": "St. Michael's Church",
+   "category": "Baroque landmark",
+   "kind": "church",
+   "fact": "Known to locals as the Michel, with a 132-metre tower. It was rebuilt after the Second World War.",
+   "factSource": {
+    "label": "Wikipedia (de): Hauptkirche Sankt Michaelis",
+    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Locals simply call this church the Michel.",
+   "coord": [
+    9.97889,
+    53.54833
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Hauptkirche Sankt Michaelis",
+    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Sankt-Michaelis-Kirche Hamburg.jpg"
+  }
+ }
+}
