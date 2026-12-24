@@ -24,6 +24,8 @@ The generator writes a draft with `"draft": true`. The package stays NOT READY u
 
 1. Use only facts that are in `output/<episode>/research.json` with a source. Never add prices, dates or superlatives from memory.
 2. `spokenHook` is read by the narrator and shown on screen in the next render. One sentence, one odd fact, digits for years.
+   `spokenOverview` is said while the whole route appears, `spokenCta` is the last line: a question only this town raises, or a hint at the next town in `calendar.json`.
+   Name only stops that are on the route, and no numbers of stops or kilometres, because these can change.
 3. Each platform gets its own hook, at most 13 words.
    Instagram: something worth sending to a friend. TikTok: something people want to answer. YouTube: town first, words people search for.
 4. YouTube titles stay under 65 characters.
@@ -34,7 +36,8 @@ The generator writes a draft with `"draft": true`. The package stays NOT READY u
 ## What the checks block
 
 Automatic drafts, more than 5 Instagram hashtags, texts over the platform limits, the same text on two platforms,
-a hook used by another episode, facts without a source, incomplete photo credits, and GFDL-only photos.
+a platform hook, spoken hook, overview line or ending that another episode already uses (also with only the town or a few words changed),
+a video that was rendered with other lines than its copy file, numbers of stops or kilometres that do not match the route, facts without a source, incomplete photo credits, and GFDL-only photos.
 
 ## AI labels
 

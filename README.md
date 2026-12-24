@@ -31,7 +31,8 @@ npm run studio                                                    # open Remotio
 | `--length` / `--half-day` `--one-day` `--two-day` | itinerary length (default one-day) |
 | `--mode` / `--christmas` `--hidden-gems` `--photography` `--budget` | tour focus (default classic) |
 | `--lang` | `en` (default) or `de` |
-| `--duration` | target seconds, clamped to 60–90 (default 75) |
+| `--stops <n>` | 5 to 8 stops (half-day and one-day). Default: `stopCount` in `cities/<slug>.json`, else 8 or 5. The first ones of `include` are kept, so weak stops go to the end of that list |
+| `--duration` | target seconds, 63–90 (default 75, shorter with fewer stops). A final video is always longer than 62 s |
 | `--preview` | 540×960 preview MP4 + QA still frames |
 | `--preview-seconds <n>` | with `--preview`: render only the first n seconds |
 | `--frames` | QA still frames only |
@@ -61,6 +62,20 @@ npm run studio                                                    # open Remotio
 After the final render, `social-output/<episode>/` holds ready-made packages for Instagram, TikTok and YouTube
 (video with a photo opening, covers, texts, posting time, AI label, checklist). See [`social/README.md`](social/README.md).
 `--no-social` skips this step.
+
+### Own lines, own clips
+
+An English final render needs a finished `social/copy/<episode>.json` with a `spokenHook`; otherwise it stops
+before any work is done. `--preview` and `--no-render` still run. `spokenOverview` and `spokenCta` replace the
+standard overview and ending (see [`social/README.md`](social/README.md)).
+
+Put own footage into `public/episodes/<episode>/own/`, named by stop number (`03.mp4`, also `.mov`, `.webm`).
+The card of that stop then shows the clip, muted, without a Wikimedia credit. Sound and metadata (such as the
+place of recording) are removed from the copy used in the video. Numbers follow the final route, so check them
+again when the number of stops changes.
+
+`include`, `order` and `stopCount` in a city file belong to the classic tour. A budget, photo or hidden-gems episode
+of the same town searches with its own ranking, or uses its own list: `"modes": {"budget": {"include": […]}}`.
 
 ## How it works
 

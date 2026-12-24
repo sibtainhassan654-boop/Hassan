@@ -2,9 +2,12 @@ import assert from 'node:assert/strict';
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import type {EpisodeData} from '../src/types';
-import {checkPackage} from '../pipeline/social/checks';
+import {checkNumbers, checkPackage, checkSpoken, similarity} from '../pipeline/social/checks';
+import {applySpoken, finalRenderProblem} from '../pipeline/social/spoken';
+import {matchClips} from '../pipeline/media/clips';
+import {episodeIdOf} from '../pipeline/lib/episode';
 import {draftCopy} from '../pipeline/social/draft';
-import {loadCalendar, loadCopy, openerSeconds} from '../pipeline/social/package';
+import {loadCalendar, loadCopy, openerSeconds, placeNames} from '../pipeline/social/package';
 import {buildText} from '../pipeline/social/text';
 import {PLATFORMS, type EpisodeCopy, type PackageText, type Platform} from '../pipeline/social/types';
 
@@ -12,16 +15,84 @@ const load = (id: string) => JSON.parse(readFileSync(`public/episodes/${id}/epis
 const texts = (d: EpisodeData, c: EpisodeCopy) => Object.fromEntries(PLATFORMS.map((p) => [p, buildText(d, c, p, null)])) as Record<Platform, PackageText>;
 const copies = Object.fromEntries(readdirSync('social/copy').map((f) => [f.slice(0, -5), loadCopy(f.slice(0, -5))!]));
 
-test('finished episodes pass, and GFDL photos are blocked', () => {
-  const run = (id: string) => checkPackage(load(id), copies[id], texts(load(id), copies[id]), copies).filter((i) => i.level === 'block');
-  for (const id of ['bamberg', 'regensburg', 'nuernberg', 'weiden-in-der-oberpfalz']) assert.deepEqual(run(id), [], id);
-  const f = run('frankfurt-am-main');
-  assert.equal(f.length, 4);
-  assert.ok(f.every((i) => i.text.includes('GFDL')));
+/** The episode as it is after a render with its own lines */
+const rendered = (id: string) => applySpoken(load(id), copies[id]);
+const blocks = (d: EpisodeData, c: EpisodeCopy, others = copies) => checkPackage(d, c, texts(d, c), others, placeNames()).filter((i) => i.level === 'block').map((i) => i.text);
+
+test('a finished episode passes, and GFDL photos are blocked', () => {
+  const d = rendered('bamberg');
+  assert.deepEqual(blocks(d, copies.bamberg), []);
+  d.stops[1].photo!.license = 'GFDL 1.2';
+  const f = blocks(d, copies.bamberg);
+  assert.equal(f.length, 1);
+  assert.match(f[0], /GFDL/);
+});
+
+test('a video that still says the old lines is blocked', () => {
+  const d = rendered('bamberg');
+  d.strings.hook = 'Only have one day in Bamberg? Follow this route.';
+  assert.ok(blocks(d, copies.bamberg).some((t) => t.includes('Render it again')));
+});
+
+test('final render needs a finished copy with a hook; German does not', () => {
+  assert.match(finalRenderProblem('x', 'en', null)!, /missing/);
+  assert.match(finalRenderProblem('x', 'en', {draft: true, spokenHook: 'A hook.'})!, /draft/);
+  assert.match(finalRenderProblem('x', 'en', {})!, /spokenHook/);
+  assert.equal(finalRenderProblem('x', 'en', {spokenHook: 'A hook.'}), null);
+  assert.equal(finalRenderProblem('x', 'de', null), null);
+});
+
+test('own lines reach the episode; without them the standard lines stay', () => {
+  const d = applySpoken(load('bamberg'), {spokenHook: 'H.', spokenOverview: 'O.', spokenCta: 'C?'});
+  assert.deepEqual([d.strings.hook, d.strings.overview, d.strings.cta], ['H.', 'O.', 'C?']);
+  const plain = applySpoken(d, {spokenHook: 'H.'});
+  assert.equal(plain.strings.overview, undefined);
+  assert.match(plain.strings.cta, /^Save this itinerary/);
+});
+
+test('similarity: swapping the city or one word is not a new line', () => {
+  const P = placeNames();
+  assert.equal(similarity('Only have one day in Bamberg? Follow this route.', 'Only have one day in Nuremberg? Follow this route.', P), 1);
+  assert.ok(similarity('Would you climb the 544 steps of this tower?', 'Would you climb the 300 steps of that tower?', P) >= 0.7);
+  assert.ok(similarity('They built this town hall in the middle of a river.', 'There is a Roman tower in the middle of Cologne.', P) < 0.7);
+});
+
+test('a reused ending, overview or hook blocks the package', () => {
+  const a = {...copies.bamberg, spokenHook: 'One.', spokenOverview: 'Fishermen and bishops share this walk.', spokenCta: 'Which bridge would you cross first in Bamberg?'};
+  const run = (b: Partial<EpisodeCopy>) => checkSpoken('bamberg', a, {bamberg: a, other: {...copies.regensburg, spokenHook: 'Something else entirely.', spokenOverview: 'A gate and a palace.', spokenCta: 'See you there.', ...b}}, placeNames()).map((i) => i.text);
+  assert.deepEqual(run({}), []);
+  assert.match(run({spokenCta: 'Which bridge would you cross first in Regensburg?'})[0], /^Ending .* the same as/);
+  assert.match(run({spokenOverview: 'Fishermen and bishops share this short walk.'})[0], /^Overview line .* nearly the same as/);
+  // the standard ending counts too when two episodes keep it
+  assert.ok(checkSpoken('a', {...a, spokenCta: undefined}, {b: {...copies.regensburg, spokenCta: undefined}}).some((i) => i.text.startsWith('Ending')));
+});
+
+test('all copy files: hook, overview and ending are their own', () => {
+  for (const [id, c] of Object.entries(copies)) assert.deepEqual(checkSpoken(id, c, copies, placeNames()), [], id);
+});
+
+test('numbers in the texts must match the route', () => {
+  const d = {...load('bamberg'), totals: {...load('bamberg').totals, stops: 6, distanceM: 2900}};
+  const c = {...copies.bamberg, tiktok: {...copies.bamberg.tiktok, lead: 'It is stop 5 of 8.'}, youtube: {...copies.bamberg.youtube, title: 'Bamberg: 6 Stops, 3.4 km Walk'}};
+  const t = checkNumbers(d, c).map((i) => i.text).join(' ');
+  assert.match(t, /tiktok lead says "stop 5 of 8"/);
+  assert.match(t, /youtube title says "3.4 km"/);
+  assert.doesNotMatch(t, /6 Stops"/);
+});
+
+test('own clips are matched by stop number', () => {
+  assert.deepEqual([...matchClips(['03.mp4', '5.MOV', '.gitkeep'], [1, 2, 3, 4, 5])], [[3, '03.mp4'], [5, '5.MOV']]);
+  assert.throws(() => matchClips(['cathedral.mp4'], [1]), /stop number/);
+  assert.throws(() => matchClips(['09.mp4'], [1, 2]), /no stop 9/);
+  assert.throws(() => matchClips(['03.mp4', '3.mov'], [3]), /Two own clips/);
+});
+
+test('calendar flags produce the episode names they belong to', () => {
+  for (const e of loadCalendar().episodes) assert.equal(episodeIdOf(e.place, e.flags.split(' ').filter(Boolean)), e.episode);
 });
 
 test('an automatic draft and a copied caption never pass', () => {
-  const d = load('bamberg');
+  const d = rendered('bamberg');
   const draft = draftCopy(d);
   assert.ok(checkPackage(d, draft, texts(d, draft)).some((i) => i.text.includes('draft')));
   const c = copies.bamberg;

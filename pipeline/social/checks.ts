@@ -1,5 +1,6 @@
 // Quality gate: a package is READY only when every rule below holds.
 import type {EpisodeData} from '../../src/types';
+import {applySpoken, SPOKEN_LABEL, spokenOf, type SpokenKey} from './spoken';
 import type {EpisodeCopy, PackageText, Platform} from './types';
 
 export interface Issue {
@@ -15,13 +16,82 @@ export const overlap = (a: string, b: string) => {
   return inter / Math.max(1, x.size + y.size - inter);
 };
 
-export function checkPackage(d: EpisodeData, c: EpisodeCopy & {draft?: boolean}, t: Record<Platform, PackageText>, others: Record<string, EpisodeCopy> = {}): Issue[] {
+const NUMBER_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+/** The sentence pattern of a line: no place names, no figures, no punctuation. Swapping the city must not count as a new line. */
+export function skeleton(line: string, places: string[]): string {
+  let s = fold(line).replace(/['’]s\b/g, '');
+  for (const p of [...places].map(fold).sort((a, b) => b.length - a.length)) if (p.length > 2) s = s.replace(new RegExp(`\\b${p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'g'), ' ');
+  return s.replace(/\d+/g, ' ').replace(/[^a-z ]/g, ' ').split(' ').filter((w) => w && !NUMBER_WORDS.includes(w)).join(' ');
+}
+/** 0..1: how much two lines share, by words and by letter pairs (catches small rewordings). */
+export function similarity(a: string, b: string, places: string[] = []): number {
+  const [x, y] = [skeleton(a, places), skeleton(b, places)];
+  if (x === y) return 1;
+  const dice = (p: string[], q: string[]) => {
+    const rest = [...q];
+    const hit = p.filter((v) => {
+      const i = rest.indexOf(v);
+      if (i >= 0) rest.splice(i, 1);
+      return i >= 0;
+    }).length;
+    return (2 * hit) / Math.max(1, p.length + q.length);
+  };
+  const pairs = (s: string) => s.split(' ').flatMap((w) => Array.from({length: Math.max(1, w.length - 1)}, (_, i) => w.slice(i, i + 2)));
+  return Math.max(dice(x.split(' '), y.split(' ')), dice(pairs(x), pairs(y)) - 0.1);
+}
+export const SAME_LINE = 0.7;
+
+/** Hook, overview and ending must differ from every other episode, whatever they are used for there. */
+export function checkSpoken(id: string, c: EpisodeCopy, others: Record<string, EpisodeCopy>, places: string[] = []): Issue[] {
+  const out: Issue[] = [];
+  const mine = spokenOf(c);
+  for (const key of Object.keys(mine) as SpokenKey[]) {
+    const line = mine[key];
+    if (!line) {
+      out.push({level: 'block', text: `No own spoken hook in social/copy/${id}.json.`});
+      continue;
+    }
+    const clash = Object.entries(others)
+      .filter(([o]) => o !== id)
+      .flatMap(([o, oc]) => Object.values(spokenOf(oc)).filter((l): l is string => Boolean(l)).map((l) => ({o, l, s: similarity(line, l, places)})))
+      .filter((x) => x.s >= SAME_LINE)
+      .sort((a, b) => b.s - a.s);
+    if (clash[0]) out.push({level: 'block', text: `${SPOKEN_LABEL[key]} "${line}" is ${clash[0].s >= 0.99 ? 'the same as' : 'nearly the same as'} "${clash[0].l}" in ${clash[0].o}${clash.length > 1 ? ` (and ${new Set(clash.map((x) => x.o)).size - 1} more)` : ''}. Write a new one.`});
+  }
+  return out;
+}
+
+/** Numbers written by hand in titles and texts must match the route of this episode. */
+export function checkNumbers(d: EpisodeData, c: EpisodeCopy): Issue[] {
+  const out: Issue[] = [];
+  const km = (d.totals.distanceM / 1000).toFixed(1);
+  for (const p of ['instagram', 'tiktok', 'youtube'] as Platform[])
+    for (const [field, v] of Object.entries(c[p])) {
+      if (typeof v !== 'string') continue;
+      for (const m of v.matchAll(/\b(\d+) stops\b|\bstop \d+ of (\d+)\b/gi)) if (Number(m[1] ?? m[2]) !== d.totals.stops) out.push({level: 'block', text: `${p} ${field} says "${m[0]}", but the route has ${d.totals.stops} stops.`});
+      for (const m of v.matchAll(/(\d+(?:\.\d+)?) km\b/g)) if (Number(m[1]).toFixed(1) !== km) out.push({level: 'block', text: `${p} ${field} says "${m[0]}", but the route is ${km} km long.`});
+    }
+  return out;
+}
+
+export function checkPackage(d: EpisodeData, c: EpisodeCopy & {draft?: boolean}, t: Record<Platform, PackageText>, others: Record<string, EpisodeCopy> = {}, places: string[] = []): Issue[] {
   const out: Issue[] = [];
   const block = (text: string) => out.push({level: 'block', text});
   const warn = (text: string) => out.push({level: 'warn', text});
 
   if (c.draft) block(`Copy is an automatic draft. Rewrite social/copy/${d.slug}.json, then delete "draft".`);
   if (!d.narration) warn('No narration track recorded in the episode data. If the video has an AI voice, keep the AI labels on.');
+
+  // the video, not only the copy file, has to say its own lines
+  out.push(...checkSpoken(d.slug, c, others, [d.city, d.cityLocal, ...places]), ...checkNumbers(d, c));
+  const want = applySpoken(structuredClone(d), c).strings;
+  if (d.strings.hook !== want.hook || d.strings.cta !== want.cta || d.strings.overview !== want.overview) block(`The video still says other lines than social/copy/${d.slug}.json (it starts with "${d.strings.hook}"). Render it again.`);
+
+  for (const s of d.stops) {
+    const said = s.spokenFact ?? s.fact?.split(/(?<=[.!?])\s/)[0];
+    if (said && c.spokenHook && similarity(said, c.spokenHook, [d.city, ...places]) >= 0.6) warn(`Stop ${s.number} "${s.name}" says the hook again ("${said}"). Give it another "spokenFact" in the city file.`);
+  }
 
   // platform limits
   if (t.instagram.hashtags.length > 5) block(`Instagram allows 5 hashtags, found ${t.instagram.hashtags.length}.`);

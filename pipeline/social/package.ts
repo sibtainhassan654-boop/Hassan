@@ -20,6 +20,10 @@ const copyFile = (id: string) => join(COPY_DIR, `${id}.json`);
 export const loadCopy = (id: string): (EpisodeCopy & {draft?: boolean}) | null => (existsSync(copyFile(id)) ? readJson(copyFile(id)) : null);
 const loadAllCopy = (): Record<string, EpisodeCopy> =>
   existsSync(COPY_DIR) ? Object.fromEntries(readdirSync(COPY_DIR).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), readJson<EpisodeCopy>(join(COPY_DIR, f))])) : {};
+/** English names that differ from the ones in calendar.json, and rivers and regions used in the lines */
+const MORE_PLACES = ['Munich', 'Nuremberg', 'Cologne', 'Hanover', 'Frankfurt', 'Weiden', 'Freiburg', 'Bernkastel', 'Rothenburg', 'Germany', 'German', 'Bavaria', 'Bavarian'];
+/** Every place name the similarity check ignores, so swapping the town does not make a line new */
+export const placeNames = () => [...new Set([...loadCalendar().episodes.map((e) => e.place), ...MORE_PLACES])];
 export const loadCalendar = () => readJson<{timezone: string; episodes: CalendarEntry[]}>(join(ROOT, 'social', 'calendar.json'));
 
 /** Seconds the opener covers: until the map title underneath has faded out (70% of the intro, see IntroTitle). */
@@ -85,7 +89,7 @@ export async function packageEpisode(id: string, opts: {video?: boolean; covers?
     log(`New draft: social/copy/${id}.json (rewrite it before posting)`);
   }
   const text = Object.fromEntries(PLATFORMS.map((p) => [p, buildText(data, copy, p, entry)])) as Record<Platform, PackageText>;
-  const issues: Issue[] = checkPackage(data, copy, text, loadAllCopy());
+  const issues: Issue[] = checkPackage(data, copy, text, loadAllCopy(), placeNames());
   const hasVideo = existsSync(src);
   if (!hasVideo) issues.push({level: 'block', text: `Final video not rendered yet (output/${id}/${id}.mp4).`});
 

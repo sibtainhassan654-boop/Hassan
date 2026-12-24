@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {isAllowedLicense} from '../pipeline/media/commons';
+import {forMode, stopCount} from '../pipeline/research/itinerary';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
 import {speakable, spokenLines, voicedCues} from '../pipeline/content/content';
@@ -11,7 +12,25 @@ import {buildTimeline} from '../src/lib/timeline';
 
 test('licence filter accepts free licences only', () => {
   for (const l of ['CC BY-SA 4.0', 'CC BY 2.0', 'CC0', 'Public domain', 'CC BY-SA 3.0 de']) assert.ok(isAllowedLicense(l), l);
-  for (const l of ['CC BY-NC-SA 4.0', 'CC BY-ND 2.0', 'Fair use', 'All rights reserved']) assert.ok(!isAllowedLicense(l), l);
+  for (const l of ['CC BY-NC-SA 4.0', 'CC BY-ND 2.0', 'Fair use', 'All rights reserved', 'GFDL 1.2']) assert.ok(!isAllowedLicense(l), l);
+});
+
+test('stop count: an explicit number wins, and every video stays above 62 s', () => {
+  assert.equal(stopCount('one-day', 75), 8);
+  assert.equal(stopCount('one-day', 63, 5), 5);
+  for (const n of [5, 6, 7, 8]) {
+    const legs = Array.from({length: n}, (_, i) => ({from: i, to: i + 1, coords: [], distanceM: 300, durationS: 240, provider: 't'}));
+    const speech = {hook: 2, start: 2, heads: legs.map(() => 1.8), facts: legs.map(() => 1.5), overview: 1.5, stats: 5, cta: 2};
+    for (const x of [undefined, speech]) assert.ok(buildTimeline({legs, targetSeconds: 60, speech: x}).durationInFrames / 30 > 62, `${n} stops`);
+  }
+});
+
+test('a budget or photo tour does not repeat the classic stop list', () => {
+  const ov = {include: ['A', 'B'], stopCount: 5, exclude: ['X'], modes: {photography: {include: ['C'], exclude: ['Y']}}};
+  assert.deepEqual(forMode(ov, 'classic'), ov);
+  assert.equal(forMode(ov, 'budget').include, undefined);
+  assert.deepEqual(forMode(ov, 'photography').include, ['C']);
+  assert.deepEqual(forMode(ov, 'photography').exclude, ['X', 'Y']);
 });
 
 test('open-path optimizer finds the shortest line', () => {
