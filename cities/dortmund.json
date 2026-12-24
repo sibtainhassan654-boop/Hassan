@@ -1,0 +1,198 @@
+{
+ "displayName": "Dortmund",
+ "region": "North Rhine-Westphalia · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q1153071",
+  "Q762922",
+  "Q879916",
+  "Q1438534",
+  "Q438082",
+  "Q471310",
+  "Q205625",
+  "Q95437"
+ ],
+ "stops": {
+  "Q1153071": {
+   "name": "German Football Museum",
+   "category": "National football museum",
+   "kind": "museum",
+   "fact": "The national football museum of the German Football Association, opened in October 2015.",
+   "factSource": {
+    "label": "Wikipedia (de): Deutsches Fußballmuseum",
+    "url": "https://de.wikipedia.org/wiki/Deutsches_Fu%C3%9Fballmuseum",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is Germany's national football museum.",
+   "coord": [
+    7.45856,
+    51.51625
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Deutsches Fußballmuseum",
+    "url": "https://de.wikipedia.org/wiki/Deutsches_Fu%C3%9Fballmuseum",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:DFB Museum Dortmund.jpg"
+  },
+  "Q762922": {
+   "name": "Dortmunder U",
+   "category": "Former brewery tower",
+   "kind": "attraction",
+   "fact": "A high-rise built in 1926–27 for the Union brewery. The golden letter U on top is nine metres high.",
+   "factSource": {
+    "label": "Wikipedia (de): Dortmunder U",
+    "url": "https://de.wikipedia.org/wiki/Dortmunder_U",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "The golden U on this old brewery is nine metres high.",
+   "coord": [
+    7.45362,
+    51.515
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Dortmunder U",
+    "url": "https://de.wikipedia.org/wiki/Dortmunder_U",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Dortmunder U 2007.jpg",
+   "photoSpot": true
+  },
+  "Q879916": {
+   "name": "St. Peter's Church",
+   "category": "Gothic hall church",
+   "kind": "church",
+   "fact": "A High Gothic hall church with an almost square floor plan, typical of the special style of Westphalia.",
+   "factSource": {
+    "label": "Wikipedia (de): Petrikirche (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Petrikirche_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This Gothic hall church is almost square.",
+   "coord": [
+    7.46028,
+    51.51472
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Petrikirche (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Petrikirche_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Dortmund Petrikirche.jpg"
+  },
+  "Q1438534": {
+   "name": "Provost Church",
+   "category": "Catholic city church",
+   "kind": "church",
+   "fact": "One of the four churches in the city centre, and the only Catholic church inside Dortmund's old ring of walls.",
+   "factSource": {
+    "label": "Wikipedia (de): Propsteikirche St. Johannes Baptist",
+    "url": "https://de.wikipedia.org/wiki/Propsteikirche_St._Johannes_Baptist",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the only Catholic church inside the old city ring.",
+   "coord": [
+    7.46278,
+    51.51361
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Propsteikirche St. Johannes Baptist",
+    "url": "https://de.wikipedia.org/wiki/Propsteikirche_St._Johannes_Baptist",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Propsteikirche, Dortmund 2006.jpg"
+  },
+  "Q438082": {
+   "name": "Old Market",
+   "category": "Historic centre",
+   "kind": "attraction",
+   "fact": "The historic centre of Dortmund and one of its oldest squares, probably laid out in the 9th century.",
+   "factSource": {
+    "label": "Wikipedia (de): Alter Markt (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is one of the oldest squares in the city.",
+   "coord": [
+    7.46609,
+    51.51372
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Alter Markt (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Alter_Markt_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Alte Markt Dortmund.JPG",
+   "photoSpot": true
+  },
+  "Q471310": {
+   "name": "St. Reinold's Church",
+   "category": "Oldest church in the centre",
+   "kind": "church",
+   "fact": "The oldest surviving church in the historic centre and a landmark of Dortmund.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Reinoldi (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This landmark is the oldest church in the centre.",
+   "coord": [
+    7.46763,
+    51.51477
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Reinoldi (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Reinoldikirche Dortmund 03.jpg",
+   "photoSpot": true
+  },
+  "Q205625": {
+   "name": "St. Mary's Church",
+   "category": "12th-century church",
+   "kind": "church",
+   "fact": "A 12th-century church with medieval art treasures, including the altar of Mary by Conrad von Soest.",
+   "factSource": {
+    "label": "Wikipedia (de): Marienkirche (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Marienkirche_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Inside is a famous medieval altar.",
+   "coord": [
+    7.4675,
+    51.51417
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Marienkirche (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Marienkirche_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Marienkirche-DSCN6357.jpg"
+  },
+  "Q95437": {
+   "name": "Old City Hall",
+   "category": "Neo-Renaissance building · 1899",
+   "kind": "townhall",
+   "fact": "Built in 1899 in the neo-Renaissance style. The eagle of the city's coat of arms sits on top of the gable.",
+   "factSource": {
+    "label": "Wikipedia (de): Altes Stadthaus (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Stadthaus_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Look up: the city's eagle sits on top of the gable.",
+   "coord": [
+    7.46712,
+    51.51114
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Altes Stadthaus (Dortmund)",
+    "url": "https://de.wikipedia.org/wiki/Altes_Stadthaus_(Dortmund)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Stadthaus Dortmund.jpg"
+  }
+ }
+}

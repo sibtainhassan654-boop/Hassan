@@ -1,0 +1,198 @@
+{
+ "displayName": "Düsseldorf",
+ "region": "North Rhine-Westphalia · Germany",
+ "notes": [
+  "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
+ ],
+ "include": [
+  "Q1698830",
+  "Q694675",
+  "Q2132765",
+  "Q501527",
+  "Q876885",
+  "Q1914284",
+  "Q679491",
+  "Q822071"
+ ],
+ "stops": {
+  "Q1698830": {
+   "name": "St. John's Church",
+   "category": "Largest Protestant church",
+   "kind": "church",
+   "fact": "The largest Protestant church in Düsseldorf, on Martin-Luther-Platz. It is built in the round-arch style.",
+   "factSource": {
+    "label": "Wikipedia (de): Johanneskirche (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Johanneskirche_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the city's largest Protestant church.",
+   "coord": [
+    6.78244,
+    51.2245
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Johanneskirche (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Johanneskirche_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Johanneskirche in Duesseldorf-Stadtmitte, von Suedwesten.jpg"
+  },
+  "Q694675": {
+   "name": "Königsallee",
+   "category": "Luxury shopping boulevard",
+   "kind": "attraction",
+   "fact": "Known as the Kö, this boulevard along a canal is one of Europe's leading luxury shopping streets.",
+   "factSource": {
+    "label": "Wikipedia (de): Königsallee (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6nigsallee_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Locals call this luxury shopping street the Kö.",
+   "coord": [
+    6.77917,
+    51.22306
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Königsallee (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/K%C3%B6nigsallee_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Düsseldorf, Riesenrad auf der Königsallee, 2016 (02).jpg",
+   "photoSpot": true
+  },
+  "Q2132765": {
+   "name": "Ratinger Tor",
+   "category": "Last remaining city gate",
+   "kind": "attraction",
+   "fact": "The only city gate Düsseldorf still has. It was built as a neoclassical customs gate from 1811 to 1815.",
+   "factSource": {
+    "label": "Wikipedia (de): Ratinger Tor",
+    "url": "https://de.wikipedia.org/wiki/Ratinger_Tor",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This is the only city gate still standing.",
+   "coord": [
+    6.77756,
+    51.22977
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Ratinger Tor",
+    "url": "https://de.wikipedia.org/wiki/Ratinger_Tor",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Ddf 11-2011 Ratinger Tor.jpg"
+  },
+  "Q501527": {
+   "name": "St. Andrew's Church",
+   "category": "Former Jesuit and court church",
+   "kind": "church",
+   "fact": "The former Jesuit and court church in the old town. Dominican friars have looked after it since 1972.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Andreas (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/St._Andreas_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This was once the court church.",
+   "coord": [
+    6.77526,
+    51.22742
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Andreas (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/St._Andreas_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:GraphyArchy - Wikipedia 00582 (cropped).jpg"
+  },
+  "Q876885": {
+   "name": "St. Lambertus",
+   "category": "Old town parish church",
+   "kind": "church",
+   "fact": "One of four Catholic churches in the old town. Its parish festival is the origin of the city's big funfair on the Rhine.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Lambertus (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/St._Lambertus_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its parish festival is behind the big funfair on the Rhine.",
+   "coord": [
+    6.77139,
+    51.22806
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Lambertus (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/St._Lambertus_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Duesseldorf Lambertus Burgplatz.jpg"
+  },
+  "Q1914284": {
+   "name": "Max Church",
+   "category": "Late Baroque church",
+   "kind": "church",
+   "fact": "A late Baroque church of the 18th century that belonged to a Franciscan monastery until 1804.",
+   "factSource": {
+    "label": "Wikipedia (de): Maxkirche (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Maxkirche_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This church once belonged to a Franciscan monastery.",
+   "coord": [
+    6.77145,
+    51.22332
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Maxkirche (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Maxkirche_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:St. Max1.jpg"
+  },
+  "Q679491": {
+   "name": "Rhine Tower",
+   "category": "TV and observation tower",
+   "kind": "viewpoint",
+   "fact": "At 240.5 metres it is the tallest structure in the city. It was built from 1978 to 1982.",
+   "factSource": {
+    "label": "Wikipedia (de): Rheinturm",
+    "url": "https://de.wikipedia.org/wiki/Rheinturm",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "At 240 metres, it is the tallest structure in the city.",
+   "coord": [
+    6.76165,
+    51.21795
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Rheinturm",
+    "url": "https://de.wikipedia.org/wiki/Rheinturm",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Rheinturm + Medienhafen.JPG",
+   "photoSpot": true
+  },
+  "Q822071": {
+   "name": "Neuer Zollhof",
+   "category": "Buildings by Frank Gehry",
+   "kind": "attraction",
+   "fact": "A group of buildings in the Media Harbour designed by architect Frank Gehry and opened in 1999.",
+   "factSource": {
+    "label": "Wikipedia (de): Neuer Zollhof",
+    "url": "https://de.wikipedia.org/wiki/Neuer_Zollhof",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Architect Frank Gehry designed these buildings.",
+   "coord": [
+    6.75771,
+    51.2162
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Neuer Zollhof",
+    "url": "https://de.wikipedia.org/wiki/Neuer_Zollhof",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Gehry photo office buildings river bank façade 01 Düsseldorf Germany 2005-07-27.jpg",
+   "photoSpot": true
+  }
+ }
+}
