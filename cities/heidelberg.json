@@ -149,7 +149,8 @@
     "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Das älteste noch erhaltene Haus in Heidelberg. 01.jpg"
+   "photo": "File:Das älteste noch erhaltene Haus in Heidelberg. 01.jpg",
+   "photoFocus": 12
   },
   "Q435416": {
    "name": "Old Bridge",
