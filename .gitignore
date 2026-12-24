@@ -5,6 +5,8 @@ out/
 output/*/preview/
 public/episodes/*/narration.wav
 output/*/*.chunks/
+# platform videos are rebuilt with "npm run social"
+social-output/*/*/*.mp4
 # reference recordings are personal voice data
 voices/*/
 # secrets

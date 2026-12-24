@@ -1,0 +1,61 @@
+{
+ "spokenHook": "Goethe made this wine tavern world famous.",
+ "photos": [
+  "Old Town Hall",
+  "St. Thomas Church",
+  "Old Stock Exchange"
+ ],
+ "keywords": [
+  "Leipzig walking route",
+  "one day in Leipzig",
+  "things to do in Leipzig",
+  "Leipzig old town",
+  "Leipzig day trip"
+ ],
+ "instagram": {
+  "hook": "Bach worked here. Goethe drank nearby.",
+  "cover": "Bach worked here",
+  "title": "Leipzig gave Bach a job and Goethe a tavern.",
+  "lead": "St. Thomas Church and Auerbachs Keller are both on this loop through the centre.",
+  "cta": "Send this to the friend who knows every classical playlist.",
+  "pinned": "Bach or Goethe: whose table would you join?",
+  "tags": [
+   "Leipzig",
+   "visit Leipzig",
+   "Saxony",
+   "City trip",
+   "Germany travel"
+  ],
+  "photo": "St. Thomas Church"
+ },
+ "tiktok": {
+  "hook": "Germany’s most underrated big city?",
+  "cover": "Better than you expect",
+  "title": "Leipzig in 8 stops, no car needed.",
+  "lead": "It starts with the oldest church in the centre and ends at the tallest building in the city.",
+  "cta": "Leipzig or Dresden? Pick one.",
+  "pinned": "Leipzig or Dresden? You have to pick.",
+  "tags": [
+   "Leipzig",
+   "Germany travel",
+   "City trip",
+   "day trip"
+  ],
+  "photo": "Old Stock Exchange"
+ },
+ "youtube": {
+  "hook": "Leipzig on foot: Bach, Goethe, arcades.",
+  "cover": "Leipzig in one day",
+  "title": "Leipzig in One Day: Bach, Goethe and 8 Stops",
+  "titleB": "Leipzig City Centre Walk From the Main Station",
+  "lead": "A one-day walk through Leipzig: St. Nicholas Church, Specks Hof, the Old Town Hall, Auerbachs Keller, St. Thomas Church and the City-Hochhaus.",
+  "cta": "Subscribe for more of eastern Germany.",
+  "pinned": "Specks Hof is the city’s oldest surviving shopping arcade. Have you been inside?",
+  "tags": [
+   "Leipzig",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Old Town Hall"
+ }
+}

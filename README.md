@@ -58,6 +58,10 @@ npm run studio                                                    # open Remotio
 
 `public/episodes/<episode>/` holds the render inputs (`episode.json`, photos, cached vector tiles).
 
+After the final render, `social-output/<episode>/` holds ready-made packages for Instagram, TikTok and YouTube
+(video with a photo opening, covers, texts, posting time, AI label, checklist). See [`social/README.md`](social/README.md).
+`--no-social` skips this step.
+
 ## How it works
 
 ```
@@ -80,6 +84,7 @@ src/                      Remotion video (React + TypeScript)
   components/MapScene     MapLibre GL map, route glow line, direction arrows
   components/Markers      numbered golden pins, walker light
   components/Overlays     intro hook, HUD counters, photo cards, outro stats, CTA, attribution
+pipeline/social/           Instagram / TikTok / YouTube packages and their checks
 cities/<slug>.json        optional per-city curation (facts with sources, fees, include/exclude)
 ```
 

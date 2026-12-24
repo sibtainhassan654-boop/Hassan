@@ -1,0 +1,43 @@
+{
+ "episode": "regensburg",
+ "platform": "instagram",
+ "video": "regensburg-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "For 800 years, this was the only bridge here.",
+ "cta": "Save it for a free Saturday, then send it to whoever is coming with you.",
+ "pinned": "Did you know the bridge was the only one until the 1930s? Tell me one thing I missed.",
+ "keywords": [
+  "Regensburg walking route",
+  "one day in Regensburg",
+  "things to do in Regensburg",
+  "Regensburg old town",
+  "Regensburg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-06",
+  "time": "09:00"
+ },
+ "title": "Regensburg had one bridge over the Danube for more than 800 years.",
+ "hashtags": [
+  "#regensburg",
+  "#visitregensburg",
+  "#bavaria",
+  "#oldtown",
+  "#germanytravel"
+ ],
+ "caption": "Regensburg had one bridge over the Danube for more than 800 years.\n\nPeople crossed the Stone Bridge until the 1930s because there was no other. You can still walk over it for free.\n\n1. Alte Kapelle\n2. Regensburg Cathedral\n3. Porta Praetoria\n4. Stone Bridge\n5. Old Town Hall\n6. Neupfarrkirche\n7. St. James's Church\n8. St. Emmeram's Abbey\n\n8 stops · 3.9 km on foot · 47 min walking · 3 h 27 min with visits\n\nSave it for a free Saturday, then send it to whoever is coming with you.\n\nFree: Porta Praetoria, Stone Bridge. Check opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: DALIBRI (CC BY-SA 2.0 de); Wolfgang Pehlemann, Dr. Bernd Gross (CC BY-SA 3.0 de); Rosa-Maria Rinkl, Bärwinkel,Klaus (CC BY-SA 4.0); Jakub Hałun (CC BY 4.0); Grizurgbg assumed (b…, Richard Bartz (CC BY-SA 3.0). Map © OpenStreetMap contributors.\n\n#regensburg #visitregensburg #bavaria #oldtown #germanytravel",
+ "description": "Reel. Alt text: walking route through Regensburg on a dark map, starting at the railway station, with real photos of Alte Kapelle, Regensburg Cathedral, Porta Praetoria and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 83.3,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

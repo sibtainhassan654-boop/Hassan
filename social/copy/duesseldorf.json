@@ -1,0 +1,61 @@
+{
+ "spokenHook": "Only one city gate is still standing here.",
+ "photos": [
+  "Neuer Zollhof",
+  "Rhine Tower",
+  "Ratinger Tor"
+ ],
+ "keywords": [
+  "Düsseldorf walking route",
+  "one day in Düsseldorf",
+  "things to do in Düsseldorf",
+  "Düsseldorf old town",
+  "Düsseldorf day trip"
+ ],
+ "instagram": {
+  "hook": "Yes, these buildings are supposed to lean.",
+  "cover": "Meant to look like this",
+  "title": "Frank Gehry designed these buildings on the Rhine.",
+  "lead": "The Neuer Zollhof is the last stop, after the Kö, one surviving city gate and three old churches.",
+  "cta": "Send this to an architect. Or someone who hates modern buildings.",
+  "pinned": "Love it or hate it? No middle answers.",
+  "tags": [
+   "Düsseldorf",
+   "visit Düsseldorf",
+   "Rhineland",
+   "Architecture",
+   "Germany travel"
+  ],
+  "photo": "Neuer Zollhof"
+ },
+ "tiktok": {
+  "hook": "Düsseldorf or Cologne? Careful.",
+  "cover": "Choose carefully",
+  "title": "I am only asking about the buildings. Düsseldorf or Cologne?",
+  "lead": "This is what Düsseldorf has: a 240-metre tower and Gehry on the river.",
+  "cta": "Pick a side below.",
+  "pinned": "Remember: this is about buildings, not beer.",
+  "tags": [
+   "Düsseldorf",
+   "Germany travel",
+   "Architecture",
+   "day trip"
+  ],
+  "photo": "Rhine Tower"
+ },
+ "youtube": {
+  "hook": "Düsseldorf: old gate to Gehry on foot.",
+  "cover": "Old gate to Gehry",
+  "title": "Düsseldorf in One Day: Kö, Old Town, Gehry",
+  "titleB": "Düsseldorf Walking Route: 8 Stops to the Rhine Tower",
+  "lead": "A one-day walk through Düsseldorf: Königsallee, Ratinger Tor, St. Lambertus, the Rhine Tower and Frank Gehry’s Neuer Zollhof.",
+  "cta": "Subscribe for the next city on the Rhine.",
+  "pinned": "The Ratinger Tor is the only city gate left. Did you notice it before?",
+  "tags": [
+   "Düsseldorf",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Ratinger Tor"
+ }
+}

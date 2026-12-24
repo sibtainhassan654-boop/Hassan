@@ -1,0 +1,64 @@
+{
+ "spokenHook": "This church clock is from 1509, and it still works.",
+ "photos": [
+  "Nuremberg Castle",
+  "Albrecht Dürer's House",
+  "Frauenkirche"
+ ],
+ "keywords": [
+  "Nuremberg walking route",
+  "one day in Nuremberg",
+  "things to do in Nuremberg",
+  "Nuremberg old town",
+  "Nuremberg day trip"
+ ],
+ "instagram": {
+  "hook": "This clock still works. It is from 1509.",
+  "cover": "A clock from 1509",
+  "title": "The clock on this Nuremberg church is from 1509, and it still works.",
+  "lead": "It is on the Frauenkirche, stop 3 on a walk that ends up at the castle and the house where Dürer lived.",
+  "cta": "Send this to your next travel partner.",
+  "pinned": "Would you do the castle first or last? I put it at stop 7 because the walk goes uphill.",
+  "tags": [
+   "Nuremberg",
+   "visit Nuremberg",
+   "Franconia",
+   "Castle",
+   "Germany travel"
+  ],
+  "photo": "Frauenkirche"
+ },
+ "tiktok": {
+  "hook": "Dürer lived in this house until 1528.",
+  "cover": "Dürer’s actual house",
+  "title": "Germany’s great Renaissance artist lived in this half-timbered house.",
+  "lead": "Albrecht Dürer, from 1509 until he died in 1528. You can go inside (paid entry).",
+  "cta": "Museum person or castle person?",
+  "pinned": "Be honest: museum or straight to the castle?",
+  "tags": [
+   "Nuremberg",
+   "Germany travel",
+   "Castle",
+   "day trip"
+  ],
+  "photo": "Albrecht Dürer's House"
+ },
+ "youtube": {
+  "hook": "Main station to castle, on foot.",
+  "cover": "Station to castle",
+  "title": "Nuremberg in One Day: Station to Castle on Foot",
+  "titleB": "Nuremberg Old Town Walk: 8 Stops, 4 km",
+  "lead": "A one-day walking route through Nuremberg: St. Lawrence, the Frauenkirche, St. Sebaldus, Albrecht Dürer’s House and Nuremberg Castle.",
+  "cta": "Subscribe for walking routes that start at the station.",
+  "pinned": "The Transport Museum and Dürer’s House charge entry, so check prices first. Which stop would you cut?",
+  "tags": [
+   "Nuremberg",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Nuremberg Castle"
+ },
+ "focus": {
+  "Nuremberg Castle": "30%"
+ }
+}

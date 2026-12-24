@@ -1,0 +1,39 @@
+{
+ "episode": "bamberg",
+ "platform": "tiktok",
+ "video": "bamberg-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Germany has exactly one papal grave. It’s here.",
+ "cta": "Which German town should I route next?",
+ "pinned": "Next route: Regensburg or Nuremberg? Most votes wins.",
+ "keywords": [
+  "Bamberg walking route",
+  "one day in Bamberg",
+  "things to do in Bamberg",
+  "Bamberg old town",
+  "Bamberg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-09",
+  "time": "17:00"
+ },
+ "title": "The only papal grave in Germany is in a town of beer and bridges.",
+ "hashtags": [
+  "#bamberg",
+  "#germanytravel",
+  "#oldtown",
+  "#daytrip"
+ ],
+ "caption": "The only papal grave in Germany is in a town of beer and bridges. Bamberg Cathedral holds Pope Clement II. It is stop 5 of 8.\nWhich German town should I route next?\n3.4 km, 8 stops, from the station.\nPhotos: Ermell, Tgel79 (CC BY-SA 4.0); Martin Kraft, Reinhard Kirchner (CC BY-SA 3.0); Berthold Werner (Public domain); Andreas Praefcke (CC BY 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#bamberg #germanytravel #oldtown #daytrip",
+ "description": "Search phrases to say, show or type: Bamberg walking route | one day in Bamberg | things to do in Bamberg | Bamberg old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 89.5,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

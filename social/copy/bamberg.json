@@ -1,0 +1,64 @@
+{
+ "spokenHook": "They built this town hall in the middle of a river.",
+ "photos": [
+  "Old Town Hall",
+  "Little Venice",
+  "Bamberg Cathedral"
+ ],
+ "keywords": [
+  "Bamberg walking route",
+  "one day in Bamberg",
+  "things to do in Bamberg",
+  "Bamberg old town",
+  "Bamberg day trip"
+ ],
+ "instagram": {
+  "hook": "This town hall stands in the middle of a river.",
+  "cover": "The town hall in the river",
+  "title": "Bamberg put its town hall in the middle of the river.",
+  "lead": "A few steps on, the old fishermen’s houses along the bank are called Little Venice. You can walk to both from the station.",
+  "cta": "Send this to the friend who still thinks Bavaria is only Munich.",
+  "pinned": "Little Venice or the rose garden: where would you stop for coffee?",
+  "tags": [
+   "Bamberg",
+   "visit Bamberg",
+   "Franconia",
+   "Old town",
+   "Germany travel"
+  ],
+  "photo": "Old Town Hall"
+ },
+ "tiktok": {
+  "hook": "Germany has exactly one papal grave. It’s here.",
+  "cover": "The only papal grave in Germany",
+  "title": "The only papal grave in Germany is in a town of beer and bridges.",
+  "lead": "Bamberg Cathedral holds Pope Clement II. It is stop 5 of 8.",
+  "cta": "Which German town should I route next?",
+  "pinned": "Next route: Regensburg or Nuremberg? Most votes wins.",
+  "tags": [
+   "Bamberg",
+   "Germany travel",
+   "Old town",
+   "day trip"
+  ],
+  "photo": "Bamberg Cathedral"
+ },
+ "youtube": {
+  "hook": "One day in Bamberg? Start at the station.",
+  "cover": "Bamberg in 3.4 km",
+  "title": "Bamberg in One Day: 8 Stops, 3.4 km Walk",
+  "titleB": "Bamberg Walking Route: Little Venice, Cathedral, Old Town",
+  "lead": "A one-day walking route through Bamberg in Franconia, from the station to St. Stephen’s, with the Old Town Hall, Little Venice, the New Residence and the cathedral.",
+  "cta": "Subscribe if you travel Germany by train. Every route here starts at a station.",
+  "pinned": "All 8 stops, with sources and photo credits, are in the description. Which town is next?",
+  "tags": [
+   "Bamberg",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Little Venice"
+ },
+ "focus": {
+  "Bamberg Cathedral": "15%"
+ }
+}

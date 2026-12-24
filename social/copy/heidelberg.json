@@ -1,0 +1,61 @@
+{
+ "spokenHook": "This university had its own prison for students.",
+ "photos": [
+  "Heidelberg Castle",
+  "Student Prison",
+  "Old Bridge"
+ ],
+ "keywords": [
+  "Heidelberg walking route",
+  "one day in Heidelberg",
+  "things to do in Heidelberg",
+  "Heidelberg old town",
+  "Heidelberg day trip"
+ ],
+ "instagram": {
+  "hook": "This university locked up its own students.",
+  "cover": "The student prison",
+  "title": "Heidelberg University used to lock up its own students.",
+  "lead": "The student prison is still there, now part of the university museum. It is stop 3 on the way to the castle.",
+  "cta": "Tag someone who would have ended up in there.",
+  "pinned": "What would you have been locked up for?",
+  "tags": [
+   "Heidelberg",
+   "visit Heidelberg",
+   "Baden Württemberg",
+   "Castle",
+   "Germany travel"
+  ],
+  "photo": "Student Prison"
+ },
+ "tiktok": {
+  "hook": "This is the ninth bridge on this spot.",
+  "cover": "Bridge number nine",
+  "title": "Eight bridges stood here before this one.",
+  "lead": "The Old Bridge in Heidelberg is from 1788, built of red sandstone.",
+  "cta": "Castle first or bridge first?",
+  "pinned": "Castle first or bridge first? Wrong answers welcome.",
+  "tags": [
+   "Heidelberg",
+   "Germany travel",
+   "Castle",
+   "day trip"
+  ],
+  "photo": "Old Bridge"
+ },
+ "youtube": {
+  "hook": "Heidelberg on foot, castle at the end.",
+  "cover": "Heidelberg in one day",
+  "title": "Heidelberg in One Day: Station to Castle, 8 Stops",
+  "titleB": "Heidelberg Old Town Walk With the Student Prison",
+  "lead": "A one-day walking route through Heidelberg: the student prison, the Church of the Holy Spirit, the Old Bridge and Heidelberg Castle.",
+  "cta": "Subscribe for German cities you can do without a car.",
+  "pinned": "The station is a walk from the old town. Would you take the tram for the first part?",
+  "tags": [
+   "Heidelberg",
+   "Germany",
+   "travel"
+  ],
+  "photo": "Heidelberg Castle"
+ }
+}

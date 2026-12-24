@@ -1,0 +1,919 @@
+{
+ "timezone": "Europe/Berlin",
+ "start": "2027-01-04",
+ "end": "2027-04-03",
+ "episodes": [
+  {
+   "no": 1,
+   "week": 1,
+   "slot": "A",
+   "episode": "bamberg",
+   "place": "Bamberg",
+   "series": "One Day in German Cities",
+   "angle": "The town hall built in the middle of a river",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-05",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-01-07",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-09",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 2,
+   "week": 1,
+   "slot": "B",
+   "episode": "regensburg",
+   "place": "Regensburg",
+   "series": "One Day in German Cities",
+   "angle": "Walk through a Roman gate, then over the medieval bridge",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-06",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-08",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-01-10",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 3,
+   "week": 1,
+   "slot": "C",
+   "episode": "nuernberg",
+   "place": "Nürnberg",
+   "series": "One Day in German Cities",
+   "angle": "Station to castle on foot",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-07",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-09",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-11",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 4,
+   "week": 2,
+   "slot": "A",
+   "episode": "weiden-in-der-oberpfalz",
+   "place": "Weiden in der Oberpfalz",
+   "series": "Underrated German Towns",
+   "angle": "The Bavarian town most guidebooks skip",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-12",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-01-14",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-16",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 5,
+   "week": 2,
+   "slot": "B",
+   "episode": "wuerzburg",
+   "place": "Würzburg",
+   "series": "One Day in German Cities",
+   "angle": "A palace, an old bridge and a fortress in one walk",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-13",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-15",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-01-17",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 6,
+   "week": 2,
+   "slot": "C",
+   "episode": "heidelberg",
+   "place": "Heidelberg",
+   "series": "One Day in German Cities",
+   "angle": "The university that had its own prison",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-14",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-16",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-18",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 7,
+   "week": 3,
+   "slot": "A",
+   "episode": "frankfurt-am-main",
+   "place": "Frankfurt am Main",
+   "series": "One Day in German Cities",
+   "angle": "The old side of the skyline city",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-19",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-01-21",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-23",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 8,
+   "week": 3,
+   "slot": "B",
+   "episode": "hamburg",
+   "place": "Hamburg",
+   "series": "One Day in German Cities",
+   "angle": "The office block shaped like a ship",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-20",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-22",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-01-24",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 9,
+   "week": 3,
+   "slot": "C",
+   "episode": "muenchen",
+   "place": "München",
+   "series": "One Day in German Cities",
+   "angle": "Old town loop from the main station",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-21",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-23",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-25",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 10,
+   "week": 4,
+   "slot": "A",
+   "episode": "berlin",
+   "place": "Berlin",
+   "series": "One Day in German Cities",
+   "angle": "Reichstag to TV Tower on foot",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-26",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-01-28",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-01-30",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 11,
+   "week": 4,
+   "slot": "B",
+   "episode": "leipzig",
+   "place": "Leipzig",
+   "series": "One Day in German Cities",
+   "angle": "Bach's church and Goethe's wine tavern in one loop",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-27",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-29",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-01-31",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 12,
+   "week": 4,
+   "slot": "C",
+   "episode": "dresden",
+   "place": "Dresden",
+   "series": "One Day in German Cities",
+   "angle": "The church that lay in ruins until the 1990s",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-01-28",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-01-30",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-01",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 13,
+   "week": 5,
+   "slot": "A",
+   "episode": "koeln",
+   "place": "Köln",
+   "series": "One Day in German Cities",
+   "angle": "More than the cathedral: Roman walls and old squares",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-02",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-02-04",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-06",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 14,
+   "week": 5,
+   "slot": "C",
+   "episode": "rothenburg-ob-der-tauber-photography",
+   "place": "Rothenburg ob der Tauber",
+   "series": "Scenic Photography Locations",
+   "angle": "The photo walk before the day-trippers arrive",
+   "flags": "--photography",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-04",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-02-06",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-08",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 15,
+   "week": 6,
+   "slot": "A",
+   "episode": "mannheim",
+   "place": "Mannheim",
+   "series": "Underrated German Towns",
+   "angle": "A palace that is now a university",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-09",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-02-11",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-13",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 16,
+   "week": 6,
+   "slot": "C",
+   "episode": "stuttgart",
+   "place": "Stuttgart",
+   "series": "One Day in German Cities",
+   "angle": "Palaces and a 1914 market hall in one walk",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-11",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-02-13",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-15",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 17,
+   "week": 7,
+   "slot": "A",
+   "episode": "bremen",
+   "place": "Bremen",
+   "series": "One Day in German Cities",
+   "angle": "Hold the donkey by both front legs",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-16",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-02-18",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-20",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 18,
+   "week": 7,
+   "slot": "C",
+   "episode": "duesseldorf",
+   "place": "Düsseldorf",
+   "series": "One Day in German Cities",
+   "angle": "Old town to the Gehry buildings on foot",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-18",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-02-20",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-22",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 19,
+   "week": 8,
+   "slot": "A",
+   "episode": "hannover",
+   "place": "Hannover",
+   "series": "Underrated German Towns",
+   "angle": "The town hall that looks like a palace",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-23",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-02-25",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-02-27",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 20,
+   "week": 8,
+   "slot": "C",
+   "episode": "dortmund",
+   "place": "Dortmund",
+   "series": "Underrated German Towns",
+   "angle": "The golden U and the oldest squares",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-02-25",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-02-27",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-01",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 21,
+   "week": 9,
+   "slot": "A",
+   "episode": "quedlinburg-hidden-gems",
+   "place": "Quedlinburg",
+   "series": "Hidden Gems in Germany",
+   "angle": "Half-timbered UNESCO old town",
+   "flags": "--hidden-gems",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-02",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-04",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-06",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 22,
+   "week": 9,
+   "slot": "B",
+   "episode": "goerlitz-hidden-gems",
+   "place": "Görlitz",
+   "series": "Hidden Gems in Germany",
+   "angle": "Walk across the river into Poland",
+   "flags": "--hidden-gems",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-03",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-05",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-03-07",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 23,
+   "week": 9,
+   "slot": "C",
+   "episode": "passau-half-day",
+   "place": "Passau",
+   "series": "Weekend Trips",
+   "angle": "Where three rivers meet",
+   "flags": "--half-day",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-04",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-06",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-08",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 24,
+   "week": 9,
+   "slot": "D",
+   "episode": "monschau-photography",
+   "place": "Monschau",
+   "series": "Beautiful German Villages",
+   "angle": "Half-timbered houses above the river Rur",
+   "flags": "--photography",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-08",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-07",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-05",
+     "time": "18:00"
+    }
+   }
+  },
+  {
+   "no": 25,
+   "week": 10,
+   "slot": "A",
+   "episode": "meersburg-photography",
+   "place": "Meersburg",
+   "series": "Scenic Photography Locations",
+   "angle": "Castle and lake in one frame",
+   "flags": "--photography",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-09",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-11",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-13",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 26,
+   "week": 10,
+   "slot": "B",
+   "episode": "cochem-half-day",
+   "place": "Cochem",
+   "series": "Weekend Trips",
+   "angle": "Half a day below the Moselle castle",
+   "flags": "--half-day",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-10",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-12",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-03-14",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 27,
+   "week": 10,
+   "slot": "C",
+   "episode": "leipzig-budget",
+   "place": "Leipzig",
+   "series": "Free Things to Do in Germany",
+   "angle": "Free sights first: the budget route",
+   "flags": "--budget",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-11",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-13",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-15",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 28,
+   "week": 10,
+   "slot": "D",
+   "episode": "dinkelsbuehl-hidden-gems",
+   "place": "Dinkelsbühl",
+   "series": "Hidden Gems in Germany",
+   "angle": "A walled town with far fewer selfie sticks than Rothenburg",
+   "flags": "--hidden-gems",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-15",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-14",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-12",
+     "time": "18:00"
+    }
+   }
+  },
+  {
+   "no": 29,
+   "week": 11,
+   "slot": "A",
+   "episode": "freiburg-im-breisgau-two-day",
+   "place": "Freiburg im Breisgau",
+   "series": "Weekend Trips",
+   "angle": "Two days at the edge of the Black Forest",
+   "flags": "--two-day",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-16",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-18",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-20",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 30,
+   "week": 11,
+   "slot": "B",
+   "episode": "bacharach-photography",
+   "place": "Bacharach",
+   "series": "Beautiful German Villages",
+   "angle": "The Rhine village under a castle hostel",
+   "flags": "--photography",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-17",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-19",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-03-21",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 31,
+   "week": 11,
+   "slot": "C",
+   "episode": "berlin-budget",
+   "place": "Berlin",
+   "series": "Free Things to Do in Germany",
+   "angle": "Free sights first: the budget route",
+   "flags": "--budget",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-18",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-20",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-22",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 32,
+   "week": 11,
+   "slot": "D",
+   "episode": "noerdlingen-hidden-gems",
+   "place": "Nördlingen",
+   "series": "Underrated German Towns",
+   "angle": "A town inside a meteorite crater",
+   "flags": "--hidden-gems",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-22",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-21",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-19",
+     "time": "18:00"
+    }
+   }
+  },
+  {
+   "no": 33,
+   "week": 12,
+   "slot": "A",
+   "episode": "erfurt",
+   "place": "Erfurt",
+   "series": "Underrated German Towns",
+   "angle": "The bridge with houses on it",
+   "flags": "",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-23",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-25",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-27",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 34,
+   "week": 12,
+   "slot": "B",
+   "episode": "luebeck-two-day",
+   "place": "Lübeck",
+   "series": "Weekend Trips",
+   "angle": "Weekend in the city of brick Gothic",
+   "flags": "--two-day",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-24",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-26",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-03-28",
+     "time": "09:00"
+    }
+   }
+  },
+  {
+   "no": 35,
+   "week": 12,
+   "slot": "C",
+   "episode": "bernkastel-kues-photography",
+   "place": "Bernkastel-Kues",
+   "series": "Beautiful German Villages",
+   "angle": "The Moselle market square everyone photographs",
+   "flags": "--photography",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-25",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-03-27",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-29",
+     "time": "13:00"
+    }
+   }
+  },
+  {
+   "no": 36,
+   "week": 12,
+   "slot": "D",
+   "episode": "regensburg-two-day",
+   "place": "Regensburg",
+   "series": "Weekend Trips",
+   "angle": "The two-day version",
+   "flags": "--two-day",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-29",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-03-28",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-03-26",
+     "time": "18:00"
+    }
+   }
+  },
+  {
+   "no": 37,
+   "week": 13,
+   "slot": "A",
+   "episode": "meissen-half-day",
+   "place": "Meißen",
+   "series": "Underrated German Towns",
+   "angle": "Castle hill and porcelain town",
+   "flags": "--half-day",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-30",
+     "time": "18:00"
+    },
+    "youtube": {
+     "date": "2027-04-01",
+     "time": "19:00"
+    },
+    "tiktok": {
+     "date": "2027-04-03",
+     "time": "17:00"
+    }
+   }
+  },
+  {
+   "no": 38,
+   "week": 13,
+   "slot": "B",
+   "episode": "wernigerode-hidden-gems",
+   "place": "Wernigerode",
+   "series": "Hidden Gems in Germany",
+   "angle": "Colourful houses at the foot of the Harz",
+   "flags": "--hidden-gems",
+   "posts": {
+    "instagram": {
+     "date": "2027-03-31",
+     "time": "09:00"
+    },
+    "youtube": {
+     "date": "2027-04-02",
+     "time": "16:00"
+    },
+    "tiktok": {
+     "date": "2027-04-04",
+     "time": "09:00"
+    }
+   }
+  }
+ ]
+}

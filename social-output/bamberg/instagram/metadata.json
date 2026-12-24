@@ -1,0 +1,43 @@
+{
+ "episode": "bamberg",
+ "platform": "instagram",
+ "video": "bamberg-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This town hall stands in the middle of a river.",
+ "cta": "Send this to the friend who still thinks Bavaria is only Munich.",
+ "pinned": "Little Venice or the rose garden: where would you stop for coffee?",
+ "keywords": [
+  "Bamberg walking route",
+  "one day in Bamberg",
+  "things to do in Bamberg",
+  "Bamberg old town",
+  "Bamberg day trip"
+ ],
+ "slot": {
+  "date": "2027-01-05",
+  "time": "18:00"
+ },
+ "title": "Bamberg put its town hall in the middle of the river.",
+ "hashtags": [
+  "#bamberg",
+  "#visitbamberg",
+  "#franconia",
+  "#oldtown",
+  "#germanytravel"
+ ],
+ "caption": "Bamberg put its town hall in the middle of the river.\n\nA few steps on, the old fishermen’s houses along the bank are called Little Venice. You can walk to both from the station.\n\n1. Old Town Hall\n2. Little Venice\n3. New Residence\n4. Old Court\n5. Bamberg Cathedral\n6. Upper Parish Church\n7. Böttingerhaus\n8. St. Stephen's\n\n8 stops · 3.4 km on foot · 41 min walking · 5 h 6 min with visits\n\nSend this to the friend who still thinks Bavaria is only Munich.\n\nCheck opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: Ermell, Tgel79 (CC BY-SA 4.0); Martin Kraft, Reinhard Kirchner (CC BY-SA 3.0); Berthold Werner (Public domain); Andreas Praefcke (CC BY 3.0). Map © OpenStreetMap contributors.\n\n#bamberg #visitbamberg #franconia #oldtown #germanytravel",
+ "description": "Reel. Alt text: walking route through Bamberg on a dark map, starting at the railway station, with real photos of Old Town Hall, Little Venice, New Residence and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 89.5,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync} from 'node:fs';
 import {join, resolve} from 'node:path';
 import type {EpisodeData} from '../../src/types';
+import type {CoverProps, OpenerProps} from '../social/types';
 import {FPS as FPS_OUT} from '../../src/lib/timeline';
 
 const PREINSTALLED = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
@@ -125,4 +126,20 @@ export async function renderPreviewFrames(data: EpisodeData, frames: number[], o
   }
   void renderFrames;
   return files;
+}
+
+/** Cover images for the social packages (no map, so this is fast). */
+export async function renderCover(props: CoverProps, outFile: string) {
+  const serveUrl = await getBundle();
+  const inputProps = {...props};
+  const composition = await selectComposition({serveUrl, id: 'SocialCover', inputProps, browserExecutable, chromiumOptions});
+  await renderStill({serveUrl, composition, inputProps, output: outFile, browserExecutable, chromiumOptions, imageFormat: 'jpeg', jpegQuality: 92});
+}
+
+/** Silent photo opener that is laid over the start of a finished episode. */
+export async function renderOpener(props: OpenerProps, outFile: string) {
+  const serveUrl = await getBundle();
+  const inputProps = {...props};
+  const composition = await selectComposition({serveUrl, id: 'HookOpener', inputProps, browserExecutable, chromiumOptions});
+  await renderMedia({serveUrl, composition, inputProps, codec: 'h264', crf: 14, pixelFormat: 'yuv420p', outputLocation: outFile, muted: true, concurrency: 2, browserExecutable, chromiumOptions, imageFormat: 'jpeg', jpegQuality: 94});
 }
