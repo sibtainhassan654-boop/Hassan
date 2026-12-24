@@ -19,6 +19,3 @@
 - **12:21** Optional lunch: Das Alte Rathaus (regional) _(60 min)_
 
 Total: 8 stops · 2.6 km · 31 min walking · 201 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "St. Nicholas Church" – card shows no photo.

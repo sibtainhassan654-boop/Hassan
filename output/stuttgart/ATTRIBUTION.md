@@ -1,6 +1,6 @@
 # Sources & attribution – Stuttgart
 
-Generated 2026-12-24T16:40:07.241Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T18:07:18.216Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -18,6 +18,7 @@ Generated 2026-12-24T16:40:07.241Z. Mode: classic, length: one-day, language: en
 | 3. New Palace | Neues Schloss Schlossplatz Stuttgart 2015 03.jpg | Julian Herzog (Website) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatz_Stuttgart_2015_03.jpg) |
 | 5. Schillerplatz | Schillerplatz und Stiftskirche Stuttgart 2013 Panorama.jpg | Julian Herzog (Website) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Schillerplatz_und_Stiftskirche_Stuttgart_2013_Panorama.jpg) |
 | 6. Old Castle | Aerial image of the Old Castle Stuttgart (view from the east).jpg | Carsten Steger | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Old_Castle_Stuttgart_(view_from_the_east).jpg) |
+| 7. Schlossplatz | Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 02.jpg | Julian Herzog (Website) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_02.jpg) |
 | 8. Kunstmuseum | Kunstmuseum Stuttgart 2013 01.jpg | Julian Herzog (Website) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Kunstmuseum_Stuttgart_2013_01.jpg) |
 
 Photos are used unmodified except for scaling/cropping and an animated zoom ("Ken Burns" effect) in the video.
@@ -87,6 +88,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 
 ## Research warnings
 - No freely licensed photo found for "Market Hall" – card shows no photo.
-- No freely licensed photo found for "Schlossplatz" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

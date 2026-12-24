@@ -22,4 +22,3 @@ Total: 8 stops · 3.1 km · 37 min walking · 397 min incl. stops.
 
 ## Warnings
 - No freely licensed photo found for "Market Hall" – card shows no photo.
-- No freely licensed photo found for "Schlossplatz" – card shows no photo.

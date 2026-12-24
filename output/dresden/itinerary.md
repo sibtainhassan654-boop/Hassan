@@ -21,5 +21,4 @@
 Total: 8 stops · 4.0 km · 48 min walking · 313 min incl. stops.
 
 ## Warnings
-- No freely licensed photo found for "Brühl's Terrace" – card shows no photo.
 - No freely licensed photo found for "Golden Rider" – card shows no photo.

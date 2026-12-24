@@ -1,6 +1,6 @@
 # Sources & attribution – Leipzig
 
-Generated 2026-12-24T16:28:09.621Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T17:59:02.832Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -13,6 +13,7 @@ Generated 2026-12-24T16:28:09.621Z. Mode: classic, length: one-day, language: en
 
 | Stop | File | Author | Licence | Source |
 |---|---|---|---|---|
+| 1. St. Nicholas Church | Nicolaikirche Leipzig.jpg | JesterWr | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Nicolaikirche_Leipzig.jpg) |
 | 2. Specks Hof | Leipzig - Nikolaistraße - Specks Hof 01 ies cropped.jpg | Frank Vincentz | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Leipzig_-_Nikolaistra%C3%9Fe_-_Specks_Hof_01_ies_cropped.jpg) |
 | 3. Old Stock Exchange | 20090908220DR Leipzig Alte Handelsbörse am Naschmarkt.jpg | Jörg Blobelt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:20090908220DR_Leipzig_Alte_Handelsb%C3%B6rse_am_Naschmarkt.jpg) |
 | 4. Old Town Hall | Old city hall of Leipzig (20).jpg | Krzysztof Golik | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Old_city_hall_of_Leipzig_(20).jpg) |
@@ -85,8 +86,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Thomaskirche (Leipzig)](https://de.wikipedia.org/wiki/Thomaskirche_(Leipzig)) (retrieved 2026-12-24)
 - [Wikipedia (de): Neues Rathaus (Leipzig)](https://de.wikipedia.org/wiki/Neues_Rathaus_(Leipzig)) (retrieved 2026-12-24)
 - [Wikipedia (de): City-Hochhaus Leipzig](https://de.wikipedia.org/wiki/City-Hochhaus_Leipzig) (retrieved 2026-12-24)
-
-## Research warnings
-- No freely licensed photo found for "St. Nicholas Church" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

@@ -131,7 +131,18 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q25711"
+   "wikidata": "Q25711",
+   "photo": {
+    "file": "episodes/dresden/photos/03.jpg",
+    "title": "File:DD-BrühlscheTerrasse.JPG",
+    "artist": "Dr. Meierhofer from de wiki",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DD-Br%C3%BChlscheTerrasse.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 855
+   }
   },
   {
    "id": "Q513214",
@@ -1345,5 +1356,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T16:52:04.657Z"
+ "generatedAt": "2026-12-24T18:12:04.282Z"
 }

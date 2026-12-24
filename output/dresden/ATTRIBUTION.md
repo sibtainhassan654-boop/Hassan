@@ -1,6 +1,6 @@
 # Sources & attribution – Dresden
 
-Generated 2026-12-24T16:52:04.657Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T18:12:04.282Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -15,6 +15,7 @@ Generated 2026-12-24T16:52:04.657Z. Mode: classic, length: one-day, language: en
 |---|---|---|---|---|
 | 1. Church of the Holy Cross | Dresden Kreuzkirche 2008.jpg | Jynto (talk) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Dresden_Kreuzkirche_2008.jpg) |
 | 2. Frauenkirche | 20120914210DR Dresden Neumarkt Frauenkirche von Süden.jpg | Jörg Blobelt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:20120914210DR_Dresden_Neumarkt_Frauenkirche_von_S%C3%BCden.jpg) |
+| 3. Brühl's Terrace | DD-BrühlscheTerrasse.JPG | Dr. Meierhofer from de wiki | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:DD-Br%C3%BChlscheTerrasse.JPG) |
 | 4. Procession of Princes | Fürstenzug in der Augustusstraße in Dresden...IMG 7478OB1.JPG | Kora27 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:F%C3%BCrstenzug_in_der_Augustusstra%C3%9Fe_in_Dresden...IMG_7478OB1.JPG) |
 | 5. Dresden Castle | DD-Schloss-gp.jpg | User:Kolossos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:DD-Schloss-gp.jpg) |
 | 6. Zwinger | Dresden Germany Zwinger-01.jpg | CEphoto, Uwe Aranas | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Dresden_Germany_Zwinger-01.jpg) |
@@ -86,7 +87,6 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Goldener Reiter (Reiterstandbild)](https://de.wikipedia.org/wiki/Goldener_Reiter_(Reiterstandbild)) (retrieved 2026-12-24)
 
 ## Research warnings
-- No freely licensed photo found for "Brühl's Terrace" – card shows no photo.
 - No freely licensed photo found for "Golden Rider" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

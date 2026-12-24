@@ -264,7 +264,18 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q242067"
+   "wikidata": "Q242067",
+   "photo": {
+    "file": "episodes/stuttgart/photos/07.jpg",
+    "title": "File:Neues Schloss Schlossplatzspringbrunnen Jubiläumssäule Schlossplatz Stuttgart 2015 02.jpg",
+    "artist": "Julian Herzog (Website)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Jubil%C3%A4umss%C3%A4ule_Schlossplatz_Stuttgart_2015_02.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 733
+   }
   },
   {
    "id": "Q317398",
@@ -1397,5 +1408,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-24T16:40:07.241Z"
+ "generatedAt": "2026-12-24T18:07:18.216Z"
 }

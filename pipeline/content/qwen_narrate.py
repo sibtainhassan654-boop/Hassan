@@ -46,6 +46,19 @@ def laughs(w, sr):
     return bool(re.search(rf"\b{ha}[\s,.!-]*\b{ha}", heard, re.I))
 
 
+NUMBERS = {1: "one|won", 2: "two|to|too", 3: "three", 4: "four|for", 5: "five", 6: "six", 7: "seven", 8: "eight|ate", 9: "nine", 10: "ten"}
+
+
+def number_is_clear(text, w, sr):
+    """'Stop 2: ...' must be recognisable as stop two; a mumbled number is recorded again."""
+    m = re.match(r"Stop (\w+):", text)
+    if asr is None or not m:
+        return True
+    heard = asr(librosa.resample(w, orig_sr=sr, target_sr=16000))["text"]
+    k = next((k for k, words in NUMBERS.items() if m[1].lower() in (str(k), words.split("|")[0])), None)
+    return k is None or bool(re.search(rf"\bstop\W*({k}|{NUMBERS[k]})\b", heard, re.I))
+
+
 for job in cfg["jobs"]:
     n = len(job["text"])
     best = None
@@ -63,12 +76,13 @@ for job in cfg["jobs"]:
         # Digits take longer to say than letters. A full sentence far below the usual speed hides extra sounds.
         longest = (n + 3 * sum(c.isdigit() for c in job["text"])) / 9.2 if n >= 30 else n / 8 + 2
         right_length = n / 26 <= sec <= longest
-        ok = right_length and not laughs(w, sr)
+        problem = "unusual length" if not right_length else "laughter" if laughs(w, sr) else "unclear number" if not number_is_clear(job["text"], w, sr) else ""
+        ok = not problem
         if best is None or ok:
             best = w
         if ok:
             break
-        print(f"  {'laughter' if right_length else 'unusual length'}, retrying ({attempt + 1}/5)", flush=True)
+        print(f"  {problem}, retrying ({attempt + 1}/5)", flush=True)
     else:
         print(f"WARN check this line by ear: {job['text'][:60]}", flush=True)
     # Even loudness from line to line

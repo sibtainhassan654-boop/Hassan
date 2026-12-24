@@ -60,7 +60,19 @@
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q694286"
+    "wikidata": "Q694286",
+    "photo": {
+     "file": "episodes/leipzig/photos/01.jpg",
+     "title": "File:Nicolaikirche Leipzig.jpg",
+     "artist": "JesterWr",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolaikirche_Leipzig.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920,
+     "focusY": 8
+    }
    },
    {
     "id": "Q2308339",
@@ -1181,7 +1193,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T16:28:09.621Z"
+  "generatedAt": "2026-12-24T17:59:02.832Z"
  },
  "research": {
   "place": {
@@ -1265,7 +1277,19 @@
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q694286"
+    "wikidata": "Q694286",
+    "photo": {
+     "file": "episodes/leipzig/photos/01.jpg",
+     "title": "File:Nicolaikirche Leipzig.jpg",
+     "artist": "JesterWr",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolaikirche_Leipzig.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920,
+     "focusY": 8
+    }
    },
    {
     "id": "Q2308339",
@@ -2565,9 +2589,7 @@
     "retrieved": "2026-12-24"
    }
   ],
-  "warnings": [
-   "No freely licensed photo found for \"St. Nicholas Church\" – card shows no photo."
-  ],
+  "warnings": [],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }
