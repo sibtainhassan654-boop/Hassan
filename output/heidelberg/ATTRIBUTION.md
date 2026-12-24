@@ -1,6 +1,6 @@
 # Sources & attribution – Heidelberg
 
-Generated 2026-12-24T13:32:14.461Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-24T13:39:46.804Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -15,6 +15,7 @@ Generated 2026-12-24T13:32:14.461Z. Mode: classic, length: one-day, language: en
 |---|---|---|---|---|
 | 1. St. Peter's Church | Peterskirche.JPG | BishkekRocks | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Peterskirche.JPG) |
 | 2. Student Prison | Fassade Barockgebäude Augustinergasse Studentenkarzer IMG 1263.jpg | Ribax | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Fassade_Barockgeb%C3%A4ude_Augustinergasse_Studentenkarzer_IMG_1263.jpg) |
+| 3. Jesuit Church | Jesuitenkirche Heidelberg.jpg | Memorino | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Jesuitenkirche_Heidelberg.jpg) |
 | 4. Knight's House | Heidelberg-Haus zum Ritter von Norden-20110708.jpg | Mylius | [GFDL 1.2](http://www.gnu.org/licenses/old-licenses/fdl-1.2.html) | [Commons](https://commons.wikimedia.org/wiki/File:Heidelberg-Haus_zum_Ritter_von_Norden-20110708.jpg) |
 | 6. Old Bridge | Alte Brücke Heidelberg.JPG | BishkekRocks | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Alte_Br%C3%BCcke_Heidelberg.JPG) |
 | 7. Heidelberg Castle | Heidelberg-2726936.jpg | Motatcho | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg) |
@@ -81,7 +82,6 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 
 ## Research warnings
 - Station is 2.5 km from the centre – starting at the first sight instead (take a bus/taxi).
-- No freely licensed photo found for "Jesuit Church" – card shows no photo.
 - No freely licensed photo found for "Church of the Holy Spirit" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

@@ -20,5 +20,4 @@ Total: 7 stops · 2.5 km · 30 min walking · 285 min incl. stops.
 
 ## Warnings
 - Station is 2.5 km from the centre – starting at the first sight instead (take a bus/taxi).
-- No freely licensed photo found for "Jesuit Church" – card shows no photo.
 - No freely licensed photo found for "Church of the Holy Spirit" – card shows no photo.

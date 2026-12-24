@@ -149,7 +149,18 @@
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q884093"
+    "wikidata": "Q884093",
+    "photo": {
+     "file": "episodes/heidelberg/photos/03.jpg",
+     "title": "File:Jesuitenkirche Heidelberg.jpg",
+     "artist": "Memorino",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jesuitenkirche_Heidelberg.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "id": "Q1590949",
@@ -1114,7 +1125,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T13:32:14.461Z"
+  "generatedAt": "2026-12-24T13:39:46.804Z"
  },
  "research": {
   "place": {
@@ -1287,7 +1298,18 @@
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q884093"
+    "wikidata": "Q884093",
+    "photo": {
+     "file": "episodes/heidelberg/photos/03.jpg",
+     "title": "File:Jesuitenkirche Heidelberg.jpg",
+     "artist": "Memorino",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jesuitenkirche_Heidelberg.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "id": "Q1590949",
@@ -2421,7 +2443,6 @@
   ],
   "warnings": [
    "Station is 2.5 km from the centre – starting at the first sight instead (take a bus/taxi).",
-   "No freely licensed photo found for \"Jesuit Church\" – card shows no photo.",
    "No freely licensed photo found for \"Church of the Holy Spirit\" – card shows no photo."
   ],
   "routingProvider": "openrouteservice (foot-walking)"

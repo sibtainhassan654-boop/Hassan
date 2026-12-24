@@ -190,7 +190,7 @@ export async function researchCity(opts: {
   const picked = (ov.include ?? []).map((k) => ov.stops?.[k]?.coord).filter((c): c is LngLat => Boolean(c));
   const middle: LngLat = picked.length >= 3 ? [picked.reduce((a, c) => a + c[0], 0) / picked.length, picked.reduce((a, c) => a + c[1], 0) / picked.length] : centre;
   const stationKm = turf.distance(turf.point(middle), turf.point(station.coord));
-  if (station.usedAsStart && stationKm > 2.5) {
+  if (station.usedAsStart && stationKm > 3) {
     warnings.push(`Station is ${stationKm.toFixed(1)} km from the centre – starting at the first sight instead (take a bus/taxi).`);
     station.usedAsStart = false;
   }
