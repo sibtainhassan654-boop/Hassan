@@ -35,7 +35,8 @@
     "url": "https://de.wikipedia.org/wiki/Nikolaikirche_(Leipzig)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Nicolaikirche Leipzig.jpg"
+   "photo": "File:Nicolaikirche Leipzig.jpg",
+   "photoFocus": 15
   },
   "Q2308339": {
    "name": "Specks Hof",
@@ -124,7 +125,8 @@
     "url": "https://de.wikipedia.org/wiki/Auerbachs_Keller",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Schilder an Auerbachs Keller 2013.jpg"
+   "photo": "File:Schilder an Auerbachs Keller 2013.jpg",
+   "photoFocus": 15
   },
   "Q170402": {
    "name": "St. Thomas Church",
@@ -146,7 +148,8 @@
     "url": "https://de.wikipedia.org/wiki/Thomaskirche_(Leipzig)",
     "retrieved": "2026-12-24"
    },
-   "photo": "File:Saint Thomas church in Leipzig (18).jpg"
+   "photo": "File:Saint Thomas church in Leipzig (18).jpg",
+   "photoFocus": 24
   },
   "Q676338": {
    "name": "New Town Hall",

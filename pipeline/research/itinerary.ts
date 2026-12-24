@@ -176,7 +176,9 @@ export async function researchCity(opts: {
         const cat = Number(e.tags['railway:station_category'] ?? 7);
         const nameHit = (e.tags.name ?? '').toLowerCase().includes(base) ? 1 : 0;
         const hbf = /hbf|hauptbahnhof/i.test(e.tags.name ?? '') ? 1 : 0;
-        return {e, c, score: nameHit * 5 + hbf * 6 + (7 - cat) - d * 1.5};
+        // a separate entry for the underground platforms: prefer the station itself
+        const deep = /\((tief|unten)/i.test(e.tags.name ?? '') ? 1 : 0;
+        return {e, c, score: nameHit * 5 + hbf * 6 + (7 - cat) - d * 1.5 - deep};
       })
       .sort((a, b) => b.score - a.score);
     if (!ranked.length) {
@@ -184,7 +186,7 @@ export async function researchCity(opts: {
       station = {name: '', coord: centre, usedAsStart: false};
     } else {
       const s = ranked[0];
-      station = {name: s.e.tags.name.replace(/\s*\((tief|tief gelegen|hoch|oben|unten)\)$/, ''), coord: s.c, osm: `${s.e.type}/${s.e.id}`, wikidata: s.e.tags.wikidata, usedAsStart: true};
+      station = {name: s.e.tags.name.replace(/\s*\((tief|tief gelegen|tiefgleise|hoch|oben|unten)\)$/i, ''), coord: s.c, osm: `${s.e.type}/${s.e.id}`, wikidata: s.e.tags.wikidata, usedAsStart: true};
       sources.push({label: `OpenStreetMap: ${s.e.tags.name} station`, url: `https://www.openstreetmap.org/${s.e.type}/${s.e.id}`, retrieved: today()});
     }
   }
