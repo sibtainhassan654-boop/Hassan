@@ -182,11 +182,14 @@ export async function researchCity(opts: {
       station = {name: '', coord: centre, usedAsStart: false};
     } else {
       const s = ranked[0];
-      station = {name: s.e.tags.name, coord: s.c, osm: `${s.e.type}/${s.e.id}`, wikidata: s.e.tags.wikidata, usedAsStart: true};
+      station = {name: s.e.tags.name.replace(/\s*\((tief|tief gelegen|hoch|oben|unten)\)$/, ''), coord: s.c, osm: `${s.e.type}/${s.e.id}`, wikidata: s.e.tags.wikidata, usedAsStart: true};
       sources.push({label: `OpenStreetMap: ${s.e.tags.name} station`, url: `https://www.openstreetmap.org/${s.e.type}/${s.e.id}`, retrieved: today()});
     }
   }
-  const stationKm = turf.distance(turf.point(centre), turf.point(station.coord));
+  // The geocoded centre can lie far outside the old town, so hand-picked sights define the middle when there are any.
+  const picked = (ov.include ?? []).map((k) => ov.stops?.[k]?.coord).filter((c): c is LngLat => Boolean(c));
+  const middle: LngLat = picked.length >= 3 ? [picked.reduce((a, c) => a + c[0], 0) / picked.length, picked.reduce((a, c) => a + c[1], 0) / picked.length] : centre;
+  const stationKm = turf.distance(turf.point(middle), turf.point(station.coord));
   if (station.usedAsStart && stationKm > 2.5) {
     warnings.push(`Station is ${stationKm.toFixed(1)} km from the centre – starting at the first sight instead (take a bus/taxi).`);
     station.usedAsStart = false;
