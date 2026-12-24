@@ -11,6 +11,7 @@ Options:  --model 0.6B|1.7B   override the automatic choice
           --text "..."        speak something else
           --voices Ryan,Aiden only these voices
           --seed 8            a different take of the same voice (use with --force)
+          --install-only      set up the environment, make no samples
           --force             make samples again that already exist
 Messages about SoX or flash-attn can be ignored.
 Needs Python 3.10-3.13 and about 10 GB of free disk space.
@@ -97,7 +98,10 @@ def main():
     ap.add_argument("--voices")
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--install-only", action="store_true")
     a = ap.parse_args()
+    if a.install_only:
+        return install()
 
     if Path(sys.prefix).resolve() != VENV.resolve():
         install()

@@ -1,5 +1,6 @@
 // Local narration – no API keys, no accounts, no paid services.
 // The narrator is set once in voices/active.json (npm run voice -- use <name>):
+//   qwen-ryan and the other Qwen voices: Qwen3-TTS (Apache-2.0) in tools/qwen3-tts/.venv
 //   a cloned voice, or 'chatterbox': Chatterbox TTS (MIT) in its own venv
 //   a Kokoro voice such as bm_daniel: Kokoro-82M (Apache-2.0) through the kokoro-js npm package
 //   German (Kokoro has no German voice): Piper TTS (MIT).
@@ -12,7 +13,8 @@ import {fetchBuffer} from '../lib/http';
 import {buildTimeline, FPS} from '../../src/lib/timeline';
 import type {EpisodeData, Language, SpeechTiming} from '../../src/types';
 import {chatterboxSpeak, describePlan, detectHardware, planFor} from './chatterbox';
-import {activeVoice, isKokoroVoice, loadProfile, referenceFile} from './voices';
+import {qwenSpeak} from './qwen';
+import {activeVoice, isKokoroVoice, loadProfile, qwenSpeaker, referenceFile} from './voices';
 import {speakable, spokenLines, voicedCues, type Cue, type SpokenLines} from './content';
 
 // Voices with licences that permit commercial use (see each MODEL_CARD on Hugging Face).
@@ -96,6 +98,10 @@ export async function synthesizeNarration(data: EpisodeData, outWav: string, voi
   if (lang === 'en' && (profile || voice === 'chatterbox')) {
     synth = chatterboxSynth(profile ? referenceFile(voice) : null);
     engine = profile ? `Chatterbox (cloned voice "${voice}")` : 'Chatterbox (built-in voice)';
+  } else if (lang === 'en' && qwenSpeaker(voice)) {
+    const speaker = qwenSpeaker(voice)!;
+    synth = (jobs) => qwenSpeak(jobs.map((j) => ({text: speakable(j.text), file: j.file})), speaker);
+    engine = `Qwen3-TTS (${speaker})`;
   } else if (lang === 'en') {
     if (!isKokoroVoice(voice)) throw new Error(`Voice "${voice}" not found. Cloned voices live in voices/${voice}/; see: npm run voice -- list`);
     synth = kokoroSynth(voice);

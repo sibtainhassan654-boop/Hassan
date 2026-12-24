@@ -36,7 +36,7 @@ const program = new Command()
   .option('--frames', 'render QA still frames only')
   .option('--no-render', 'research + assets only, no video render')
   .option('--voiceover', 'add a TTS narration track (cloned voice or Kokoro for English, Piper for German; local and free, see README)')
-  .option('--voice <voice>', 'English narration voice: a cloned voice, a Kokoro voice (bm_daniel, …) or chatterbox; default: the narrator in voices/active.json', activeVoice())
+  .option('--voice <voice>', 'English narration voice: qwen-ryan (or another Qwen voice), a cloned voice, a Kokoro voice (bm_daniel, …) or chatterbox; default: the narrator in voices/active.json', activeVoice())
   .option('--concurrency <n>', 'parallel browser tabs for rendering', '2')
   .parse();
 

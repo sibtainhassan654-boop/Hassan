@@ -29,7 +29,10 @@ export function loadProfile(name: string): VoiceProfile | null {
 }
 
 export const isKokoroVoice = (name: string) => existsSync(join(process.cwd(), 'node_modules/kokoro-js/voices', `${name}.bin`));
-export const isKnownVoice = (name: string) => name === 'chatterbox' || isKokoroVoice(name) || loadProfile(name) !== null;
+/** Qwen3-TTS built-in voices, used as "qwen-ryan" etc. */
+export const QWEN_SPEAKERS = ['ryan', 'aiden', 'uncle_fu', 'dylan', 'eric', 'vivian', 'serena', 'ono_anna', 'sohee'];
+export const qwenSpeaker = (name: string) => QWEN_SPEAKERS.find((s) => name === `qwen-${s}`) ?? null;
+export const isKnownVoice = (name: string) => name === 'chatterbox' || qwenSpeaker(name) !== null || isKokoroVoice(name) || loadProfile(name) !== null;
 
 /**
  * Delivery of the built-in Chatterbox voice, from voices/active.json.
@@ -44,12 +47,19 @@ export interface Delivery {
 }
 export const activeDelivery = (): Delivery => ({emotion: 0.5, cfg: 0.5, pace: 0, ...(existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).delivery : {})});
 
+/** How a Qwen voice should speak, in plain English, from voices/active.json. */
+export const activeQwenStyle = (): {style: string; pace: number} => ({
+  style: 'Speak warmly, like the narrator of a travel documentary.',
+  pace: 0,
+  ...(existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).qwen : {}),
+});
+
 export const activeVoice = (): string => (existsSync(ACTIVE) ? JSON.parse(readFileSync(ACTIVE, 'utf8')).voice : FALLBACK_VOICE);
 
 export function setActiveVoice(name: string) {
   if (!isKnownVoice(name)) throw new Error(`Unknown voice "${name}".`);
   mkdirSync(DIR, {recursive: true});
-  writeFileSync(ACTIVE, JSON.stringify({voice: name, delivery: activeDelivery()}, null, 1) + '\n');
+  writeFileSync(ACTIVE, JSON.stringify({voice: name, delivery: activeDelivery(), qwen: activeQwenStyle()}, null, 1) + '\n');
 }
 
 const RATE = 16000;
@@ -88,7 +98,7 @@ export function bestWindow(levels: number[], seconds: number): {start: number; l
 /** Create a voice profile from an audio or video file the user is authorised to clone. */
 export function createProfile(o: {name: string; file: string; authorization: string; start?: number; length?: number}): {profile: VoiceProfile; warnings: string[]} {
   if (!/^[a-z0-9][a-z0-9_-]*$/.test(o.name)) throw new Error('Voice name: use lowercase letters, digits, "-" and "_".');
-  if (o.name === 'chatterbox' || isKokoroVoice(o.name)) throw new Error(`"${o.name}" is a built-in voice; choose another name.`);
+  if (o.name === 'chatterbox' || isKokoroVoice(o.name) || qwenSpeaker(o.name)) throw new Error(`"${o.name}" is a built-in voice; choose another name.`);
   if (loadProfile(o.name)) throw new Error(`Voice "${o.name}" already exists; choose another name or delete voices/${o.name} first.`);
   if (!existsSync(o.file)) throw new Error(`File not found: ${o.file}`);
   if (o.authorization.trim().length < 5) throw new Error('Say whose voice it is and that they agreed, e.g. --authorized "My own voice".');

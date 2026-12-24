@@ -1,8 +1,12 @@
 {
- "voice": "chatterbox",
+ "voice": "qwen-ryan",
  "delivery": {
   "emotion": 0.8,
   "cfg": 0.3,
   "pace": 16.5
+ },
+ "qwen": {
+  "style": "Speak with genuine excitement and joy, like a traveller sharing a favourite discovery with a friend. Expressive, but not rushed.",
+  "pace": 17
  }
 }

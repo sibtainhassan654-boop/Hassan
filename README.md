@@ -37,7 +37,7 @@ npm run studio                                                    # open Remotio
 | `--frames` | QA still frames only |
 | `--no-render` | stop after research/assets |
 | `--voiceover` | narration track in the current narrator voice (German: Piper). Scenes and subtitles are timed to the voice. See "Voice-over" below |
-| `--voice <name>` | voice for this run only: `chatterbox`, a cloned voice, or a Kokoro voice (`bm_daniel`, `bm_george`, …). Default: `voices/active.json` |
+| `--voice <name>` | voice for this run only: `qwen-ryan`, `chatterbox`, a cloned voice, or a Kokoro voice (`bm_daniel`, `bm_george`, …). Default: `voices/active.json` |
 | `--concurrency` | browser tabs used for rendering (default 2) |
 
 ## What gets generated
@@ -119,12 +119,13 @@ All HTTP responses are cached in `.cache/http`, so re-running a city costs no AP
 
 ## Voice-over
 
-All engines run offline and free; all three licences allow commercial use. The narration is AI-generated
+All engines run offline and free; all licences allow commercial use. The narration is AI-generated
 and `ATTRIBUTION.md` says so.
 
 | Engine | Used for | Licence | Install |
 |---|---|---|---|
-| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, current narrator (`chatterbox`, built-in voice) and cloned voices | MIT | `npm run voice -- setup` |
+| [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B | English, current narrator (`qwen-ryan`); also `qwen-aiden`, `qwen-serena`, … Emotion is a written instruction (`qwen.style` in `voices/active.json`) | Apache-2.0 | `python3 tools/qwen3-tts/make_samples.py --install-only` |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) (Resemble AI) | English, `chatterbox` (built-in voice) and cloned voices | MIT | `npm run voice -- setup` |
 | [Kokoro-82M](https://github.com/hexgrad/kokoro) via `kokoro-js` | English, faster alternative (`bm_daniel`, …) | Apache-2.0 | `npm install`; model (~311 MB) downloads once |
 | [Piper](https://github.com/rhasspy/piper) | German (`--lang de`) | MIT, voice CC0 | `pip install piper-tts` |
 
@@ -140,7 +141,7 @@ facts stay on the card without being spoken. A sentence is never cut.
 npm run voice -- setup            # install Chatterbox into .cache/venv-cb (once)
 npm run voice -- hardware         # what was detected and how it will be used
 npm run voice -- list             # current narrator and cloned voices
-npm run voice -- use chatterbox   # narrator for all future videos (saved in voices/active.json)
+npm run voice -- use qwen-ryan    # narrator for all future videos (saved in voices/active.json)
 ```
 
 The hardware (CUDA GPU, Apple GPU, or CPU cores and free memory) decides the device and the number of

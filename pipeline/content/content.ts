@@ -259,6 +259,8 @@ export function attributionMarkdown(data: EpisodeData, r: Research): string {
     out.push(
       eng.startsWith('Chatterbox')
         ? `- Synthetic (AI text-to-speech) voice generated offline with [Chatterbox TTS](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT)${eng.includes('cloned') ? ', cloned from a reference recording used with the speaker\'s authorisation' : ', built-in voice'}. The audio carries Resemble's inaudible Perth watermark identifying it as AI-generated.`
+        : eng.startsWith('Qwen3')
+          ? `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache-2.0).`
         : eng.startsWith('Kokoro')
           ? `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0) via [kokoro-js](https://github.com/hexgrad/kokoro) (Apache-2.0).`
           : `- Synthetic (AI text-to-speech) voice ${eng} generated offline with [Piper](https://github.com/rhasspy/piper) (MIT).`,

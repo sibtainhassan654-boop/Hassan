@@ -4,7 +4,8 @@ import {isAllowedLicense} from '../pipeline/media/commons';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
 import {spokenLines, voicedCues} from '../pipeline/content/content';
-import {planFor, tempoFor} from '../pipeline/content/chatterbox';
+import {planFor} from '../pipeline/content/chatterbox';
+import {tempoFor} from '../pipeline/content/lines';
 import {bestWindow} from '../pipeline/content/voices';
 import {buildTimeline} from '../src/lib/timeline';
 
