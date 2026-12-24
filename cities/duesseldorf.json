@@ -8,13 +8,14 @@
   "Q2132765",
   "Q822071",
   "Q694675",
+  "Q1667221",
   "Q679491",
   "Q876885",
   "Q501527",
   "Q1698830",
   "Q1914284"
  ],
- "stopCount": 5,
+ "stopCount": 6,
  "stops": {
   "Q1698830": {
    "name": "St. John's Church",
@@ -194,6 +195,28 @@
    },
    "photo": "File:Gehry photo office buildings river bank façade 01 Düsseldorf Germany 2005-07-27.jpg",
    "photoSpot": true
+  },
+  "Q1667221": {
+   "name": "Castle Tower",
+   "category": "Tower of the old palace",
+   "kind": "tower",
+   "fact": "The tower of Düsseldorf's former palace. Its lowest three floors date from the 13th century. The Maritime Museum is inside.",
+   "factSource": {
+    "label": "Wikipedia (de): Schlossturm (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Schlossturm_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "Its lowest three floors date from the 13th century.",
+   "coord": [
+    6.77111,
+    51.2275
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schlossturm (Düsseldorf)",
+    "url": "https://de.wikipedia.org/wiki/Schlossturm_(D%C3%BCsseldorf)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Schlossturm in Düsseldorf.jpg"
   }
  }
 }

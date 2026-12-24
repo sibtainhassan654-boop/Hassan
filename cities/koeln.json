@@ -6,6 +6,7 @@
  ],
  "include": [
   "Q4176",
+  "Q696762",
   "Q2179667",
   "Q323556",
   "Q703640",
@@ -14,7 +15,7 @@
   "Q153450",
   "Q438083"
  ],
- "stopCount": 6,
+ "stopCount": 7,
  "stops": {
   "Q4176": {
    "name": "Cologne Cathedral",
@@ -194,6 +195,29 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:Roemerturm Koeln2007.jpg"
+  },
+  "Q696762": {
+   "name": "Hohenzollern Bridge",
+   "category": "Railway bridge over the Rhine",
+   "kind": "bridge",
+   "fact": "Germany's busiest railway bridge, with 1,500 trains a day. Walkways run along both sides of the tracks.",
+   "factSource": {
+    "label": "Wikipedia (de): Hohenzollernbrücke (Köln)",
+    "url": "https://de.wikipedia.org/wiki/Hohenzollernbr%C3%BCcke_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "About 1,500 trains cross this bridge every day.",
+   "coord": [
+    6.96556,
+    50.94139
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Hohenzollernbrücke (Köln)",
+    "url": "https://de.wikipedia.org/wiki/Hohenzollernbr%C3%BCcke_(K%C3%B6ln)",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Cologne Cathedral and Hohenzollern Bridge at blue hour.jpg",
+   "photoSpot": true
   }
  }
 }

@@ -7,6 +7,7 @@
  "include": [
   "Q112015",
   "Q19479",
+  "Q19665",
   "Q538341",
   "Q531367",
   "Q1609640",
@@ -14,7 +15,7 @@
   "Q1245040",
   "Q1756463"
  ],
- "stopCount": 7,
+ "stopCount": 8,
  "stops": {
   "Q1609640": {
    "name": "Windmill on the Wall",
@@ -194,6 +195,29 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:Schnoor-Bremen-msu-2024-6063-.jpg",
+   "photoSpot": true
+  },
+  "Q19665": {
+   "name": "Roland Statue",
+   "category": "Statue of 1404",
+   "kind": "monument",
+   "fact": "A stone knight put up in 1404 as a sign of the city's market rights. UNESCO World Heritage together with the town hall.",
+   "factSource": {
+    "label": "Wikipedia (de): Bremer Roland",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Roland",
+    "retrieved": "2026-12-24"
+   },
+   "spokenFact": "This stone knight has guarded the market since 1404.",
+   "coord": [
+    8.8073,
+    53.07586
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Bremer Roland",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Roland",
+    "retrieved": "2026-12-24"
+   },
+   "photo": "File:Der Roland, Bremen.jpg",
    "photoSpot": true
   }
  }
