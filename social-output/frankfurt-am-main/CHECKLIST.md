@@ -2,6 +2,8 @@
 
 ## Found by the checks
 
+- **Fix first:** The video still says other lines than social/copy/frankfurt-am-main.json (it starts with "Only have one day in Frankfurt am Main? Follow this route."). Render it again.
+- Note: Stop 1 "Old Opera House" says the hook again ("Bombed in 1944, it stood as a ruin for decades."). Give it another "spokenFact" in the city file.
 - **Fix first:** Stop 3 "Hauptwache": photo is GFDL 1.2. GFDL asks for the full licence text with every copy, which a short video cannot carry. Pick a CC or public-domain photo and render again.
 - **Fix first:** Stop 6 "Römer": photo is GFDL 1.2. GFDL asks for the full licence text with every copy, which a short video cannot carry. Pick a CC or public-domain photo and render again.
 - **Fix first:** Stop 7 "Frankfurt Cathedral": photo is GFDL 1.2. GFDL asks for the full licence text with every copy, which a short video cannot carry. Pick a CC or public-domain photo and render again.

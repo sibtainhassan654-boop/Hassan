@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import type {EpisodeData} from '../src/types';
-import {checkNumbers, checkPackage, checkSpoken, similarity} from '../pipeline/social/checks';
+import {checkNumbers, checkPackage, checkSpoken, checkVideoLength, similarity} from '../pipeline/social/checks';
 import {applySpoken, finalRenderProblem} from '../pipeline/social/spoken';
 import {matchClips} from '../pipeline/media/clips';
 import {episodeIdOf} from '../pipeline/lib/episode';
@@ -115,4 +115,9 @@ test('opener ends inside the intro', () => {
     const s = openerSeconds(load(id));
     assert.ok(s > 2.5 && s < 7, `${id}: ${s}`);
   }
+});
+
+test('an old video next to new data is blocked', () => {
+  assert.deepEqual(checkVideoLength(74.3, 74.33), []);
+  assert.match(checkVideoLength(89.5, 74.3)[0].text, /Render it again/);
 });

@@ -106,7 +106,7 @@
      "attributionRequired": false,
      "width": 1280,
      "height": 2007,
-     "focusY": 8
+     "focusY": 14
     }
    },
    {
@@ -1318,7 +1318,104 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 63,
-  "generatedAt": "2026-12-24T19:47:37.840Z"
+  "generatedAt": "2026-12-24T20:50:37.669Z",
+  "speech": {
+   "hook": 3.060021,
+   "start": 1.700938,
+   "overview": 3.620021,
+   "stats": 6.480354,
+   "cta": 5.086854,
+   "heads": [
+    4.495688,
+    4.565625,
+    4.157896,
+    4.257604,
+    3.701021,
+    4.123958
+   ],
+   "facts": [
+    3.579083,
+    3.835104,
+    3.067167,
+    3.372375,
+    3.207917,
+    3.060667
+   ]
+  },
+  "narration": {
+   "file": "episodes/bamberg/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "They built this town hall in the middle of a river."
+    },
+    {
+     "startFrame": 117,
+     "text": "We start at Bamberg station."
+    },
+    {
+     "startFrame": 186,
+     "text": "Stop 1: Old Town Hall, 19 minutes on foot."
+    },
+    {
+     "startFrame": 330,
+     "text": "Inside there is a large collection of porcelain."
+    },
+    {
+     "startFrame": 455,
+     "text": "Stop 2: Upper Parish Church, 4 minutes on foot."
+    },
+    {
+     "startFrame": 601,
+     "text": "Inside this Gothic church hangs a painting by Tintoretto."
+    },
+    {
+     "startFrame": 734,
+     "text": "Stop 3: Bamberg Cathedral, 5 minutes on foot."
+    },
+    {
+     "startFrame": 868,
+     "text": "It holds the only papal grave in Germany."
+    },
+    {
+     "startFrame": 977,
+     "text": "Stop 4: Old Court, 1 minute on foot."
+    },
+    {
+     "startFrame": 1115,
+     "text": "It was built on the site of an emperor's palace."
+    },
+    {
+     "startFrame": 1234,
+     "text": "Stop 5: New Residence, 2 minutes on foot."
+    },
+    {
+     "startFrame": 1354,
+     "text": "Its rose garden looks out over the roofs of the town."
+    },
+    {
+     "startFrame": 1468,
+     "text": "Stop 6: Little Venice, 5 minutes on foot."
+    },
+    {
+     "startFrame": 1601,
+     "text": "These riverside houses were once home to fishermen."
+    },
+    {
+     "startFrame": 1713,
+     "text": "Fishermen, bishops and a pope, all on one walk."
+    },
+    {
+     "startFrame": 1842,
+     "text": "6 stops, 3.0 km on foot, 4 h 31 min in total."
+    },
+    {
+     "startFrame": 2056,
+     "text": "Regensburg is next: a Roman gate turned up there when a brewery came down."
+    }
+   ]
+  }
  },
  "research": {
   "place": {
@@ -1448,7 +1545,7 @@
      "attributionRequired": false,
      "width": 1280,
      "height": 2007,
-     "focusY": 8
+     "focusY": 14
     }
    },
    {

@@ -1,4 +1,9 @@
-# Munich: READY
+# Munich: NOT READY
+
+## Found by the checks
+
+- **Fix first:** The video still says other lines than social/copy/muenchen.json (it starts with "Only have one day in Munich? Follow this route."). Render it again.
+- Note: Stop 5 "St. Peter's Church" says the hook again ("Locals call its 91 metre tower Old Peter."). Give it another "spokenFact" in the city file.
 
 ## When
 

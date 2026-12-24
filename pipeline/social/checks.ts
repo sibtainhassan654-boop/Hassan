@@ -75,6 +75,12 @@ export function checkNumbers(d: EpisodeData, c: EpisodeCopy): Issue[] {
   return out;
 }
 
+/** After new data the finished video can still be the old one. A new voice or stop always changes the length. */
+export function checkVideoLength(videoSeconds: number, plannedSeconds: number): Issue[] {
+  if (Math.abs(videoSeconds - plannedSeconds) <= 0.5) return [];
+  return [{level: 'block', text: `The video is ${videoSeconds.toFixed(1)} s long, but the current episode needs ${plannedSeconds.toFixed(1)} s: it was made from older data. Render it again.`}];
+}
+
 export function checkPackage(d: EpisodeData, c: EpisodeCopy & {draft?: boolean}, t: Record<Platform, PackageText>, others: Record<string, EpisodeCopy> = {}, places: string[] = []): Issue[] {
   const out: Issue[] = [];
   const block = (text: string) => out.push({level: 'block', text});

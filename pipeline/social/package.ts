@@ -7,7 +7,7 @@ import {join} from 'node:path';
 import type {EpisodeData, Stop} from '../../src/types';
 import {buildTimeline, FPS} from '../../src/lib/timeline';
 import {renderCover, renderOpener} from '../render/render';
-import {checkPackage, type Issue} from './checks';
+import {checkVideoLength, checkPackage, type Issue} from './checks';
 import {draftCopy} from './draft';
 import {buildText, photoCredit} from './text';
 import {PLATFORMS, type Brand, type CalendarEntry, type EpisodeCopy, type PackageText, type Platform} from './types';
@@ -92,6 +92,7 @@ export async function packageEpisode(id: string, opts: {video?: boolean; covers?
   const issues: Issue[] = checkPackage(data, copy, text, loadAllCopy(), placeNames());
   const hasVideo = existsSync(src);
   if (!hasVideo) issues.push({level: 'block', text: `Final video not rendered yet (output/${id}/${id}.mp4).`});
+  else issues.push(...checkVideoLength(Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]).toString()), buildTimeline(data).durationInFrames / FPS));
 
   const out = join(ROOT, 'social-output', id);
   const voice = Boolean(data.narration);

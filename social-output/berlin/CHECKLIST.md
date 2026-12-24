@@ -1,4 +1,10 @@
-# Berlin: READY
+# Berlin: NOT READY
+
+## Found by the checks
+
+- **Fix first:** The video still says other lines than social/copy/berlin.json (it starts with "Only have one day in Berlin? Follow this route."). Render it again.
+- Note: Stop 6 "Berlin Cathedral" says the hook again ("This is the largest Protestant church in Germany."). Give it another "spokenFact" in the city file.
+- Note: Stop 8 "Berlin TV Tower" says the hook again ("At 368 metres, it is the tallest structure in Germany."). Give it another "spokenFact" in the city file.
 
 ## When
 

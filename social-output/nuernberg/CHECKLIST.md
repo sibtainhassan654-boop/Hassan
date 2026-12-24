@@ -1,4 +1,8 @@
-# Nuremberg: READY
+# Nuremberg: NOT READY
+
+## Found by the checks
+
+- **Fix first:** The video still says other lines than social/copy/nuernberg.json (it starts with "Only have one day in Nuremberg? Follow this route."). Render it again.
 
 ## When
 

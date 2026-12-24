@@ -1,4 +1,8 @@
-# Bamberg: READY
+# Bamberg: NOT READY
+
+## Found by the checks
+
+- **Fix first:** The video is 89.5 s long, but the current episode needs 74.3 s: it was made from older data. Render it again.
 
 ## When
 
