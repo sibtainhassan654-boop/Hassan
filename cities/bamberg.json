@@ -36,7 +36,8 @@
     "url": "https://de.wikipedia.org/wiki/Klein-Venedig_(Bamberg)",
     "retrieved": "2026-12-24"
    },
-   "photoSpot": true
+   "photoSpot": true,
+   "photo": "File:MK56579 Bamberg.jpg"
   },
   "Q439335": {
    "name": "Old Town Hall",
@@ -58,7 +59,8 @@
     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Bamberg)",
     "retrieved": "2026-12-24"
    },
-   "photoSpot": true
+   "photoSpot": true,
+   "photo": "File:Bamberg Altes Rathaus 17RM1565-PSD.jpg"
   },
   "Q5924": {
    "name": "Bamberg Cathedral",
@@ -100,7 +102,8 @@
     "label": "Wikipedia (de): Alte Hofhaltung (Bamberg)",
     "url": "https://de.wikipedia.org/wiki/Alte_Hofhaltung_(Bamberg)",
     "retrieved": "2026-12-24"
-   }
+   },
+   "photo": "File:Bamberg-Alte Hofhaltung-Fassade.JPG"
   },
   "Q430550": {
    "name": "New Residence",
@@ -122,7 +125,8 @@
     "url": "https://de.wikipedia.org/wiki/Neue_Residenz_(Bamberg)",
     "retrieved": "2026-12-24"
    },
-   "photoSpot": true
+   "photoSpot": true,
+   "photo": "File:Kaisersaal Neue Residenz Bamberg.jpg"
   },
   "Q2009370": {
    "name": "Upper Parish Church",
@@ -143,7 +147,8 @@
     "label": "Wikipedia (de): Obere Pfarre (Bamberg)",
     "url": "https://de.wikipedia.org/wiki/Obere_Pfarre_(Bamberg)",
     "retrieved": "2026-12-24"
-   }
+   },
+   "photo": "File:Bamberg Obere Pfarre BW 4.JPG"
   },
   "Q1020170": {
    "name": "Böttingerhaus",
@@ -164,7 +169,8 @@
     "label": "Wikipedia (de): Böttingerhaus",
     "url": "https://de.wikipedia.org/wiki/B%C3%B6ttingerhaus",
     "retrieved": "2026-12-24"
-   }
+   },
+   "photo": "File:Bamberg Judenstraße14 2.jpg"
   },
   "Q1527671": {
    "name": "St. Stephen's",
@@ -185,7 +191,8 @@
     "label": "Wikipedia (de): St. Stephan (Bamberg)",
     "url": "https://de.wikipedia.org/wiki/St._Stephan_(Bamberg)",
     "retrieved": "2026-12-24"
-   }
+   },
+   "photo": "File:Bamberg St.Stephan Luftbild -20211023-RM-103018.jpg"
   }
  }
 }
