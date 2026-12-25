@@ -8,7 +8,7 @@ One day in Bamberg? Start at the station.
 
 ## Title
 
-Bamberg in One Day: 6 Stops, 3.0 km Walk
+Bamberg in One Day: 8 Stops, 3.4 km Walk
 
 ## Title B
 
@@ -34,7 +34,7 @@ Subscribe if you travel Germany by train. Every route here starts at a station.
 
 ## Pinned comment
 
-All 6 stops, with sources and photo credits, are in the description. Which town is next?
+All 8 stops, with sources and photo credits, are in the description. Which town is next?
 
 ## AI label
 

@@ -3,11 +3,12 @@ import {bundle} from '@remotion/bundler';
 import {renderFrames, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync} from 'node:fs';
 import {join, resolve} from 'node:path';
 import type {EpisodeData} from '../../src/types';
 import type {CoverProps, OpenerProps} from '../social/types';
 import {FPS as FPS_OUT} from '../../src/lib/timeline';
+import {layoutTag} from '../../src/theme';
 
 const PREINSTALLED = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const browserExecutable = process.env.REMOTION_BROWSER ?? (existsSync(PREINSTALLED) ? PREINSTALLED : null);
@@ -22,6 +23,13 @@ const getBundle = async () => {
     });
   }
   return bundleUrl;
+};
+
+/** Hash of everything that draws the picture: after a change in src/ old chunks must not be reused. */
+const sourceHash = () => {
+  const h = createHash('sha256');
+  for (const f of (readdirSync('src', {recursive: true}) as string[]).sort()) if (/\.(tsx?|css|json)$/.test(f)) h.update(f).update(readFileSync(join('src', f)));
+  return h.digest('hex');
 };
 
 const chromiumOptions = {gl, enableMultiProcessOnLinux: true} as const;
@@ -50,8 +58,8 @@ export async function renderEpisode(opts: {
   const ranges: [number, number][] = [];
   for (let f = 0; f < total; f += chunk || total) ranges.push([f, Math.min(total, f + (chunk || total)) - 1]);
   const workDir = opts.outFile.replace(/\.mp4$/, '') + '.chunks';
-  // Resume only chunks of the same episode data; a new voice or route changes the timing.
-  const stamp = createHash('sha256').update(JSON.stringify([{...data, generatedAt: ''}, opts.crf ?? 21, opts.scale ?? 1])).digest('hex');
+  // Resume only chunks of the same episode data and the same design; a new voice or route changes the timing.
+  const stamp = createHash('sha256').update(JSON.stringify([{...data, generatedAt: ''}, opts.crf ?? 21, opts.scale ?? 1, sourceHash()])).digest('hex');
   const stampFile = `${workDir}/stamp`;
   if (existsSync(workDir) && (!existsSync(stampFile) || readFileSync(stampFile, 'utf8') !== stamp)) rmSync(workDir, {recursive: true});
   mkdirSync(workDir, {recursive: true});
@@ -93,7 +101,7 @@ export async function renderEpisode(opts: {
   }
   // Built inside the work folder, so the output folder only ever holds finished videos
   let done = `${workDir}/joined.mp4`;
-  args.push('-movflags', '+faststart', done);
+  args.push('-metadata', `comment=${layoutTag}`, '-movflags', '+faststart', done);
   execFileSync('ffmpeg', args);
   // Keep the deliverable under GitHub's 100 MB file limit
   if (statSync(done).size > 95e6) {

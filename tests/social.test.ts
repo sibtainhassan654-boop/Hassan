@@ -2,12 +2,13 @@ import assert from 'node:assert/strict';
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import {test} from 'node:test';
 import type {EpisodeData} from '../src/types';
-import {checkNumbers, checkPackage, checkSpoken, checkVideoLength, similarity} from '../pipeline/social/checks';
+import {checkLayout, checkNumbers, checkPackage, checkSpoken, checkVideoLength, similarity} from '../pipeline/social/checks';
 import {applySpoken, finalRenderProblem} from '../pipeline/social/spoken';
 import {matchClips} from '../pipeline/media/clips';
 import {episodeIdOf} from '../pipeline/lib/episode';
 import {draftCopy} from '../pipeline/social/draft';
-import {loadCalendar, loadCopy, openerSeconds, placeNames} from '../pipeline/social/package';
+import {layoutTag} from '../src/theme';
+import {loadCalendar, loadCopy, publishedProblem, openerSeconds, placeNames} from '../pipeline/social/package';
 import {buildText} from '../pipeline/social/text';
 import {PLATFORMS, type EpisodeCopy, type PackageText, type Platform} from '../pipeline/social/types';
 
@@ -120,4 +121,15 @@ test('opener ends inside the intro', () => {
 test('an old video next to new data is blocked', () => {
   assert.deepEqual(checkVideoLength(74.3, 74.33), []);
   assert.match(checkVideoLength(89.5, 74.3)[0].text, /Render it again/);
+});
+
+test('a video without the current safe area is blocked', () => {
+  assert.deepEqual(checkLayout(`${layoutTag}\n`, layoutTag), []);
+  assert.equal(checkLayout('', layoutTag)[0].level, 'block');
+  assert.equal(checkLayout('safe-area 0/0/0/0', layoutTag)[0].level, 'block');
+});
+
+test('a published episode is never rendered again', () => {
+  assert.match(publishedProblem('bamberg')!, /already published/);
+  assert.equal(publishedProblem('regensburg'), null);
 });

@@ -12,7 +12,7 @@ npm run social -- --all --no-video                               # texts and cov
 | File | Purpose |
 |---|---|
 | `brand.json` | Name shown on covers and openers. Change it here only. |
-| `calendar.json` | 90-day calendar (German time). Decides the date and time in each package. |
+| `calendar.json` | 90-day calendar (German time). Decides the date and time in each package. `"published": true` = already online: never rendered or packaged again. |
 | `copy/<episode>.json` | Hooks, titles, texts and questions of one episode |
 | `../social-output/<episode>/` | Result: `instagram/`, `tiktok/`, `youtube/`, `CHECKLIST.md`, `ATTRIBUTION.md` |
 

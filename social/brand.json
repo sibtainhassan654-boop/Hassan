@@ -1,6 +1,6 @@
 {
- "name": "Day Ticket Germany",
- "handle": "dayticketgermany",
+ "name": "Stationwalk",
+ "handle": "stationwalk",
  "contact": "",
- "note": "Proposed name. Check that the handle is free on all three platforms, then change it here once: covers, openers and texts all read this file."
+ "note": "Covers, openers and texts all read this file. Change the name here only."
 }

@@ -17,7 +17,7 @@ import {episodeId as episodeName} from './lib/episode';
 import {forMode, loadOverrides, researchCity, slugify} from './research/itinerary';
 import {synthesizeNarration} from './content/tts';
 import {activeVoice, isKnownVoice} from './content/voices';
-import {loadCopy, packageEpisode} from './social/package';
+import {loadCopy, packageEpisode, publishedProblem} from './social/package';
 import {applySpoken, finalRenderProblem} from './social/spoken';
 import {attachClips} from './media/clips';
 
@@ -67,7 +67,7 @@ async function main() {
   const isFinal = o.render !== false && !o.preview && !o.frames;
   if (isFinal) {
     // checked first: nothing is researched or recorded for a video that may not be finished
-    const problem = finalRenderProblem(episodeId, language, loadCopy(episodeId));
+    const problem = publishedProblem(episodeId) ?? finalRenderProblem(episodeId, language, loadCopy(episodeId));
     if (problem) throw new Error(`Final render stopped. ${problem}`);
   }
   const pubRel = `episodes/${episodeId}`;

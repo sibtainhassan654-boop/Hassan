@@ -34,6 +34,8 @@ export interface CalendarEntry {
   series: string;
   angle: string;
   flags: string;
+  /** Already online: never render it or rebuild its package again. */
+  published?: boolean;
   posts: Record<Platform, Slot>;
 }
 

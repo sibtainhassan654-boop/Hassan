@@ -39,3 +39,6 @@ export const theme = {
  * and everything below y = 1450 (channel name, title, buttons).
  */
 export const safe = {top: 296, bottom: 490, left: 84, right: 176};
+
+/** Written into every finished video, so an episode made with older margins can be recognised. */
+export const layoutTag = `safe-area ${safe.top}/${safe.bottom}/${safe.left}/${safe.right}`;

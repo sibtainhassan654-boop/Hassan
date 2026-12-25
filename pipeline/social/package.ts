@@ -6,8 +6,9 @@ import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, 
 import {join} from 'node:path';
 import type {EpisodeData, Stop} from '../../src/types';
 import {buildTimeline, FPS} from '../../src/lib/timeline';
+import {layoutTag} from '../../src/theme';
 import {renderCover, renderOpener} from '../render/render';
-import {checkVideoLength, checkPackage, type Issue} from './checks';
+import {checkLayout, checkVideoLength, checkPackage, type Issue} from './checks';
 import {draftCopy} from './draft';
 import {buildText, photoCredit} from './text';
 import {PLATFORMS, type Brand, type CalendarEntry, type EpisodeCopy, type PackageText, type Platform} from './types';
@@ -25,6 +26,10 @@ const MORE_PLACES = ['Munich', 'Nuremberg', 'Cologne', 'Hanover', 'Frankfurt', '
 /** Every place name the similarity check ignores, so swapping the town does not make a line new */
 export const placeNames = () => [...new Set([...loadCalendar().episodes.map((e) => e.place), ...MORE_PLACES])];
 export const loadCalendar = () => readJson<{timezone: string; episodes: CalendarEntry[]}>(join(ROOT, 'social', 'calendar.json'));
+
+export const isPublished = (id: string) => loadCalendar().episodes.some((e) => e.episode === id && e.published);
+/** Why an episode must not be rendered again, or null */
+export const publishedProblem = (id: string) => (isPublished(id) ? `${id} is already published ("published" in social/calendar.json). It is not rendered again.` : null);
 
 /** Seconds the opener covers: until the map title underneath has faded out (70% of the intro, see IntroTitle). */
 export function openerSeconds(d: Pick<EpisodeData, 'legs' | 'targetSeconds' | 'speech'>): number {
@@ -73,6 +78,10 @@ function platformMarkdown(p: Platform, t: PackageText, voice: boolean): string {
 
 export async function packageEpisode(id: string, opts: {video?: boolean; covers?: boolean; log?: (s: string) => void} = {}) {
   const log = opts.log ?? console.log;
+  if (isPublished(id)) {
+    log(`Already published, left as it is: ${id}`);
+    return null;
+  }
   const data = readJson<EpisodeData>(join(ROOT, 'public', 'episodes', id, 'episode.json'));
   if (data.language !== 'en') {
     log(`Social package skipped: ${id} is ${data.language}, the copy templates are English.`);
@@ -92,7 +101,10 @@ export async function packageEpisode(id: string, opts: {video?: boolean; covers?
   const issues: Issue[] = checkPackage(data, copy, text, loadAllCopy(), placeNames());
   const hasVideo = existsSync(src);
   if (!hasVideo) issues.push({level: 'block', text: `Final video not rendered yet (output/${id}/${id}.mp4).`});
-  else issues.push(...checkVideoLength(Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]).toString()), buildTimeline(data).durationInFrames / FPS));
+  else {
+    const probe = (what: string) => execFileSync('ffprobe', ['-v', 'error', '-show_entries', what, '-of', 'default=nw=1:nk=1', src]).toString();
+    issues.push(...checkVideoLength(Number(probe('format=duration')), buildTimeline(data).durationInFrames / FPS), ...checkLayout(probe('format_tags=comment'), layoutTag));
+  }
 
   const out = join(ROOT, 'social-output', id);
   const voice = Boolean(data.narration);

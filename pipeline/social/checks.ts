@@ -81,6 +81,11 @@ export function checkVideoLength(videoSeconds: number, plannedSeconds: number): 
   return [{level: 'block', text: `The video is ${videoSeconds.toFixed(1)} s long, but the current episode needs ${plannedSeconds.toFixed(1)} s: it was made from older data. Render it again.`}];
 }
 
+/** Videos made before the current safe area have text under the buttons of the apps. */
+export function checkLayout(tagInVideo: string, current: string): Issue[] {
+  return tagInVideo.trim() === current ? [] : [{level: 'block', text: 'The video was rendered before the current safe area (src/theme.ts). It needs a new full render before posting.'}];
+}
+
 export function checkPackage(d: EpisodeData, c: EpisodeCopy & {draft?: boolean}, t: Record<Platform, PackageText>, others: Record<string, EpisodeCopy> = {}, places: string[] = []): Issue[] {
   const out: Issue[] = [];
   const block = (text: string) => out.push({level: 'block', text});

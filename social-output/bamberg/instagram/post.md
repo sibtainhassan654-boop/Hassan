@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Bamberg on a dark map, starting at the railway station, with real photos of Old Town Hall, Upper Parish Church, Bamberg Cathedral and 3 more stops.
+Reel. Alt text: walking route through Bamberg on a dark map, starting at the railway station, with real photos of Old Town Hall, Little Venice, New Residence and 5 more stops.
 
 ## Hashtags
 
