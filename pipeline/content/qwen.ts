@@ -10,9 +10,19 @@ const SCRIPT = join(process.cwd(), 'pipeline', 'content', 'qwen_narrate.py');
 const VENV = join(process.cwd(), 'tools', 'qwen3-tts', '.venv');
 const PYTHON = process.platform === 'win32' ? join(VENV, 'Scripts', 'python.exe') : join(VENV, 'bin', 'python');
 
+// Places of remembrance are never announced in an excited voice.
+const CALM_STYLE = 'Speak calmly, quietly and respectfully, in a serious tone.';
+export const isSolemn = (text: string) => /\b(holocaust|murdered|concentration camp|victims)\b/i.test(text);
+
 export async function qwenSpeak(jobs: Job[], speaker: string): Promise<void> {
-  if (!existsSync(PYTHON)) throw new Error('Qwen3-TTS is not installed. Run: python3 tools/qwen3-tts/make_samples.py --install-only');
   const {style, pace} = activeQwenStyle();
+  await speakInStyle(jobs.filter((j) => !isSolemn(j.text)), speaker, style, pace);
+  await speakInStyle(jobs.filter((j) => isSolemn(j.text)), speaker, CALM_STYLE, pace);
+}
+
+async function speakInStyle(jobs: Job[], speaker: string, style: string, pace: number): Promise<void> {
+  if (!jobs.length) return;
+  if (!existsSync(PYTHON)) throw new Error('Qwen3-TTS is not installed. Run: python3 tools/qwen3-tts/make_samples.py --install-only');
   await renderLines(jobs, (text) => ['qwen3-1.7B', speaker, style, text], pace, (missing) => {
     const cfg = join(LINE_CACHE, `jobs-${randomUUID()}.json`);
     writeFileSync(cfg, JSON.stringify({speaker, style, jobs: missing.map((j) => ({...j, seed: 7}))}));

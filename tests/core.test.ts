@@ -6,6 +6,7 @@ import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
 import {speakable, spokenLines, voicedCues} from '../pipeline/content/content';
 import {planFor} from '../pipeline/content/chatterbox';
+import {isSolemn} from '../pipeline/content/qwen';
 import {tempoFor} from '../pipeline/content/lines';
 import {bestWindow} from '../pipeline/content/voices';
 import {buildTimeline} from '../src/lib/timeline';
@@ -111,4 +112,10 @@ test('years are spoken as words, measurements stay digits', () => {
   assert.equal(speakable('We start at Weiden station.'), 'We start at Vyden station.');
   assert.equal(speakable('4 h 1 min in total.'), '4 hours 1 minute in total.');
   assert.equal(speakable('It has 1,050 seats and 3.9 km.'), 'It has one thousand and fifty seats and 3.9 kilometres.');
+});
+
+test('a place of remembrance is spoken calmly', () => {
+  assert.ok(isSolemn('Stop 3: Holocaust Memorial, 5 minutes on foot.'));
+  assert.ok(isSolemn('It remembers the six million Jews murdered under the Nazis.'));
+  assert.ok(!isSolemn('Stop 2: Brandenburg Gate, 9 minutes on foot.'));
 });
