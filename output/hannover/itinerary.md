@@ -17,6 +17,3 @@
 - **13:40** 7. New Town Hall – photo stop _(10 min)_
 
 Total: 7 stops · 2.4 km · 29 min walking · 229 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "Old Town Hall" – card shows no photo.

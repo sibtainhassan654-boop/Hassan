@@ -95,7 +95,17 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q439391"
+   "wikidata": "Q439391",
+   "photo": {
+    "file": "episodes/hannover/photos/02.jpg",
+    "title": "File:Altes Rathaus Hannover 2008-08-09.jpg",
+    "artist": "Garitzko",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_Hannover_2008-08-09.jpg",
+    "attributionRequired": false,
+    "width": 1280,
+    "height": 960
+   }
   },
   {
    "id": "Q895585",
@@ -1058,5 +1068,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T02:58:23.243Z"
+ "generatedAt": "2026-12-25T04:17:06.143Z"
 }

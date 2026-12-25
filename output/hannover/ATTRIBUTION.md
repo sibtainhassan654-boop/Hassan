@@ -1,6 +1,6 @@
 # Sources & attribution – Hannover
 
-Generated 2026-12-25T02:58:23.243Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T04:17:06.143Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -14,6 +14,7 @@ Generated 2026-12-25T02:58:23.243Z. Mode: classic, length: one-day, language: en
 | Stop | File | Author | Licence | Source |
 |---|---|---|---|---|
 | 1. Hannover Opera House | Hannoveraner Opernhaus.jpg | Guandalug | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Hannoveraner_Opernhaus.jpg) |
+| 2. Old Town Hall | Altes Rathaus Hannover 2008-08-09.jpg | Garitzko | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Altes_Rathaus_Hannover_2008-08-09.jpg) |
 | 3. Market Church | Marktkirche St Georgii et Jacobi Mitte Hannover Germany.jpg | Christian A. Schröder (ChristianSchd) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Marktkirche_St_Georgii_et_Jacobi_Mitte_Hannover_Germany.jpg) |
 | 4. Beguine Tower | Altstadt-Flohmarkt in Hannover, Blick in Richtung ehemaliger Sommerbrücke der Leineinsel Klein-Venedig auf Beginenturm, Pferdestraße im Frühling und Marktkirche.jpg | Foto: Bernd Schwabe in Hannover | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Altstadt-Flohmarkt_in_Hannover,_Blick_in_Richtung_ehemaliger_Sommerbr%C3%BCcke_der_Leineinsel_Klein-Venedig_auf_Beginenturm,_Pferdestra%C3%9Fe_im_Fr%C3%BChling_und_Marktkirche.jpg) |
 | 5. Leine Palace | Landtag Niedersachsen.jpg | Olaf Kosinsky | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Landtag_Niedersachsen.jpg) |
@@ -78,8 +79,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Beginenturm (Hannover)](https://de.wikipedia.org/wiki/Beginenturm_(Hannover)) (retrieved 2026-12-24)
 - [Wikipedia (de): Opernhaus (Hannover)](https://de.wikipedia.org/wiki/Opernhaus_(Hannover)) (retrieved 2026-12-24)
 - [Wikipedia (de): Leineschloss](https://de.wikipedia.org/wiki/Leineschloss) (retrieved 2026-12-24)
-
-## Research warnings
-- No freely licensed photo found for "Old Town Hall" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

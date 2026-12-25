@@ -1,0 +1,2617 @@
+{
+ "episode": {
+  "slug": "bremen",
+  "city": "Bremen",
+  "cityLocal": "Bremen",
+  "region": "Free Hanseatic City",
+  "language": "en",
+  "mode": "classic",
+  "length": "one-day",
+  "center": [
+   8.8071646,
+   53.0758196
+  ],
+  "bbox": [
+   8.80556,
+   53.07278,
+   8.813766,
+   53.083306
+  ],
+  "tilesPath": "episodes/bremen/tiles",
+  "tilesMaxZoom": 14,
+  "glyphsPath": "map-assets/fonts",
+  "stops": [
+   {
+    "id": "Q631094",
+    "number": 0,
+    "kind": "start",
+    "name": "Bremen Hauptbahnhof",
+    "coord": [
+     8.8137576,
+     53.0832972
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 8041901931
+    }
+   },
+   {
+    "id": "Q1609640",
+    "number": 1,
+    "kind": "sight",
+    "name": "Windmill on the Wall",
+    "localName": "Windmill on the Wall",
+    "coord": [
+     8.80682,
+     53.08015
+    ],
+    "category": "Windmill in the park",
+    "fact": "A windmill in the park along Bremen's old ramparts. It has been a listed monument since 1953.",
+    "factSource": {
+     "label": "Wikipedia (de): Herdentorswallmühle",
+     "url": "https://de.wikipedia.org/wiki/Herdentorswallm%C3%BChle",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This windmill stands in a park in the middle of the city.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1609640",
+    "photo": {
+     "file": "episodes/bremen/photos/01.jpg",
+     "title": "File:Windmuehle Bremen am Wall.jpg",
+     "artist": "Charvosi",
+     "license": "Public domain",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windmuehle_Bremen_am_Wall.jpg",
+     "attributionRequired": false,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q19479",
+    "number": 2,
+    "kind": "sight",
+    "name": "Town Hall",
+    "localName": "Town Hall",
+    "coord": [
+     8.80806,
+     53.07611
+    ],
+    "category": "UNESCO World Heritage",
+    "fact": "One of the most important buildings of Brick Gothic and Weser Renaissance in Europe. UNESCO World Heritage since 2004.",
+    "factSource": {
+     "label": "Wikipedia (de): Bremer Rathaus",
+     "url": "https://de.wikipedia.org/wiki/Bremer_Rathaus",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This town hall has been World Heritage since 2004.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q19479",
+    "photo": {
+     "file": "episodes/bremen/photos/02.jpg",
+     "title": "File:Rathaus Bremen-msu-2021-8714-3.jpg",
+     "artist": "Matthias Süßen",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathaus_Bremen-msu-2021-8714-3.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 882
+    }
+   },
+   {
+    "id": "Q112015",
+    "number": 3,
+    "kind": "sight",
+    "name": "Town Musicians of Bremen",
+    "localName": "Town Musicians of Bremen",
+    "coord": [
+     8.80753,
+     53.07618
+    ],
+    "category": "Bronze statue · 1953",
+    "fact": "Gerhard Marcks's bronze of the four animals from the Grimms' fairy tale. Visitors hold the donkey's front legs and make a wish.",
+    "factSource": {
+     "label": "Wikipedia (de): Die Bremer Stadtmusikanten",
+     "url": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The four animals come from a fairy tale by the Brothers Grimm.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q112015",
+    "photo": {
+     "file": "episodes/bremen/photos/03.jpg",
+     "title": "File:Stadtmusikanten Bremen.png",
+     "artist": "Wuzur",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtmusikanten_Bremen.png",
+     "attributionRequired": true,
+     "width": 1208,
+     "height": 2212,
+     "focusY": 8
+    }
+   },
+   {
+    "id": "Q531367",
+    "number": 4,
+    "kind": "sight",
+    "name": "Böttcherstraße",
+    "localName": "Böttcherstraße",
+    "coord": [
+     8.80556,
+     53.075
+    ],
+    "category": "Brick art street",
+    "fact": "A 108-metre street famous for its architecture. Most of the buildings date from 1922 to 1931.",
+    "factSource": {
+     "label": "Wikipedia (de): Böttcherstraße (Bremen)",
+     "url": "https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This whole street is famous for its architecture.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q531367",
+    "photo": {
+     "file": "episodes/bremen/photos/04.jpg",
+     "title": "File:EngelBoettcherstrasse.jpg",
+     "artist": "Jürgen Howaldt",
+     "license": "CC BY-SA 2.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:EngelBoettcherstrasse.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1980,
+     "focusY": 8
+    }
+   },
+   {
+    "id": "Q1245040",
+    "number": 5,
+    "kind": "sight",
+    "name": "Schütting",
+    "localName": "Schütting",
+    "coord": [
+     8.80667,
+     53.07556
+    ],
+    "category": "Merchants' guild house",
+    "fact": "The former guild house of Bremen's merchants, opposite the town hall. The Chamber of Commerce has been here since 1849.",
+    "factSource": {
+     "label": "Wikipedia (de): Schütting (Bremen)",
+     "url": "https://de.wikipedia.org/wiki/Sch%C3%BCtting_(Bremen)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Bremen's merchants once met in this guild house.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q1245040",
+    "photo": {
+     "file": "episodes/bremen/photos/05.jpg",
+     "title": "File:\"Schütting\" am Markt 13, Sitz der Handelskammer Bremen (2023).jpg",
+     "artist": "JoachimKohler-HB",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Sch%C3%BCtting%22_am_Markt_13,_Sitz_der_Handelskammer_Bremen_(2023).jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q19665",
+    "number": 6,
+    "kind": "sight",
+    "name": "Roland Statue",
+    "localName": "Roland Statue",
+    "coord": [
+     8.8073,
+     53.07586
+    ],
+    "category": "Statue of 1404",
+    "fact": "A stone knight put up in 1404 as a sign of the city's market rights. UNESCO World Heritage together with the town hall.",
+    "factSource": {
+     "label": "Wikipedia (de): Bremer Roland",
+     "url": "https://de.wikipedia.org/wiki/Bremer_Roland",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This stone knight has guarded the market since 1404.",
+    "visitMinutes": 5,
+    "entry": {
+     "status": "free",
+     "note": "Public outdoor space"
+    },
+    "photoSpot": true,
+    "wikidata": "Q19665",
+    "photo": {
+     "file": "episodes/bremen/photos/06.jpg",
+     "title": "File:Der Roland, Bremen.jpg",
+     "artist": "Leon Bovenkerk",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Roland,_Bremen.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q695038",
+    "number": 7,
+    "kind": "sight",
+    "name": "Bremen Cathedral",
+    "localName": "Bremen Cathedral",
+    "coord": [
+     8.80906,
+     53.07548
+    ],
+    "category": "St. Peter's Cathedral",
+    "fact": "A sandstone cathedral built from the 11th century and rebuilt in the Gothic style from the 13th century.",
+    "factSource": {
+     "label": "Wikipedia (de): Bremer Dom",
+     "url": "https://de.wikipedia.org/wiki/Bremer_Dom",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Building began here in the 11th century.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q695038",
+    "photo": {
+     "file": "episodes/bremen/photos/07.jpg",
+     "title": "File:Bremen Domtürme von Rathausstufen 19h51b4h.jpg",
+     "artist": "Ulamm (talk)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bremen_Domt%C3%BCrme_von_Rathausstufen_19h51b4h.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1944,
+     "focusY": 8
+    }
+   },
+   {
+    "id": "Q538341",
+    "number": 8,
+    "kind": "sight",
+    "name": "Schnoor",
+    "localName": "Schnoor",
+    "coord": [
+     8.80972,
+     53.07278
+    ],
+    "category": "Historic quarter",
+    "fact": "A quarter of narrow lanes dating back to the High Middle Ages. Its oldest houses are from the early 15th century.",
+    "factSource": {
+     "label": "Wikipedia (de): Schnoor",
+     "url": "https://de.wikipedia.org/wiki/Schnoor",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "These narrow lanes go back to the Middle Ages.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q538341",
+    "photo": {
+     "file": "episodes/bremen/photos/08.jpg",
+     "title": "File:Schnoor-Bremen-msu-2024-6063-.jpg",
+     "artist": "Matthias Süßen",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schnoor-Bremen-msu-2024-6063-.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920,
+     "focusY": 8
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      8.8137576,
+      53.0832972
+     ],
+     [
+      8.813739,
+      53.083306
+     ],
+     [
+      8.813714,
+      53.083287
+     ],
+     [
+      8.813728,
+      53.08328
+     ],
+     [
+      8.813746,
+      53.083272
+     ],
+     [
+      8.813723,
+      53.083255
+     ],
+     [
+      8.813766,
+      53.083233
+     ],
+     [
+      8.813533,
+      53.083055
+     ],
+     [
+      8.813512,
+      53.083039
+     ],
+     [
+      8.813395,
+      53.08295
+     ],
+     [
+      8.81338,
+      53.082938
+     ],
+     [
+      8.813181,
+      53.082784
+     ],
+     [
+      8.813085,
+      53.08271
+     ],
+     [
+      8.813031,
+      53.082706
+     ],
+     [
+      8.81293,
+      53.08263
+     ],
+     [
+      8.812905,
+      53.082611
+     ],
+     [
+      8.812854,
+      53.082569
+     ],
+     [
+      8.812776,
+      53.082608
+     ],
+     [
+      8.812423,
+      53.082337
+     ],
+     [
+      8.812764,
+      53.082177
+     ],
+     [
+      8.812829,
+      53.082146
+     ],
+     [
+      8.812517,
+      53.081904
+     ],
+     [
+      8.812721,
+      53.081796
+     ],
+     [
+      8.812627,
+      53.081237
+     ],
+     [
+      8.812527,
+      53.081148
+     ],
+     [
+      8.812435,
+      53.081083
+     ],
+     [
+      8.812348,
+      53.081021
+     ],
+     [
+      8.812302,
+      53.080931
+     ],
+     [
+      8.811896,
+      53.080648
+     ],
+     [
+      8.81168,
+      53.080512
+     ],
+     [
+      8.811468,
+      53.080432
+     ],
+     [
+      8.81114,
+      53.080329
+     ],
+     [
+      8.810938,
+      53.08027
+     ],
+     [
+      8.810861,
+      53.080207
+     ],
+     [
+      8.810779,
+      53.080139
+     ],
+     [
+      8.810682,
+      53.080109
+     ],
+     [
+      8.810405,
+      53.080019
+     ],
+     [
+      8.810278,
+      53.079959
+     ],
+     [
+      8.809959,
+      53.079725
+     ],
+     [
+      8.8098,
+      53.079581
+     ],
+     [
+      8.809694,
+      53.079478
+     ],
+     [
+      8.809473,
+      53.07926
+     ],
+     [
+      8.809242,
+      53.079262
+     ],
+     [
+      8.808999,
+      53.079271
+     ],
+     [
+      8.808522,
+      53.079332
+     ],
+     [
+      8.808346,
+      53.079372
+     ],
+     [
+      8.808288,
+      53.079403
+     ],
+     [
+      8.808139,
+      53.079483
+     ],
+     [
+      8.808,
+      53.079595
+     ],
+     [
+      8.807165,
+      53.079827
+     ],
+     [
+      8.807064,
+      53.07985
+     ],
+     [
+      8.806904,
+      53.079861
+     ],
+     [
+      8.806791,
+      53.079867
+     ],
+     [
+      8.806785,
+      53.079991
+     ],
+     [
+      8.806779,
+      53.080038
+     ],
+     [
+      8.806784,
+      53.080133
+     ],
+     [
+      8.80682,
+      53.08015
+     ]
+    ],
+    "distanceM": 842,
+    "durationS": 606.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      8.80682,
+      53.08015
+     ],
+     [
+      8.806784,
+      53.080133
+     ],
+     [
+      8.806779,
+      53.080038
+     ],
+     [
+      8.806785,
+      53.079991
+     ],
+     [
+      8.806791,
+      53.079867
+     ],
+     [
+      8.806554,
+      53.079854
+     ],
+     [
+      8.806377,
+      53.079827
+     ],
+     [
+      8.806253,
+      53.079781
+     ],
+     [
+      8.806199,
+      53.079736
+     ],
+     [
+      8.806243,
+      53.079724
+     ],
+     [
+      8.806695,
+      53.079613
+     ],
+     [
+      8.806671,
+      53.079575
+     ],
+     [
+      8.806649,
+      53.079537
+     ],
+     [
+      8.806599,
+      53.079456
+     ],
+     [
+      8.806525,
+      53.079337
+     ],
+     [
+      8.806484,
+      53.07927
+     ],
+     [
+      8.806462,
+      53.079234
+     ],
+     [
+      8.806437,
+      53.079193
+     ],
+     [
+      8.806412,
+      53.079153
+     ],
+     [
+      8.80627,
+      53.078922
+     ],
+     [
+      8.806221,
+      53.078842
+     ],
+     [
+      8.806344,
+      53.078822
+     ],
+     [
+      8.806413,
+      53.078821
+     ],
+     [
+      8.806411,
+      53.078741
+     ],
+     [
+      8.806203,
+      53.078357
+     ],
+     [
+      8.806304,
+      53.078287
+     ],
+     [
+      8.806759,
+      53.077967
+     ],
+     [
+      8.807053,
+      53.07776
+     ],
+     [
+      8.807469,
+      53.077535
+     ],
+     [
+      8.807332,
+      53.077366
+     ],
+     [
+      8.807445,
+      53.077323
+     ],
+     [
+      8.807945,
+      53.077057
+     ],
+     [
+      8.808133,
+      53.076933
+     ],
+     [
+      8.807908,
+      53.076804
+     ],
+     [
+      8.808204,
+      53.076521
+     ],
+     [
+      8.808294,
+      53.076435
+     ],
+     [
+      8.80809,
+      53.07633
+     ],
+     [
+      8.807965,
+      53.076308
+     ],
+     [
+      8.80806,
+      53.07611
+     ]
+    ],
+    "distanceM": 581.4,
+    "durationS": 418.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      8.80806,
+      53.07611
+     ],
+     [
+      8.807965,
+      53.076308
+     ],
+     [
+      8.807926,
+      53.076301
+     ],
+     [
+      8.8077,
+      53.076228
+     ],
+     [
+      8.807584,
+      53.076271
+     ],
+     [
+      8.807477,
+      53.076231
+     ],
+     [
+      8.80753,
+      53.07618
+     ]
+    ],
+    "distanceM": 37.4,
+    "durationS": 26.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      8.80753,
+      53.07618
+     ],
+     [
+      8.807477,
+      53.076231
+     ],
+     [
+      8.807165,
+      53.076114
+     ],
+     [
+      8.80686,
+      53.075953
+     ],
+     [
+      8.806594,
+      53.07586
+     ],
+     [
+      8.80642,
+      53.075817
+     ],
+     [
+      8.806327,
+      53.075737
+     ],
+     [
+      8.80608,
+      53.075592
+     ],
+     [
+      8.806114,
+      53.075544
+     ],
+     [
+      8.806355,
+      53.075362
+     ],
+     [
+      8.80632,
+      53.075351
+     ],
+     [
+      8.806275,
+      53.075332
+     ],
+     [
+      8.805963,
+      53.075186
+     ],
+     [
+      8.805701,
+      53.075033
+     ],
+     [
+      8.805705,
+      53.074961
+     ],
+     [
+      8.805645,
+      53.074933
+     ],
+     [
+      8.80556,
+      53.075
+     ]
+    ],
+    "distanceM": 220.6,
+    "durationS": 158.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      8.80556,
+      53.075
+     ],
+     [
+      8.805645,
+      53.074933
+     ],
+     [
+      8.805705,
+      53.074961
+     ],
+     [
+      8.805701,
+      53.075033
+     ],
+     [
+      8.805963,
+      53.075186
+     ],
+     [
+      8.806275,
+      53.075332
+     ],
+     [
+      8.80632,
+      53.075351
+     ],
+     [
+      8.806355,
+      53.075362
+     ],
+     [
+      8.806717,
+      53.075521
+     ],
+     [
+      8.80667,
+      53.07556
+     ]
+    ],
+    "distanceM": 100.3,
+    "durationS": 72.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      8.80667,
+      53.07556
+     ],
+     [
+      8.806717,
+      53.075521
+     ],
+     [
+      8.80694,
+      53.075619
+     ],
+     [
+      8.806594,
+      53.07586
+     ],
+     [
+      8.80686,
+      53.075953
+     ],
+     [
+      8.807165,
+      53.076114
+     ],
+     [
+      8.807229,
+      53.076064
+     ],
+     [
+      8.807432,
+      53.075935
+     ],
+     [
+      8.8073,
+      53.07586
+     ]
+    ],
+    "distanceM": 128.3,
+    "durationS": 92.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      8.8073,
+      53.07586
+     ],
+     [
+      8.807432,
+      53.075935
+     ],
+     [
+      8.807671,
+      53.075784
+     ],
+     [
+      8.807717,
+      53.075759
+     ],
+     [
+      8.808134,
+      53.075487
+     ],
+     [
+      8.808259,
+      53.075381
+     ],
+     [
+      8.808396,
+      53.075225
+     ],
+     [
+      8.808478,
+      53.075255
+     ],
+     [
+      8.808676,
+      53.07524
+     ],
+     [
+      8.808725,
+      53.075236
+     ],
+     [
+      8.808735,
+      53.075235
+     ],
+     [
+      8.808763,
+      53.075233
+     ],
+     [
+      8.808768,
+      53.075257
+     ],
+     [
+      8.808791,
+      53.075295
+     ],
+     [
+      8.808978,
+      53.075281
+     ],
+     [
+      8.80902,
+      53.075278
+     ],
+     [
+      8.80906,
+      53.07548
+     ]
+    ],
+    "distanceM": 150.8,
+    "durationS": 108.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      8.80906,
+      53.07548
+     ],
+     [
+      8.80902,
+      53.075278
+     ],
+     [
+      8.808978,
+      53.075281
+     ],
+     [
+      8.808791,
+      53.075295
+     ],
+     [
+      8.808768,
+      53.075257
+     ],
+     [
+      8.808763,
+      53.075233
+     ],
+     [
+      8.808735,
+      53.075235
+     ],
+     [
+      8.808725,
+      53.075236
+     ],
+     [
+      8.808676,
+      53.07524
+     ],
+     [
+      8.808478,
+      53.075255
+     ],
+     [
+      8.808396,
+      53.075225
+     ],
+     [
+      8.808492,
+      53.075107
+     ],
+     [
+      8.808607,
+      53.074963
+     ],
+     [
+      8.808689,
+      53.0749
+     ],
+     [
+      8.808865,
+      53.074817
+     ],
+     [
+      8.809014,
+      53.074771
+     ],
+     [
+      8.809203,
+      53.074719
+     ],
+     [
+      8.809295,
+      53.074673
+     ],
+     [
+      8.809091,
+      53.074482
+     ],
+     [
+      8.809046,
+      53.07444
+     ],
+     [
+      8.808968,
+      53.074371
+     ],
+     [
+      8.808862,
+      53.074276
+     ],
+     [
+      8.808781,
+      53.074203
+     ],
+     [
+      8.808994,
+      53.074115
+     ],
+     [
+      8.80934,
+      53.074004
+     ],
+     [
+      8.809205,
+      53.073832
+     ],
+     [
+      8.809078,
+      53.07367
+     ],
+     [
+      8.809054,
+      53.073618
+     ],
+     [
+      8.809058,
+      53.073521
+     ],
+     [
+      8.808816,
+      53.073124
+     ],
+     [
+      8.809499,
+      53.0729
+     ],
+     [
+      8.809751,
+      53.072813
+     ],
+     [
+      8.80972,
+      53.07278
+     ]
+    ],
+    "distanceM": 419.6,
+    "durationS": 302.1,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "totals": {
+   "stops": 8,
+   "distanceM": 2480.4,
+   "walkMinutes": 30,
+   "visitMinutes": 105,
+   "tripMinutes": 195,
+   "entryFeesEur": 0,
+   "unverifiedFees": 7,
+   "foodEstimateEur": [
+    20,
+    35
+   ]
+  },
+  "strings": {
+   "hook": "Welcome to Bremen, Germany: hold the donkey's front legs and make a wish.",
+   "title": "Walking Route",
+   "subtitle": "",
+   "cta": "So, what did you wish for at the donkey?",
+   "start": "Start",
+   "stop": "Stop",
+   "walked": "Walked",
+   "minutes": "min",
+   "free": "Free entry",
+   "paid": "Entry",
+   "unknownEntry": "Check entry on site",
+   "visit": "Visit",
+   "summaryTitle": "Bremen in one day",
+   "totalStops": "Stops",
+   "totalDistance": "Distance",
+   "walkingTime": "Walking time",
+   "tripDuration": "Total trip",
+   "budget": "Budget",
+   "photoSpots": "Best photo spots",
+   "routeOverview": "The complete route",
+   "day": "Day",
+   "feesNote": "Only verified entry fees.",
+   "foodNote": "Food: rough estimate.",
+   "overview": "Four animals, one windmill and lanes from the Middle Ages."
+  },
+  "attribution": {
+   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
+   "routing": "Routes: openrouteservice",
+   "photos": "Photos: Wikimedia Commons"
+  },
+  "targetSeconds": 75,
+  "generatedAt": "2026-12-25T04:12:17.505Z"
+ },
+ "research": {
+  "place": {
+   "name": "Bremen",
+   "nameLocal": "Bremen",
+   "displayName": "Bremen, Germany",
+   "center": [
+    8.8071646,
+    53.0758196
+   ],
+   "bbox": [
+    8.4815929,
+    53.011159,
+    8.99083,
+    53.5984187
+   ],
+   "region": "Bremen",
+   "state": "Bremen",
+   "wikidata": "Q24879",
+   "osm": {
+    "type": "relation",
+    "id": 62559
+   },
+   "population": 551767
+  },
+  "centre": [
+   8.8071646,
+   53.0758196
+  ],
+  "displayName": "Bremen",
+  "region": "Free Hanseatic City",
+  "station": {
+   "name": "Bremen Hauptbahnhof",
+   "coord": [
+    8.8137576,
+    53.0832972
+   ],
+   "osm": "node/8041901931",
+   "wikidata": "Q631094",
+   "usedAsStart": true,
+   "walkToCentreM": 916
+  },
+  "candidates": [],
+  "stops": [
+   {
+    "id": "Q631094",
+    "number": 0,
+    "kind": "start",
+    "name": "Bremen Hauptbahnhof",
+    "coord": [
+     8.8137576,
+     53.0832972
+    ],
+    "category": "Main Railway Station",
+    "visitMinutes": 0,
+    "osm": {
+     "type": "node",
+     "id": 8041901931
+    }
+   },
+   {
+    "id": "Q1609640",
+    "number": 1,
+    "kind": "sight",
+    "name": "Windmill on the Wall",
+    "localName": "Windmill on the Wall",
+    "coord": [
+     8.80682,
+     53.08015
+    ],
+    "category": "Windmill in the park",
+    "fact": "A windmill in the park along Bremen's old ramparts. It has been a listed monument since 1953.",
+    "factSource": {
+     "label": "Wikipedia (de): Herdentorswallmühle",
+     "url": "https://de.wikipedia.org/wiki/Herdentorswallm%C3%BChle",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This windmill stands in a park in the middle of the city.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1609640",
+    "photo": {
+     "file": "episodes/bremen/photos/01.jpg",
+     "title": "File:Windmuehle Bremen am Wall.jpg",
+     "artist": "Charvosi",
+     "license": "Public domain",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windmuehle_Bremen_am_Wall.jpg",
+     "attributionRequired": false,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q19479",
+    "number": 2,
+    "kind": "sight",
+    "name": "Town Hall",
+    "localName": "Town Hall",
+    "coord": [
+     8.80806,
+     53.07611
+    ],
+    "category": "UNESCO World Heritage",
+    "fact": "One of the most important buildings of Brick Gothic and Weser Renaissance in Europe. UNESCO World Heritage since 2004.",
+    "factSource": {
+     "label": "Wikipedia (de): Bremer Rathaus",
+     "url": "https://de.wikipedia.org/wiki/Bremer_Rathaus",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This town hall has been World Heritage since 2004.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q19479",
+    "photo": {
+     "file": "episodes/bremen/photos/02.jpg",
+     "title": "File:Rathaus Bremen-msu-2021-8714-3.jpg",
+     "artist": "Matthias Süßen",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathaus_Bremen-msu-2021-8714-3.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 882
+    }
+   },
+   {
+    "id": "Q112015",
+    "number": 3,
+    "kind": "sight",
+    "name": "Town Musicians of Bremen",
+    "localName": "Town Musicians of Bremen",
+    "coord": [
+     8.80753,
+     53.07618
+    ],
+    "category": "Bronze statue · 1953",
+    "fact": "Gerhard Marcks's bronze of the four animals from the Grimms' fairy tale. Visitors hold the donkey's front legs and make a wish.",
+    "factSource": {
+     "label": "Wikipedia (de): Die Bremer Stadtmusikanten",
+     "url": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "The four animals come from a fairy tale by the Brothers Grimm.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q112015",
+    "photo": {
+     "file": "episodes/bremen/photos/03.jpg",
+     "title": "File:Stadtmusikanten Bremen.png",
+     "artist": "Wuzur",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtmusikanten_Bremen.png",
+     "attributionRequired": true,
+     "width": 1208,
+     "height": 2212,
+     "focusY": 8
+    }
+   },
+   {
+    "id": "Q531367",
+    "number": 4,
+    "kind": "sight",
+    "name": "Böttcherstraße",
+    "localName": "Böttcherstraße",
+    "coord": [
+     8.80556,
+     53.075
+    ],
+    "category": "Brick art street",
+    "fact": "A 108-metre street famous for its architecture. Most of the buildings date from 1922 to 1931.",
+    "factSource": {
+     "label": "Wikipedia (de): Böttcherstraße (Bremen)",
+     "url": "https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This whole street is famous for its architecture.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q531367",
+    "photo": {
+     "file": "episodes/bremen/photos/04.jpg",
+     "title": "File:EngelBoettcherstrasse.jpg",
+     "artist": "Jürgen Howaldt",
+     "license": "CC BY-SA 2.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:EngelBoettcherstrasse.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1980,
+     "focusY": 8
+    }
+   },
+   {
+    "id": "Q1245040",
+    "number": 5,
+    "kind": "sight",
+    "name": "Schütting",
+    "localName": "Schütting",
+    "coord": [
+     8.80667,
+     53.07556
+    ],
+    "category": "Merchants' guild house",
+    "fact": "The former guild house of Bremen's merchants, opposite the town hall. The Chamber of Commerce has been here since 1849.",
+    "factSource": {
+     "label": "Wikipedia (de): Schütting (Bremen)",
+     "url": "https://de.wikipedia.org/wiki/Sch%C3%BCtting_(Bremen)",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Bremen's merchants once met in this guild house.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q1245040",
+    "photo": {
+     "file": "episodes/bremen/photos/05.jpg",
+     "title": "File:\"Schütting\" am Markt 13, Sitz der Handelskammer Bremen (2023).jpg",
+     "artist": "JoachimKohler-HB",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Sch%C3%BCtting%22_am_Markt_13,_Sitz_der_Handelskammer_Bremen_(2023).jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q19665",
+    "number": 6,
+    "kind": "sight",
+    "name": "Roland Statue",
+    "localName": "Roland Statue",
+    "coord": [
+     8.8073,
+     53.07586
+    ],
+    "category": "Statue of 1404",
+    "fact": "A stone knight put up in 1404 as a sign of the city's market rights. UNESCO World Heritage together with the town hall.",
+    "factSource": {
+     "label": "Wikipedia (de): Bremer Roland",
+     "url": "https://de.wikipedia.org/wiki/Bremer_Roland",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "This stone knight has guarded the market since 1404.",
+    "visitMinutes": 5,
+    "entry": {
+     "status": "free",
+     "note": "Public outdoor space"
+    },
+    "photoSpot": true,
+    "wikidata": "Q19665",
+    "photo": {
+     "file": "episodes/bremen/photos/06.jpg",
+     "title": "File:Der Roland, Bremen.jpg",
+     "artist": "Leon Bovenkerk",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Roland,_Bremen.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q695038",
+    "number": 7,
+    "kind": "sight",
+    "name": "Bremen Cathedral",
+    "localName": "Bremen Cathedral",
+    "coord": [
+     8.80906,
+     53.07548
+    ],
+    "category": "St. Peter's Cathedral",
+    "fact": "A sandstone cathedral built from the 11th century and rebuilt in the Gothic style from the 13th century.",
+    "factSource": {
+     "label": "Wikipedia (de): Bremer Dom",
+     "url": "https://de.wikipedia.org/wiki/Bremer_Dom",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "Building began here in the 11th century.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": false,
+    "wikidata": "Q695038",
+    "photo": {
+     "file": "episodes/bremen/photos/07.jpg",
+     "title": "File:Bremen Domtürme von Rathausstufen 19h51b4h.jpg",
+     "artist": "Ulamm (talk)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bremen_Domt%C3%BCrme_von_Rathausstufen_19h51b4h.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1944,
+     "focusY": 8
+    }
+   },
+   {
+    "id": "Q538341",
+    "number": 8,
+    "kind": "sight",
+    "name": "Schnoor",
+    "localName": "Schnoor",
+    "coord": [
+     8.80972,
+     53.07278
+    ],
+    "category": "Historic quarter",
+    "fact": "A quarter of narrow lanes dating back to the High Middle Ages. Its oldest houses are from the early 15th century.",
+    "factSource": {
+     "label": "Wikipedia (de): Schnoor",
+     "url": "https://de.wikipedia.org/wiki/Schnoor",
+     "retrieved": "2026-12-24"
+    },
+    "spokenFact": "These narrow lanes go back to the Middle Ages.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q538341",
+    "photo": {
+     "file": "episodes/bremen/photos/08.jpg",
+     "title": "File:Schnoor-Bremen-msu-2024-6063-.jpg",
+     "artist": "Matthias Süßen",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schnoor-Bremen-msu-2024-6063-.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 1920,
+     "focusY": 8
+    }
+   }
+  ],
+  "legs": [
+   {
+    "from": 0,
+    "to": 1,
+    "coords": [
+     [
+      8.8137576,
+      53.0832972
+     ],
+     [
+      8.813739,
+      53.083306
+     ],
+     [
+      8.813714,
+      53.083287
+     ],
+     [
+      8.813728,
+      53.08328
+     ],
+     [
+      8.813746,
+      53.083272
+     ],
+     [
+      8.813723,
+      53.083255
+     ],
+     [
+      8.813766,
+      53.083233
+     ],
+     [
+      8.813533,
+      53.083055
+     ],
+     [
+      8.813512,
+      53.083039
+     ],
+     [
+      8.813395,
+      53.08295
+     ],
+     [
+      8.81338,
+      53.082938
+     ],
+     [
+      8.813181,
+      53.082784
+     ],
+     [
+      8.813085,
+      53.08271
+     ],
+     [
+      8.813031,
+      53.082706
+     ],
+     [
+      8.81293,
+      53.08263
+     ],
+     [
+      8.812905,
+      53.082611
+     ],
+     [
+      8.812854,
+      53.082569
+     ],
+     [
+      8.812776,
+      53.082608
+     ],
+     [
+      8.812423,
+      53.082337
+     ],
+     [
+      8.812764,
+      53.082177
+     ],
+     [
+      8.812829,
+      53.082146
+     ],
+     [
+      8.812517,
+      53.081904
+     ],
+     [
+      8.812721,
+      53.081796
+     ],
+     [
+      8.812627,
+      53.081237
+     ],
+     [
+      8.812527,
+      53.081148
+     ],
+     [
+      8.812435,
+      53.081083
+     ],
+     [
+      8.812348,
+      53.081021
+     ],
+     [
+      8.812302,
+      53.080931
+     ],
+     [
+      8.811896,
+      53.080648
+     ],
+     [
+      8.81168,
+      53.080512
+     ],
+     [
+      8.811468,
+      53.080432
+     ],
+     [
+      8.81114,
+      53.080329
+     ],
+     [
+      8.810938,
+      53.08027
+     ],
+     [
+      8.810861,
+      53.080207
+     ],
+     [
+      8.810779,
+      53.080139
+     ],
+     [
+      8.810682,
+      53.080109
+     ],
+     [
+      8.810405,
+      53.080019
+     ],
+     [
+      8.810278,
+      53.079959
+     ],
+     [
+      8.809959,
+      53.079725
+     ],
+     [
+      8.8098,
+      53.079581
+     ],
+     [
+      8.809694,
+      53.079478
+     ],
+     [
+      8.809473,
+      53.07926
+     ],
+     [
+      8.809242,
+      53.079262
+     ],
+     [
+      8.808999,
+      53.079271
+     ],
+     [
+      8.808522,
+      53.079332
+     ],
+     [
+      8.808346,
+      53.079372
+     ],
+     [
+      8.808288,
+      53.079403
+     ],
+     [
+      8.808139,
+      53.079483
+     ],
+     [
+      8.808,
+      53.079595
+     ],
+     [
+      8.807165,
+      53.079827
+     ],
+     [
+      8.807064,
+      53.07985
+     ],
+     [
+      8.806904,
+      53.079861
+     ],
+     [
+      8.806791,
+      53.079867
+     ],
+     [
+      8.806785,
+      53.079991
+     ],
+     [
+      8.806779,
+      53.080038
+     ],
+     [
+      8.806784,
+      53.080133
+     ],
+     [
+      8.80682,
+      53.08015
+     ]
+    ],
+    "distanceM": 842,
+    "durationS": 606.3,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 1,
+    "to": 2,
+    "coords": [
+     [
+      8.80682,
+      53.08015
+     ],
+     [
+      8.806784,
+      53.080133
+     ],
+     [
+      8.806779,
+      53.080038
+     ],
+     [
+      8.806785,
+      53.079991
+     ],
+     [
+      8.806791,
+      53.079867
+     ],
+     [
+      8.806554,
+      53.079854
+     ],
+     [
+      8.806377,
+      53.079827
+     ],
+     [
+      8.806253,
+      53.079781
+     ],
+     [
+      8.806199,
+      53.079736
+     ],
+     [
+      8.806243,
+      53.079724
+     ],
+     [
+      8.806695,
+      53.079613
+     ],
+     [
+      8.806671,
+      53.079575
+     ],
+     [
+      8.806649,
+      53.079537
+     ],
+     [
+      8.806599,
+      53.079456
+     ],
+     [
+      8.806525,
+      53.079337
+     ],
+     [
+      8.806484,
+      53.07927
+     ],
+     [
+      8.806462,
+      53.079234
+     ],
+     [
+      8.806437,
+      53.079193
+     ],
+     [
+      8.806412,
+      53.079153
+     ],
+     [
+      8.80627,
+      53.078922
+     ],
+     [
+      8.806221,
+      53.078842
+     ],
+     [
+      8.806344,
+      53.078822
+     ],
+     [
+      8.806413,
+      53.078821
+     ],
+     [
+      8.806411,
+      53.078741
+     ],
+     [
+      8.806203,
+      53.078357
+     ],
+     [
+      8.806304,
+      53.078287
+     ],
+     [
+      8.806759,
+      53.077967
+     ],
+     [
+      8.807053,
+      53.07776
+     ],
+     [
+      8.807469,
+      53.077535
+     ],
+     [
+      8.807332,
+      53.077366
+     ],
+     [
+      8.807445,
+      53.077323
+     ],
+     [
+      8.807945,
+      53.077057
+     ],
+     [
+      8.808133,
+      53.076933
+     ],
+     [
+      8.807908,
+      53.076804
+     ],
+     [
+      8.808204,
+      53.076521
+     ],
+     [
+      8.808294,
+      53.076435
+     ],
+     [
+      8.80809,
+      53.07633
+     ],
+     [
+      8.807965,
+      53.076308
+     ],
+     [
+      8.80806,
+      53.07611
+     ]
+    ],
+    "distanceM": 581.4,
+    "durationS": 418.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      8.80806,
+      53.07611
+     ],
+     [
+      8.807965,
+      53.076308
+     ],
+     [
+      8.807926,
+      53.076301
+     ],
+     [
+      8.8077,
+      53.076228
+     ],
+     [
+      8.807584,
+      53.076271
+     ],
+     [
+      8.807477,
+      53.076231
+     ],
+     [
+      8.80753,
+      53.07618
+     ]
+    ],
+    "distanceM": 37.4,
+    "durationS": 26.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 3,
+    "to": 4,
+    "coords": [
+     [
+      8.80753,
+      53.07618
+     ],
+     [
+      8.807477,
+      53.076231
+     ],
+     [
+      8.807165,
+      53.076114
+     ],
+     [
+      8.80686,
+      53.075953
+     ],
+     [
+      8.806594,
+      53.07586
+     ],
+     [
+      8.80642,
+      53.075817
+     ],
+     [
+      8.806327,
+      53.075737
+     ],
+     [
+      8.80608,
+      53.075592
+     ],
+     [
+      8.806114,
+      53.075544
+     ],
+     [
+      8.806355,
+      53.075362
+     ],
+     [
+      8.80632,
+      53.075351
+     ],
+     [
+      8.806275,
+      53.075332
+     ],
+     [
+      8.805963,
+      53.075186
+     ],
+     [
+      8.805701,
+      53.075033
+     ],
+     [
+      8.805705,
+      53.074961
+     ],
+     [
+      8.805645,
+      53.074933
+     ],
+     [
+      8.80556,
+      53.075
+     ]
+    ],
+    "distanceM": 220.6,
+    "durationS": 158.9,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 4,
+    "to": 5,
+    "coords": [
+     [
+      8.80556,
+      53.075
+     ],
+     [
+      8.805645,
+      53.074933
+     ],
+     [
+      8.805705,
+      53.074961
+     ],
+     [
+      8.805701,
+      53.075033
+     ],
+     [
+      8.805963,
+      53.075186
+     ],
+     [
+      8.806275,
+      53.075332
+     ],
+     [
+      8.80632,
+      53.075351
+     ],
+     [
+      8.806355,
+      53.075362
+     ],
+     [
+      8.806717,
+      53.075521
+     ],
+     [
+      8.80667,
+      53.07556
+     ]
+    ],
+    "distanceM": 100.3,
+    "durationS": 72.2,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 5,
+    "to": 6,
+    "coords": [
+     [
+      8.80667,
+      53.07556
+     ],
+     [
+      8.806717,
+      53.075521
+     ],
+     [
+      8.80694,
+      53.075619
+     ],
+     [
+      8.806594,
+      53.07586
+     ],
+     [
+      8.80686,
+      53.075953
+     ],
+     [
+      8.807165,
+      53.076114
+     ],
+     [
+      8.807229,
+      53.076064
+     ],
+     [
+      8.807432,
+      53.075935
+     ],
+     [
+      8.8073,
+      53.07586
+     ]
+    ],
+    "distanceM": 128.3,
+    "durationS": 92.4,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 6,
+    "to": 7,
+    "coords": [
+     [
+      8.8073,
+      53.07586
+     ],
+     [
+      8.807432,
+      53.075935
+     ],
+     [
+      8.807671,
+      53.075784
+     ],
+     [
+      8.807717,
+      53.075759
+     ],
+     [
+      8.808134,
+      53.075487
+     ],
+     [
+      8.808259,
+      53.075381
+     ],
+     [
+      8.808396,
+      53.075225
+     ],
+     [
+      8.808478,
+      53.075255
+     ],
+     [
+      8.808676,
+      53.07524
+     ],
+     [
+      8.808725,
+      53.075236
+     ],
+     [
+      8.808735,
+      53.075235
+     ],
+     [
+      8.808763,
+      53.075233
+     ],
+     [
+      8.808768,
+      53.075257
+     ],
+     [
+      8.808791,
+      53.075295
+     ],
+     [
+      8.808978,
+      53.075281
+     ],
+     [
+      8.80902,
+      53.075278
+     ],
+     [
+      8.80906,
+      53.07548
+     ]
+    ],
+    "distanceM": 150.8,
+    "durationS": 108.6,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      8.80906,
+      53.07548
+     ],
+     [
+      8.80902,
+      53.075278
+     ],
+     [
+      8.808978,
+      53.075281
+     ],
+     [
+      8.808791,
+      53.075295
+     ],
+     [
+      8.808768,
+      53.075257
+     ],
+     [
+      8.808763,
+      53.075233
+     ],
+     [
+      8.808735,
+      53.075235
+     ],
+     [
+      8.808725,
+      53.075236
+     ],
+     [
+      8.808676,
+      53.07524
+     ],
+     [
+      8.808478,
+      53.075255
+     ],
+     [
+      8.808396,
+      53.075225
+     ],
+     [
+      8.808492,
+      53.075107
+     ],
+     [
+      8.808607,
+      53.074963
+     ],
+     [
+      8.808689,
+      53.0749
+     ],
+     [
+      8.808865,
+      53.074817
+     ],
+     [
+      8.809014,
+      53.074771
+     ],
+     [
+      8.809203,
+      53.074719
+     ],
+     [
+      8.809295,
+      53.074673
+     ],
+     [
+      8.809091,
+      53.074482
+     ],
+     [
+      8.809046,
+      53.07444
+     ],
+     [
+      8.808968,
+      53.074371
+     ],
+     [
+      8.808862,
+      53.074276
+     ],
+     [
+      8.808781,
+      53.074203
+     ],
+     [
+      8.808994,
+      53.074115
+     ],
+     [
+      8.80934,
+      53.074004
+     ],
+     [
+      8.809205,
+      53.073832
+     ],
+     [
+      8.809078,
+      53.07367
+     ],
+     [
+      8.809054,
+      53.073618
+     ],
+     [
+      8.809058,
+      53.073521
+     ],
+     [
+      8.808816,
+      53.073124
+     ],
+     [
+      8.809499,
+      53.0729
+     ],
+     [
+      8.809751,
+      53.072813
+     ],
+     [
+      8.80972,
+      53.07278
+     ]
+    ],
+    "distanceM": 419.6,
+    "durationS": 302.1,
+    "provider": "openrouteservice (foot-walking)"
+   }
+  ],
+  "food": [
+   {
+    "name": "Feldmann's Bierhaus",
+    "coord": [
+     8.8015814,
+     53.0767575
+    ],
+    "amenity": "biergarten",
+    "cuisine": "german",
+    "website": "http://www.feldmanns-bierhaus.de/#start",
+    "osmUrl": "https://www.openstreetmap.org/node/2073376659",
+    "nearStop": "Böttcherstraße"
+   },
+   {
+    "name": "Ständige Vertretung im Flett",
+    "coord": [
+     8.8055248,
+     53.0750054
+    ],
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "openingHours": "Tu-Th 12:00-23:00; Fr-Sa 12:00-24:00",
+    "website": "https://www.staev.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/500011534",
+    "nearStop": "Böttcherstraße"
+   },
+   {
+    "name": "Schüttinger Gasthausbrauerei",
+    "coord": [
+     8.8066013,
+     53.0748996
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Fr 12:00+; Sa 11:00+; Su 11:00-22:00",
+    "website": "https://www.schuettinger.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/666951749",
+    "nearStop": "Böttcherstraße"
+   },
+   {
+    "name": "Bremer Ratskeller",
+    "coord": [
+     8.807377,
+     53.0760874
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Su 11:00-22:00+",
+    "website": "https://www.ratskeller-bremen.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/521908858",
+    "nearStop": "Böttcherstraße"
+   },
+   {
+    "name": "Feldmann's Bierhaus",
+    "coord": [
+     8.801826,
+     53.0768917
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Fr 11:00+, Sa 10:00+, Su,PH 10:30+",
+    "website": "http://www.feldmanns-bierhaus.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1973212058",
+    "nearStop": "Böttcherstraße"
+   }
+  ],
+  "schedule": [
+   {
+    "time": "10:00",
+    "kind": "walk",
+    "text": "Walk to Windmill on the Wall (842 m)",
+    "minutes": 10
+   },
+   {
+    "time": "10:10",
+    "kind": "photo",
+    "text": "1. Windmill on the Wall – photo stop",
+    "minutes": 15
+   },
+   {
+    "time": "10:25",
+    "kind": "walk",
+    "text": "Walk to Town Hall (581 m)",
+    "minutes": 7
+   },
+   {
+    "time": "10:32",
+    "kind": "photo",
+    "text": "2. Town Hall – photo stop",
+    "minutes": 10
+   },
+   {
+    "time": "10:42",
+    "kind": "walk",
+    "text": "Walk to Town Musicians of Bremen (37 m)",
+    "minutes": 1
+   },
+   {
+    "time": "10:43",
+    "kind": "photo",
+    "text": "3. Town Musicians of Bremen – photo stop",
+    "minutes": 15
+   },
+   {
+    "time": "10:58",
+    "kind": "walk",
+    "text": "Walk to Böttcherstraße (221 m)",
+    "minutes": 3
+   },
+   {
+    "time": "11:01",
+    "kind": "visit",
+    "text": "4. Böttcherstraße",
+    "minutes": 15
+   },
+   {
+    "time": "11:16",
+    "kind": "walk",
+    "text": "Walk to Schütting (100 m)",
+    "minutes": 1
+   },
+   {
+    "time": "11:17",
+    "kind": "visit",
+    "text": "5. Schütting",
+    "minutes": 15
+   },
+   {
+    "time": "11:32",
+    "kind": "walk",
+    "text": "Walk to Roland Statue (128 m)",
+    "minutes": 2
+   },
+   {
+    "time": "11:34",
+    "kind": "photo",
+    "text": "6. Roland Statue – photo stop",
+    "minutes": 5
+   },
+   {
+    "time": "11:39",
+    "kind": "walk",
+    "text": "Walk to Bremen Cathedral (151 m)",
+    "minutes": 2
+   },
+   {
+    "time": "11:41",
+    "kind": "visit",
+    "text": "7. Bremen Cathedral",
+    "minutes": 15
+   },
+   {
+    "time": "11:56",
+    "kind": "walk",
+    "text": "Walk to Schnoor (420 m)",
+    "minutes": 5
+   },
+   {
+    "time": "12:01",
+    "kind": "photo",
+    "text": "8. Schnoor – photo stop",
+    "minutes": 15
+   },
+   {
+    "time": "12:16",
+    "kind": "food",
+    "text": "Optional lunch: Feldmann's Bierhaus (german)",
+    "minutes": 60
+   }
+  ],
+  "sources": [
+   {
+    "label": "OpenStreetMap / Nominatim: Bremen, Germany",
+    "url": "https://www.openstreetmap.org/relation/62559",
+    "retrieved": "2026-12-25"
+   },
+   {
+    "label": "OpenStreetMap: Bremen Hauptbahnhof station",
+    "url": "https://www.openstreetmap.org/node/8041901931",
+    "retrieved": "2026-12-25"
+   },
+   {
+    "label": "Wikipedia (de): Die Bremer Stadtmusikanten",
+    "url": "https://de.wikipedia.org/wiki/Die_Bremer_Stadtmusikanten",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Bremer Rathaus",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Rathaus",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Bremer Roland",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Roland",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Schnoor",
+    "url": "https://de.wikipedia.org/wiki/Schnoor",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Böttcherstraße (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/B%C3%B6ttcherstra%C3%9Fe_(Bremen)",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Herdentorswallmühle",
+    "url": "https://de.wikipedia.org/wiki/Herdentorswallm%C3%BChle",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Bremer Dom",
+    "url": "https://de.wikipedia.org/wiki/Bremer_Dom",
+    "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): Schütting (Bremen)",
+    "url": "https://de.wikipedia.org/wiki/Sch%C3%BCtting_(Bremen)",
+    "retrieved": "2026-12-24"
+   }
+  ],
+  "warnings": [],
+  "routingProvider": "openrouteservice (foot-walking)"
+ }
+}
