@@ -70,7 +70,7 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 2423,
-    "focusY": 14
+    "focusY": 35
    }
   },
   {
@@ -316,7 +316,18 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q458970"
+   "wikidata": "Q458970",
+   "photo": {
+    "file": "episodes/hamburg/photos/08.jpg",
+    "title": "File:Blick auf das Gebäude der Landungsbrücken.JPG",
+    "artist": "Bärwinkel,Klaus",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_das_Geb%C3%A4ude_der_Landungsbr%C3%BCcken.JPG",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 960
+   }
   }
  ],
  "legs": [
@@ -2022,5 +2033,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-25T08:18:37.512Z"
+ "generatedAt": "2026-12-25T08:23:03.063Z"
 }

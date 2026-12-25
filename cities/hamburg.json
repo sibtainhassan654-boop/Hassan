@@ -36,7 +36,7 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:Chilehaus Point.jpg",
-   "photoFocus": 14
+   "photoFocus": 35
   },
   "Q535443": {
    "name": "St. Peter's Church",
@@ -202,6 +202,7 @@
   },
   "Q458970": {
    "name": "Landungsbrücken",
+   "photo": "File:Blick auf das Gebäude der Landungsbrücken.JPG",
    "category": "Floating harbour piers",
    "kind": "attraction",
    "fact": "A large landing stage on floating pontoons at the northern edge of the Port of Hamburg. Harbour tours and ferries start here.",

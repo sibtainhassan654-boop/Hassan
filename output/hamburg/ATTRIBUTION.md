@@ -1,6 +1,6 @@
 # Sources & attribution – Hamburg
 
-Generated 2026-12-25T08:18:37.512Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T08:23:03.063Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -20,6 +20,7 @@ Generated 2026-12-25T08:18:37.512Z. Mode: classic, length: one-day, language: en
 | 5. Elbphilharmonie | Elbphilharmonie, Hamburg.jpg | Hackercatxxy | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Elbphilharmonie,_Hamburg.jpg) |
 | 6. Krameramtsstuben | Krameramtsstuben.JPG | Robert Breuer | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Krameramtsstuben.JPG) |
 | 7. St. Michael's Church | Sankt-Michaelis-Kirche Hamburg.jpg | Thomas Wolf, www.foto-tw.de | [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Sankt-Michaelis-Kirche_Hamburg.jpg) |
+| 8. Landungsbrücken | Blick auf das Gebäude der Landungsbrücken.JPG | Bärwinkel,Klaus | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [Commons](https://commons.wikimedia.org/wiki/File:Blick_auf_das_Geb%C3%A4ude_der_Landungsbr%C3%BCcken.JPG) |
 
 Photos are used unmodified except for scaling/cropping and an animated zoom ("Ken Burns" effect) in the video.
 
@@ -85,8 +86,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Krameramtsstuben](https://de.wikipedia.org/wiki/Krameramtsstuben) (retrieved 2026-12-24)
 - [Wikipedia (de): Hauptkirche Sankt Michaelis](https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis) (retrieved 2026-12-24)
 - [Wikipedia (de): St. Pauli-Landungsbrücken](https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken) (retrieved 2026-12-25)
-
-## Research warnings
-- No freely licensed photo found for "Landungsbrücken" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.

@@ -19,6 +19,3 @@
 - **13:57** 8. Landungsbrücken – photo stop _(15 min)_
 
 Total: 8 stops · 6.3 km · 75 min walking · 250 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "Landungsbrücken" – card shows no photo.
