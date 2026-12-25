@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Hamburg on a dark map, starting at the railway station, with real photos of St. Peter's Church, Hamburg City Hall, Chilehaus and 5 more stops.
+Reel. Alt text: walking route through Hamburg on a dark map, starting at the railway station, with real photos of Chilehaus, Hamburg City Hall, Deichstraße and 5 more stops.
 
 ## Hashtags
 

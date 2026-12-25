@@ -71,7 +71,7 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 2423,
-     "focusY": 14
+     "focusY": 35
     }
    },
    {
@@ -2034,7 +2034,124 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-25T08:23:03.063Z"
+  "generatedAt": "2026-12-25T08:23:03.063Z",
+  "speech": {
+   "hook": 4.121646,
+   "start": 2.629375,
+   "overview": 3.050688,
+   "stats": 6.805563,
+   "cta": 5.409521,
+   "heads": [
+    1.909667,
+    2.090125,
+    1.835667,
+    1.962646,
+    2.593833,
+    3.142604,
+    2.536396,
+    2.187646
+   ],
+   "facts": [
+    5.004917,
+    2.526417,
+    4.178917,
+    3.990438,
+    3.135854,
+    2.895229,
+    2.522292,
+    3.469771
+   ]
+  },
+  "narration": {
+   "file": "episodes/hamburg/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "This office block in Hamburg, Germany, is shaped like a ship."
+    },
+    {
+     "startFrame": 149,
+     "text": "We start at Hamburg's main railway station."
+    },
+    {
+     "startFrame": 246,
+     "text": "Stop 1: Chilehaus."
+    },
+    {
+     "startFrame": 325,
+     "text": "It was built in the 1920s as a model of Brick Expressionism."
+    },
+    {
+     "startFrame": 492,
+     "text": "Stop 2: Hamburg City Hall."
+    },
+    {
+     "startFrame": 572,
+     "text": "Hamburg's parliament and senate meet here."
+    },
+    {
+     "startFrame": 672,
+     "text": "Stop 3: Deichstraße."
+    },
+    {
+     "startFrame": 752,
+     "text": "These are the last old Hamburg town houses in a row."
+    },
+    {
+     "startFrame": 895,
+     "text": "Stop 4: Speicherstadt."
+    },
+    {
+     "startFrame": 974,
+     "text": "This is the largest historic warehouse district in the world."
+    },
+    {
+     "startFrame": 1111,
+     "text": "Stop 5: Elbphilharmonie."
+    },
+    {
+     "startFrame": 1198,
+     "text": "This concert hall stands on an old harbour warehouse."
+    },
+    {
+     "startFrame": 1310,
+     "text": "Stop 6: Krameramtsstuben."
+    },
+    {
+     "startFrame": 1413,
+     "text": "Widows of the shopkeepers' guild once lived here."
+    },
+    {
+     "startFrame": 1517,
+     "text": "Stop 7: St. Michael's Church."
+    },
+    {
+     "startFrame": 1602,
+     "text": "Locals simply call this church the Michel."
+    },
+    {
+     "startFrame": 1703,
+     "text": "Stop 8: Landungsbrücken."
+    },
+    {
+     "startFrame": 1782,
+     "text": "Harbour tours and ferries start from these floating piers."
+    },
+    {
+     "startFrame": 1907,
+     "text": "From a brick ship to the real ships in the harbour."
+    },
+    {
+     "startFrame": 2019,
+     "text": "8 stops, 6.3 km on foot, 4 h 10 min in total."
+    },
+    {
+     "startFrame": 2243,
+     "text": "The 1920s ship or the concert hall on a warehouse: which building wins?"
+    }
+   ]
+  }
  },
  "research": {
   "place": {

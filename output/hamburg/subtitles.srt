@@ -1,87 +1,83 @@
 1
-00:00:00,600 --> 00:00:03,600
+00:00:00,500 --> 00:00:04,622
 This office block in Hamburg, Germany, is shaped like a ship.
 
 2
-00:00:03,720 --> 00:00:06,000
-We start at Hamburg Hauptbahnhof station.
+00:00:04,972 --> 00:00:07,601
+We start at Hamburg's main railway station.
 
 3
-00:00:06,200 --> 00:00:09,663
-Stop 1: Chilehaus, 11 minutes on foot. An office building of 1922 to 1924 by Fritz
+00:00:08,183 --> 00:00:10,093
+Stop 1: Chilehaus.
 
 4
-00:00:09,663 --> 00:00:13,000
-Höger, a model of Brick Expressionism. Its eastern tip looks like a ship's bow.
+00:00:10,833 --> 00:00:15,838
+It was built in the 1920s as a model of Brick Expressionism.
 
 5
-00:00:13,500 --> 00:00:17,316
-Stop 2: Hamburg City Hall, 10 minutes on foot. The seat of Hamburg's parliament and
+00:00:16,417 --> 00:00:18,507
+Stop 2: Hamburg City Hall.
 
 6
-00:00:17,316 --> 00:00:20,167
-senate, built from 1886 to 1897. Its tower is 112 metres high.
+00:00:19,067 --> 00:00:21,593
+Hamburg's parliament and senate meet here.
 
 7
-00:00:20,667 --> 00:00:25,681
-Stop 3: Deichstraße, 8 minutes on foot. A street with the last surviving group of
+00:00:22,417 --> 00:00:24,252
+Stop 3: Deichstraße.
 
 8
-00:00:25,681 --> 00:00:27,167
-old Hamburg town houses.
+00:00:25,067 --> 00:00:29,246
+These are the last old Hamburg town houses in a row.
 
 9
-00:00:27,667 --> 00:00:31,508
-Stop 4: Speicherstadt, 8 minutes on foot. The largest historic warehouse complex in
+00:00:29,817 --> 00:00:31,779
+Stop 4: Speicherstadt.
 
 10
-00:00:31,508 --> 00:00:34,100
-the world. It has been UNESCO World Heritage since 2015.
+00:00:32,467 --> 00:00:36,457
+This is the largest historic warehouse district in the world.
 
 11
-00:00:34,600 --> 00:00:38,193
-Stop 5: Elbphilharmonie, 10 minutes on foot. A concert hall opened in January 2017.
+00:00:37,017 --> 00:00:39,610
+Stop 5: Elbphilharmonie.
 
 12
-00:00:38,193 --> 00:00:41,267
-The 110-metre building stands on the shell of an old harbour warehouse.
+00:00:39,933 --> 00:00:43,069
+This concert hall stands on an old harbour warehouse.
 
 13
-00:00:41,767 --> 00:00:45,725
-Stop 6: Krameramtsstuben, 15 minutes on foot. Half-timbered houses built around 1620
+00:00:43,650 --> 00:00:46,793
+Stop 6: Krameramtsstuben.
 
 14
-00:00:45,725 --> 00:00:48,600
-to 1700, once homes for the widows of the shopkeepers' guild.
+00:00:47,100 --> 00:00:49,995
+Widows of the shopkeepers' guild once lived here.
 
 15
-00:00:49,100 --> 00:00:52,421
-Stop 7: St. Michael's Church, 2 minutes on foot. Known to locals as the Michel, with
+00:00:50,550 --> 00:00:53,086
+Stop 7: St. Michael's Church.
 
 16
-00:00:52,421 --> 00:00:54,833
-a 132-metre tower. It was rebuilt after the Second World War.
+00:00:53,400 --> 00:00:55,922
+Locals simply call this church the Michel.
 
 17
-00:00:55,333 --> 00:00:58,506
-Stop 8: Landungsbrücken, 13 minutes on foot. A large landing stage on floating
+00:00:56,750 --> 00:00:58,938
+Stop 8: Landungsbrücken.
 
 18
-00:00:58,506 --> 00:01:01,719
-pontoons at the northern edge of the Port of Hamburg. Harbour tours and ferries
+00:00:59,400 --> 00:01:02,870
+Harbour tours and ferries start from these floating piers.
 
 19
-00:01:01,719 --> 00:01:02,167
-start here.
-
-20
-00:01:02,767 --> 00:01:05,467
+00:01:03,550 --> 00:01:06,601
 From a brick ship to the real ships in the harbour.
 
-21
-00:01:05,767 --> 00:01:12,467
-8 stops, 6.3 km on foot, about 1 h 15 min of walking and 4 h 10 min in total.
+20
+00:01:07,283 --> 00:01:14,089
+8 stops, 6.3 km on foot, 4 h 10 min in total.
 
-22
-00:01:12,667 --> 00:01:15,867
+21
+00:01:14,750 --> 00:01:20,160
 The 1920s ship or the concert hall on a warehouse: which building wins?

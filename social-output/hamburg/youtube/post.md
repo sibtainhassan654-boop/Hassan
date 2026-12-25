@@ -4,11 +4,11 @@
 
 ## On-screen hook (first 3 seconds)
 
-Hamburg in one day: 8 stops, 5.6 km.
+Hamburg in one day: 8 stops, 6.3 km.
 
 ## Title
 
-Hamburg in One Day: Speicherstadt to the Michel
+Hamburg, Germany on Foot: Warehouses to the Harbour
 
 ## Title B
 
@@ -34,7 +34,7 @@ Subscribe for more German cities on foot.
 
 ## Pinned comment
 
-5.6 km is the longest walk so far. Would you split it over two days?
+6.3 km is the longest walk so far. Would you split it over two days?
 
 ## AI label
 

@@ -1,8 +1,4 @@
-# Hamburg: NOT READY
-
-## Found by the checks
-
-- **Fix first:** The video still says other lines than social/copy/hamburg.json (it starts with "Only have one day in Hamburg? Follow this route."). Render it again.
+# Hamburg: READY
 
 ## When
 
