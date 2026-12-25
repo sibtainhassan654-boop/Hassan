@@ -1,75 +1,75 @@
 1
-00:00:00,600 --> 00:00:03,600
+00:00:00,500 --> 00:00:06,876
 Bombed in 1944, this opera house in Frankfurt, Germany, stood as a ruin for decades.
 
 2
-00:00:03,720 --> 00:00:06,000
-We start at Frankfurt Hauptbahnhof station.
+00:00:07,226 --> 00:00:10,850
+We start at Frankfurt am Main's main railway station.
 
 3
-00:00:06,200 --> 00:00:09,773
-Stop 1: Old Opera House, 17 minutes on foot. Built as an opera house from 1873 to
+00:00:11,417 --> 00:00:16,445
+Stop 1: Old Opera House, 17 minutes on foot.
 
 4
-00:00:09,773 --> 00:00:13,433
-1880, destroyed in an air raid in 1944 and reopened after rebuilding ended in 1981.
+00:00:16,767 --> 00:00:20,006
+Rebuilding only ended in 1981.
 
 5
-00:00:13,933 --> 00:00:17,400
-Stop 2: Eschenheim Tower, 9 minutes on foot. A gate tower of the medieval city wall,
+00:00:20,583 --> 00:00:24,680
+Stop 2: Eschenheim Tower, 9 minutes on foot.
 
 6
-00:00:17,400 --> 00:00:20,867
-built in the early 15th century and preserved almost entirely in its original state.
+00:00:25,000 --> 00:00:28,098
+This medieval gate tower is almost entirely original.
 
 7
-00:00:21,367 --> 00:00:25,079
-Stop 3: Goethe House, 9 minutes on foot. The Goethe family lived here until 1795.
+00:00:28,650 --> 00:00:32,344
+Stop 3: Goethe House, 9 minutes on foot.
 
 8
-00:00:25,079 --> 00:00:28,333
-The house was destroyed in the Second World War and faithfully rebuilt.
+00:00:32,667 --> 00:00:36,246
+The Goethe family lived here until 1795.
 
 9
-00:00:28,833 --> 00:00:32,862
-Stop 4: St. Paul's Church, 4 minutes on foot. The first freely elected parliament
+00:00:36,817 --> 00:00:42,358
+Stop 4: St. Paul's Church, 4 minutes on foot.
 
 10
-00:00:32,862 --> 00:00:35,100
-for all of Germany met here in 1848 and 1849.
+00:00:42,667 --> 00:00:45,816
+Germany's first freely elected parliament met here.
 
 11
-00:00:35,600 --> 00:00:39,523
-Stop 5: Römer, 4 minutes on foot. Frankfurt's town hall since the 15th century. Its
+00:00:46,383 --> 00:00:49,927
+Stop 5: Römer, 4 minutes on foot.
 
 12
-00:00:39,523 --> 00:00:41,933
-stepped-gable front is one of the city's landmarks.
+00:00:50,233 --> 00:00:53,291
+This has been the town hall since the 15th century.
 
 13
-00:00:42,433 --> 00:00:45,727
-Stop 6: Frankfurt Cathedral, 4 minutes on foot. The former election and coronation
+00:00:53,850 --> 00:00:57,999
+Stop 6: Frankfurt Cathedral, 4 minutes on foot.
 
 14
-00:00:45,727 --> 00:00:48,700
-church of the Holy Roman emperors, and the city's largest church building.
+00:00:58,300 --> 00:01:01,064
+Holy Roman emperors were crowned here.
 
 15
-00:00:49,200 --> 00:00:52,541
-Stop 7: Iron Footbridge, 6 minutes on foot. A footbridge over the River Main since
+00:01:01,650 --> 00:01:06,458
+Stop 7: Iron Footbridge, 6 minutes on foot.
 
 16
-00:00:52,541 --> 00:00:55,800
-1868. Blown up in the last days of the Second World War, it was rebuilt in 1946.
+00:01:06,767 --> 00:01:10,897
+People have crossed the Main here on foot since 1868.
 
 17
-00:00:56,400 --> 00:00:59,100
+00:01:11,550 --> 00:01:15,322
 An emperors' church, a poet's house and a parliament.
 
 18
-00:00:59,400 --> 00:01:06,100
-7 stops, 4.4 km on foot, about 52 min of walking and 4 h 17 min in total.
+00:01:15,983 --> 00:01:22,317
+7 stops, 4.4 km on foot, 4 h 17 min in total.
 
 19
-00:01:06,300 --> 00:01:09,500
+00:01:22,983 --> 00:01:26,927
 Would you spend a layover here, or stay at the airport?

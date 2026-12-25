@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Frankfurt am Main on a dark map, starting at the railway station, with real photos of Old Opera House, Eschenheim Tower, Hauptwache and 5 more stops.
+Reel. Alt text: walking route through Frankfurt am Main on a dark map, starting at the railway station, with real photos of Old Opera House, Eschenheim Tower, Goethe House and 4 more stops.
 
 ## Hashtags
 

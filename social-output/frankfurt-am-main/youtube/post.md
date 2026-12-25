@@ -8,11 +8,11 @@ Frankfurt has an old side. Walk it.
 
 ## Title
 
-Frankfurt in One Day: The Old Side of the City
+Frankfurt, Germany: The Old Side of the Skyline City
 
 ## Title B
 
-Frankfurt Layover Walk: 8 Stops From the Main Station
+Frankfurt Layover Walk: 7 Stops From the Main Station
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 

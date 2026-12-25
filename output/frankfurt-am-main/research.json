@@ -1634,7 +1634,114 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 69,
-  "generatedAt": "2026-12-25T07:42:50.888Z"
+  "generatedAt": "2026-12-25T07:42:50.888Z",
+  "speech": {
+   "hook": 6.375813,
+   "start": 3.624021,
+   "overview": 3.771563,
+   "stats": 6.333625,
+   "cta": 3.943875,
+   "heads": [
+    5.028167,
+    4.096438,
+    3.694396,
+    5.541667,
+    3.543375,
+    4.148688,
+    4.807979
+   ],
+   "facts": [
+    3.239521,
+    3.097688,
+    3.579333,
+    3.149292,
+    3.057708,
+    2.764438,
+    4.1305
+   ]
+  },
+  "narration": {
+   "file": "episodes/frankfurt-am-main/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Bombed in 1944, this opera house in Frankfurt, Germany, stood as a ruin for decades."
+    },
+    {
+     "startFrame": 217,
+     "text": "We start at Frankfurt am Main's main railway station."
+    },
+    {
+     "startFrame": 343,
+     "text": "Stop 1: Old Opera House, 17 minutes on foot."
+    },
+    {
+     "startFrame": 503,
+     "text": "Rebuilding only ended in 1981."
+    },
+    {
+     "startFrame": 618,
+     "text": "Stop 2: Eschenheim Tower, 9 minutes on foot."
+    },
+    {
+     "startFrame": 750,
+     "text": "This medieval gate tower is almost entirely original."
+    },
+    {
+     "startFrame": 860,
+     "text": "Stop 3: Goethe House, 9 minutes on foot."
+    },
+    {
+     "startFrame": 980,
+     "text": "The Goethe family lived here until 1795."
+    },
+    {
+     "startFrame": 1105,
+     "text": "Stop 4: St. Paul's Church, 4 minutes on foot."
+    },
+    {
+     "startFrame": 1280,
+     "text": "Germany's first freely elected parliament met here."
+    },
+    {
+     "startFrame": 1392,
+     "text": "Stop 5: Römer, 4 minutes on foot."
+    },
+    {
+     "startFrame": 1507,
+     "text": "This has been the town hall since the 15th century."
+    },
+    {
+     "startFrame": 1616,
+     "text": "Stop 6: Frankfurt Cathedral, 4 minutes on foot."
+    },
+    {
+     "startFrame": 1749,
+     "text": "Holy Roman emperors were crowned here."
+    },
+    {
+     "startFrame": 1850,
+     "text": "Stop 7: Iron Footbridge, 6 minutes on foot."
+    },
+    {
+     "startFrame": 2003,
+     "text": "People have crossed the Main here on foot since 1868."
+    },
+    {
+     "startFrame": 2147,
+     "text": "An emperors' church, a poet's house and a parliament."
+    },
+    {
+     "startFrame": 2280,
+     "text": "7 stops, 4.4 km on foot, 4 h 17 min in total."
+    },
+    {
+     "startFrame": 2490,
+     "text": "Would you spend a layover here, or stay at the airport?"
+    }
+   ]
+  }
  },
  "research": {
   "place": {
