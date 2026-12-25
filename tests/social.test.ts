@@ -8,6 +8,7 @@ import {photosOnDisk} from '../pipeline/media/commons';
 import {matchClips} from '../pipeline/media/clips';
 import {episodeIdOf} from '../pipeline/lib/episode';
 import {draftCopy} from '../pipeline/social/draft';
+import {buildTimeline} from '../src/lib/timeline';
 import {layoutTag} from '../src/theme';
 import {loadCalendar, loadCopy, publishedProblem, openerSeconds, placeNames} from '../pipeline/social/package';
 import {buildText} from '../pipeline/social/text';
@@ -114,8 +115,10 @@ test('calendar: one post per platform and day', () => {
 
 test('opener ends inside the intro', () => {
   for (const id of ['bamberg', 'nuernberg'].filter((x) => existsSync(`public/episodes/${x}/episode.json`))) {
+    // a longer spoken hook makes a longer intro, so compare with the intro itself
     const s = openerSeconds(load(id));
-    assert.ok(s > 2.5 && s < 7, `${id}: ${s}`);
+    const intro = buildTimeline(load(id)).segments[0];
+    assert.ok(s > 2.5 && s < (intro.end - intro.start) / 30 - 1, `${id}: ${s}`);
   }
 });
 
