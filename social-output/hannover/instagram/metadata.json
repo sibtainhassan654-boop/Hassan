@@ -1,0 +1,43 @@
+{
+ "episode": "hannover",
+ "platform": "instagram",
+ "video": "hannover-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This is not a palace. It’s the town hall.",
+ "cta": "Send this to someone who calls Hannover boring.",
+ "pinned": "Is Hannover boring? Let’s settle it here.",
+ "keywords": [
+  "Hannover walking route",
+  "one day in Hannover",
+  "things to do in Hannover",
+  "Hannover old town",
+  "Hannover day trip"
+ ],
+ "slot": {
+  "date": "2027-02-23",
+  "time": "18:00"
+ },
+ "title": "Hannover’s town hall looks like somebody’s palace.",
+ "hashtags": [
+  "#hannover",
+  "#visithannover",
+  "#lowersaxony",
+  "#citytrip",
+  "#germanytravel"
+ ],
+ "caption": "Hannover’s town hall looks like somebody’s palace.\n\nA few streets away, a church bombed in 1943 still stands open to the sky. Two very different stops on one walk.\n\nStops: Hannover Opera House, Old Town Hall, Market Church, Beguine Tower, Leine Palace, Aegidien Church, New Town Hall.\n\nSend this to someone who calls Hannover boring.\n\nPhotos: Guandalug, Foto: Bernd Schwabe in Hannover, Olaf Kosinsky, Matthias104a (CC BY-SA 3.0); Garitzko (Public domain); Christian A. Schröder (ChristianSchd) (CC BY-SA 4.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#hannover #visithannover #lowersaxony #citytrip #germanytravel",
+ "description": "Reel. Alt text: walking route through Hannover on a dark map, starting at the railway station, with real photos of Hannover Opera House, Old Town Hall, Market Church and 4 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 87.2,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

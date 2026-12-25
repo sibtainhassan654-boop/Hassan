@@ -1,0 +1,75 @@
+1
+00:00:00,500 --> 00:00:05,125
+This German city has a town hall that looks like a palace: Hannover.
+
+2
+00:00:05,475 --> 00:00:08,138
+We start at Hannover's main railway station.
+
+3
+00:00:08,717 --> 00:00:14,244
+Stop 1: Hannover Opera House, 7 minutes on foot.
+
+4
+00:00:14,567 --> 00:00:17,692
+This is the city's home of opera and ballet.
+
+5
+00:00:18,250 --> 00:00:21,912
+Stop 2: Old Town Hall, 6 minutes on foot.
+
+6
+00:00:22,233 --> 00:00:25,015
+This was the city's very first town hall.
+
+7
+00:00:25,583 --> 00:00:30,083
+Stop 3: Market Church, 1 minute on foot.
+
+8
+00:00:30,400 --> 00:00:33,925
+Its 97 metre tower is one of the city's landmarks.
+
+9
+00:00:34,483 --> 00:00:38,949
+Stop 4: Beguine Tower, 3 minutes on foot.
+
+10
+00:00:39,267 --> 00:00:42,999
+This tower of the city wall dates back to the 1300s.
+
+11
+00:00:43,550 --> 00:00:47,491
+Stop 5: Leine Palace, 3 minutes on foot.
+
+12
+00:00:47,800 --> 00:00:50,251
+The kings of Hanover once lived here.
+
+13
+00:00:51,150 --> 00:00:55,724
+Stop 6: Aegidien Church, 6 minutes on foot.
+
+14
+00:00:56,033 --> 00:00:59,578
+This church was destroyed by bombs in 1943.
+
+15
+00:01:00,150 --> 00:01:04,806
+Stop 7: New Town Hall, 4 minutes on foot.
+
+16
+00:01:05,133 --> 00:01:09,710
+It was finished in 1913 and stands in the middle of a park.
+
+17
+00:01:10,383 --> 00:01:14,759
+One church ruin, one defence tower and two town halls.
+
+18
+00:01:15,417 --> 00:01:21,829
+7 stops, 2.4 km on foot, 3 h 49 min in total.
+
+19
+00:01:22,483 --> 00:01:26,479
+Dortmund comes next, and football has a national museum there.

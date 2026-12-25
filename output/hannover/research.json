@@ -1069,7 +1069,114 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 69,
-  "generatedAt": "2026-12-25T04:17:06.143Z"
+  "generatedAt": "2026-12-25T04:17:06.143Z",
+  "speech": {
+   "hook": 4.624563,
+   "start": 2.663229,
+   "overview": 4.375958,
+   "stats": 6.412563,
+   "cta": 3.995604,
+   "heads": [
+    5.52725,
+    3.661646,
+    4.499625,
+    4.465167,
+    3.941125,
+    4.573646,
+    4.655583
+   ],
+   "facts": [
+    3.12575,
+    2.782146,
+    3.525167,
+    3.732188,
+    2.450708,
+    3.544646,
+    4.576354
+   ]
+  },
+  "narration": {
+   "file": "episodes/hannover/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "This German city has a town hall that looks like a palace: Hannover."
+    },
+    {
+     "startFrame": 164,
+     "text": "We start at Hannover's main railway station."
+    },
+    {
+     "startFrame": 262,
+     "text": "Stop 1: Hannover Opera House, 7 minutes on foot."
+    },
+    {
+     "startFrame": 437,
+     "text": "This is the city's home of opera and ballet."
+    },
+    {
+     "startFrame": 548,
+     "text": "Stop 2: Old Town Hall, 6 minutes on foot."
+    },
+    {
+     "startFrame": 667,
+     "text": "This was the city's very first town hall."
+    },
+    {
+     "startFrame": 768,
+     "text": "Stop 3: Market Church, 1 minute on foot."
+    },
+    {
+     "startFrame": 912,
+     "text": "Its 97 metre tower is one of the city's landmarks."
+    },
+    {
+     "startFrame": 1035,
+     "text": "Stop 4: Beguine Tower, 3 minutes on foot."
+    },
+    {
+     "startFrame": 1178,
+     "text": "This tower of the city wall dates back to the 1300s."
+    },
+    {
+     "startFrame": 1307,
+     "text": "Stop 5: Leine Palace, 3 minutes on foot."
+    },
+    {
+     "startFrame": 1434,
+     "text": "The kings of Hanover once lived here."
+    },
+    {
+     "startFrame": 1535,
+     "text": "Stop 6: Aegidien Church, 6 minutes on foot."
+    },
+    {
+     "startFrame": 1681,
+     "text": "This church was destroyed by bombs in 1943."
+    },
+    {
+     "startFrame": 1805,
+     "text": "Stop 7: New Town Hall, 4 minutes on foot."
+    },
+    {
+     "startFrame": 1954,
+     "text": "It was finished in 1913 and stands in the middle of a park."
+    },
+    {
+     "startFrame": 2112,
+     "text": "One church ruin, one defence tower and two town halls."
+    },
+    {
+     "startFrame": 2263,
+     "text": "7 stops, 2.4 km on foot, 3 h 49 min in total."
+    },
+    {
+     "startFrame": 2475,
+     "text": "Dortmund comes next, and football has a national museum there."
+    }
+   ]
+  }
  },
  "research": {
   "place": {

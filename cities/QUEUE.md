@@ -13,7 +13,7 @@ Narrator for every episode: Ryan (Excited), set in `voices/active.json`.
 - [x] Hamburg
 - [x] Heidelberg
 - [x] Mannheim
-- [ ] Hannover
+- [x] Hannover
 - [x] Köln
 - [x] Leipzig
 - [x] Stuttgart
