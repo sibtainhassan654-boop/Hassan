@@ -83,6 +83,13 @@ export async function imageInfo(titles: string[], width = 1280): Promise<Commons
       });
     }
   }
+  // A photo smaller than the asked size comes back as the original file, which Wikimedia refuses to
+  // automated tools (HTTP 429). Ask for its ready-made 960 px version instead.
+  const originals = width > 960 ? out.filter((x) => x.width > 960 && !x.url.includes('/thumb/')) : [];
+  if (originals.length) {
+    const small = await imageInfo(originals.map((x) => x.title), 960);
+    for (const x of originals) x.url = small.find((y) => y.title === x.title)?.url ?? x.url;
+  }
   return out;
 }
 
