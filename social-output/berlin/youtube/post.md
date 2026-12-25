@@ -8,11 +8,11 @@ Berlin’s centre in one straight walk.
 
 ## Title
 
-Berlin in One Day: Reichstag to TV Tower Walk
+Berlin, Germany on Foot: Reichstag to TV Tower
 
 ## Title B
 
-Berlin Mitte Walking Route: 8 Stops, 5.2 km
+Berlin Mitte Walking Route: 7 Stops, 5.2 km
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 

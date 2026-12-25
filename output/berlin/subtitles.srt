@@ -1,79 +1,75 @@
 1
-00:00:00,600 --> 00:00:03,600
+00:00:00,500 --> 00:00:04,480
 The tallest structure in Germany stands in the middle of Berlin.
 
 2
-00:00:03,720 --> 00:00:06,000
-We start at Berlin Hauptbahnhof station.
+00:00:04,830 --> 00:00:07,291
+We start at Berlin's main railway station.
 
 3
-00:00:06,200 --> 00:00:09,930
-Stop 1: Reichstag Building, 13 minutes on foot. Built from 1884 to 1894 to plans by
+00:00:07,850 --> 00:00:12,240
+Stop 1: Reichstag Building, 13 minutes on foot.
 
 4
-00:00:09,930 --> 00:00:13,300
-Paul Wallot. The German parliament, the Bundestag, has met here since 1999.
+00:00:12,567 --> 00:00:16,184
+Germany's parliament has met here since 1999.
 
 5
-00:00:13,800 --> 00:00:17,175
-Stop 2: Brandenburg Gate, 3 minutes on foot. An early neoclassical triumphal gate,
+00:00:16,750 --> 00:00:20,968
+Stop 2: Brandenburg Gate, 3 minutes on foot.
 
 6
-00:00:17,175 --> 00:00:19,933
-built from 1789 to 1793 for the Prussian king Frederick William II.
+00:00:21,300 --> 00:00:24,862
+A Prussian king had this gate built in 1789.
 
 7
-00:00:20,433 --> 00:00:23,546
-Stop 3: Holocaust Memorial, 5 minutes on foot. The Memorial to the Murdered Jews of
+00:00:25,417 --> 00:00:30,404
+Stop 3: Holocaust Memorial, 5 minutes on foot.
 
 8
-00:00:23,546 --> 00:00:26,508
-Europe, by Peter Eisenman, remembers around six million Jews murdered under the
+00:00:30,733 --> 00:00:35,432
+It remembers the six million Jews murdered under the Nazis.
 
 9
-00:00:26,508 --> 00:00:26,733
-Nazis.
+00:00:35,983 --> 00:00:40,695
+Stop 4: Gendarmenmarkt, 14 minutes on foot.
 
 10
-00:00:27,233 --> 00:00:31,631
-Stop 4: Gendarmenmarkt, 14 minutes on foot. A square laid out in 1688, destroyed in
+00:00:41,000 --> 00:00:46,116
+This square was laid out in 1688 and rebuilt after the war.
 
 11
-00:00:31,631 --> 00:00:34,333
-the Second World War and rebuilt from 1976 to 1993.
+00:00:46,683 --> 00:00:51,686
+Stop 5: Museum Island, 14 minutes on foot.
 
 12
-00:00:34,833 --> 00:00:38,667
-Stop 5: Museum Island, 14 minutes on foot. Five museums on an island in the River
+00:00:52,000 --> 00:00:55,852
+Five museums share one island in the River Spree.
 
 13
-00:00:38,667 --> 00:00:41,933
-Spree, built between 1830 and 1930. UNESCO World Heritage since 1999.
+00:00:56,417 --> 00:01:00,363
+Stop 6: Berlin Cathedral, 5 minutes on foot.
 
 14
-00:00:42,433 --> 00:00:46,040
-Stop 6: Berlin Cathedral, 5 minutes on foot. Built from 1894 to 1905 for Emperor
+00:01:00,667 --> 00:01:04,277
+This is the largest Protestant church in Germany.
 
 15
-00:00:46,040 --> 00:00:48,700
-Wilhelm II. It is the largest Protestant church in Germany.
+00:01:04,850 --> 00:01:09,489
+Stop 7: Berlin TV Tower, 9 minutes on foot.
 
 16
-00:00:49,200 --> 00:00:53,401
-Stop 7: Berlin TV Tower, 9 minutes on foot. At 368 metres it is the tallest
+00:01:09,800 --> 00:01:12,756
+It was completed in 1969.
 
 17
-00:00:53,401 --> 00:00:56,033
-structure in Germany. It was completed in 1969.
-
-18
-00:00:56,633 --> 00:00:59,333
+00:01:13,417 --> 00:01:17,811
 The line runs from the parliament to the tallest structure in the country.
 
-19
-00:00:59,633 --> 00:01:06,333
-7 stops, 5.2 km on foot, about 1 h 2 min of walking and 4 h 27 min in total.
+18
+00:01:18,483 --> 00:01:24,341
+7 stops, 5.2 km on foot, 4 h 27 min in total.
 
-20
-00:01:06,533 --> 00:01:09,733
+19
+00:01:25,017 --> 00:01:28,721
 The next train goes to Leipzig, where Bach worked in a church.

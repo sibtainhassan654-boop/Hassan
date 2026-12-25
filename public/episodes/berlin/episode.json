@@ -1636,5 +1636,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T08:02:05.286Z"
+ "generatedAt": "2026-12-25T08:02:05.286Z",
+ "speech": {
+  "hook": 3.980375,
+  "start": 2.461063,
+  "overview": 4.394521,
+  "stats": 5.857604,
+  "cta": 3.703854,
+  "heads": [
+   4.389729,
+   4.217854,
+   4.987667,
+   4.711333,
+   5.002208,
+   3.946104,
+   4.639021
+  ],
+  "facts": [
+   3.617021,
+   3.562063,
+   4.698479,
+   5.116229,
+   3.852083,
+   3.6105,
+   2.9555
+  ]
+ },
+ "narration": {
+  "file": "episodes/berlin/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "The tallest structure in Germany stands in the middle of Berlin."
+   },
+   {
+    "startFrame": 145,
+    "text": "We start at Berlin's main railway station."
+   },
+   {
+    "startFrame": 236,
+    "text": "Stop 1: Reichstag Building, 13 minutes on foot."
+   },
+   {
+    "startFrame": 377,
+    "text": "Germany's parliament has met here since 1999."
+   },
+   {
+    "startFrame": 503,
+    "text": "Stop 2: Brandenburg Gate, 3 minutes on foot."
+   },
+   {
+    "startFrame": 639,
+    "text": "A Prussian king had this gate built in 1789."
+   },
+   {
+    "startFrame": 762,
+    "text": "Stop 3: Holocaust Memorial, 5 minutes on foot."
+   },
+   {
+    "startFrame": 922,
+    "text": "It remembers the six million Jews murdered under the Nazis."
+   },
+   {
+    "startFrame": 1080,
+    "text": "Stop 4: Gendarmenmarkt, 14 minutes on foot."
+   },
+   {
+    "startFrame": 1230,
+    "text": "This square was laid out in 1688 and rebuilt after the war."
+   },
+   {
+    "startFrame": 1401,
+    "text": "Stop 5: Museum Island, 14 minutes on foot."
+   },
+   {
+    "startFrame": 1560,
+    "text": "Five museums share one island in the River Spree."
+   },
+   {
+    "startFrame": 1693,
+    "text": "Stop 6: Berlin Cathedral, 5 minutes on foot."
+   },
+   {
+    "startFrame": 1820,
+    "text": "This is the largest Protestant church in Germany."
+   },
+   {
+    "startFrame": 1946,
+    "text": "Stop 7: Berlin TV Tower, 9 minutes on foot."
+   },
+   {
+    "startFrame": 2094,
+    "text": "It was completed in 1969."
+   },
+   {
+    "startFrame": 2203,
+    "text": "The line runs from the parliament to the tallest structure in the country."
+   },
+   {
+    "startFrame": 2355,
+    "text": "7 stops, 5.2 km on foot, 4 h 27 min in total."
+   },
+   {
+    "startFrame": 2551,
+    "text": "The next train goes to Leipzig, where Bach worked in a church."
+   }
+  ]
+ }
 }

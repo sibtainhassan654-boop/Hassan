@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Berlin on a dark map, starting at the railway station, with real photos of Reichstag Building, Brandenburg Gate, Gendarmenmarkt and 5 more stops.
+Reel. Alt text: walking route through Berlin on a dark map, starting at the railway station, with real photos of Reichstag Building, Brandenburg Gate, Holocaust Memorial and 4 more stops.
 
 ## Hashtags
 
