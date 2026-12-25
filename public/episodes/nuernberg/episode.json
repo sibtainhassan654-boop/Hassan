@@ -12,7 +12,7 @@
  ],
  "bbox": [
   11.073715,
-  49.444962,
+  49.4451991,
   11.082387,
   49.458095
  ],
@@ -37,59 +37,8 @@
    }
   },
   {
-   "id": "Q458915",
-   "number": 1,
-   "kind": "sight",
-   "name": "Nuremberg Transport Museum",
-   "localName": "Verkehrsmuseum Nürnberg (DB Museum)",
-   "coord": [
-    11.0743607,
-    49.4455031
-   ],
-   "category": "Museum",
-   "fact": "The Nuremberg Transport Museum is one of the oldest technical history museums in Europe and is a milestone on the European Route of Industrial Heritage.",
-   "factSource": {
-    "label": "Wikipedia (en): Nuremberg Transport Museum",
-    "url": "https://en.wikipedia.org/wiki/Nuremberg_Transport_Museum",
-    "retrieved": "2026-12-18"
-   },
-   "visitMinutes": 60,
-   "entry": {
-    "status": "paid",
-    "source": {
-     "label": "OpenStreetMap fee/charge tags",
-     "url": "https://www.openstreetmap.org/node/1539285608",
-     "retrieved": "2026-12-18"
-    }
-   },
-   "openingHours": "Mo-Tu off; We-Fr 09:00-17:00; Sa,Su,PH 10:00-18:00; Jan 01 off; May 01 off; Dec 24 off; Dec 25 off; Dec 31 off",
-   "openingHoursSource": {
-    "label": "OpenStreetMap opening_hours",
-    "url": "https://www.openstreetmap.org/node/1539285608",
-    "retrieved": "2026-12-18"
-   },
-   "photoSpot": false,
-   "osm": {
-    "type": "node",
-    "id": 1539285608
-   },
-   "wikidata": "Q458915",
-   "photo": {
-    "file": "episodes/nuernberg/photos/01.jpg",
-    "title": "File:Nürnberg Verkehrsmuseum.jpg",
-    "artist": "Photo: Andreas Praefcke",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Verkehrsmuseum.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 962
-   },
-   "spokenFact": "It is one of the oldest technical history museums in Europe."
-  },
-  {
    "id": "Q707357",
-   "number": 2,
+   "number": 1,
    "kind": "sight",
    "name": "St. Lawrence",
    "localName": "St. Lorenz",
@@ -102,8 +51,9 @@
    "factSource": {
     "label": "Wikipedia (en): St. Lorenz, Nuremberg",
     "url": "https://en.wikipedia.org/wiki/St._Lorenz%2C_Nuremberg",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-25"
    },
+   "spokenFact": "It was badly damaged in the Second World War, and later restored.",
    "visitMinutes": 15,
    "entry": {
     "status": "unknown"
@@ -115,7 +65,7 @@
    },
    "wikidata": "Q707357",
    "photo": {
-    "file": "episodes/nuernberg/photos/02.jpg",
+    "file": "episodes/nuernberg/photos/01.jpg",
     "title": "File:Lorenzer Platz 1 Nürnberg 20180723 004.jpg",
     "artist": "Tilman2007",
     "license": "CC BY-SA 4.0",
@@ -124,12 +74,11 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 855
-   },
-   "spokenFact": "It was badly damaged in the Second World War, and later restored."
+   }
   },
   {
    "id": "Q695069",
-   "number": 3,
+   "number": 2,
    "kind": "sight",
    "name": "Frauenkirche",
    "localName": "Frauenkirche",
@@ -144,6 +93,7 @@
     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(N%C3%BCrnberg)",
     "retrieved": "2026-12-18"
    },
+   "spokenFact": "Emperor Charles the Fourth had this church built.",
    "visitMinutes": 15,
    "entry": {
     "status": "unknown"
@@ -155,7 +105,7 @@
    },
    "wikidata": "Q695069",
    "photo": {
-    "file": "episodes/nuernberg/photos/03.jpg",
+    "file": "episodes/nuernberg/photos/02.jpg",
     "title": "File:Nürnberger Frauenkirche Front von WSW.jpg",
     "artist": "jailbird",
     "license": "CC BY-SA 2.0 de",
@@ -163,53 +113,61 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Frauenkirche_Front_von_WSW.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1707
-   },
-   "spokenFact": "Its clock of 1509 still works today."
+    "height": 1707,
+    "focusY": 8
+   }
   },
   {
-   "id": "Q461314",
-   "number": 4,
+   "id": "Q519595",
+   "number": 3,
    "kind": "sight",
-   "name": "Altes Rathaus Nürnberg",
-   "localName": "Altes Rathaus",
+   "name": "Beautiful Fountain",
+   "localName": "Schöner Brunnen",
    "coord": [
-    11.0775581,
-    49.4552537
+    11.07705556,
+    49.45423056
    ],
-   "category": "Historic Town Hall",
-   "fact": "It was severely damaged during the Second World War and was rebuilt in the 1950s.",
+   "category": "Gothic fountain",
+   "fact": "About 19 metres high and shaped like the spire of a Gothic church. The original was finished in 1396; a copy stands here today.",
    "factSource": {
-    "label": "Wikipedia (en): Nuremberg City Hall",
-    "url": "https://en.wikipedia.org/wiki/Nuremberg_City_Hall",
-    "retrieved": "2026-12-18"
+    "label": "Wikipedia (de): Schöner Brunnen (Nürnberg)",
+    "url": "https://de.wikipedia.org/wiki/Sch%C3%B6ner_Brunnen_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-25"
    },
-   "visitMinutes": 10,
+   "spokenFact": "It is shaped like the spire of a Gothic church.",
+   "visitMinutes": 5,
    "entry": {
-    "status": "unknown"
+    "status": "free",
+    "note": "Public outdoor space"
+   },
+   "openingHours": "24/7",
+   "openingHoursSource": {
+    "label": "OpenStreetMap opening_hours",
+    "url": "https://www.openstreetmap.org/node/1499315172",
+    "retrieved": "2026-12-25"
    },
    "photoSpot": true,
    "osm": {
-    "type": "relation",
-    "id": 1841447
+    "type": "node",
+    "id": 1499315172
    },
-   "wikidata": "Q461314",
+   "wikidata": "Q519595",
    "photo": {
-    "file": "episodes/nuernberg/photos/04.jpg",
-    "title": "File:Rathaus Nürnberg 013.JPG",
-    "artist": "DALIBRI",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rathaus_N%C3%BCrnberg_013.JPG",
+    "file": "episodes/nuernberg/photos/03.jpg",
+    "title": "File:Nürnberg Schöner Brunnen Totale.jpg",
+    "artist": "jailbird",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_Sch%C3%B6ner_Brunnen_Totale.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 853
-   },
-   "spokenFact": "Badly damaged in the Second World War, and rebuilt in the 1950s."
+    "height": 2000,
+    "focusY": 5
+   }
   },
   {
    "id": "Q368576",
-   "number": 5,
+   "number": 4,
    "kind": "sight",
    "name": "St. Sebaldus",
    "localName": "St. Sebald",
@@ -222,8 +180,9 @@
    "factSource": {
     "label": "Wikipedia (en): St. Sebaldus Church, Nuremberg",
     "url": "https://en.wikipedia.org/wiki/St._Sebaldus_Church%2C_Nuremberg",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-25"
    },
+   "spokenFact": "One of the city's oldest and most important churches.",
    "visitMinutes": 15,
    "entry": {
     "status": "unknown"
@@ -232,30 +191,18 @@
    "openingHoursSource": {
     "label": "OpenStreetMap opening_hours",
     "url": "https://www.openstreetmap.org/way/139460727",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-25"
    },
    "photoSpot": false,
    "osm": {
     "type": "way",
     "id": 139460727
    },
-   "wikidata": "Q368576",
-   "photo": {
-    "file": "episodes/nuernberg/photos/05.jpg",
-    "title": "File:Bild von St. Sebald.JPG",
-    "artist": "Keete 37",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bild_von_St._Sebald.JPG",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 960
-   },
-   "spokenFact": "One of the city's oldest and most important churches."
+   "wikidata": "Q368576"
   },
   {
    "id": "Q523148",
-   "number": 6,
+   "number": 5,
    "kind": "sight",
    "name": "Albrecht Dürer's House",
    "localName": "Albrecht-Dürer-Haus",
@@ -270,20 +217,21 @@
     "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House",
     "retrieved": "2026-12-18"
    },
+   "spokenFact": "The great Renaissance artist lived here from 1509 until 1528.",
    "visitMinutes": 60,
    "entry": {
     "status": "paid",
     "source": {
      "label": "OpenStreetMap fee/charge tags",
      "url": "https://www.openstreetmap.org/way/32477251",
-     "retrieved": "2026-12-18"
+     "retrieved": "2026-12-25"
     }
    },
    "openingHours": "Tu-Fr 10:00-17:00, Th 10:00-20:00, Sa,Su 10:00-18:00; Jul-Sep Mo 10:00-17:00; Dec 24 off; Dec 25 off",
    "openingHoursSource": {
     "label": "OpenStreetMap opening_hours",
     "url": "https://www.openstreetmap.org/way/32477251",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-25"
    },
    "photoSpot": false,
    "osm": {
@@ -292,7 +240,7 @@
    },
    "wikidata": "Q523148",
    "photo": {
-    "file": "episodes/nuernberg/photos/06.jpg",
+    "file": "episodes/nuernberg/photos/05.jpg",
     "title": "File:Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033.jpg",
     "artist": "Daderot",
     "license": "CC0",
@@ -300,13 +248,13 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht-D%C3%BCrer-Haus_-_Tierg%C3%A4rtnerplatz_-_Nuremberg,_Germany_-_DSC02033.jpg",
     "attributionRequired": false,
     "width": 1280,
-    "height": 1730
-   },
-   "spokenFact": "The great Renaissance artist lived here from 1509 until 1528."
+    "height": 1730,
+    "focusY": 8
+   }
   },
   {
    "id": "Q707396",
-   "number": 7,
+   "number": 6,
    "kind": "sight",
    "name": "Nuremberg Castle",
    "localName": "Kaiserburg",
@@ -319,8 +267,9 @@
    "factSource": {
     "label": "Wikipedia (en): Nuremberg Castle",
     "url": "https://en.wikipedia.org/wiki/Nuremberg_Castle",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-25"
    },
+   "spokenFact": "It is considered one of Europe's most formidable medieval fortifications.",
    "visitMinutes": 60,
    "entry": {
     "status": "unknown"
@@ -329,7 +278,7 @@
    "openingHoursSource": {
     "label": "OpenStreetMap opening_hours",
     "url": "https://www.openstreetmap.org/node/31013768",
-    "retrieved": "2026-12-18"
+    "retrieved": "2026-12-25"
    },
    "photoSpot": true,
    "osm": {
@@ -338,7 +287,7 @@
    },
    "wikidata": "Q707396",
    "photo": {
-    "file": "episodes/nuernberg/photos/07.jpg",
+    "file": "episodes/nuernberg/photos/06.jpg",
     "title": "File:Nürnberg Burg ArM.jpg",
     "artist": "ArtMechanic",
     "license": "CC BY-SA 3.0",
@@ -347,48 +296,43 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 424
-   },
-   "spokenFact": "It is considered one of Europe's most formidable medieval fortifications."
+   }
   },
   {
-   "id": "Q2318048",
-   "number": 8,
+   "id": "Q1225005",
+   "number": 7,
    "kind": "sight",
-   "name": "St. Egidien",
-   "localName": "St. Egidien",
+   "name": "Holy Spirit Hospital",
+   "localName": "Heilig-Geist-Spital Nürnberg",
    "coord": [
-    11.0818042,
-    49.4565618
+    11.07916667,
+    49.45277778
    ],
-   "category": "Church",
-   "fact": "St Egidien on Egidienplatz is the former Benedictine Abbey of Saint Giles, now a church in the former free imperial city of Nuremberg, southern Germany.",
+   "category": "Hospital of 1339",
+   "fact": "Founded in 1339 for the sick and the old, and partly built over the river Pegnitz. The imperial regalia were kept here from 1424 to 1796.",
    "factSource": {
-    "label": "Wikipedia (en): St. Egidien, Nuremberg",
-    "url": "https://en.wikipedia.org/wiki/St._Egidien%2C_Nuremberg",
-    "retrieved": "2026-12-18"
+    "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
+    "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-25"
    },
-   "visitMinutes": 15,
+   "spokenFact": "Part of this medieval hospital stands over the river.",
+   "visitMinutes": 10,
    "entry": {
     "status": "unknown"
    },
-   "photoSpot": false,
-   "osm": {
-    "type": "way",
-    "id": 363763914
-   },
-   "wikidata": "Q2318048",
+   "photoSpot": true,
+   "wikidata": "Q1225005",
    "photo": {
-    "file": "episodes/nuernberg/photos/08.jpg",
-    "title": "File:D-5-64-000-394 Egidienplatz 12, St. Egidien, von Osten Nürnberg 20241020 0108.jpg",
-    "artist": "Tilman2007",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:D-5-64-000-394_Egidienplatz_12,_St._Egidien,_von_Osten_N%C3%BCrnberg_20241020_0108.jpg",
+    "file": "episodes/nuernberg/photos/07.jpg",
+    "title": "File:Heilig-Geist-Spital Nürnberg Südansicht.jpg",
+    "artist": "Photo: Technokrat",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_S%C3%BCdansicht.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 854
-   },
-   "spokenFact": "This church was once a Benedictine abbey."
+    "height": 960
+   }
   }
  ],
  "legs": [
@@ -449,325 +393,172 @@
      49.446191
     ],
     [
-     11.081625,
-     49.446156
+     11.081699,
+     49.446364
     ],
     [
-     11.081287,
-     49.446081
+     11.081726,
+     49.446485
     ],
     [
-     11.08108,
-     49.446036
+     11.08172,
+     49.446498
     ],
     [
-     11.081093,
-     49.44601
+     11.081691,
+     49.446554
     ],
     [
-     11.080947,
-     49.445978
+     11.081686,
+     49.446563
     ],
     [
-     11.080835,
-     49.445954
+     11.081624,
+     49.446692
     ],
     [
-     11.080769,
-     49.44594
+     11.081806,
+     49.446742
     ],
     [
-     11.08072,
-     49.44593
+     11.081846,
+     49.446752
     ],
     [
-     11.080623,
-     49.445908
+     11.081828,
+     49.446784
     ],
     [
-     11.080535,
-     49.445889
+     11.081816,
+     49.446816
     ],
     [
-     11.080558,
-     49.445805
+     11.081806,
+     49.446845
     ],
     [
-     11.080029,
-     49.445696
+     11.081723,
+     49.446972
     ],
     [
-     11.078742,
-     49.445453
+     11.081696,
+     49.446993
     ],
     [
-     11.077744,
-     49.445422
+     11.081651,
+     49.447005
     ],
     [
-     11.077697,
-     49.445361
+     11.081558,
+     49.447031
     ],
     [
-     11.077685,
-     49.445168
+     11.081511,
+     49.447045
     ],
     [
-     11.077636,
-     49.4451
+     11.081462,
+     49.44706
     ],
     [
-     11.077528,
-     49.445067
+     11.081428,
+     49.447033
     ],
     [
-     11.076761,
-     49.444993
+     11.081369,
+     49.447057
     ],
     [
-     11.076428,
-     49.444962
+     11.081107,
+     49.44718
     ],
     [
-     11.07616,
-     49.444962
+     11.081068,
+     49.447204
     ],
     [
-     11.075845,
-     49.44498
+     11.081062,
+     49.447258
     ],
     [
-     11.075729,
-     49.444986
+     11.080939,
+     49.447364
     ],
     [
-     11.075569,
-     49.445001
+     11.081116,
+     49.447513
     ],
     [
-     11.075032,
-     49.44512
+     11.081218,
+     49.447657
     ],
     [
-     11.074921,
-     49.445148
+     11.081198,
+     49.447675
     ],
     [
-     11.074717,
-     49.445202
+     11.081179,
+     49.447712
     ],
     [
-     11.074602,
-     49.445227
+     11.081115,
+     49.447765
     ],
     [
-     11.074632,
-     49.445281
+     11.081182,
+     49.447925
     ],
     [
-     11.074592,
-     49.445311
+     11.081229,
+     49.448002
     ],
     [
-     11.074375,
-     49.445305
+     11.080893,
+     49.448128
     ],
     [
-     11.0743607,
-     49.4455031
-    ]
-   ],
-   "distanceM": 735.8,
-   "durationS": 529.7,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 1,
-   "to": 2,
-   "coords": [
-    [
-     11.0743607,
-     49.4455031
-    ],
-    [
-     11.074375,
-     49.445305
-    ],
-    [
-     11.074592,
-     49.445311
-    ],
-    [
-     11.074632,
-     49.445281
-    ],
-    [
-     11.074602,
-     49.445227
-    ],
-    [
-     11.074717,
-     49.445202
-    ],
-    [
-     11.074921,
-     49.445148
-    ],
-    [
-     11.075032,
-     49.44512
-    ],
-    [
-     11.075569,
-     49.445001
-    ],
-    [
-     11.075729,
-     49.444986
-    ],
-    [
-     11.075845,
-     49.44498
-    ],
-    [
-     11.07616,
-     49.444962
-    ],
-    [
-     11.076428,
-     49.444962
-    ],
-    [
-     11.076761,
-     49.444993
-    ],
-    [
-     11.077528,
-     49.445067
-    ],
-    [
-     11.077636,
-     49.4451
-    ],
-    [
-     11.077685,
-     49.445168
-    ],
-    [
-     11.077697,
-     49.445361
-    ],
-    [
-     11.077744,
-     49.445422
-    ],
-    [
-     11.077675,
-     49.445505
-    ],
-    [
-     11.077702,
-     49.445795
-    ],
-    [
-     11.07771,
-     49.445862
-    ],
-    [
-     11.077713,
-     49.445966
-    ],
-    [
-     11.077789,
-     49.446029
-    ],
-    [
-     11.077858,
-     49.446377
-    ],
-    [
-     11.077878,
-     49.446464
-    ],
-    [
-     11.077911,
-     49.446703
-    ],
-    [
-     11.07792,
-     49.446765
-    ],
-    [
-     11.07806,
-     49.446765
-    ],
-    [
-     11.078108,
-     49.44687
-    ],
-    [
-     11.078132,
-     49.447016
-    ],
-    [
-     11.07809,
-     49.447063
-    ],
-    [
-     11.078167,
-     49.44736
-    ],
-    [
-     11.078201,
-     49.447924
-    ],
-    [
-     11.078191,
-     49.448137
-    ],
-    [
-     11.078162,
-     49.448353
+     11.080436,
+     49.448387
     ],
     [
-     11.078104,
-     49.448765
+     11.079905,
+     49.448815
     ],
     [
-     11.078086,
-     49.448795
+     11.079852,
+     49.448866
     ],
     [
-     11.077936,
-     49.449038
+     11.079499,
+     49.449203
     ],
     [
-     11.07784,
-     49.449247
+     11.079368,
+     49.449331
     ],
     [
-     11.077839,
-     49.44932
+     11.079162,
+     49.449586
     ],
     [
-     11.077871,
-     49.449658
+     11.07895,
+     49.449801
     ],
     [
-     11.077827,
-     49.449988
+     11.078764,
+     49.449991
     ],
     [
-     11.077828,
-     49.450037
+     11.078618,
+     49.450146
     ],
     [
-     11.077807,
-     49.450264
+     11.078571,
+     49.450193
     ],
     [
-     11.077717,
-     49.450542
+     11.078188,
+     49.450585
     ],
     [
      11.078151,
@@ -790,13 +581,13 @@
      49.4509989
     ]
    ],
-   "distanceM": 1034.1,
-   "durationS": 744.5,
+   "distanceM": 882,
+   "durationS": 635,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 2,
-   "to": 3,
+   "from": 1,
+   "to": 2,
    "coords": [
     [
      11.0786516,
@@ -912,8 +703,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 3,
-   "to": 4,
+   "from": 2,
+   "to": 3,
    "coords": [
     [
      11.0781995,
@@ -924,105 +715,89 @@
      49.4539
     ],
     [
-     11.078513,
-     49.45393
+     11.077994,
+     49.453874
     ],
     [
-     11.078555,
-     49.454056
+     11.077963,
+     49.453979
     ],
     [
-     11.078513,
-     49.45423
+     11.07789,
+     49.453969
     ],
     [
-     11.078702,
-     49.454235
+     11.077854,
+     49.454084
     ],
     [
-     11.078673,
-     49.454597
+     11.077758,
+     49.454072
     ],
     [
-     11.078568,
-     49.455118
+     11.077724,
+     49.454183
     ],
     [
-     11.078528,
-     49.455305
+     11.077667,
+     49.454181
     ],
     [
-     11.078219,
-     49.455289
+     11.077082,
+     49.45429
     ],
     [
-     11.078129,
-     49.455338
-    ],
-    [
-     11.07803,
-     49.455356
-    ],
-    [
-     11.077856,
-     49.455374
-    ],
-    [
-     11.077685,
-     49.455392
-    ],
-    [
-     11.0775581,
-     49.4552537
+     11.07705556,
+     49.45423056
     ]
    ],
-   "distanceM": 251.2,
-   "durationS": 180.9,
+   "distanceM": 115.8,
+   "durationS": 83.3,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 4,
-   "to": 5,
+   "from": 3,
+   "to": 4,
    "coords": [
     [
-     11.0775581,
-     49.4552537
+     11.07705556,
+     49.45423056
     ],
     [
-     11.077685,
-     49.455392
+     11.077082,
+     49.45429
     ],
     [
-     11.077856,
-     49.455374
+     11.076972,
+     49.454311
     ],
     [
-     11.07803,
-     49.455356
+     11.076912,
+     49.454352
     ],
     [
-     11.078043,
-     49.455511
+     11.076856,
+     49.454353
     ],
     [
-     11.078048,
-     49.455577
+     11.076866,
+     49.454408
     ],
     [
-     11.078088,
-     49.455701
+     11.076912,
+     49.454607
     ],
     [
-     11.077492,
-     49.455704
+     11.07697,
+     49.454859
     ],
     [
-     11.077359,
-     49.45572
+     11.076981,
+     49.454895
     ],
     [
-     11.077284,
-     49.45575
+     11.077062,
+     49.45516
     ],
     [
      11.077188,
@@ -1053,13 +828,13 @@
      49.4552816
     ]
    ],
-   "distanceM": 217.1,
-   "durationS": 156.3,
+   "distanceM": 211,
+   "durationS": 151.9,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 5,
-   "to": 6,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      11.0764359,
@@ -1179,8 +954,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 6,
-   "to": 7,
+   "from": 5,
+   "to": 6,
    "coords": [
     [
      11.0737698,
@@ -1328,8 +1103,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 7,
-   "to": 8,
+   "from": 6,
+   "to": 7,
    "coords": [
     [
      11.0753908,
@@ -1404,85 +1179,201 @@
      49.457069
     ],
     [
-     11.078356,
-     49.457095
+     11.078178,
+     49.457028
     ],
     [
-     11.07862,
-     49.457161
+     11.078296,
+     49.456991
     ],
     [
-     11.078632,
-     49.457136
+     11.078387,
+     49.456752
     ],
     [
-     11.078688,
-     49.457037
+     11.078409,
+     49.456702
     ],
     [
-     11.078732,
-     49.456958
+     11.078451,
+     49.456669
     ],
     [
-     11.079763,
-     49.457063
+     11.078427,
+     49.456446
     ],
     [
-     11.079924,
-     49.457045
+     11.078209,
+     49.456317
     ],
     [
-     11.080137,
-     49.457009
+     11.078151,
+     49.456312
     ],
     [
-     11.080797,
-     49.456844
+     11.078156,
+     49.455925
     ],
     [
-     11.080845,
-     49.45683
+     11.078163,
+     49.455804
     ],
     [
-     11.080996,
-     49.456432
+     11.078167,
+     49.455783
     ],
     [
-     11.081037,
-     49.456513
+     11.078186,
+     49.455703
     ],
     [
-     11.081436,
-     49.456504
+     11.078437,
+     49.455718
     ],
     [
-     11.0818042,
-     49.4565618
+     11.078522,
+     49.455336
+    ],
+    [
+     11.078528,
+     49.455305
+    ],
+    [
+     11.078568,
+     49.455118
+    ],
+    [
+     11.078673,
+     49.454597
+    ],
+    [
+     11.079138,
+     49.454584
+    ],
+    [
+     11.079218,
+     49.454566
+    ],
+    [
+     11.079503,
+     49.454476
+    ],
+    [
+     11.079659,
+     49.454449
+    ],
+    [
+     11.080058,
+     49.45444
+    ],
+    [
+     11.080036,
+     49.454191
+    ],
+    [
+     11.080071,
+     49.453936
+    ],
+    [
+     11.080253,
+     49.453936
+    ],
+    [
+     11.080299,
+     49.453795
+    ],
+    [
+     11.080395,
+     49.453587
+    ],
+    [
+     11.080389,
+     49.453537
+    ],
+    [
+     11.080506,
+     49.453479
+    ],
+    [
+     11.080591,
+     49.45333
+    ],
+    [
+     11.080629,
+     49.453244
+    ],
+    [
+     11.080712,
+     49.453013
+    ],
+    [
+     11.080729,
+     49.452951
+    ],
+    [
+     11.080737,
+     49.45293
+    ],
+    [
+     11.080668,
+     49.452921
+    ],
+    [
+     11.080514,
+     49.452897
+    ],
+    [
+     11.079865,
+     49.452758
+    ],
+    [
+     11.079858,
+     49.452771
+    ],
+    [
+     11.079779,
+     49.452752
+    ],
+    [
+     11.079748,
+     49.45281
+    ],
+    [
+     11.07969,
+     49.452799
+    ],
+    [
+     11.079642,
+     49.452887
+    ],
+    [
+     11.07916667,
+     49.45277778
     ]
    ],
-   "distanceM": 591,
-   "durationS": 425.5,
+   "distanceM": 992.3,
+   "durationS": 714.4,
    "provider": "openrouteservice (foot-walking)"
   }
  ],
  "totals": {
-  "stops": 8,
-  "distanceM": 3993.3999999999996,
-  "walkMinutes": 48,
-  "visitMinutes": 250,
-  "tripMinutes": 358,
+  "stops": 7,
+  "distanceM": 3365.3,
+  "walkMinutes": 40,
+  "visitMinutes": 180,
+  "tripMinutes": 280,
   "entryFeesEur": 0,
-  "unverifiedFees": 8,
+  "unverifiedFees": 6,
   "foodEstimateEur": [
    20,
    35
   ]
  },
  "strings": {
-  "hook": "Only have one day in Nuremberg? Follow this route.",
+  "hook": "This church clock in Nuremberg, Germany, is from 1509, and it still works.",
   "title": "Walking Route",
   "subtitle": "",
-  "cta": "Save this itinerary for your next Germany trip.",
+  "cta": "Next time we go to Weiden, where Catholics and Protestants shared one church until 1899.",
   "start": "Start",
   "stop": "Stop",
   "walked": "Walked",
@@ -1501,130 +1392,14 @@
   "routeOverview": "The complete route",
   "day": "Day",
   "feesNote": "Only verified entry fees.",
-  "foodNote": "Food: rough estimate."
+  "foodNote": "Food: rough estimate.",
+  "overview": "From the station to the castle, past Dürer's front door."
  },
  "attribution": {
   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
   "routing": "Routes: openrouteservice",
   "photos": "Photos: Wikimedia Commons"
  },
- "targetSeconds": 75,
- "generatedAt": "2026-12-18T14:58:23.031Z",
- "narration": {
-  "file": "episodes/nuernberg/narration.wav",
-  "engine": "Qwen3-TTS (ryan)",
-  "segments": [
-   {
-    "startFrame": 15,
-    "text": "Only have one day in Nuremberg? Follow this route."
-   },
-   {
-    "startFrame": 153,
-    "text": "We start at Nuremberg's main railway station."
-   },
-   {
-    "startFrame": 251,
-    "text": "Stop 1: Nuremberg Transport Museum."
-   },
-   {
-    "startFrame": 338,
-    "text": "It is one of the oldest technical history museums in Europe."
-   },
-   {
-    "startFrame": 481,
-    "text": "Stop 2: St. Lawrence."
-   },
-   {
-    "startFrame": 568,
-    "text": "It was badly damaged in the Second World War, and later restored."
-   },
-   {
-    "startFrame": 717,
-    "text": "Stop 3: Frauenkirche."
-   },
-   {
-    "startFrame": 797,
-    "text": "Its clock of 1509 still works today."
-   },
-   {
-    "startFrame": 916,
-    "text": "Stop 4: Altes Rathaus Nürnberg."
-   },
-   {
-    "startFrame": 1020,
-    "text": "Badly damaged in the Second World War, and rebuilt in the 1950s."
-   },
-   {
-    "startFrame": 1181,
-    "text": "Stop 5: St. Sebaldus."
-   },
-   {
-    "startFrame": 1300,
-    "text": "One of the city's oldest and most important churches."
-   },
-   {
-    "startFrame": 1412,
-    "text": "Stop 6: Albrecht Dürer's House."
-   },
-   {
-    "startFrame": 1503,
-    "text": "The great Renaissance artist lived here from 1509 until 1528."
-   },
-   {
-    "startFrame": 1665,
-    "text": "Stop 7: Nuremberg Castle."
-   },
-   {
-    "startFrame": 1744,
-    "text": "It is considered one of Europe's most formidable medieval fortifications."
-   },
-   {
-    "startFrame": 1892,
-    "text": "Stop 8: St. Egidien."
-   },
-   {
-    "startFrame": 1995,
-    "text": "This church was once a Benedictine abbey."
-   },
-   {
-    "startFrame": 2104,
-    "text": "Here is the complete route."
-   },
-   {
-    "startFrame": 2182,
-    "text": "8 stops, 4.0 km on foot, 5 h 58 min in total."
-   },
-   {
-    "startFrame": 2439,
-    "text": "Save this itinerary for your next Germany trip."
-   }
-  ]
- },
- "speech": {
-  "hook": 4.239229,
-  "start": 2.701854,
-  "overview": 1.941042,
-  "stats": 7.903375,
-  "cta": 5.303146,
-  "heads": [
-   2.601396,
-   2.608479,
-   2.255708,
-   3.15825,
-   3.663854,
-   2.686604,
-   2.210771,
-   3.143354
-  ],
-  "facts": [
-   4.175104,
-   4.422354,
-   3.376229,
-   4.785083,
-   3.176313,
-   4.823896,
-   4.352354,
-   2.966021
-  ]
- }
+ "targetSeconds": 69,
+ "generatedAt": "2026-12-25T01:30:12.257Z"
 }

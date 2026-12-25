@@ -1,6 +1,6 @@
 # Sources & attribution – Hannover
 
-Generated 2026-12-24T23:14:23.713Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T01:11:19.818Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -69,8 +69,8 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - Schorse im Leineschloss (restaurant, regional) – https://www.openstreetmap.org/node/12130631092
 
 ## Other sources
-- [OpenStreetMap / Nominatim: Hanover, Region Hannover, Lower Saxony, Germany](https://www.openstreetmap.org/relation/59418) (retrieved 2026-12-24)
-- [OpenStreetMap: Hannover Hauptbahnhof station](https://www.openstreetmap.org/node/3059639307) (retrieved 2026-12-24)
+- [OpenStreetMap / Nominatim: Hanover, Region Hannover, Lower Saxony, Germany](https://www.openstreetmap.org/relation/59418) (retrieved 2026-12-25)
+- [OpenStreetMap: Hannover Hauptbahnhof station](https://www.openstreetmap.org/node/3059639307) (retrieved 2026-12-25)
 - [Wikipedia (de): Neues Rathaus (Hannover)](https://de.wikipedia.org/wiki/Neues_Rathaus_(Hannover)) (retrieved 2026-12-24)
 - [Wikipedia (de): Aegidienkirche (Hannover)](https://de.wikipedia.org/wiki/Aegidienkirche_(Hannover)) (retrieved 2026-12-24)
 - [Wikipedia (de): Altes Rathaus (Hannover)](https://de.wikipedia.org/wiki/Altes_Rathaus_(Hannover)) (retrieved 2026-12-24)

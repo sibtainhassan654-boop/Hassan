@@ -1,83 +1,87 @@
 1
-00:00:00,500 --> 00:00:04,739
-Only have one day in Nuremberg? Follow this route.
+00:00:00,600 --> 00:00:03,600
+This church clock in Nuremberg, Germany, is from 1509, and it still works.
 
 2
-00:00:05,089 --> 00:00:07,791
-We start at Nuremberg's main railway station.
+00:00:03,720 --> 00:00:06,000
+We start at Nürnberg Hauptbahnhof station.
 
 3
-00:00:08,350 --> 00:00:10,951
-Stop 1: Nuremberg Transport Museum.
+00:00:06,200 --> 00:00:11,254
+Stop 1: St. Lawrence, 11 minutes on foot. The church was badly damaged during the
 
 4
-00:00:11,267 --> 00:00:15,442
-It is one of the oldest technical history museums in Europe.
+00:00:11,254 --> 00:00:13,500
+Second World War and later restored.
 
 5
-00:00:16,017 --> 00:00:18,625
-Stop 2: St. Lawrence.
+00:00:14,000 --> 00:00:17,625
+Stop 2: Frauenkirche, 5 minutes on foot. Built 1352–1362 at the behest of Emperor
 
 6
-00:00:18,933 --> 00:00:23,356
-It was badly damaged in the Second World War, and later restored.
+00:00:17,625 --> 00:00:20,533
+Charles IV. Its 'Männleinlaufen' clock of 1509 still works today.
 
 7
-00:00:23,917 --> 00:00:26,172
-Stop 3: Frauenkirche.
+00:00:21,033 --> 00:00:24,441
+Stop 3: Beautiful Fountain, 1 minute on foot. About 19 metres high and shaped like
 
 8
-00:00:26,567 --> 00:00:29,943
-Its clock of 1509 still works today.
+00:00:24,441 --> 00:00:27,100
+the spire of a Gothic church. The original was finished in 1396.
 
 9
-00:00:30,517 --> 00:00:33,675
-Stop 4: Altes Rathaus Nürnberg.
+00:00:27,600 --> 00:00:30,813
+Stop 4: St. Sebaldus, 3 minutes on foot. Along with Frauenkirche and St. Lorenz, it
 
 10
-00:00:34,000 --> 00:00:38,785
-Badly damaged in the Second World War, and rebuilt in the 1950s.
+00:00:30,813 --> 00:00:33,833
+is one of the most important churches of the city, and also one of the oldest.
 
 11
-00:00:39,350 --> 00:00:43,014
-Stop 5: St. Sebaldus.
+00:00:34,333 --> 00:00:37,367
+Stop 5: Albrecht Dürer's House, 4 minutes on foot. This half-timbered house was the
 
 12
-00:00:43,333 --> 00:00:46,510
-One of the city's oldest and most important churches.
+00:00:37,367 --> 00:00:40,255
+home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his
 
 13
-00:00:47,083 --> 00:00:49,770
-Stop 6: Albrecht Dürer's House.
+00:00:40,255 --> 00:00:40,767
+death in 1528.
 
 14
-00:00:50,100 --> 00:00:54,924
-The great Renaissance artist lived here from 1509 until 1528.
+00:00:41,267 --> 00:00:44,469
+Stop 6: Nuremberg Castle, 5 minutes on foot. The castle, together with the city
 
 15
-00:00:55,483 --> 00:00:57,694
-Stop 7: Nuremberg Castle.
+00:00:44,469 --> 00:00:47,833
+walls, is considered to be one of Europe's most formidable medieval fortifications.
 
 16
-00:00:58,133 --> 00:01:02,486
-It is considered one of Europe's most formidable medieval fortifications.
+00:00:48,333 --> 00:00:51,599
+Stop 7: Holy Spirit Hospital, 12 minutes on foot. Founded in 1339 for the sick and
 
 17
-00:01:03,050 --> 00:01:06,193
-Stop 8: St. Egidien.
+00:00:51,599 --> 00:00:54,784
+the old, and partly built over the river Pegnitz. The imperial regalia were kept
 
 18
-00:01:06,500 --> 00:01:09,466
-This church was once a Benedictine abbey.
+00:00:54,784 --> 00:00:55,700
+here from 1424 to 1796.
 
 19
-00:01:10,117 --> 00:01:12,058
-Here is the complete route.
+00:00:56,300 --> 00:00:59,000
+From the station to the castle, past Dürer's front door.
 
 20
-00:01:12,717 --> 00:01:20,620
-8 stops, 4.0 km on foot, 5 h 58 min in total.
+00:00:59,300 --> 00:01:06,000
+7 stops, 3.4 km on foot, about 40 min of walking and 4 h 40 min in total.
 
 21
-00:01:21,283 --> 00:01:24,054
-Save this itinerary for your next Germany trip.
+00:01:06,200 --> 00:01:09,216
+Next time we go to Weiden, where Catholics and Protestants shared one church until
+
+22
+00:01:09,216 --> 00:01:09,400
+1899.
