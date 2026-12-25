@@ -8,7 +8,7 @@ Locals call this tower “Old Peter”.
 
 ## Headline (first line of the caption)
 
-Munich’s old town is smaller than you think: 3.3 km, 8 stops.
+Munich’s old town is smaller than you think: 3.2 km, 7 stops.
 
 ## Caption
 
@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Munich on a dark map, starting at the railway station, with real photos of Karlstor, St. Michael's Church, Frauenkirche and 5 more stops.
+Reel. Alt text: walking route through Munich on a dark map, starting at the railway station, with real photos of Karlstor, Frauenkirche, New Town Hall and 4 more stops.
 
 ## Hashtags
 

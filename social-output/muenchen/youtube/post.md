@@ -4,15 +4,15 @@
 
 ## On-screen hook (first 3 seconds)
 
-Munich’s old town in 3.3 km.
+Munich’s old town in 3.2 km.
 
 ## Title
 
-Munich in One Day: Old Town Loop From the Station
+Munich, Germany in One Day: Old Town Loop on Foot
 
 ## Title B
 
-Munich Old Town Walk: 8 Stops, 3.3 km
+Munich Old Town Walk: 7 Stops, 3.2 km
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 

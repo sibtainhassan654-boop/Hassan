@@ -1259,5 +1259,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T07:45:21.647Z"
+ "generatedAt": "2026-12-25T07:45:21.647Z",
+ "speech": {
+  "hook": 3.969146,
+  "start": 2.529583,
+  "overview": 4.082333,
+  "stats": 6.61325,
+  "cta": 3.415771,
+  "heads": [
+   3.994354,
+   3.255854,
+   4.17475,
+   5.060938,
+   3.601875,
+   4.470229,
+   4.850042
+  ],
+  "facts": [
+   3.885542,
+   3.703542,
+   6.947021,
+   3.977458,
+   3.375646,
+   3.264583,
+   3.845438
+  ]
+ },
+ "narration": {
+  "file": "episodes/muenchen/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "In Munich, Germany, locals call this church tower Old Peter."
+   },
+   {
+    "startFrame": 145,
+    "text": "We start at Munich's main railway station."
+   },
+   {
+    "startFrame": 238,
+    "text": "Stop 1: Karlstor, 11 minutes on foot."
+   },
+   {
+    "startFrame": 367,
+    "text": "This gate has guarded the old town since around 1300."
+   },
+   {
+    "startFrame": 501,
+    "text": "Stop 2: Frauenkirche, 7 minutes on foot."
+   },
+   {
+    "startFrame": 608,
+    "text": "Munich's landmark cathedral was begun in 1468."
+   },
+   {
+    "startFrame": 736,
+    "text": "Stop 3: New Town Hall, 3 minutes on foot."
+   },
+   {
+    "startFrame": 871,
+    "text": "It looks medieval, but it was only finished in 1905."
+   },
+   {
+    "startFrame": 1097,
+    "text": "Stop 4: St. Peter's Church, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1258,
+    "text": "This is the oldest parish church in Munich."
+   },
+   {
+    "startFrame": 1395,
+    "text": "Stop 5: Viktualienmarkt, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1512,
+    "text": "This food market has been running since 1807."
+   },
+   {
+    "startFrame": 1631,
+    "text": "Stop 6: Hofbräuhaus, 6 minutes on foot."
+   },
+   {
+    "startFrame": 1774,
+    "text": "This beer hall once belonged to Bavaria's rulers."
+   },
+   {
+    "startFrame": 1888,
+    "text": "Stop 7: Munich Residence, 6 minutes on foot."
+   },
+   {
+    "startFrame": 2044,
+    "text": "Bavaria's rulers lived here for four hundred years."
+   },
+   {
+    "startFrame": 2180,
+    "text": "One gate, one market, one beer hall, one palace."
+   },
+   {
+    "startFrame": 2322,
+    "text": "7 stops, 3.2 km on foot, 4 h 4 min in total."
+   },
+   {
+    "startFrame": 2540,
+    "text": "Beer hall or food market: where would you sit down first?"
+   }
+  ]
+ }
 }
