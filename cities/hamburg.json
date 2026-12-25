@@ -6,13 +6,13 @@
  ],
  "include": [
   "Q542783",
-  "Q535443",
   "Q3987",
   "Q661881",
   "Q673223",
   "Q1183151",
   "Q877252",
-  "Q674472"
+  "Q674472",
+  "Q458970"
  ],
  "stops": {
   "Q542783": {
@@ -199,6 +199,32 @@
    },
    "photo": "File:Sankt-Michaelis-Kirche Hamburg.jpg",
    "photoFocus": 10
+  },
+  "Q458970": {
+   "name": "Landungsbrücken",
+   "category": "Floating harbour piers",
+   "kind": "attraction",
+   "fact": "A large landing stage on floating pontoons at the northern edge of the Port of Hamburg. Harbour tours and ferries start here.",
+   "factSource": {
+    "label": "Wikipedia (de): St. Pauli-Landungsbrücken",
+    "url": "https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken",
+    "retrieved": "2026-12-25"
+   },
+   "spokenFact": "Harbour tours and ferries start from these floating piers.",
+   "coord": [
+    9.96667,
+    53.54611
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): St. Pauli-Landungsbrücken",
+    "url": "https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken",
+    "retrieved": "2026-12-25"
+   },
+   "photoSpot": true
   }
- }
+ },
+ "exclude": [
+  "Q535443"
+ ],
+ "stopCount": 8
 }

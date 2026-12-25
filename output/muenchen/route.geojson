@@ -278,9 +278,9 @@
    "properties": {
     "leg": 2,
     "from": "Karlstor",
-    "to": "St. Michael's Church",
-    "distance_m": 351,
-    "duration_s": 253,
+    "to": "Frauenkirche",
+    "distance_m": 618,
+    "duration_s": 445,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -355,88 +355,40 @@
       48.138458
      ],
      [
-      11.57056,
-      48.138512
+      11.571557,
+      48.138148
      ],
      [
-      11.570463,
-      48.138532
+      11.571653,
+      48.138255
      ],
      [
-      11.57061,
-      48.138821
+      11.571864,
+      48.138495
      ],
      [
-      11.57053,
-      48.13885
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 3,
-    "from": "St. Michael's Church",
-    "to": "Frauenkirche",
-    "distance_m": 341,
-    "duration_s": 246,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      11.57053,
-      48.13885
+      11.572088,
+      48.138665
      ],
      [
-      11.57061,
-      48.138821
+      11.572189,
+      48.138714
      ],
      [
-      11.570708,
-      48.138805
+      11.572494,
+      48.138847
      ],
      [
-      11.570921,
-      48.139182
+      11.572857,
+      48.138924
      ],
      [
-      11.571139,
-      48.139568
+      11.572948,
+      48.138943
      ],
      [
-      11.571213,
-      48.139617
-     ],
-     [
-      11.571844,
-      48.139425
-     ],
-     [
-      11.572358,
-      48.139268
-     ],
-     [
-      11.572412,
-      48.139253
-     ],
-     [
-      11.572921,
-      48.139107
-     ],
-     [
-      11.573032,
-      48.139075
-     ],
-     [
-      11.573347,
-      48.139008
-     ],
-     [
-      11.573341,
-      48.138963
+      11.572872,
+      48.138813
      ],
      [
       11.573307,
@@ -460,7 +412,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 4,
+    "leg": 3,
     "from": "Frauenkirche",
     "to": "New Town Hall",
     "distance_m": 289,
@@ -548,7 +500,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 5,
+    "leg": 4,
     "from": "New Town Hall",
     "to": "St. Peter's Church",
     "distance_m": 180,
@@ -624,7 +576,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 6,
+    "leg": 5,
     "from": "St. Peter's Church",
     "to": "Viktualienmarkt",
     "distance_m": 158,
@@ -680,7 +632,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 7,
+    "leg": 6,
     "from": "Viktualienmarkt",
     "to": "Hofbräuhaus",
     "distance_m": 497,
@@ -844,7 +796,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 8,
+    "leg": 7,
     "from": "Hofbräuhaus",
     "to": "Munich Residence",
     "distance_m": 526,
@@ -1057,22 +1009,6 @@
    "type": "Feature",
    "properties": {
     "number": 2,
-    "name": "St. Michael's Church",
-    "kind": "sight",
-    "visit_min": 15
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     11.57053,
-     48.13885
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 3,
     "name": "Frauenkirche",
     "kind": "sight",
     "visit_min": 15
@@ -1088,7 +1024,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 4,
+    "number": 3,
     "name": "New Town Hall",
     "kind": "sight",
     "visit_min": 10
@@ -1104,7 +1040,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 5,
+    "number": 4,
     "name": "St. Peter's Church",
     "kind": "sight",
     "visit_min": 15
@@ -1120,7 +1056,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 6,
+    "number": 5,
     "name": "Viktualienmarkt",
     "kind": "sight",
     "visit_min": 15
@@ -1136,7 +1072,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 7,
+    "number": 6,
     "name": "Hofbräuhaus",
     "kind": "sight",
     "visit_min": 15
@@ -1152,7 +1088,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 8,
+    "number": 7,
     "name": "Munich Residence",
     "kind": "sight",
     "visit_min": 60

@@ -5,7 +5,6 @@
   "Stops chosen by hand (2026-12-24); every fact condensed from the linked article."
  ],
  "include": [
-  "Q883989",
   "Q1394229",
   "Q156316",
   "Q252166",
@@ -125,7 +124,7 @@
     "retrieved": "2026-12-24"
    },
    "photo": "File:Marienkapelle Würzburg, South-West View 20140107 15.jpg",
-   "photoFocus": 2
+   "photoFocus": 45
   },
   "Q438057": {
    "name": "Old Crane",
@@ -195,5 +194,9 @@
    "photo": "File:Festung Marienberg - Würzburg - 2013.jpg",
    "photoSpot": true
   }
- }
+ },
+ "exclude": [
+  "Q883989"
+ ],
+ "stopCount": 7
 }

@@ -8,11 +8,10 @@
   "Q151897",
   "Q82425",
   "Q170103",
-  "Q170123",
   "Q151963",
   "Q154563",
-  "Q155210",
-  "Q151356"
+  "Q151356",
+  "Q160700"
  ],
  "stops": {
   "Q151897": {
@@ -194,6 +193,32 @@
    "photo": "File:Berliner Fernsehturm, Sicht vom Neptunbrunnen - Berlin Mitte.jpg",
    "photoSpot": true,
    "photoFocus": 13
+  },
+  "Q160700": {
+   "name": "Holocaust Memorial",
+   "category": "Memorial · 2005",
+   "kind": "attraction",
+   "fact": "The Memorial to the Murdered Jews of Europe, by Peter Eisenman, remembers around six million Jews murdered under the Nazis.",
+   "factSource": {
+    "label": "Wikipedia (de): Denkmal für die ermordeten Juden Europas",
+    "url": "https://de.wikipedia.org/wiki/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas",
+    "retrieved": "2026-12-25"
+   },
+   "spokenFact": "It remembers the six million Jews murdered under the Nazis.",
+   "coord": [
+    13.37889,
+    52.51389
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Denkmal für die ermordeten Juden Europas",
+    "url": "https://de.wikipedia.org/wiki/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas",
+    "retrieved": "2026-12-25"
+   }
   }
- }
+ },
+ "exclude": [
+  "Q170123",
+  "Q155210"
+ ],
+ "stopCount": 7
 }

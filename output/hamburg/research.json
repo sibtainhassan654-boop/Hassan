@@ -12,7 +12,7 @@
    53.5501721
   ],
   "bbox": [
-   9.978766,
+   9.966668,
    53.54128,
    10.006442,
    53.553353
@@ -38,40 +38,40 @@
     }
    },
    {
-    "id": "Q535443",
+    "id": "Q542783",
     "number": 1,
     "kind": "sight",
-    "name": "St. Peter's Church",
-    "localName": "St. Peter's Church",
+    "name": "Chilehaus",
+    "localName": "Chilehaus",
     "coord": [
-     9.99639,
-     53.55028
+     10.00167,
+     53.54806
     ],
-    "category": "Oldest main church",
-    "fact": "The oldest of Hamburg's five main churches. 544 steps lead up its tower to a height of 123 metres.",
+    "category": "Brick Expressionism · 1924",
+    "fact": "An office building of 1922 to 1924 by Fritz Höger, a model of Brick Expressionism. Its eastern tip looks like a ship's bow.",
     "factSource": {
-     "label": "Wikipedia (de): Hauptkirche Sankt Petri",
-     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Petri",
+     "label": "Wikipedia (de): Chilehaus",
+     "url": "https://de.wikipedia.org/wiki/Chilehaus",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "You can climb 544 steps up its tower.",
+    "spokenFact": "It was built in the 1920s as a model of Brick Expressionism.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q535443",
+    "wikidata": "Q542783",
     "photo": {
      "file": "episodes/hamburg/photos/01.jpg",
-     "title": "File:Projekt Heißluftballon - Highflyer -IMG-1418.jpg",
-     "artist": "Jean11",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg",
+     "title": "File:Chilehaus Point.jpg",
+     "artist": "Lumu (talk)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilehaus_Point.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920,
-     "focusY": 3
+     "height": 2423,
+     "focusY": 14
     }
    },
    {
@@ -112,40 +112,39 @@
     }
    },
    {
-    "id": "Q542783",
+    "id": "Q1183151",
     "number": 3,
     "kind": "sight",
-    "name": "Chilehaus",
-    "localName": "Chilehaus",
+    "name": "Deichstraße",
+    "localName": "Deichstraße",
     "coord": [
-     10.00167,
-     53.54806
+     9.98731,
+     53.54611
     ],
-    "category": "Brick Expressionism · 1924",
-    "fact": "An office building of 1922 to 1924 by Fritz Höger, a model of Brick Expressionism. Its eastern tip looks like a ship's bow.",
+    "category": "Old town houses",
+    "fact": "A street with the last surviving group of old Hamburg town houses.",
     "factSource": {
-     "label": "Wikipedia (de): Chilehaus",
-     "url": "https://de.wikipedia.org/wiki/Chilehaus",
+     "label": "Wikipedia (de): Deichstraße (Hamburg)",
+     "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Its pointed tip looks like the bow of a ship.",
+    "spokenFact": "These are the last old Hamburg town houses in a row.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q542783",
+    "wikidata": "Q1183151",
     "photo": {
      "file": "episodes/hamburg/photos/03.jpg",
-     "title": "File:Chilehaus Point.jpg",
-     "artist": "Lumu (talk)",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilehaus_Point.jpg",
+     "title": "File:Fleet an der Deichstraße.JPG",
+     "artist": "Bärwinkel,Klaus",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleet_an_der_Deichstra%C3%9Fe.JPG",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2423,
-     "focusY": 14
+     "height": 960
     }
    },
    {
@@ -222,44 +221,8 @@
     }
    },
    {
-    "id": "Q1183151",
-    "number": 6,
-    "kind": "sight",
-    "name": "Deichstraße",
-    "localName": "Deichstraße",
-    "coord": [
-     9.98731,
-     53.54611
-    ],
-    "category": "Old town houses",
-    "fact": "A street with the last surviving group of old Hamburg town houses.",
-    "factSource": {
-     "label": "Wikipedia (de): Deichstraße (Hamburg)",
-     "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "These are the last old Hamburg town houses in a row.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q1183151",
-    "photo": {
-     "file": "episodes/hamburg/photos/06.jpg",
-     "title": "File:Fleet an der Deichstraße.JPG",
-     "artist": "Bärwinkel,Klaus",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleet_an_der_Deichstra%C3%9Fe.JPG",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
-    }
-   },
-   {
     "id": "Q877252",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Krameramtsstuben",
     "localName": "Krameramtsstuben",
@@ -282,7 +245,7 @@
     "photoSpot": false,
     "wikidata": "Q877252",
     "photo": {
-     "file": "episodes/hamburg/photos/07.jpg",
+     "file": "episodes/hamburg/photos/06.jpg",
      "title": "File:Krameramtsstuben.JPG",
      "artist": "Robert Breuer",
      "license": "CC BY-SA 3.0",
@@ -296,7 +259,7 @@
    },
    {
     "id": "Q674472",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "St. Michael's Church",
     "localName": "St. Michael's Church",
@@ -319,7 +282,7 @@
     "photoSpot": false,
     "wikidata": "Q674472",
     "photo": {
-     "file": "episodes/hamburg/photos/08.jpg",
+     "file": "episodes/hamburg/photos/07.jpg",
      "title": "File:Sankt-Michaelis-Kirche Hamburg.jpg",
      "artist": "Thomas Wolf, www.foto-tw.de",
      "license": "CC BY-SA 3.0 de",
@@ -330,6 +293,31 @@
      "height": 2066,
      "focusY": 10
     }
+   },
+   {
+    "id": "Q458970",
+    "number": 8,
+    "kind": "sight",
+    "name": "Landungsbrücken",
+    "localName": "Landungsbrücken",
+    "coord": [
+     9.96667,
+     53.54611
+    ],
+    "category": "Floating harbour piers",
+    "fact": "A large landing stage on floating pontoons at the northern edge of the Port of Hamburg. Harbour tours and ferries start here.",
+    "factSource": {
+     "label": "Wikipedia (de): St. Pauli-Landungsbrücken",
+     "url": "https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken",
+     "retrieved": "2026-12-25"
+    },
+    "spokenFact": "Harbour tours and ferries start from these floating piers.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q458970"
    }
   ],
   "legs": [
@@ -390,92 +378,208 @@
       53.552775
      ],
      [
-      10.005028,
-      53.552755
+      10.005107,
+      53.552661
      ],
      [
-      10.004721,
-      53.552625
+      10.005123,
+      53.552624
      ],
      [
-      10.0042,
-      53.55247
+      10.004648,
+      53.552488
      ],
      [
-      10.002705,
-      53.552045
+      10.004523,
+      53.552452
      ],
      [
-      10.001358,
-      53.551651
+      10.004771,
+      53.551847
      ],
      [
-      10.001237,
-      53.551579
+      10.004687,
+      53.551828
      ],
      [
-      10.000806,
-      53.551407
+      10.004604,
+      53.551666
      ],
      [
-      10.000604,
-      53.551272
+      10.00462,
+      53.551635
      ],
      [
-      9.999902,
-      53.551007
+      10.00464,
+      53.5516
      ],
      [
-      9.999561,
-      53.550986
+      10.004722,
+      53.551535
      ],
      [
-      9.999254,
-      53.550935
+      10.004753,
+      53.551478
      ],
      [
-      9.998895,
-      53.550892
+      10.004776,
+      53.551436
      ],
      [
-      9.99744,
-      53.550783
+      10.004842,
+      53.551315
      ],
      [
-      9.997247,
-      53.550776
+      10.005044,
+      53.550772
      ],
      [
-      9.997257,
-      53.55068
+      10.005039,
+      53.550716
      ],
      [
-      9.99618,
-      53.550645
+      10.005108,
+      53.550658
      ],
      [
-      9.996244,
-      53.550585
+      10.005133,
+      53.550568
      ],
      [
-      9.996205,
-      53.550405
+      10.005072,
+      53.550318
      ],
      [
-      9.996162,
-      53.550399
+      10.005078,
+      53.55026
      ],
      [
-      9.996229,
-      53.550254
+      10.005072,
+      53.550187
      ],
      [
-      9.99639,
-      53.55028
+      10.005062,
+      53.550092
+     ],
+     [
+      10.005049,
+      53.549983
+     ],
+     [
+      10.005037,
+      53.549892
+     ],
+     [
+      10.004987,
+      53.549528
+     ],
+     [
+      10.004996,
+      53.549421
+     ],
+     [
+      10.004872,
+      53.549423
+     ],
+     [
+      10.004848,
+      53.549326
+     ],
+     [
+      10.004831,
+      53.549261
+     ],
+     [
+      10.004754,
+      53.548941
+     ],
+     [
+      10.004709,
+      53.54884
+     ],
+     [
+      10.004523,
+      53.548683
+     ],
+     [
+      10.004407,
+      53.548643
+     ],
+     [
+      10.004094,
+      53.548599
+     ],
+     [
+      10.003764,
+      53.548579
+     ],
+     [
+      10.003451,
+      53.548564
+     ],
+     [
+      10.003384,
+      53.54856
+     ],
+     [
+      10.003353,
+      53.548519
+     ],
+     [
+      10.003295,
+      53.548443
+     ],
+     [
+      10.003257,
+      53.548394
+     ],
+     [
+      10.00322,
+      53.54835
+     ],
+     [
+      10.003199,
+      53.548326
+     ],
+     [
+      10.003246,
+      53.548297
+     ],
+     [
+      10.003236,
+      53.548266
+     ],
+     [
+      10.002691,
+      53.548184
+     ],
+     [
+      10.002345,
+      53.548105
+     ],
+     [
+      10.002129,
+      53.548033
+     ],
+     [
+      10.001903,
+      53.547982
+     ],
+     [
+      10.001759,
+      53.547977
+     ],
+     [
+      10.001755,
+      53.548062
+     ],
+     [
+      10.00167,
+      53.54806
      ]
     ],
-    "distanceM": 852.5,
-    "durationS": 613.8,
+    "distanceM": 877.7,
+    "durationS": 631.9,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -483,60 +587,136 @@
     "to": 2,
     "coords": [
      [
-      9.99639,
-      53.55028
+      10.00167,
+      53.54806
      ],
      [
-      9.996229,
-      53.550254
+      10.001755,
+      53.548062
      ],
      [
-      9.996162,
-      53.550399
+      10.001759,
+      53.547977
      ],
      [
-      9.996205,
-      53.550405
+      10.001312,
+      53.54797
      ],
      [
-      9.996244,
-      53.550585
+      10.00103,
+      53.548026
      ],
      [
-      9.99618,
-      53.550645
+      10.001005,
+      53.547988
      ],
      [
-      9.995808,
-      53.550623
+      10.000995,
+      53.547972
      ],
      [
-      9.995332,
-      53.550578
+      10.000923,
+      53.547989
      ],
      [
-      9.99474,
-      53.550499
+      10.00065,
+      53.548047
      ],
      [
-      9.994548,
-      53.550471
+      10.000494,
+      53.548049
      ],
      [
-      9.994036,
-      53.550369
+      10.000405,
+      53.548069
      ],
      [
-      9.993884,
-      53.550328
+      9.999769,
+      53.54825
      ],
      [
-      9.993707,
-      53.550276
+      9.999489,
+      53.548299
      ],
      [
-      9.993228,
-      53.550062
+      9.998776,
+      53.548337
+     ],
+     [
+      9.997172,
+      53.548374
+     ],
+     [
+      9.996856,
+      53.548384
+     ],
+     [
+      9.996301,
+      53.548411
+     ],
+     [
+      9.995586,
+      53.548454
+     ],
+     [
+      9.99518,
+      53.548478
+     ],
+     [
+      9.994862,
+      53.5485
+     ],
+     [
+      9.994635,
+      53.54851
+     ],
+     [
+      9.994372,
+      53.548509
+     ],
+     [
+      9.994383,
+      53.548574
+     ],
+     [
+      9.994334,
+      53.548744
+     ],
+     [
+      9.994238,
+      53.548836
+     ],
+     [
+      9.994132,
+      53.548887
+     ],
+     [
+      9.994029,
+      53.548916
+     ],
+     [
+      9.993766,
+      53.548952
+     ],
+     [
+      9.993791,
+      53.549066
+     ],
+     [
+      9.993792,
+      53.549495
+     ],
+     [
+      9.992796,
+      53.549518
+     ],
+     [
+      9.992683,
+      53.549542
+     ],
+     [
+      9.992478,
+      53.549628
      ],
      [
       9.992671,
@@ -563,8 +743,8 @@
       53.55028
      ]
     ],
-    "distanceM": 373.4,
-    "durationS": 268.9,
+    "distanceM": 817,
+    "durationS": 588.3,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -600,136 +780,132 @@
       53.549628
      ],
      [
-      9.992683,
-      53.549542
+      9.992172,
+      53.54945
      ],
      [
-      9.992796,
-      53.549518
+      9.99199,
+      53.549339
      ],
      [
-      9.993792,
-      53.549495
+      9.991715,
+      53.549176
      ],
      [
-      9.993791,
-      53.549066
+      9.991267,
+      53.548974
      ],
      [
-      9.993766,
-      53.548952
+      9.991144,
+      53.54891
      ],
      [
-      9.994029,
-      53.548916
+      9.991057,
+      53.548864
      ],
      [
-      9.994132,
-      53.548887
-     ],
-     [
-      9.994238,
-      53.548836
-     ],
-     [
-      9.994334,
-      53.548744
-     ],
-     [
-      9.994383,
-      53.548574
-     ],
-     [
-      9.994372,
-      53.548509
-     ],
-     [
-      9.994635,
-      53.54851
-     ],
-     [
-      9.994862,
-      53.5485
-     ],
-     [
-      9.99518,
+      9.99014,
       53.548478
      ],
      [
-      9.995586,
-      53.548454
+      9.990239,
+      53.54839
      ],
      [
-      9.996301,
-      53.548411
+      9.990258,
+      53.54831
      ],
      [
-      9.996856,
-      53.548384
+      9.990264,
+      53.548222
      ],
      [
-      9.997172,
-      53.548374
+      9.990296,
+      53.547812
      ],
      [
-      9.998776,
-      53.548337
+      9.989461,
+      53.547784
      ],
      [
-      9.999489,
-      53.548299
+      9.988729,
+      53.547758
      ],
      [
-      9.999769,
-      53.54825
+      9.988755,
+      53.547629
      ],
      [
-      10.000405,
-      53.548069
+      9.988596,
+      53.547526
      ],
      [
-      10.000494,
-      53.548049
+      9.988566,
+      53.547486
      ],
      [
-      10.00065,
-      53.548047
+      9.988538,
+      53.547424
      ],
      [
-      10.000923,
-      53.547989
+      9.988519,
+      53.54738
      ],
      [
-      10.000995,
-      53.547972
+      9.988512,
+      53.547363
      ],
      [
-      10.001005,
-      53.547988
+      9.988492,
+      53.547317
      ],
      [
-      10.00103,
-      53.548026
+      9.988477,
+      53.547283
      ],
      [
-      10.001312,
-      53.54797
+      9.988463,
+      53.547252
      ],
      [
-      10.001759,
-      53.547977
+      9.988356,
+      53.547172
      ],
      [
-      10.001755,
-      53.548062
+      9.988465,
+      53.546953
      ],
      [
-      10.00167,
-      53.54806
+      9.988126,
+      53.54678
+     ],
+     [
+      9.987692,
+      53.546493
+     ],
+     [
+      9.987472,
+      53.546316
+     ],
+     [
+      9.987421,
+      53.546298
+     ],
+     [
+      9.987396,
+      53.546246
+     ],
+     [
+      9.987291,
+      53.546115
+     ],
+     [
+      9.98731,
+      53.54611
      ]
     ],
-    "distanceM": 817,
-    "durationS": 588.3,
+    "distanceM": 684.9,
+    "durationS": 493.1,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -737,268 +913,148 @@
     "to": 4,
     "coords": [
      [
-      10.00167,
-      53.54806
+      9.98731,
+      53.54611
      ],
      [
-      10.001755,
-      53.548062
+      9.987291,
+      53.546115
      ],
      [
-      10.001759,
-      53.547977
+      9.987177,
+      53.545973
      ],
      [
-      10.001312,
-      53.54797
+      9.987033,
+      53.545746
      ],
      [
-      10.00103,
-      53.548026
+      9.986984,
+      53.545616
      ],
      [
-      10.001005,
-      53.547988
+      9.986917,
+      53.545423
      ],
      [
-      10.000995,
-      53.547972
+      9.98679,
+      53.545034
      ],
      [
-      10.000958,
-      53.547914
+      9.986819,
+      53.545001
      ],
      [
-      10.00093,
-      53.54788
+      9.986807,
+      53.544933
      ],
      [
-      10.000719,
-      53.547754
+      9.986801,
+      53.544835
      ],
      [
-      10.00059,
-      53.54776
+      9.986842,
+      53.544804
      ],
      [
-      10.000556,
-      53.547717
+      9.987083,
+      53.544842
      ],
      [
-      10.000521,
-      53.547679
+      9.987325,
+      53.544826
      ],
      [
-      10.000399,
-      53.547548
+      9.987711,
+      53.544798
      ],
      [
-      10.000357,
-      53.547499
+      9.987761,
+      53.544795
      ],
      [
-      10.00036,
-      53.547446
+      9.987851,
+      53.544771
      ],
      [
-      10.000395,
-      53.547436
+      9.988383,
+      53.544732
      ],
      [
-      10.000366,
-      53.547365
+      9.988466,
+      53.544743
      ],
      [
-      10.000302,
-      53.547316
+      9.988679,
+      53.544717
      ],
      [
-      9.999964,
-      53.547187
+      9.989324,
+      53.544706
      ],
      [
-      9.999633,
-      53.547152
+      9.989452,
+      53.544702
      ],
      [
-      9.999532,
-      53.547098
+      9.989655,
+      53.544696
      ],
      [
-      9.999358,
-      53.547056
+      9.98967,
+      53.544629
      ],
      [
-      9.998991,
-      53.546988
+      9.989791,
+      53.544244
      ],
      [
-      9.99834,
-      53.546907
+      9.989839,
+      53.544072
      ],
      [
-      9.998237,
-      53.546878
+      9.989858,
+      53.544008
      ],
      [
-      9.998142,
-      53.546873
+      9.989911,
+      53.543813
      ],
      [
-      9.997903,
-      53.546826
+      9.989945,
+      53.543691
      ],
      [
-      9.997682,
-      53.546762
+      9.990009,
+      53.543465
      ],
      [
-      9.997414,
-      53.546743
+      9.990034,
+      53.543371
      ],
      [
-      9.997325,
-      53.546688
+      9.990301,
+      53.543389
      ],
      [
-      9.997251,
-      53.54664
+      9.990523,
+      53.543404
      ],
      [
-      9.99723,
-      53.546622
+      9.990807,
+      53.543424
      ],
      [
-      9.997156,
-      53.54655
+      9.990982,
+      53.543435
      ],
      [
-      9.997161,
-      53.546529
+      9.991023,
+      53.543187
      ],
      [
-      9.997191,
-      53.546446
-     ],
-     [
-      9.997224,
-      53.546355
-     ],
-     [
-      9.997139,
-      53.546328
-     ],
-     [
-      9.997047,
-      53.546298
-     ],
-     [
-      9.996939,
-      53.546257
-     ],
-     [
-      9.996914,
-      53.546247
-     ],
-     [
-      9.994986,
-      53.545566
-     ],
-     [
-      9.994717,
-      53.545469
-     ],
-     [
-      9.994489,
-      53.545384
-     ],
-     [
-      9.99439,
-      53.545348
-     ],
-     [
-      9.994079,
-      53.545221
-     ],
-     [
-      9.993351,
-      53.544922
-     ],
-     [
-      9.993359,
-      53.544866
-     ],
-     [
-      9.993072,
-      53.544747
-     ],
-     [
-      9.992984,
-      53.54471
-     ],
-     [
-      9.993059,
-      53.544309
-     ],
-     [
-      9.993071,
-      53.544247
-     ],
-     [
-      9.993078,
-      53.54421
-     ],
-     [
-      9.993081,
-      53.544194
-     ],
-     [
-      9.993085,
-      53.544172
-     ],
-     [
-      9.99309,
-      53.544146
-     ],
-     [
-      9.993095,
-      53.544117
-     ],
-     [
-      9.9931,
-      53.544093
-     ],
-     [
-      9.993134,
-      53.543911
-     ],
-     [
-      9.993178,
-      53.543678
-     ],
-     [
-      9.99321,
-      53.543508
-     ],
-     [
-      9.993217,
-      53.543471
-     ],
-     [
-      9.993231,
-      53.543395
-     ],
-     [
-      9.992894,
-      53.543372
-     ],
-     [
-      9.992898,
-      53.543337
-     ],
-     [
-      9.992901,
-      53.543315
+      9.991449,
+      53.543216
      ],
      [
       9.991955,
@@ -1009,8 +1065,8 @@
       53.54333
      ]
     ],
-    "distanceM": 991.5,
-    "durationS": 713.9,
+    "distanceM": 642.6,
+    "durationS": 462.7,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -1251,309 +1307,236 @@
       53.541587
      ],
      [
-      9.985257,
-      53.541592
+      9.985137,
+      53.541632
      ],
      [
-      9.985248,
-      53.541639
+      9.985095,
+      53.541858
      ],
      [
-      9.985202,
-      53.541868
+      9.985048,
+      53.542105
      ],
      [
-      9.985153,
-      53.542111
+      9.985012,
+      53.542298
      ],
      [
-      9.985113,
-      53.542305
+      9.984971,
+      53.542508
      ],
      [
-      9.9851,
-      53.542398
+      9.984935,
+      53.542571
      ],
      [
-      9.985326,
-      53.542402
+      9.984862,
+      53.542614
      ],
      [
-      9.985338,
-      53.542347
+      9.984812,
+      53.542621
      ],
      [
-      9.98534,
-      53.542335
+      9.984806,
+      53.542678
      ],
      [
-      9.985368,
-      53.542337
+      9.984793,
+      53.54276
      ],
      [
-      9.985353,
-      53.542415
+      9.984788,
+      53.542802
      ],
      [
-      9.985318,
-      53.542415
+      9.984662,
+      53.542795
      ],
      [
-      9.985285,
-      53.542587
+      9.984468,
+      53.542784
      ],
      [
-      9.985326,
-      53.542615
+      9.984268,
+      53.542804
      ],
      [
-      9.987127,
-      53.542734
+      9.984103,
+      53.542857
      ],
      [
-      9.987032,
-      53.543239
+      9.983963,
+      53.542935
      ],
      [
-      9.986977,
-      53.543506
+      9.9839,
+      53.542975
      ],
      [
-      9.986881,
-      53.544019
+      9.983864,
+      53.542997
      ],
      [
-      9.986753,
-      53.54403
+      9.983538,
+      53.543196
      ],
      [
-      9.986915,
-      53.544635
+      9.983472,
+      53.543263
      ],
      [
-      9.986936,
-      53.544715
+      9.983456,
+      53.543318
      ],
      [
-      9.986934,
-      53.54473
+      9.983482,
+      53.543533
      ],
      [
-      9.986927,
-      53.544745
+      9.983413,
+      53.543628
      ],
      [
-      9.986918,
-      53.544758
+      9.983369,
+      53.543671
      ],
      [
-      9.986897,
-      53.544772
+      9.983351,
+      53.543687
      ],
      [
-      9.986842,
-      53.544804
+      9.982788,
+      53.544188
      ],
      [
-      9.986801,
-      53.544835
+      9.982782,
+      53.544193
      ],
      [
-      9.986807,
-      53.544933
+      9.982888,
+      53.544225
      ],
      [
-      9.986819,
-      53.545001
+      9.983148,
+      53.544305
      ],
      [
-      9.98679,
-      53.545034
+      9.983175,
+      53.544313
      ],
      [
-      9.986917,
-      53.545423
+      9.983114,
+      53.544813
      ],
      [
-      9.986984,
-      53.545616
+      9.983008,
+      53.545324
      ],
      [
-      9.987033,
-      53.545746
+      9.983003,
+      53.545344
      ],
      [
-      9.987177,
-      53.545973
+      9.982961,
+      53.545364
      ],
      [
-      9.987291,
-      53.546115
+      9.98293,
+      53.54555
      ],
      [
-      9.98731,
-      53.54611
-     ]
-    ],
-    "distanceM": 869.3,
-    "durationS": 625.9,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 6,
-    "to": 7,
-    "coords": [
-     [
-      9.98731,
-      53.54611
-     ],
-     [
-      9.987291,
-      53.546115
-     ],
-     [
-      9.987396,
-      53.546246
-     ],
-     [
-      9.987421,
-      53.546298
-     ],
-     [
-      9.987292,
-      53.546312
-     ],
-     [
-      9.98695,
-      53.546475
-     ],
-     [
-      9.986625,
-      53.54663
-     ],
-     [
-      9.9865,
-      53.546685
-     ],
-     [
-      9.985875,
-      53.546972
-     ],
-     [
-      9.985927,
-      53.547023
-     ],
-     [
-      9.986048,
-      53.54713
-     ],
-     [
-      9.98585,
-      53.54719
-     ],
-     [
-      9.986009,
-      53.547383
-     ],
-     [
-      9.9862,
-      53.547563
-     ],
-     [
-      9.986105,
-      53.54759
-     ],
-     [
-      9.986061,
-      53.547606
+      9.982975,
+      53.545637
      ],
      [
-      9.98543,
-      53.547754
+      9.9828,
+      53.545743
      ],
      [
-      9.985181,
-      53.547858
+      9.982675,
+      53.545845
      ],
      [
-      9.984686,
-      53.547975
+      9.982556,
+      53.545863
      ],
      [
-      9.984428,
-      53.548032
+      9.982236,
+      53.545912
      ],
      [
-      9.984381,
-      53.548043
+      9.982147,
+      53.545928
      ],
      [
-      9.984358,
-      53.548049
+      9.981813,
+      53.545985
      ],
      [
-      9.983794,
-      53.548166
+      9.981467,
+      53.546035
      ],
      [
-      9.983434,
-      53.548241
+      9.981385,
+      53.546039
      ],
      [
-      9.983422,
-      53.548243
+      9.981103,
+      53.546096
      ],
      [
-      9.983389,
-      53.54825
+      9.980721,
+      53.546173
      ],
      [
-      9.983307,
-      53.548267
+      9.980254,
+      53.546267
      ],
      [
-      9.983242,
-      53.548281
+      9.980331,
+      53.546579
      ],
      [
-      9.983152,
-      53.548302
+      9.980339,
+      53.546797
      ],
      [
-      9.983065,
-      53.548325
+      9.979963,
+      53.547287
      ],
      [
-      9.982931,
-      53.548336
+      9.97987,
+      53.547354
      ],
      [
-      9.982661,
-      53.548394
+      9.979791,
+      53.547429
      ],
      [
-      9.98154,
-      53.548624
+      9.979733,
+      53.547476
      ],
      [
-      9.981368,
-      53.548403
+      9.979678,
+      53.547559
      ],
      [
-      9.981328,
-      53.548413
+      9.979602,
+      53.547645
      ],
      [
-      9.980426,
-      53.548661
+      9.979503,
+      53.54777
      ],
      [
-      9.980198,
-      53.548414
+      9.979411,
+      53.547774
      ],
      [
-      9.980076,
-      53.548291
+      9.979397,
+      53.547906
      ],
      [
       9.979942,
@@ -1584,13 +1567,13 @@
       53.54806
      ]
     ],
-    "distanceM": 751.3,
-    "durationS": 540.9,
+    "distanceM": 1224.8,
+    "durationS": 881.8,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       9.98028,
@@ -1668,14 +1651,339 @@
     "distanceM": 164,
     "durationS": 118.1,
     "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      9.97889,
+      53.54833
+     ],
+     [
+      9.978769,
+      53.548146
+     ],
+     [
+      9.978401,
+      53.548232
+     ],
+     [
+      9.978307,
+      53.548306
+     ],
+     [
+      9.978301,
+      53.548382
+     ],
+     [
+      9.978144,
+      53.548375
+     ],
+     [
+      9.978222,
+      53.547869
+     ],
+     [
+      9.978244,
+      53.547737
+     ],
+     [
+      9.978111,
+      53.547698
+     ],
+     [
+      9.978035,
+      53.547694
+     ],
+     [
+      9.976454,
+      53.547673
+     ],
+     [
+      9.976212,
+      53.54767
+     ],
+     [
+      9.975281,
+      53.547665
+     ],
+     [
+      9.974035,
+      53.547641
+     ],
+     [
+      9.973917,
+      53.547639
+     ],
+     [
+      9.973888,
+      53.547593
+     ],
+     [
+      9.973444,
+      53.547537
+     ],
+     [
+      9.973125,
+      53.547533
+     ],
+     [
+      9.973069,
+      53.547545
+     ],
+     [
+      9.972931,
+      53.547451
+     ],
+     [
+      9.972843,
+      53.547402
+     ],
+     [
+      9.972739,
+      53.547469
+     ],
+     [
+      9.972136,
+      53.547433
+     ],
+     [
+      9.972122,
+      53.547361
+     ],
+     [
+      9.972094,
+      53.547218
+     ],
+     [
+      9.972081,
+      53.547145
+     ],
+     [
+      9.972063,
+      53.547085
+     ],
+     [
+      9.971958,
+      53.546896
+     ],
+     [
+      9.971893,
+      53.546916
+     ],
+     [
+      9.971782,
+      53.546859
+     ],
+     [
+      9.971763,
+      53.546857
+     ],
+     [
+      9.971719,
+      53.546838
+     ],
+     [
+      9.97143,
+      53.546693
+     ],
+     [
+      9.971369,
+      53.546615
+     ],
+     [
+      9.971111,
+      53.5464
+     ],
+     [
+      9.971052,
+      53.546324
+     ],
+     [
+      9.970972,
+      53.546331
+     ],
+     [
+      9.970916,
+      53.546309
+     ],
+     [
+      9.970871,
+      53.546311
+     ],
+     [
+      9.97082,
+      53.546289
+     ],
+     [
+      9.970815,
+      53.546263
+     ],
+     [
+      9.97075,
+      53.546234
+     ],
+     [
+      9.970694,
+      53.546253
+     ],
+     [
+      9.970696,
+      53.54623
+     ],
+     [
+      9.970576,
+      53.54617
+     ],
+     [
+      9.970592,
+      53.54616
+     ],
+     [
+      9.970458,
+      53.545982
+     ],
+     [
+      9.970451,
+      53.545971
+     ],
+     [
+      9.970407,
+      53.545987
+     ],
+     [
+      9.970305,
+      53.546031
+     ],
+     [
+      9.970255,
+      53.54605
+     ],
+     [
+      9.970234,
+      53.546031
+     ],
+     [
+      9.970071,
+      53.5461
+     ],
+     [
+      9.969986,
+      53.546155
+     ],
+     [
+      9.9699,
+      53.546126
+     ],
+     [
+      9.969832,
+      53.546099
+     ],
+     [
+      9.969804,
+      53.546091
+     ],
+     [
+      9.969779,
+      53.546084
+     ],
+     [
+      9.969766,
+      53.546055
+     ],
+     [
+      9.969739,
+      53.545994
+     ],
+     [
+      9.969717,
+      53.545949
+     ],
+     [
+      9.969708,
+      53.545929
+     ],
+     [
+      9.969695,
+      53.545904
+     ],
+     [
+      9.969655,
+      53.545825
+     ],
+     [
+      9.969522,
+      53.545851
+     ],
+     [
+      9.969446,
+      53.545865
+     ],
+     [
+      9.969382,
+      53.545876
+     ],
+     [
+      9.969341,
+      53.545884
+     ],
+     [
+      9.969284,
+      53.545894
+     ],
+     [
+      9.969168,
+      53.545913
+     ],
+     [
+      9.969088,
+      53.545925
+     ],
+     [
+      9.968929,
+      53.545892
+     ],
+     [
+      9.968725,
+      53.545875
+     ],
+     [
+      9.967531,
+      53.546031
+     ],
+     [
+      9.966976,
+      53.546062
+     ],
+     [
+      9.966873,
+      53.546075
+     ],
+     [
+      9.966706,
+      53.546085
+     ],
+     [
+      9.966668,
+      53.546086
+     ],
+     [
+      9.96667,
+      53.54611
+     ]
+    ],
+    "distanceM": 1054.8,
+    "durationS": 759.4,
+    "provider": "openrouteservice (foot-walking)"
    }
   ],
   "totals": {
    "stops": 8,
-   "distanceM": 5619.700000000001,
-   "walkMinutes": 67,
+   "distanceM": 6266.5,
+   "walkMinutes": 75,
    "visitMinutes": 115,
-   "tripMinutes": 242,
+   "tripMinutes": 250,
    "entryFeesEur": 0,
    "unverifiedFees": 8,
    "foodEstimateEur": [
@@ -1684,10 +1992,10 @@
    ]
   },
   "strings": {
-   "hook": "Only have one day in Hamburg? Follow this route.",
+   "hook": "This office block in Hamburg, Germany, is shaped like a ship.",
    "title": "Walking Route",
    "subtitle": "",
-   "cta": "Save this itinerary for your next Germany trip.",
+   "cta": "The 1920s ship or the concert hall on a warehouse: which building wins?",
    "start": "Start",
    "stop": "Stop",
    "walked": "Walked",
@@ -1706,7 +2014,8 @@
    "routeOverview": "The complete route",
    "day": "Day",
    "feesNote": "Only verified entry fees.",
-   "foodNote": "Food: rough estimate."
+   "foodNote": "Food: rough estimate.",
+   "overview": "From a brick ship to the real ships in the harbour."
   },
   "attribution": {
    "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
@@ -1714,124 +2023,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-24T13:21:16.209Z",
-  "speech": {
-   "hook": 3.227146,
-   "start": 2.629375,
-   "overview": 1.941042,
-   "stats": 6.805646,
-   "cta": 2.825208,
-   "heads": [
-    2.899417,
-    2.090125,
-    2.104271,
-    1.962646,
-    2.593833,
-    1.782604,
-    1.942438,
-    2.874167
-   ],
-   "facts": [
-    3.943229,
-    2.526417,
-    2.698646,
-    3.990438,
-    3.135854,
-    4.178917,
-    2.895229,
-    2.522292
-   ]
-  },
-  "narration": {
-   "file": "episodes/hamburg/narration.wav",
-   "engine": "Qwen3-TTS (ryan)",
-   "segments": [
-    {
-     "startFrame": 15,
-     "text": "Only have one day in Hamburg? Follow this route."
-    },
-    {
-     "startFrame": 122,
-     "text": "We start at Hamburg's main railway station."
-    },
-    {
-     "startFrame": 219,
-     "text": "Stop 1: St. Peter's Church."
-    },
-    {
-     "startFrame": 315,
-     "text": "You can climb 544 steps up its tower."
-    },
-    {
-     "startFrame": 452,
-     "text": "Stop 2: Hamburg City Hall."
-    },
-    {
-     "startFrame": 531,
-     "text": "Hamburg's parliament and senate meet here."
-    },
-    {
-     "startFrame": 633,
-     "text": "Stop 3: Chilehaus."
-    },
-    {
-     "startFrame": 712,
-     "text": "Its pointed tip looks like the bow of a ship."
-    },
-    {
-     "startFrame": 813,
-     "text": "Stop 4: Speicherstadt."
-    },
-    {
-     "startFrame": 893,
-     "text": "This is the largest historic warehouse district in the world."
-    },
-    {
-     "startFrame": 1031,
-     "text": "Stop 5: Elbphilharmonie."
-    },
-    {
-     "startFrame": 1118,
-     "text": "This concert hall stands on an old harbour warehouse."
-    },
-    {
-     "startFrame": 1231,
-     "text": "Stop 6: Deichstraße."
-    },
-    {
-     "startFrame": 1310,
-     "text": "These are the last old Hamburg town houses in a row."
-    },
-    {
-     "startFrame": 1453,
-     "text": "Stop 7: Krameramtsstuben."
-    },
-    {
-     "startFrame": 1533,
-     "text": "Widows of the shopkeepers' guild once lived here."
-    },
-    {
-     "startFrame": 1637,
-     "text": "Stop 8: St. Michael's Church."
-    },
-    {
-     "startFrame": 1733,
-     "text": "Locals simply call this church the Michel."
-    },
-    {
-     "startFrame": 1838,
-     "text": "Here is the complete route."
-    },
-    {
-     "startFrame": 1916,
-     "text": "8 stops, 5.6 km on foot, 4 h 2 min in total."
-    },
-    {
-     "startFrame": 2140,
-     "text": "Save this itinerary for your next Germany trip."
-    }
-   ]
-  }
+  "generatedAt": "2026-12-25T08:18:37.512Z"
  },
  "research": {
   "place": {
@@ -1872,7 +2064,7 @@
    "osm": "node/1680910488",
    "wikidata": "Q6456",
    "usedAsStart": true,
-   "walkToCentreM": 1337
+   "walkToCentreM": 1579
   },
   "candidates": [],
   "stops": [
@@ -1893,39 +2085,40 @@
     }
    },
    {
-    "id": "Q535443",
+    "id": "Q542783",
     "number": 1,
     "kind": "sight",
-    "name": "St. Peter's Church",
-    "localName": "St. Peter's Church",
+    "name": "Chilehaus",
+    "localName": "Chilehaus",
     "coord": [
-     9.99639,
-     53.55028
+     10.00167,
+     53.54806
     ],
-    "category": "Oldest main church",
-    "fact": "The oldest of Hamburg's five main churches. 544 steps lead up its tower to a height of 123 metres.",
+    "category": "Brick Expressionism · 1924",
+    "fact": "An office building of 1922 to 1924 by Fritz Höger, a model of Brick Expressionism. Its eastern tip looks like a ship's bow.",
     "factSource": {
-     "label": "Wikipedia (de): Hauptkirche Sankt Petri",
-     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Petri",
+     "label": "Wikipedia (de): Chilehaus",
+     "url": "https://de.wikipedia.org/wiki/Chilehaus",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "You can climb 544 steps up its tower.",
+    "spokenFact": "It was built in the 1920s as a model of Brick Expressionism.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q535443",
+    "wikidata": "Q542783",
     "photo": {
      "file": "episodes/hamburg/photos/01.jpg",
-     "title": "File:Projekt Heißluftballon - Highflyer -IMG-1418.jpg",
-     "artist": "Jean11",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg",
+     "title": "File:Chilehaus Point.jpg",
+     "artist": "Lumu (talk)",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilehaus_Point.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1920
+     "height": 2423,
+     "focusY": 14
     }
    },
    {
@@ -1961,43 +2154,44 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_Rathausmarkt_und_Rathaus.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1280
+     "height": 1280,
+     "focusY": 25
     }
    },
    {
-    "id": "Q542783",
+    "id": "Q1183151",
     "number": 3,
     "kind": "sight",
-    "name": "Chilehaus",
-    "localName": "Chilehaus",
+    "name": "Deichstraße",
+    "localName": "Deichstraße",
     "coord": [
-     10.00167,
-     53.54806
+     9.98731,
+     53.54611
     ],
-    "category": "Brick Expressionism · 1924",
-    "fact": "An office building of 1922 to 1924 by Fritz Höger, a model of Brick Expressionism. Its eastern tip looks like a ship's bow.",
+    "category": "Old town houses",
+    "fact": "A street with the last surviving group of old Hamburg town houses.",
     "factSource": {
-     "label": "Wikipedia (de): Chilehaus",
-     "url": "https://de.wikipedia.org/wiki/Chilehaus",
+     "label": "Wikipedia (de): Deichstraße (Hamburg)",
+     "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Its pointed tip looks like the bow of a ship.",
+    "spokenFact": "These are the last old Hamburg town houses in a row.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
     },
     "photoSpot": false,
-    "wikidata": "Q542783",
+    "wikidata": "Q1183151",
     "photo": {
      "file": "episodes/hamburg/photos/03.jpg",
-     "title": "File:Chilehaus Point.jpg",
-     "artist": "Lumu (talk)",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilehaus_Point.jpg",
+     "title": "File:Fleet an der Deichstraße.JPG",
+     "artist": "Bärwinkel,Klaus",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleet_an_der_Deichstra%C3%9Fe.JPG",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2423
+     "height": 960
     }
    },
    {
@@ -2033,7 +2227,8 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Wasserschloss_at_sunset.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1841
+     "height": 1841,
+     "focusY": 40
     }
    },
    {
@@ -2073,44 +2268,8 @@
     }
    },
    {
-    "id": "Q1183151",
-    "number": 6,
-    "kind": "sight",
-    "name": "Deichstraße",
-    "localName": "Deichstraße",
-    "coord": [
-     9.98731,
-     53.54611
-    ],
-    "category": "Old town houses",
-    "fact": "A street with the last surviving group of old Hamburg town houses.",
-    "factSource": {
-     "label": "Wikipedia (de): Deichstraße (Hamburg)",
-     "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "These are the last old Hamburg town houses in a row.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q1183151",
-    "photo": {
-     "file": "episodes/hamburg/photos/06.jpg",
-     "title": "File:Fleet an der Deichstraße.JPG",
-     "artist": "Bärwinkel,Klaus",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleet_an_der_Deichstra%C3%9Fe.JPG",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
-    }
-   },
-   {
     "id": "Q877252",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Krameramtsstuben",
     "localName": "Krameramtsstuben",
@@ -2133,7 +2292,7 @@
     "photoSpot": false,
     "wikidata": "Q877252",
     "photo": {
-     "file": "episodes/hamburg/photos/07.jpg",
+     "file": "episodes/hamburg/photos/06.jpg",
      "title": "File:Krameramtsstuben.JPG",
      "artist": "Robert Breuer",
      "license": "CC BY-SA 3.0",
@@ -2141,12 +2300,13 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krameramtsstuben.JPG",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1707
+     "height": 1707,
+     "focusY": 40
     }
    },
    {
     "id": "Q674472",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "St. Michael's Church",
     "localName": "St. Michael's Church",
@@ -2169,7 +2329,7 @@
     "photoSpot": false,
     "wikidata": "Q674472",
     "photo": {
-     "file": "episodes/hamburg/photos/08.jpg",
+     "file": "episodes/hamburg/photos/07.jpg",
      "title": "File:Sankt-Michaelis-Kirche Hamburg.jpg",
      "artist": "Thomas Wolf, www.foto-tw.de",
      "license": "CC BY-SA 3.0 de",
@@ -2177,8 +2337,34 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sankt-Michaelis-Kirche_Hamburg.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 2066
+     "height": 2066,
+     "focusY": 10
     }
+   },
+   {
+    "id": "Q458970",
+    "number": 8,
+    "kind": "sight",
+    "name": "Landungsbrücken",
+    "localName": "Landungsbrücken",
+    "coord": [
+     9.96667,
+     53.54611
+    ],
+    "category": "Floating harbour piers",
+    "fact": "A large landing stage on floating pontoons at the northern edge of the Port of Hamburg. Harbour tours and ferries start here.",
+    "factSource": {
+     "label": "Wikipedia (de): St. Pauli-Landungsbrücken",
+     "url": "https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken",
+     "retrieved": "2026-12-25"
+    },
+    "spokenFact": "Harbour tours and ferries start from these floating piers.",
+    "visitMinutes": 15,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q458970"
    }
   ],
   "legs": [
@@ -2239,92 +2425,208 @@
       53.552775
      ],
      [
-      10.005028,
-      53.552755
+      10.005107,
+      53.552661
      ],
      [
-      10.004721,
-      53.552625
+      10.005123,
+      53.552624
      ],
      [
-      10.0042,
-      53.55247
+      10.004648,
+      53.552488
      ],
      [
-      10.002705,
-      53.552045
+      10.004523,
+      53.552452
      ],
      [
-      10.001358,
-      53.551651
+      10.004771,
+      53.551847
      ],
      [
-      10.001237,
-      53.551579
+      10.004687,
+      53.551828
      ],
      [
-      10.000806,
-      53.551407
+      10.004604,
+      53.551666
      ],
      [
-      10.000604,
-      53.551272
+      10.00462,
+      53.551635
      ],
      [
-      9.999902,
-      53.551007
+      10.00464,
+      53.5516
      ],
      [
-      9.999561,
-      53.550986
+      10.004722,
+      53.551535
      ],
      [
-      9.999254,
-      53.550935
+      10.004753,
+      53.551478
      ],
      [
-      9.998895,
-      53.550892
+      10.004776,
+      53.551436
      ],
      [
-      9.99744,
-      53.550783
+      10.004842,
+      53.551315
      ],
      [
-      9.997247,
-      53.550776
+      10.005044,
+      53.550772
      ],
      [
-      9.997257,
-      53.55068
+      10.005039,
+      53.550716
      ],
      [
-      9.99618,
-      53.550645
+      10.005108,
+      53.550658
      ],
      [
-      9.996244,
-      53.550585
+      10.005133,
+      53.550568
      ],
      [
-      9.996205,
-      53.550405
+      10.005072,
+      53.550318
      ],
      [
-      9.996162,
-      53.550399
+      10.005078,
+      53.55026
      ],
      [
-      9.996229,
-      53.550254
+      10.005072,
+      53.550187
      ],
      [
-      9.99639,
-      53.55028
+      10.005062,
+      53.550092
+     ],
+     [
+      10.005049,
+      53.549983
+     ],
+     [
+      10.005037,
+      53.549892
+     ],
+     [
+      10.004987,
+      53.549528
+     ],
+     [
+      10.004996,
+      53.549421
+     ],
+     [
+      10.004872,
+      53.549423
+     ],
+     [
+      10.004848,
+      53.549326
+     ],
+     [
+      10.004831,
+      53.549261
+     ],
+     [
+      10.004754,
+      53.548941
+     ],
+     [
+      10.004709,
+      53.54884
+     ],
+     [
+      10.004523,
+      53.548683
+     ],
+     [
+      10.004407,
+      53.548643
+     ],
+     [
+      10.004094,
+      53.548599
+     ],
+     [
+      10.003764,
+      53.548579
+     ],
+     [
+      10.003451,
+      53.548564
+     ],
+     [
+      10.003384,
+      53.54856
+     ],
+     [
+      10.003353,
+      53.548519
+     ],
+     [
+      10.003295,
+      53.548443
+     ],
+     [
+      10.003257,
+      53.548394
+     ],
+     [
+      10.00322,
+      53.54835
+     ],
+     [
+      10.003199,
+      53.548326
+     ],
+     [
+      10.003246,
+      53.548297
+     ],
+     [
+      10.003236,
+      53.548266
+     ],
+     [
+      10.002691,
+      53.548184
+     ],
+     [
+      10.002345,
+      53.548105
+     ],
+     [
+      10.002129,
+      53.548033
+     ],
+     [
+      10.001903,
+      53.547982
+     ],
+     [
+      10.001759,
+      53.547977
+     ],
+     [
+      10.001755,
+      53.548062
+     ],
+     [
+      10.00167,
+      53.54806
      ]
     ],
-    "distanceM": 852.5,
-    "durationS": 613.8,
+    "distanceM": 877.7,
+    "durationS": 631.9,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -2332,60 +2634,136 @@
     "to": 2,
     "coords": [
      [
-      9.99639,
-      53.55028
+      10.00167,
+      53.54806
      ],
      [
-      9.996229,
-      53.550254
+      10.001755,
+      53.548062
      ],
      [
-      9.996162,
-      53.550399
+      10.001759,
+      53.547977
      ],
      [
-      9.996205,
-      53.550405
+      10.001312,
+      53.54797
      ],
      [
-      9.996244,
-      53.550585
+      10.00103,
+      53.548026
      ],
      [
-      9.99618,
-      53.550645
+      10.001005,
+      53.547988
      ],
      [
-      9.995808,
-      53.550623
+      10.000995,
+      53.547972
      ],
      [
-      9.995332,
-      53.550578
+      10.000923,
+      53.547989
      ],
      [
-      9.99474,
-      53.550499
+      10.00065,
+      53.548047
      ],
      [
-      9.994548,
-      53.550471
+      10.000494,
+      53.548049
      ],
      [
-      9.994036,
-      53.550369
+      10.000405,
+      53.548069
      ],
      [
-      9.993884,
-      53.550328
+      9.999769,
+      53.54825
      ],
      [
-      9.993707,
-      53.550276
+      9.999489,
+      53.548299
      ],
      [
-      9.993228,
-      53.550062
+      9.998776,
+      53.548337
+     ],
+     [
+      9.997172,
+      53.548374
+     ],
+     [
+      9.996856,
+      53.548384
+     ],
+     [
+      9.996301,
+      53.548411
+     ],
+     [
+      9.995586,
+      53.548454
+     ],
+     [
+      9.99518,
+      53.548478
+     ],
+     [
+      9.994862,
+      53.5485
+     ],
+     [
+      9.994635,
+      53.54851
+     ],
+     [
+      9.994372,
+      53.548509
+     ],
+     [
+      9.994383,
+      53.548574
+     ],
+     [
+      9.994334,
+      53.548744
+     ],
+     [
+      9.994238,
+      53.548836
+     ],
+     [
+      9.994132,
+      53.548887
+     ],
+     [
+      9.994029,
+      53.548916
+     ],
+     [
+      9.993766,
+      53.548952
+     ],
+     [
+      9.993791,
+      53.549066
+     ],
+     [
+      9.993792,
+      53.549495
+     ],
+     [
+      9.992796,
+      53.549518
+     ],
+     [
+      9.992683,
+      53.549542
+     ],
+     [
+      9.992478,
+      53.549628
      ],
      [
       9.992671,
@@ -2412,8 +2790,8 @@
       53.55028
      ]
     ],
-    "distanceM": 373.4,
-    "durationS": 268.9,
+    "distanceM": 817,
+    "durationS": 588.3,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -2449,136 +2827,132 @@
       53.549628
      ],
      [
-      9.992683,
-      53.549542
+      9.992172,
+      53.54945
      ],
      [
-      9.992796,
-      53.549518
+      9.99199,
+      53.549339
      ],
      [
-      9.993792,
-      53.549495
+      9.991715,
+      53.549176
      ],
      [
-      9.993791,
-      53.549066
+      9.991267,
+      53.548974
      ],
      [
-      9.993766,
-      53.548952
+      9.991144,
+      53.54891
      ],
      [
-      9.994029,
-      53.548916
+      9.991057,
+      53.548864
      ],
      [
-      9.994132,
-      53.548887
-     ],
-     [
-      9.994238,
-      53.548836
-     ],
-     [
-      9.994334,
-      53.548744
-     ],
-     [
-      9.994383,
-      53.548574
-     ],
-     [
-      9.994372,
-      53.548509
-     ],
-     [
-      9.994635,
-      53.54851
-     ],
-     [
-      9.994862,
-      53.5485
-     ],
-     [
-      9.99518,
+      9.99014,
       53.548478
      ],
      [
-      9.995586,
-      53.548454
+      9.990239,
+      53.54839
      ],
      [
-      9.996301,
-      53.548411
+      9.990258,
+      53.54831
      ],
      [
-      9.996856,
-      53.548384
+      9.990264,
+      53.548222
      ],
      [
-      9.997172,
-      53.548374
+      9.990296,
+      53.547812
      ],
      [
-      9.998776,
-      53.548337
+      9.989461,
+      53.547784
      ],
      [
-      9.999489,
-      53.548299
+      9.988729,
+      53.547758
      ],
      [
-      9.999769,
-      53.54825
+      9.988755,
+      53.547629
      ],
      [
-      10.000405,
-      53.548069
+      9.988596,
+      53.547526
      ],
      [
-      10.000494,
-      53.548049
+      9.988566,
+      53.547486
      ],
      [
-      10.00065,
-      53.548047
+      9.988538,
+      53.547424
      ],
      [
-      10.000923,
-      53.547989
+      9.988519,
+      53.54738
      ],
      [
-      10.000995,
-      53.547972
+      9.988512,
+      53.547363
      ],
      [
-      10.001005,
-      53.547988
+      9.988492,
+      53.547317
      ],
      [
-      10.00103,
-      53.548026
+      9.988477,
+      53.547283
      ],
      [
-      10.001312,
-      53.54797
+      9.988463,
+      53.547252
      ],
      [
-      10.001759,
-      53.547977
+      9.988356,
+      53.547172
      ],
      [
-      10.001755,
-      53.548062
+      9.988465,
+      53.546953
      ],
      [
-      10.00167,
-      53.54806
+      9.988126,
+      53.54678
+     ],
+     [
+      9.987692,
+      53.546493
+     ],
+     [
+      9.987472,
+      53.546316
+     ],
+     [
+      9.987421,
+      53.546298
+     ],
+     [
+      9.987396,
+      53.546246
+     ],
+     [
+      9.987291,
+      53.546115
+     ],
+     [
+      9.98731,
+      53.54611
      ]
     ],
-    "distanceM": 817,
-    "durationS": 588.3,
+    "distanceM": 684.9,
+    "durationS": 493.1,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -2586,268 +2960,148 @@
     "to": 4,
     "coords": [
      [
-      10.00167,
-      53.54806
+      9.98731,
+      53.54611
      ],
      [
-      10.001755,
-      53.548062
+      9.987291,
+      53.546115
      ],
      [
-      10.001759,
-      53.547977
+      9.987177,
+      53.545973
      ],
      [
-      10.001312,
-      53.54797
+      9.987033,
+      53.545746
      ],
      [
-      10.00103,
-      53.548026
+      9.986984,
+      53.545616
      ],
      [
-      10.001005,
-      53.547988
+      9.986917,
+      53.545423
      ],
      [
-      10.000995,
-      53.547972
+      9.98679,
+      53.545034
      ],
      [
-      10.000958,
-      53.547914
+      9.986819,
+      53.545001
      ],
      [
-      10.00093,
-      53.54788
+      9.986807,
+      53.544933
      ],
      [
-      10.000719,
-      53.547754
+      9.986801,
+      53.544835
      ],
      [
-      10.00059,
-      53.54776
+      9.986842,
+      53.544804
      ],
      [
-      10.000556,
-      53.547717
+      9.987083,
+      53.544842
      ],
      [
-      10.000521,
-      53.547679
+      9.987325,
+      53.544826
      ],
      [
-      10.000399,
-      53.547548
+      9.987711,
+      53.544798
      ],
      [
-      10.000357,
-      53.547499
+      9.987761,
+      53.544795
      ],
      [
-      10.00036,
-      53.547446
+      9.987851,
+      53.544771
      ],
      [
-      10.000395,
-      53.547436
+      9.988383,
+      53.544732
      ],
      [
-      10.000366,
-      53.547365
+      9.988466,
+      53.544743
      ],
      [
-      10.000302,
-      53.547316
+      9.988679,
+      53.544717
      ],
      [
-      9.999964,
-      53.547187
+      9.989324,
+      53.544706
      ],
      [
-      9.999633,
-      53.547152
+      9.989452,
+      53.544702
      ],
      [
-      9.999532,
-      53.547098
+      9.989655,
+      53.544696
      ],
      [
-      9.999358,
-      53.547056
+      9.98967,
+      53.544629
      ],
      [
-      9.998991,
-      53.546988
+      9.989791,
+      53.544244
      ],
      [
-      9.99834,
-      53.546907
+      9.989839,
+      53.544072
      ],
      [
-      9.998237,
-      53.546878
+      9.989858,
+      53.544008
      ],
      [
-      9.998142,
-      53.546873
+      9.989911,
+      53.543813
      ],
      [
-      9.997903,
-      53.546826
+      9.989945,
+      53.543691
      ],
      [
-      9.997682,
-      53.546762
+      9.990009,
+      53.543465
      ],
      [
-      9.997414,
-      53.546743
+      9.990034,
+      53.543371
      ],
      [
-      9.997325,
-      53.546688
+      9.990301,
+      53.543389
      ],
      [
-      9.997251,
-      53.54664
+      9.990523,
+      53.543404
      ],
      [
-      9.99723,
-      53.546622
+      9.990807,
+      53.543424
      ],
      [
-      9.997156,
-      53.54655
+      9.990982,
+      53.543435
      ],
      [
-      9.997161,
-      53.546529
+      9.991023,
+      53.543187
      ],
      [
-      9.997191,
-      53.546446
-     ],
-     [
-      9.997224,
-      53.546355
-     ],
-     [
-      9.997139,
-      53.546328
-     ],
-     [
-      9.997047,
-      53.546298
-     ],
-     [
-      9.996939,
-      53.546257
-     ],
-     [
-      9.996914,
-      53.546247
-     ],
-     [
-      9.994986,
-      53.545566
-     ],
-     [
-      9.994717,
-      53.545469
-     ],
-     [
-      9.994489,
-      53.545384
-     ],
-     [
-      9.99439,
-      53.545348
-     ],
-     [
-      9.994079,
-      53.545221
-     ],
-     [
-      9.993351,
-      53.544922
-     ],
-     [
-      9.993359,
-      53.544866
-     ],
-     [
-      9.993072,
-      53.544747
-     ],
-     [
-      9.992984,
-      53.54471
-     ],
-     [
-      9.993059,
-      53.544309
-     ],
-     [
-      9.993071,
-      53.544247
-     ],
-     [
-      9.993078,
-      53.54421
-     ],
-     [
-      9.993081,
-      53.544194
-     ],
-     [
-      9.993085,
-      53.544172
-     ],
-     [
-      9.99309,
-      53.544146
-     ],
-     [
-      9.993095,
-      53.544117
-     ],
-     [
-      9.9931,
-      53.544093
-     ],
-     [
-      9.993134,
-      53.543911
-     ],
-     [
-      9.993178,
-      53.543678
-     ],
-     [
-      9.99321,
-      53.543508
-     ],
-     [
-      9.993217,
-      53.543471
-     ],
-     [
-      9.993231,
-      53.543395
-     ],
-     [
-      9.992894,
-      53.543372
-     ],
-     [
-      9.992898,
-      53.543337
-     ],
-     [
-      9.992901,
-      53.543315
+      9.991449,
+      53.543216
      ],
      [
       9.991955,
@@ -2858,8 +3112,8 @@
       53.54333
      ]
     ],
-    "distanceM": 991.5,
-    "durationS": 713.9,
+    "distanceM": 642.6,
+    "durationS": 462.7,
     "provider": "openrouteservice (foot-walking)"
    },
    {
@@ -3100,309 +3354,236 @@
       53.541587
      ],
      [
-      9.985257,
-      53.541592
+      9.985137,
+      53.541632
      ],
      [
-      9.985248,
-      53.541639
+      9.985095,
+      53.541858
      ],
      [
-      9.985202,
-      53.541868
+      9.985048,
+      53.542105
      ],
      [
-      9.985153,
-      53.542111
+      9.985012,
+      53.542298
      ],
      [
-      9.985113,
-      53.542305
+      9.984971,
+      53.542508
      ],
      [
-      9.9851,
-      53.542398
+      9.984935,
+      53.542571
      ],
      [
-      9.985326,
-      53.542402
+      9.984862,
+      53.542614
      ],
      [
-      9.985338,
-      53.542347
+      9.984812,
+      53.542621
      ],
      [
-      9.98534,
-      53.542335
+      9.984806,
+      53.542678
      ],
      [
-      9.985368,
-      53.542337
+      9.984793,
+      53.54276
      ],
      [
-      9.985353,
-      53.542415
+      9.984788,
+      53.542802
      ],
      [
-      9.985318,
-      53.542415
+      9.984662,
+      53.542795
      ],
      [
-      9.985285,
-      53.542587
+      9.984468,
+      53.542784
      ],
      [
-      9.985326,
-      53.542615
+      9.984268,
+      53.542804
      ],
      [
-      9.987127,
-      53.542734
+      9.984103,
+      53.542857
      ],
      [
-      9.987032,
-      53.543239
+      9.983963,
+      53.542935
      ],
      [
-      9.986977,
-      53.543506
+      9.9839,
+      53.542975
      ],
      [
-      9.986881,
-      53.544019
+      9.983864,
+      53.542997
      ],
      [
-      9.986753,
-      53.54403
+      9.983538,
+      53.543196
      ],
      [
-      9.986915,
-      53.544635
+      9.983472,
+      53.543263
      ],
      [
-      9.986936,
-      53.544715
+      9.983456,
+      53.543318
      ],
      [
-      9.986934,
-      53.54473
+      9.983482,
+      53.543533
      ],
      [
-      9.986927,
-      53.544745
+      9.983413,
+      53.543628
      ],
      [
-      9.986918,
-      53.544758
+      9.983369,
+      53.543671
      ],
      [
-      9.986897,
-      53.544772
+      9.983351,
+      53.543687
      ],
      [
-      9.986842,
-      53.544804
+      9.982788,
+      53.544188
      ],
      [
-      9.986801,
-      53.544835
+      9.982782,
+      53.544193
      ],
      [
-      9.986807,
-      53.544933
+      9.982888,
+      53.544225
      ],
      [
-      9.986819,
-      53.545001
+      9.983148,
+      53.544305
      ],
      [
-      9.98679,
-      53.545034
+      9.983175,
+      53.544313
      ],
      [
-      9.986917,
-      53.545423
+      9.983114,
+      53.544813
      ],
      [
-      9.986984,
-      53.545616
+      9.983008,
+      53.545324
      ],
      [
-      9.987033,
-      53.545746
+      9.983003,
+      53.545344
      ],
      [
-      9.987177,
-      53.545973
+      9.982961,
+      53.545364
      ],
      [
-      9.987291,
-      53.546115
+      9.98293,
+      53.54555
      ],
      [
-      9.98731,
-      53.54611
-     ]
-    ],
-    "distanceM": 869.3,
-    "durationS": 625.9,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 6,
-    "to": 7,
-    "coords": [
-     [
-      9.98731,
-      53.54611
-     ],
-     [
-      9.987291,
-      53.546115
-     ],
-     [
-      9.987396,
-      53.546246
-     ],
-     [
-      9.987421,
-      53.546298
-     ],
-     [
-      9.987292,
-      53.546312
-     ],
-     [
-      9.98695,
-      53.546475
-     ],
-     [
-      9.986625,
-      53.54663
-     ],
-     [
-      9.9865,
-      53.546685
-     ],
-     [
-      9.985875,
-      53.546972
-     ],
-     [
-      9.985927,
-      53.547023
-     ],
-     [
-      9.986048,
-      53.54713
-     ],
-     [
-      9.98585,
-      53.54719
-     ],
-     [
-      9.986009,
-      53.547383
-     ],
-     [
-      9.9862,
-      53.547563
-     ],
-     [
-      9.986105,
-      53.54759
-     ],
-     [
-      9.986061,
-      53.547606
+      9.982975,
+      53.545637
      ],
      [
-      9.98543,
-      53.547754
+      9.9828,
+      53.545743
      ],
      [
-      9.985181,
-      53.547858
+      9.982675,
+      53.545845
      ],
      [
-      9.984686,
-      53.547975
+      9.982556,
+      53.545863
      ],
      [
-      9.984428,
-      53.548032
+      9.982236,
+      53.545912
      ],
      [
-      9.984381,
-      53.548043
+      9.982147,
+      53.545928
      ],
      [
-      9.984358,
-      53.548049
+      9.981813,
+      53.545985
      ],
      [
-      9.983794,
-      53.548166
+      9.981467,
+      53.546035
      ],
      [
-      9.983434,
-      53.548241
+      9.981385,
+      53.546039
      ],
      [
-      9.983422,
-      53.548243
+      9.981103,
+      53.546096
      ],
      [
-      9.983389,
-      53.54825
+      9.980721,
+      53.546173
      ],
      [
-      9.983307,
-      53.548267
+      9.980254,
+      53.546267
      ],
      [
-      9.983242,
-      53.548281
+      9.980331,
+      53.546579
      ],
      [
-      9.983152,
-      53.548302
+      9.980339,
+      53.546797
      ],
      [
-      9.983065,
-      53.548325
+      9.979963,
+      53.547287
      ],
      [
-      9.982931,
-      53.548336
+      9.97987,
+      53.547354
      ],
      [
-      9.982661,
-      53.548394
+      9.979791,
+      53.547429
      ],
      [
-      9.98154,
-      53.548624
+      9.979733,
+      53.547476
      ],
      [
-      9.981368,
-      53.548403
+      9.979678,
+      53.547559
      ],
      [
-      9.981328,
-      53.548413
+      9.979602,
+      53.547645
      ],
      [
-      9.980426,
-      53.548661
+      9.979503,
+      53.54777
      ],
      [
-      9.980198,
-      53.548414
+      9.979411,
+      53.547774
      ],
      [
-      9.980076,
-      53.548291
+      9.979397,
+      53.547906
      ],
      [
       9.979942,
@@ -3433,13 +3614,13 @@
       53.54806
      ]
     ],
-    "distanceM": 751.3,
-    "durationS": 540.9,
+    "distanceM": 1224.8,
+    "durationS": 881.8,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       9.98028,
@@ -3516,6 +3697,331 @@
     ],
     "distanceM": 164,
     "durationS": 118.1,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 7,
+    "to": 8,
+    "coords": [
+     [
+      9.97889,
+      53.54833
+     ],
+     [
+      9.978769,
+      53.548146
+     ],
+     [
+      9.978401,
+      53.548232
+     ],
+     [
+      9.978307,
+      53.548306
+     ],
+     [
+      9.978301,
+      53.548382
+     ],
+     [
+      9.978144,
+      53.548375
+     ],
+     [
+      9.978222,
+      53.547869
+     ],
+     [
+      9.978244,
+      53.547737
+     ],
+     [
+      9.978111,
+      53.547698
+     ],
+     [
+      9.978035,
+      53.547694
+     ],
+     [
+      9.976454,
+      53.547673
+     ],
+     [
+      9.976212,
+      53.54767
+     ],
+     [
+      9.975281,
+      53.547665
+     ],
+     [
+      9.974035,
+      53.547641
+     ],
+     [
+      9.973917,
+      53.547639
+     ],
+     [
+      9.973888,
+      53.547593
+     ],
+     [
+      9.973444,
+      53.547537
+     ],
+     [
+      9.973125,
+      53.547533
+     ],
+     [
+      9.973069,
+      53.547545
+     ],
+     [
+      9.972931,
+      53.547451
+     ],
+     [
+      9.972843,
+      53.547402
+     ],
+     [
+      9.972739,
+      53.547469
+     ],
+     [
+      9.972136,
+      53.547433
+     ],
+     [
+      9.972122,
+      53.547361
+     ],
+     [
+      9.972094,
+      53.547218
+     ],
+     [
+      9.972081,
+      53.547145
+     ],
+     [
+      9.972063,
+      53.547085
+     ],
+     [
+      9.971958,
+      53.546896
+     ],
+     [
+      9.971893,
+      53.546916
+     ],
+     [
+      9.971782,
+      53.546859
+     ],
+     [
+      9.971763,
+      53.546857
+     ],
+     [
+      9.971719,
+      53.546838
+     ],
+     [
+      9.97143,
+      53.546693
+     ],
+     [
+      9.971369,
+      53.546615
+     ],
+     [
+      9.971111,
+      53.5464
+     ],
+     [
+      9.971052,
+      53.546324
+     ],
+     [
+      9.970972,
+      53.546331
+     ],
+     [
+      9.970916,
+      53.546309
+     ],
+     [
+      9.970871,
+      53.546311
+     ],
+     [
+      9.97082,
+      53.546289
+     ],
+     [
+      9.970815,
+      53.546263
+     ],
+     [
+      9.97075,
+      53.546234
+     ],
+     [
+      9.970694,
+      53.546253
+     ],
+     [
+      9.970696,
+      53.54623
+     ],
+     [
+      9.970576,
+      53.54617
+     ],
+     [
+      9.970592,
+      53.54616
+     ],
+     [
+      9.970458,
+      53.545982
+     ],
+     [
+      9.970451,
+      53.545971
+     ],
+     [
+      9.970407,
+      53.545987
+     ],
+     [
+      9.970305,
+      53.546031
+     ],
+     [
+      9.970255,
+      53.54605
+     ],
+     [
+      9.970234,
+      53.546031
+     ],
+     [
+      9.970071,
+      53.5461
+     ],
+     [
+      9.969986,
+      53.546155
+     ],
+     [
+      9.9699,
+      53.546126
+     ],
+     [
+      9.969832,
+      53.546099
+     ],
+     [
+      9.969804,
+      53.546091
+     ],
+     [
+      9.969779,
+      53.546084
+     ],
+     [
+      9.969766,
+      53.546055
+     ],
+     [
+      9.969739,
+      53.545994
+     ],
+     [
+      9.969717,
+      53.545949
+     ],
+     [
+      9.969708,
+      53.545929
+     ],
+     [
+      9.969695,
+      53.545904
+     ],
+     [
+      9.969655,
+      53.545825
+     ],
+     [
+      9.969522,
+      53.545851
+     ],
+     [
+      9.969446,
+      53.545865
+     ],
+     [
+      9.969382,
+      53.545876
+     ],
+     [
+      9.969341,
+      53.545884
+     ],
+     [
+      9.969284,
+      53.545894
+     ],
+     [
+      9.969168,
+      53.545913
+     ],
+     [
+      9.969088,
+      53.545925
+     ],
+     [
+      9.968929,
+      53.545892
+     ],
+     [
+      9.968725,
+      53.545875
+     ],
+     [
+      9.967531,
+      53.546031
+     ],
+     [
+      9.966976,
+      53.546062
+     ],
+     [
+      9.966873,
+      53.546075
+     ],
+     [
+      9.966706,
+      53.546085
+     ],
+     [
+      9.966668,
+      53.546086
+     ],
+     [
+      9.96667,
+      53.54611
+     ]
+    ],
+    "distanceM": 1054.8,
+    "durationS": 759.4,
     "provider": "openrouteservice (foot-walking)"
    }
   ],
@@ -3590,103 +4096,103 @@
    {
     "time": "10:00",
     "kind": "walk",
-    "text": "Walk to St. Peter's Church (853 m)",
-    "minutes": 10
+    "text": "Walk to Chilehaus (878 m)",
+    "minutes": 11
    },
    {
-    "time": "10:10",
+    "time": "10:11",
     "kind": "visit",
-    "text": "1. St. Peter's Church",
+    "text": "1. Chilehaus",
     "minutes": 15
    },
    {
-    "time": "10:25",
+    "time": "10:26",
     "kind": "walk",
-    "text": "Walk to Hamburg City Hall (373 m)",
-    "minutes": 4
+    "text": "Walk to Hamburg City Hall (817 m)",
+    "minutes": 10
    },
    {
-    "time": "10:29",
+    "time": "10:36",
     "kind": "photo",
     "text": "2. Hamburg City Hall – photo stop",
     "minutes": 10
    },
    {
-    "time": "10:39",
+    "time": "10:46",
     "kind": "walk",
-    "text": "Walk to Chilehaus (817 m)",
-    "minutes": 10
+    "text": "Walk to Deichstraße (685 m)",
+    "minutes": 8
    },
    {
-    "time": "10:49",
+    "time": "10:54",
     "kind": "visit",
-    "text": "3. Chilehaus",
+    "text": "3. Deichstraße",
     "minutes": 15
    },
    {
-    "time": "11:04",
+    "time": "11:09",
     "kind": "walk",
-    "text": "Walk to Speicherstadt (992 m)",
-    "minutes": 12
+    "text": "Walk to Speicherstadt (643 m)",
+    "minutes": 8
    },
    {
-    "time": "11:16",
+    "time": "11:17",
     "kind": "photo",
     "text": "4. Speicherstadt – photo stop",
     "minutes": 15
    },
    {
-    "time": "11:31",
+    "time": "11:32",
     "kind": "walk",
     "text": "Walk to Elbphilharmonie (801 m)",
     "minutes": 10
    },
    {
-    "time": "11:41",
+    "time": "11:42",
     "kind": "photo",
     "text": "5. Elbphilharmonie – photo stop",
     "minutes": 15
    },
    {
-    "time": "11:56",
+    "time": "11:57",
     "kind": "walk",
-    "text": "Walk to Deichstraße (869 m)",
-    "minutes": 10
-   },
-   {
-    "time": "12:06",
-    "kind": "visit",
-    "text": "6. Deichstraße",
+    "text": "Walk to Krameramtsstuben (1225 m)",
     "minutes": 15
    },
    {
-    "time": "12:21",
+    "time": "12:12",
+    "kind": "visit",
+    "text": "6. Krameramtsstuben",
+    "minutes": 15
+   },
+   {
+    "time": "12:27",
     "kind": "food",
     "text": "Optional lunch: Anker & Angus Restaurant (regional;german;international;mediterranean;burger)",
     "minutes": 60
    },
    {
-    "time": "13:21",
-    "kind": "walk",
-    "text": "Walk to Krameramtsstuben (751 m)",
-    "minutes": 9
-   },
-   {
-    "time": "13:30",
-    "kind": "visit",
-    "text": "7. Krameramtsstuben",
-    "minutes": 15
-   },
-   {
-    "time": "13:45",
+    "time": "13:27",
     "kind": "walk",
     "text": "Walk to St. Michael's Church (164 m)",
     "minutes": 2
    },
    {
-    "time": "13:47",
+    "time": "13:29",
     "kind": "visit",
-    "text": "8. St. Michael's Church",
+    "text": "7. St. Michael's Church",
+    "minutes": 15
+   },
+   {
+    "time": "13:44",
+    "kind": "walk",
+    "text": "Walk to Landungsbrücken (1055 m)",
+    "minutes": 13
+   },
+   {
+    "time": "13:57",
+    "kind": "photo",
+    "text": "8. Landungsbrücken – photo stop",
     "minutes": 15
    }
   ],
@@ -3694,21 +4200,16 @@
    {
     "label": "OpenStreetMap / Nominatim: Hamburg, Germany",
     "url": "https://www.openstreetmap.org/relation/62782",
-    "retrieved": "2026-12-24"
+    "retrieved": "2026-12-25"
    },
    {
     "label": "OpenStreetMap: Hamburg Hauptbahnhof station",
     "url": "https://www.openstreetmap.org/node/1680910488",
-    "retrieved": "2026-12-24"
+    "retrieved": "2026-12-25"
    },
    {
     "label": "Wikipedia (de): Chilehaus",
     "url": "https://de.wikipedia.org/wiki/Chilehaus",
-    "retrieved": "2026-12-24"
-   },
-   {
-    "label": "Wikipedia (de): Hauptkirche Sankt Petri",
-    "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Petri",
     "retrieved": "2026-12-24"
    },
    {
@@ -3740,9 +4241,16 @@
     "label": "Wikipedia (de): Hauptkirche Sankt Michaelis",
     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis",
     "retrieved": "2026-12-24"
+   },
+   {
+    "label": "Wikipedia (de): St. Pauli-Landungsbrücken",
+    "url": "https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken",
+    "retrieved": "2026-12-25"
    }
   ],
-  "warnings": [],
+  "warnings": [
+   "No freely licensed photo found for \"Landungsbrücken\" – card shows no photo."
+  ],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }

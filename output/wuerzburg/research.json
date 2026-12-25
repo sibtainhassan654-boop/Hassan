@@ -38,44 +38,8 @@
     }
    },
    {
-    "id": "Q883989",
-    "number": 1,
-    "kind": "sight",
-    "name": "Stift Haug",
-    "localName": "Stift Haug",
-    "coord": [
-     9.93591,
-     49.79791
-    ],
-    "category": "Baroque church · 1691",
-    "fact": "A former collegiate church completed in 1691 to plans by Antonio Petrini. Its two towers are 75 metres high.",
-    "factSource": {
-     "label": "Wikipedia (de): Stift Haug",
-     "url": "https://de.wikipedia.org/wiki/Stift_Haug",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "Its two towers rise 75 metres.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q883989",
-    "photo": {
-     "file": "episodes/wuerzburg/photos/01.jpg",
-     "title": "File:Stifthaug wuerzburg festungsfoto.jpg",
-     "artist": "Lukas M. (Benutzer:Renredam)",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stifthaug_wuerzburg_festungsfoto.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
-    }
-   },
-   {
     "id": "Q156316",
-    "number": 2,
+    "number": 1,
     "kind": "sight",
     "name": "Würzburg Residence",
     "localName": "Würzburg Residence",
@@ -98,20 +62,20 @@
     "photoSpot": true,
     "wikidata": "Q156316",
     "photo": {
-     "file": "episodes/wuerzburg/photos/02.jpg",
-     "title": "File:Würzburg Residenz - Würzburg - Germany 2017 (3).jpg",
-     "artist": "José Luiz",
+     "file": "episodes/wuerzburg/photos/01.jpg",
+     "title": "File:Aerial image of Würzburg Residence (view from the east).jpg",
+     "artist": "Carsten Steger",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_Residenz_-_W%C3%BCrzburg_-_Germany_2017_(3).jpg",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_W%C3%BCrzburg_Residence_(view_from_the_east).jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 853
+     "height": 782
     }
    },
    {
     "id": "Q252166",
-    "number": 3,
+    "number": 2,
     "kind": "sight",
     "name": "Würzburg Cathedral",
     "localName": "Würzburg Cathedral",
@@ -134,7 +98,7 @@
     "photoSpot": false,
     "wikidata": "Q252166",
     "photo": {
-     "file": "episodes/wuerzburg/photos/03.jpg",
+     "file": "episodes/wuerzburg/photos/02.jpg",
      "title": "File:St. Killian, Würzburger Dom, as seen from Festung Marienburg 20140112 2.jpg",
      "artist": "DXR",
      "license": "CC BY-SA 3.0",
@@ -147,7 +111,7 @@
    },
    {
     "id": "Q1394229",
-    "number": 4,
+    "number": 3,
     "kind": "sight",
     "name": "Falcon House",
     "localName": "Falcon House",
@@ -170,7 +134,7 @@
     "photoSpot": false,
     "wikidata": "Q1394229",
     "photo": {
-     "file": "episodes/wuerzburg/photos/04.jpg",
+     "file": "episodes/wuerzburg/photos/03.jpg",
      "title": "File:FalkenhausWuerzburg 2013-06.jpg",
      "artist": "Mussklprozz",
      "license": "CC BY-SA 3.0",
@@ -183,7 +147,7 @@
    },
    {
     "id": "Q220038",
-    "number": 5,
+    "number": 4,
     "kind": "sight",
     "name": "Marienkapelle",
     "localName": "Marienkapelle",
@@ -206,7 +170,7 @@
     "photoSpot": false,
     "wikidata": "Q220038",
     "photo": {
-     "file": "episodes/wuerzburg/photos/05.jpg",
+     "file": "episodes/wuerzburg/photos/04.jpg",
      "title": "File:Marienkapelle Würzburg, South-West View 20140107 15.jpg",
      "artist": "DXR",
      "license": "CC BY-SA 3.0",
@@ -220,7 +184,7 @@
    },
    {
     "id": "Q438057",
-    "number": 6,
+    "number": 5,
     "kind": "sight",
     "name": "Old Crane",
     "localName": "Old Crane",
@@ -243,7 +207,7 @@
     "photoSpot": false,
     "wikidata": "Q438057",
     "photo": {
-     "file": "episodes/wuerzburg/photos/06.jpg",
+     "file": "episodes/wuerzburg/photos/05.jpg",
      "title": "File:Alter Kranen Würzburg.jpg",
      "artist": "Welleschik",
      "license": "CC BY-SA 3.0",
@@ -256,7 +220,7 @@
    },
    {
     "id": "Q211304",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Old Main Bridge",
     "localName": "Old Main Bridge",
@@ -271,7 +235,7 @@
      "url": "https://de.wikipedia.org/wiki/Alte_Mainbr%C3%BCcke",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Until 1886, this was the only way across the river.",
+    "spokenFact": "Its construction began in the 15th century.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
@@ -279,7 +243,7 @@
     "photoSpot": true,
     "wikidata": "Q211304",
     "photo": {
-     "file": "episodes/wuerzburg/photos/07.jpg",
+     "file": "episodes/wuerzburg/photos/06.jpg",
      "title": "File:Panorama Alte Mainbrücke Würzburg.jpg",
      "artist": "Tors",
      "license": "CC BY-SA 3.0",
@@ -292,7 +256,7 @@
    },
    {
     "id": "Q328352",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "Marienberg Fortress",
     "localName": "Marienberg Fortress",
@@ -315,7 +279,7 @@
     "photoSpot": true,
     "wikidata": "Q328352",
     "photo": {
-     "file": "episodes/wuerzburg/photos/08.jpg",
+     "file": "episodes/wuerzburg/photos/07.jpg",
      "title": "File:Festung Marienberg - Würzburg - 2013.jpg",
      "artist": "Avda",
      "license": "CC BY-SA 3.0",
@@ -413,265 +377,216 @@
       49.801247
      ],
      [
-      9.936055,
-      49.801192
+      9.93548,
+      49.801266
      ],
      [
-      9.935945,
-      49.800822
+      9.935151,
+      49.801181
      ],
      [
-      9.935852,
-      49.800509
+      9.935096,
+      49.801056
      ],
      [
-      9.935803,
-      49.80038
+      9.93503,
+      49.800905
      ],
      [
-      9.935793,
-      49.800355
+      9.934962,
+      49.800751
      ],
      [
-      9.935771,
-      49.800297
+      9.934888,
+      49.800582
      ],
      [
-      9.935747,
-      49.800232
+      9.934859,
+      49.800517
      ],
      [
-      9.935632,
-      49.800248
+      9.934845,
+      49.800485
      ],
      [
-      9.93552,
-      49.79984
+      9.934842,
+      49.800473
      ],
      [
-      9.935486,
-      49.799583
+      9.934841,
+      49.800464
      ],
      [
-      9.935443,
-      49.799051
+      9.934834,
+      49.800409
      ],
      [
-      9.935377,
-      49.798776
+      9.934827,
+      49.800357
      ],
      [
-      9.935299,
-      49.798501
+      9.934826,
+      49.800347
      ],
      [
-      9.935251,
-      49.798181
+      9.934834,
+      49.800316
      ],
      [
-      9.935214,
-      49.797987
+      9.934876,
+      49.80016
      ],
      [
-      9.93519,
-      49.797859
+      9.93474,
+      49.79992
      ],
      [
-      9.935237,
-      49.797838
+      9.934588,
+      49.79965
      ],
      [
-      9.935258,
-      49.797787
+      9.934116,
+      49.798833
      ],
      [
-      9.935477,
-      49.797773
+      9.933434,
+      49.797722
      ],
      [
-      9.935718,
-      49.797765
+      9.933211,
+      49.797634
      ],
      [
-      9.935781,
-      49.797763
+      9.93329,
+      49.797556
      ],
      [
-      9.935929,
-      49.797771
+      9.933416,
+      49.797488
      ],
      [
-      9.93591,
-      49.79791
-     ]
-    ],
-    "distanceM": 602.5,
-    "durationS": 433.8,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 1,
-    "to": 2,
-    "coords": [
-     [
-      9.93591,
-      49.79791
+      9.933437,
+      49.79748
      ],
      [
-      9.935929,
-      49.797771
+      9.933563,
+      49.797485
      ],
      [
-      9.935781,
-      49.797763
+      9.933658,
+      49.797356
      ],
      [
-      9.935852,
-      49.797657
+      9.933683,
+      49.79732
      ],
      [
-      9.935945,
-      49.797598
+      9.933847,
+      49.797098
      ],
      [
-      9.93605,
-      49.797559
+      9.933904,
+      49.797018
      ],
      [
-      9.936129,
-      49.797496
+      9.933954,
+      49.796953
      ],
      [
-      9.936491,
-      49.796987
+      9.934049,
+      49.796823
      ],
      [
-      9.937235,
-      49.79727
+      9.934454,
+      49.796282
      ],
      [
-      9.937663,
-      49.796899
+      9.934541,
+      49.796176
      ],
      [
-      9.937785,
-      49.796648
+      9.934699,
+      49.796085
      ],
      [
-      9.937948,
-      49.796418
+      9.934741,
+      49.795995
      ],
      [
-      9.937812,
-      49.796343
+      9.935045,
+      49.795711
      ],
      [
-      9.93778,
-      49.796304
+      9.935461,
+      49.795323
      ],
      [
-      9.937784,
-      49.796265
+      9.935634,
+      49.795168
      ],
      [
-      9.937926,
-      49.796111
+      9.935759,
+      49.79506
      ],
      [
-      9.937991,
-      49.796044
+      9.935893,
+      49.794947
      ],
      [
-      9.938125,
-      49.79592
+      9.936091,
+      49.794757
      ],
      [
-      9.938157,
-      49.795891
+      9.936216,
+      49.794638
      ],
      [
-      9.938269,
-      49.795787
+      9.936284,
+      49.794575
      ],
      [
-      9.938338,
-      49.795723
+      9.936489,
+      49.794414
      ],
      [
-      9.938547,
-      49.795524
+      9.93667,
+      49.794272
      ],
      [
-      9.938808,
-      49.795314
+      9.936701,
+      49.794248
      ],
      [
-      9.938485,
-      49.79507
+      9.937015,
+      49.794023
      ],
      [
-      9.938657,
-      49.794968
+      9.937072,
+      49.793877
      ],
      [
-      9.938669,
-      49.794893
+      9.937035,
+      49.79371
      ],
      [
-      9.938637,
-      49.79474
-     ],
-     [
-      9.938494,
-      49.794718
-     ],
-     [
-      9.938466,
-      49.794345
-     ],
-     [
-      9.938397,
-      49.794335
-     ],
-     [
-      9.938361,
-      49.794301
-     ],
-     [
-      9.938381,
-      49.794246
-     ],
-     [
-      9.938425,
-      49.794228
-     ],
-     [
-      9.938363,
-      49.794065
-     ],
-     [
-      9.938312,
-      49.793933
-     ],
-     [
-      9.938267,
-      49.793822
-     ],
-     [
-      9.93826,
-      49.793801
-     ],
-     [
-      9.938247,
-      49.793759
-     ],
-     [
-      9.938218,
+      9.93706,
       49.793702
      ],
      [
-      9.938184,
-      49.793635
+      9.937096,
+      49.793689
+     ],
+     [
+      9.937141,
+      49.793674
+     ],
+     [
+      9.937169,
+      49.793664
+     ],
+     [
+      9.937215,
+      49.793663
      ],
      [
       9.93812,
@@ -702,13 +617,13 @@
       49.7928
      ]
     ],
-    "distanceM": 802,
-    "durationS": 577.4,
+    "distanceM": 1332.6,
+    "durationS": 959.5,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 2,
-    "to": 3,
+    "from": 1,
+    "to": 2,
     "coords": [
      [
       9.93889,
@@ -872,8 +787,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 3,
-    "to": 4,
+    "from": 2,
+    "to": 3,
     "coords": [
      [
       9.9324,
@@ -1001,8 +916,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 4,
-    "to": 5,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
       9.93019,
@@ -1058,8 +973,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 5,
-    "to": 6,
+    "from": 4,
+    "to": 5,
     "coords": [
      [
       9.92958,
@@ -1211,8 +1126,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       9.926,
@@ -1308,8 +1223,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       9.92611,
@@ -1618,23 +1533,23 @@
    }
   ],
   "totals": {
-   "stops": 8,
-   "distanceM": 4393,
-   "walkMinutes": 53,
-   "visitMinutes": 210,
-   "tripMinutes": 323,
+   "stops": 7,
+   "distanceM": 4321.1,
+   "walkMinutes": 52,
+   "visitMinutes": 195,
+   "tripMinutes": 307,
    "entryFeesEur": 0,
-   "unverifiedFees": 8,
+   "unverifiedFees": 7,
    "foodEstimateEur": [
     20,
     35
    ]
   },
   "strings": {
-   "hook": "Only have one day in Würzburg? Follow this route.",
+   "hook": "Until 1886, this was the only bridge in Würzburg, Germany.",
    "title": "Walking Route",
    "subtitle": "",
-   "cta": "Save this itinerary for your next Germany trip.",
+   "cta": "Come along to Heidelberg, where the university had its own prison.",
    "start": "Start",
    "stop": "Stop",
    "walked": "Walked",
@@ -1653,132 +1568,16 @@
    "routeOverview": "The complete route",
    "day": "Day",
    "feesNote": "Only verified entry fees.",
-   "foodNote": "Food: rough estimate."
+   "foodNote": "Food: rough estimate.",
+   "overview": "Palace on one side, fortress on the other, the river in between."
   },
   "attribution": {
    "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
    "routing": "Routes: openrouteservice",
    "photos": "Photos: Wikimedia Commons"
   },
-  "targetSeconds": 75,
-  "generatedAt": "2026-12-24T13:21:04.219Z",
-  "speech": {
-   "hook": 3.275125,
-   "start": 2.7,
-   "overview": 1.941042,
-   "stats": 7.247938,
-   "cta": 2.825208,
-   "heads": [
-    1.611229,
-    2.45875,
-    2.236771,
-    1.908313,
-    2.462479,
-    2.183375,
-    2.399833,
-    3.17425
-   ],
-   "facts": [
-    3.046229,
-    3.939292,
-    3.821042,
-    3.936938,
-    3.825521,
-    3.329104,
-    4.003396,
-    3.567292
-   ]
-  },
-  "narration": {
-   "file": "episodes/wuerzburg/narration.wav",
-   "engine": "Qwen3-TTS (ryan)",
-   "segments": [
-    {
-     "startFrame": 15,
-     "text": "Only have one day in Würzburg? Follow this route."
-    },
-    {
-     "startFrame": 124,
-     "text": "We start at Würzburg's main railway station."
-    },
-    {
-     "startFrame": 222,
-     "text": "Stop 1: Stift Haug."
-    },
-    {
-     "startFrame": 301,
-     "text": "Its two towers rise 75 metres."
-    },
-    {
-     "startFrame": 410,
-     "text": "Stop 2: Würzburg Residence."
-    },
-    {
-     "startFrame": 493,
-     "text": "Balthasar Neumann designed this palace for the prince-bishops."
-    },
-    {
-     "startFrame": 629,
-     "text": "Stop 3: Würzburg Cathedral."
-    },
-    {
-     "startFrame": 708,
-     "text": "This is Germany's fourth largest Romanesque church."
-    },
-    {
-     "startFrame": 839,
-     "text": "Stop 4: Falcon House."
-    },
-    {
-     "startFrame": 919,
-     "text": "An innkeeper's widow ordered this façade in 1751."
-    },
-    {
-     "startFrame": 1055,
-     "text": "Stop 5: Marienkapelle."
-    },
-    {
-     "startFrame": 1138,
-     "text": "It looks like a church, but officially it is only a chapel."
-    },
-    {
-     "startFrame": 1270,
-     "text": "Stop 6: Old Crane."
-    },
-    {
-     "startFrame": 1349,
-     "text": "This harbour crane was built in 1773."
-    },
-    {
-     "startFrame": 1466,
-     "text": "Stop 7: Old Main Bridge."
-    },
-    {
-     "startFrame": 1547,
-     "text": "Until 1886, this was the only way across the river."
-    },
-    {
-     "startFrame": 1685,
-     "text": "Stop 8: Marienberg Fortress."
-    },
-    {
-     "startFrame": 1789,
-     "text": "The fortress stands 100 metres above the river."
-    },
-    {
-     "startFrame": 1917,
-     "text": "Here is the complete route."
-    },
-    {
-     "startFrame": 1995,
-     "text": "8 stops, 4.4 km on foot, 5 h 23 min in total."
-    },
-    {
-     "startFrame": 2232,
-     "text": "Save this itinerary for your next Germany trip."
-    }
-   ]
-  }
+  "targetSeconds": 69,
+  "generatedAt": "2026-12-25T07:50:28.163Z"
  },
  "research": {
   "place": {
@@ -1818,7 +1617,7 @@
    "osm": "node/27453687",
    "wikidata": "Q682609",
    "usedAsStart": true,
-   "walkToCentreM": 991
+   "walkToCentreM": 1072
   },
   "candidates": [],
   "stops": [
@@ -1839,44 +1638,8 @@
     }
    },
    {
-    "id": "Q883989",
-    "number": 1,
-    "kind": "sight",
-    "name": "Stift Haug",
-    "localName": "Stift Haug",
-    "coord": [
-     9.93591,
-     49.79791
-    ],
-    "category": "Baroque church · 1691",
-    "fact": "A former collegiate church completed in 1691 to plans by Antonio Petrini. Its two towers are 75 metres high.",
-    "factSource": {
-     "label": "Wikipedia (de): Stift Haug",
-     "url": "https://de.wikipedia.org/wiki/Stift_Haug",
-     "retrieved": "2026-12-24"
-    },
-    "spokenFact": "Its two towers rise 75 metres.",
-    "visitMinutes": 15,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": false,
-    "wikidata": "Q883989",
-    "photo": {
-     "file": "episodes/wuerzburg/photos/01.jpg",
-     "title": "File:Stifthaug wuerzburg festungsfoto.jpg",
-     "artist": "Lukas M. (Benutzer:Renredam)",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stifthaug_wuerzburg_festungsfoto.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
-    }
-   },
-   {
     "id": "Q156316",
-    "number": 2,
+    "number": 1,
     "kind": "sight",
     "name": "Würzburg Residence",
     "localName": "Würzburg Residence",
@@ -1899,20 +1662,20 @@
     "photoSpot": true,
     "wikidata": "Q156316",
     "photo": {
-     "file": "episodes/wuerzburg/photos/02.jpg",
-     "title": "File:Würzburg Residenz - Würzburg - Germany 2017 (3).jpg",
-     "artist": "José Luiz",
+     "file": "episodes/wuerzburg/photos/01.jpg",
+     "title": "File:Aerial image of Würzburg Residence (view from the east).jpg",
+     "artist": "Carsten Steger",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_Residenz_-_W%C3%BCrzburg_-_Germany_2017_(3).jpg",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_W%C3%BCrzburg_Residence_(view_from_the_east).jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 853
+     "height": 782
     }
    },
    {
     "id": "Q252166",
-    "number": 3,
+    "number": 2,
     "kind": "sight",
     "name": "Würzburg Cathedral",
     "localName": "Würzburg Cathedral",
@@ -1935,7 +1698,7 @@
     "photoSpot": false,
     "wikidata": "Q252166",
     "photo": {
-     "file": "episodes/wuerzburg/photos/03.jpg",
+     "file": "episodes/wuerzburg/photos/02.jpg",
      "title": "File:St. Killian, Würzburger Dom, as seen from Festung Marienburg 20140112 2.jpg",
      "artist": "DXR",
      "license": "CC BY-SA 3.0",
@@ -1948,7 +1711,7 @@
    },
    {
     "id": "Q1394229",
-    "number": 4,
+    "number": 3,
     "kind": "sight",
     "name": "Falcon House",
     "localName": "Falcon House",
@@ -1971,7 +1734,7 @@
     "photoSpot": false,
     "wikidata": "Q1394229",
     "photo": {
-     "file": "episodes/wuerzburg/photos/04.jpg",
+     "file": "episodes/wuerzburg/photos/03.jpg",
      "title": "File:FalkenhausWuerzburg 2013-06.jpg",
      "artist": "Mussklprozz",
      "license": "CC BY-SA 3.0",
@@ -1984,7 +1747,7 @@
    },
    {
     "id": "Q220038",
-    "number": 5,
+    "number": 4,
     "kind": "sight",
     "name": "Marienkapelle",
     "localName": "Marienkapelle",
@@ -2007,7 +1770,7 @@
     "photoSpot": false,
     "wikidata": "Q220038",
     "photo": {
-     "file": "episodes/wuerzburg/photos/05.jpg",
+     "file": "episodes/wuerzburg/photos/04.jpg",
      "title": "File:Marienkapelle Würzburg, South-West View 20140107 15.jpg",
      "artist": "DXR",
      "license": "CC BY-SA 3.0",
@@ -2015,12 +1778,13 @@
      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marienkapelle_W%C3%BCrzburg,_South-West_View_20140107_15.jpg",
      "attributionRequired": true,
      "width": 1280,
-     "height": 1707
+     "height": 1707,
+     "focusY": 2
     }
    },
    {
     "id": "Q438057",
-    "number": 6,
+    "number": 5,
     "kind": "sight",
     "name": "Old Crane",
     "localName": "Old Crane",
@@ -2043,7 +1807,7 @@
     "photoSpot": false,
     "wikidata": "Q438057",
     "photo": {
-     "file": "episodes/wuerzburg/photos/06.jpg",
+     "file": "episodes/wuerzburg/photos/05.jpg",
      "title": "File:Alter Kranen Würzburg.jpg",
      "artist": "Welleschik",
      "license": "CC BY-SA 3.0",
@@ -2056,7 +1820,7 @@
    },
    {
     "id": "Q211304",
-    "number": 7,
+    "number": 6,
     "kind": "sight",
     "name": "Old Main Bridge",
     "localName": "Old Main Bridge",
@@ -2071,7 +1835,7 @@
      "url": "https://de.wikipedia.org/wiki/Alte_Mainbr%C3%BCcke",
      "retrieved": "2026-12-24"
     },
-    "spokenFact": "Until 1886, this was the only way across the river.",
+    "spokenFact": "Its construction began in the 15th century.",
     "visitMinutes": 15,
     "entry": {
      "status": "unknown"
@@ -2079,7 +1843,7 @@
     "photoSpot": true,
     "wikidata": "Q211304",
     "photo": {
-     "file": "episodes/wuerzburg/photos/07.jpg",
+     "file": "episodes/wuerzburg/photos/06.jpg",
      "title": "File:Panorama Alte Mainbrücke Würzburg.jpg",
      "artist": "Tors",
      "license": "CC BY-SA 3.0",
@@ -2092,7 +1856,7 @@
    },
    {
     "id": "Q328352",
-    "number": 8,
+    "number": 7,
     "kind": "sight",
     "name": "Marienberg Fortress",
     "localName": "Marienberg Fortress",
@@ -2115,7 +1879,7 @@
     "photoSpot": true,
     "wikidata": "Q328352",
     "photo": {
-     "file": "episodes/wuerzburg/photos/08.jpg",
+     "file": "episodes/wuerzburg/photos/07.jpg",
      "title": "File:Festung Marienberg - Würzburg - 2013.jpg",
      "artist": "Avda",
      "license": "CC BY-SA 3.0",
@@ -2213,265 +1977,216 @@
       49.801247
      ],
      [
-      9.936055,
-      49.801192
+      9.93548,
+      49.801266
      ],
      [
-      9.935945,
-      49.800822
+      9.935151,
+      49.801181
      ],
      [
-      9.935852,
-      49.800509
+      9.935096,
+      49.801056
      ],
      [
-      9.935803,
-      49.80038
+      9.93503,
+      49.800905
      ],
      [
-      9.935793,
-      49.800355
+      9.934962,
+      49.800751
      ],
      [
-      9.935771,
-      49.800297
+      9.934888,
+      49.800582
      ],
      [
-      9.935747,
-      49.800232
+      9.934859,
+      49.800517
      ],
      [
-      9.935632,
-      49.800248
+      9.934845,
+      49.800485
      ],
      [
-      9.93552,
-      49.79984
+      9.934842,
+      49.800473
      ],
      [
-      9.935486,
-      49.799583
+      9.934841,
+      49.800464
      ],
      [
-      9.935443,
-      49.799051
+      9.934834,
+      49.800409
      ],
      [
-      9.935377,
-      49.798776
+      9.934827,
+      49.800357
      ],
      [
-      9.935299,
-      49.798501
+      9.934826,
+      49.800347
      ],
      [
-      9.935251,
-      49.798181
+      9.934834,
+      49.800316
      ],
      [
-      9.935214,
-      49.797987
+      9.934876,
+      49.80016
      ],
      [
-      9.93519,
-      49.797859
+      9.93474,
+      49.79992
      ],
      [
-      9.935237,
-      49.797838
+      9.934588,
+      49.79965
      ],
      [
-      9.935258,
-      49.797787
+      9.934116,
+      49.798833
      ],
      [
-      9.935477,
-      49.797773
+      9.933434,
+      49.797722
      ],
      [
-      9.935718,
-      49.797765
+      9.933211,
+      49.797634
      ],
      [
-      9.935781,
-      49.797763
+      9.93329,
+      49.797556
      ],
      [
-      9.935929,
-      49.797771
+      9.933416,
+      49.797488
      ],
      [
-      9.93591,
-      49.79791
-     ]
-    ],
-    "distanceM": 602.5,
-    "durationS": 433.8,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 1,
-    "to": 2,
-    "coords": [
-     [
-      9.93591,
-      49.79791
+      9.933437,
+      49.79748
      ],
      [
-      9.935929,
-      49.797771
+      9.933563,
+      49.797485
      ],
      [
-      9.935781,
-      49.797763
+      9.933658,
+      49.797356
      ],
      [
-      9.935852,
-      49.797657
+      9.933683,
+      49.79732
      ],
      [
-      9.935945,
-      49.797598
+      9.933847,
+      49.797098
      ],
      [
-      9.93605,
-      49.797559
+      9.933904,
+      49.797018
      ],
      [
-      9.936129,
-      49.797496
+      9.933954,
+      49.796953
      ],
      [
-      9.936491,
-      49.796987
+      9.934049,
+      49.796823
      ],
      [
-      9.937235,
-      49.79727
+      9.934454,
+      49.796282
      ],
      [
-      9.937663,
-      49.796899
+      9.934541,
+      49.796176
      ],
      [
-      9.937785,
-      49.796648
+      9.934699,
+      49.796085
      ],
      [
-      9.937948,
-      49.796418
+      9.934741,
+      49.795995
      ],
      [
-      9.937812,
-      49.796343
+      9.935045,
+      49.795711
      ],
      [
-      9.93778,
-      49.796304
+      9.935461,
+      49.795323
      ],
      [
-      9.937784,
-      49.796265
+      9.935634,
+      49.795168
      ],
      [
-      9.937926,
-      49.796111
+      9.935759,
+      49.79506
      ],
      [
-      9.937991,
-      49.796044
+      9.935893,
+      49.794947
      ],
      [
-      9.938125,
-      49.79592
+      9.936091,
+      49.794757
      ],
      [
-      9.938157,
-      49.795891
+      9.936216,
+      49.794638
      ],
      [
-      9.938269,
-      49.795787
+      9.936284,
+      49.794575
      ],
      [
-      9.938338,
-      49.795723
+      9.936489,
+      49.794414
      ],
      [
-      9.938547,
-      49.795524
+      9.93667,
+      49.794272
      ],
      [
-      9.938808,
-      49.795314
+      9.936701,
+      49.794248
      ],
      [
-      9.938485,
-      49.79507
+      9.937015,
+      49.794023
      ],
      [
-      9.938657,
-      49.794968
+      9.937072,
+      49.793877
      ],
      [
-      9.938669,
-      49.794893
+      9.937035,
+      49.79371
      ],
      [
-      9.938637,
-      49.79474
-     ],
-     [
-      9.938494,
-      49.794718
-     ],
-     [
-      9.938466,
-      49.794345
-     ],
-     [
-      9.938397,
-      49.794335
-     ],
-     [
-      9.938361,
-      49.794301
-     ],
-     [
-      9.938381,
-      49.794246
-     ],
-     [
-      9.938425,
-      49.794228
-     ],
-     [
-      9.938363,
-      49.794065
-     ],
-     [
-      9.938312,
-      49.793933
-     ],
-     [
-      9.938267,
-      49.793822
-     ],
-     [
-      9.93826,
-      49.793801
-     ],
-     [
-      9.938247,
-      49.793759
-     ],
-     [
-      9.938218,
+      9.93706,
       49.793702
      ],
      [
-      9.938184,
-      49.793635
+      9.937096,
+      49.793689
+     ],
+     [
+      9.937141,
+      49.793674
+     ],
+     [
+      9.937169,
+      49.793664
+     ],
+     [
+      9.937215,
+      49.793663
      ],
      [
       9.93812,
@@ -2502,13 +2217,13 @@
       49.7928
      ]
     ],
-    "distanceM": 802,
-    "durationS": 577.4,
+    "distanceM": 1332.6,
+    "durationS": 959.5,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 2,
-    "to": 3,
+    "from": 1,
+    "to": 2,
     "coords": [
      [
       9.93889,
@@ -2672,8 +2387,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 3,
-    "to": 4,
+    "from": 2,
+    "to": 3,
     "coords": [
      [
       9.9324,
@@ -2801,8 +2516,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 4,
-    "to": 5,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
       9.93019,
@@ -2858,8 +2573,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 5,
-    "to": 6,
+    "from": 4,
+    "to": 5,
     "coords": [
      [
       9.92958,
@@ -3011,8 +2726,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 6,
-    "to": 7,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       9.926,
@@ -3108,8 +2823,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 7,
-    "to": 8,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       9.92611,
@@ -3429,7 +3144,7 @@
     "openingHours": "Mo-Su 11:00-23:00",
     "website": "https://goldene-gans-wuerzburg.de/",
     "osmUrl": "https://www.openstreetmap.org/way/129703189",
-    "nearStop": "Falcon House"
+    "nearStop": "Marienkapelle"
    },
    {
     "name": "Lämmle",
@@ -3442,7 +3157,7 @@
     "openingHours": "Mo-Sa 11:00-23:00; Su,PH off",
     "website": "https://www.wirtshaus-laemmle.de/",
     "osmUrl": "https://www.openstreetmap.org/node/364753527",
-    "nearStop": "Falcon House"
+    "nearStop": "Marienkapelle"
    },
    {
     "name": "Zum Stachel",
@@ -3455,7 +3170,7 @@
     "openingHours": "Tu-Fr 16:00-23:00; Sa 11:30-23:00",
     "website": "https://www.weinhaus-stachel.de",
     "osmUrl": "https://www.openstreetmap.org/node/316731481",
-    "nearStop": "Falcon House"
+    "nearStop": "Marienkapelle"
    },
    {
     "name": "Würzburger Augustiner",
@@ -3468,7 +3183,7 @@
     "openingHours": "Su-Th 11:30-23:00; Fr-Sa 11:30-00:00",
     "website": "https://www.wuerzburger-augustiner.de/",
     "osmUrl": "https://www.openstreetmap.org/node/14098640125",
-    "nearStop": "Falcon House"
+    "nearStop": "Marienkapelle"
    },
    {
     "name": "Ratskeller",
@@ -3481,110 +3196,98 @@
     "openingHours": "Mo-Su 10:00-24:00; PH 10:00-24:00",
     "website": "https://www.wuerzburger-ratskeller.de/",
     "osmUrl": "https://www.openstreetmap.org/node/346974468",
-    "nearStop": "Falcon House"
+    "nearStop": "Marienkapelle"
    }
   ],
   "schedule": [
    {
     "time": "10:00",
     "kind": "walk",
-    "text": "Walk to Stift Haug (603 m)",
-    "minutes": 7
+    "text": "Walk to Würzburg Residence (1333 m)",
+    "minutes": 16
    },
    {
-    "time": "10:07",
-    "kind": "visit",
-    "text": "1. Stift Haug",
-    "minutes": 15
-   },
-   {
-    "time": "10:22",
-    "kind": "walk",
-    "text": "Walk to Würzburg Residence (802 m)",
-    "minutes": 10
-   },
-   {
-    "time": "10:32",
+    "time": "10:16",
     "kind": "photo",
-    "text": "2. Würzburg Residence – photo stop",
+    "text": "1. Würzburg Residence – photo stop",
     "minutes": 60
    },
    {
-    "time": "11:32",
+    "time": "11:16",
     "kind": "walk",
     "text": "Walk to Würzburg Cathedral (546 m)",
     "minutes": 7
    },
    {
-    "time": "11:39",
+    "time": "11:23",
     "kind": "visit",
-    "text": "3. Würzburg Cathedral",
+    "text": "2. Würzburg Cathedral",
     "minutes": 15
    },
    {
-    "time": "11:54",
+    "time": "11:38",
     "kind": "walk",
     "text": "Walk to Falcon House (338 m)",
     "minutes": 4
    },
    {
-    "time": "11:58",
+    "time": "11:42",
     "kind": "visit",
-    "text": "4. Falcon House",
+    "text": "3. Falcon House",
     "minutes": 15
    },
    {
-    "time": "12:13",
+    "time": "11:57",
     "kind": "walk",
     "text": "Walk to Marienkapelle (101 m)",
     "minutes": 1
    },
    {
-    "time": "12:14",
+    "time": "11:58",
     "kind": "visit",
-    "text": "5. Marienkapelle",
+    "text": "4. Marienkapelle",
     "minutes": 15
    },
    {
-    "time": "12:29",
-    "kind": "food",
-    "text": "Optional lunch: Die Goldene Gans - Biergarten (local)",
-    "minutes": 60
-   },
-   {
-    "time": "13:29",
+    "time": "12:13",
     "kind": "walk",
     "text": "Walk to Old Crane (401 m)",
     "minutes": 5
    },
    {
-    "time": "13:34",
+    "time": "12:18",
     "kind": "visit",
-    "text": "6. Old Crane",
+    "text": "5. Old Crane",
     "minutes": 15
    },
    {
-    "time": "13:49",
+    "time": "12:33",
+    "kind": "food",
+    "text": "Optional lunch: Die Goldene Gans - Biergarten (local)",
+    "minutes": 60
+   },
+   {
+    "time": "13:33",
     "kind": "walk",
     "text": "Walk to Old Main Bridge (439 m)",
     "minutes": 5
    },
    {
-    "time": "13:54",
+    "time": "13:38",
     "kind": "photo",
-    "text": "7. Old Main Bridge – photo stop",
+    "text": "6. Old Main Bridge – photo stop",
     "minutes": 15
    },
    {
-    "time": "14:09",
+    "time": "13:53",
     "kind": "walk",
     "text": "Walk to Marienberg Fortress (1165 m)",
     "minutes": 14
    },
    {
-    "time": "14:23",
+    "time": "14:07",
     "kind": "photo",
-    "text": "8. Marienberg Fortress – photo stop",
+    "text": "7. Marienberg Fortress – photo stop",
     "minutes": 60
    }
   ],
@@ -3592,17 +3295,12 @@
    {
     "label": "OpenStreetMap / Nominatim: Würzburg, Bavaria, Germany",
     "url": "https://www.openstreetmap.org/relation/62464",
-    "retrieved": "2026-12-24"
+    "retrieved": "2026-12-25"
    },
    {
     "label": "OpenStreetMap: Würzburg Hauptbahnhof station",
     "url": "https://www.openstreetmap.org/node/27453687",
-    "retrieved": "2026-12-24"
-   },
-   {
-    "label": "Wikipedia (de): Stift Haug",
-    "url": "https://de.wikipedia.org/wiki/Stift_Haug",
-    "retrieved": "2026-12-24"
+    "retrieved": "2026-12-25"
    },
    {
     "label": "Wikipedia (de): Haus zum Falken",

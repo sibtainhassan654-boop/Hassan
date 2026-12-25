@@ -11,10 +11,10 @@
   52.5173885
  ],
  "bbox": [
-  13.369857,
+  13.369614,
   52.512727,
   13.409792,
-  52.524691
+  52.5249451
  ],
  "tilesPath": "episodes/berlin/tiles",
  "tilesMaxZoom": 14,
@@ -26,14 +26,14 @@
    "kind": "start",
    "name": "Berlin Hauptbahnhof",
    "coord": [
-    13.369861,
-    52.5246361
+    13.3696614,
+    52.5249451
    ],
    "category": "Main Railway Station",
    "visitMinutes": 0,
    "osm": {
     "type": "node",
-    "id": 2459919675
+    "id": 3856100103
    }
   },
   {
@@ -109,8 +109,44 @@
    }
   },
   {
-   "id": "Q170103",
+   "id": "Q160700",
    "number": 3,
+   "kind": "sight",
+   "name": "Holocaust Memorial",
+   "localName": "Holocaust Memorial",
+   "coord": [
+    13.37889,
+    52.51389
+   ],
+   "category": "Memorial · 2005",
+   "fact": "The Memorial to the Murdered Jews of Europe, by Peter Eisenman, remembers around six million Jews murdered under the Nazis.",
+   "factSource": {
+    "label": "Wikipedia (de): Denkmal für die ermordeten Juden Europas",
+    "url": "https://de.wikipedia.org/wiki/Denkmal_f%C3%BCr_die_ermordeten_Juden_Europas",
+    "retrieved": "2026-12-25"
+   },
+   "spokenFact": "It remembers the six million Jews murdered under the Nazis.",
+   "visitMinutes": 15,
+   "entry": {
+    "status": "unknown"
+   },
+   "photoSpot": false,
+   "wikidata": "Q160700",
+   "photo": {
+    "file": "episodes/berlin/photos/03.jpg",
+    "title": "File:Berlin Holocaust Memorial June 2012.jpg",
+    "artist": "Laura Liao",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Holocaust_Memorial_June_2012.jpg",
+    "attributionRequired": true,
+    "width": 1280,
+    "height": 860
+   }
+  },
+  {
+   "id": "Q170103",
+   "number": 4,
    "kind": "sight",
    "name": "Gendarmenmarkt",
    "localName": "Gendarmenmarkt",
@@ -133,7 +169,7 @@
    "photoSpot": false,
    "wikidata": "Q170103",
    "photo": {
-    "file": "episodes/berlin/photos/03.jpg",
+    "file": "episodes/berlin/photos/04.jpg",
     "title": "File:150418 Konzerthaus Berlin Gendarmenmarkt.jpg",
     "artist": "Ansgar Koreng",
     "license": "CC BY 3.0 de",
@@ -142,42 +178,6 @@
     "attributionRequired": true,
     "width": 1280,
     "height": 853
-   }
-  },
-  {
-   "id": "Q170123",
-   "number": 4,
-   "kind": "sight",
-   "name": "St. Hedwig's Cathedral",
-   "localName": "St. Hedwig's Cathedral",
-   "coord": [
-    13.39472,
-    52.51583
-   ],
-   "category": "Catholic cathedral",
-   "fact": "Commissioned by Frederick II and built from 1747 to 1773. It is the cathedral of the Archdiocese of Berlin.",
-   "factSource": {
-    "label": "Wikipedia (de): St.-Hedwigs-Kathedrale",
-    "url": "https://de.wikipedia.org/wiki/St.-Hedwigs-Kathedrale",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "Frederick the Second commissioned this domed cathedral.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q170123",
-   "photo": {
-    "file": "episodes/berlin/photos/04.jpg",
-    "title": "File:Berlin, Mitte, Bebelplatz, Hedwigskathedrale 02.jpg",
-    "artist": "Beek100",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin,_Mitte,_Bebelplatz,_Hedwigskathedrale_02.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 1034
    }
   },
   {
@@ -253,44 +253,8 @@
    }
   },
   {
-   "id": "Q155210",
-   "number": 7,
-   "kind": "sight",
-   "name": "Red Town Hall",
-   "localName": "Red Town Hall",
-   "coord": [
-    13.40833,
-    52.51861
-   ],
-   "category": "Berlin's town hall",
-   "fact": "The seat of Berlin's governing mayor, built from 1861 to 1871. It is named after its red brick front.",
-   "factSource": {
-    "label": "Wikipedia (de): Rotes Rathaus",
-    "url": "https://de.wikipedia.org/wiki/Rotes_Rathaus",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "It is named after its red brick front.",
-   "visitMinutes": 10,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": true,
-   "wikidata": "Q155210",
-   "photo": {
-    "file": "episodes/berlin/photos/07.jpg",
-    "title": "File:Rotes Rathaus in Berlin-Mitte.jpg",
-    "artist": "Duden-Dödel",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotes_Rathaus_in_Berlin-Mitte.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 1045
-   }
-  },
-  {
    "id": "Q151356",
-   "number": 8,
+   "number": 7,
    "kind": "sight",
    "name": "Berlin TV Tower",
    "localName": "Berlin TV Tower",
@@ -305,7 +269,7 @@
     "url": "https://de.wikipedia.org/wiki/Berliner_Fernsehturm",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "At 368 metres, it is the tallest structure in Germany.",
+   "spokenFact": "It was completed in 1969.",
    "visitMinutes": 10,
    "entry": {
     "status": "unknown"
@@ -313,7 +277,7 @@
    "photoSpot": true,
    "wikidata": "Q151356",
    "photo": {
-    "file": "episodes/berlin/photos/08.jpg",
+    "file": "episodes/berlin/photos/07.jpg",
     "title": "File:Berliner Fernsehturm, Sicht vom Neptunbrunnen - Berlin Mitte.jpg",
     "artist": "Christian Wolf (www.c-w-design.de)",
     "license": "CC BY-SA 3.0 de",
@@ -332,44 +296,84 @@
    "to": 1,
    "coords": [
     [
-     13.369861,
-     52.5246361
+     13.3696614,
+     52.5249451
     ],
     [
-     13.369866,
-     52.524635
+     13.369614,
+     52.524924
     ],
     [
-     13.369877,
-     52.524652
+     13.369734,
+     52.524749
     ],
     [
-     13.369857,
-     52.524689
+     13.369721,
+     52.524734
     ],
     [
-     13.369967,
-     52.524691
+     13.369755,
+     52.524686
     ],
     [
-     13.370028,
-     52.524605
+     13.369632,
+     52.524683
     ],
     [
-     13.370399,
+     13.369655,
+     52.524648
+    ],
+    [
+     13.369669,
+     52.52463
+    ],
+    [
+     13.369774,
+     52.524482
+    ],
+    [
+     13.369802,
+     52.524452
+    ],
+    [
+     13.369888,
+     52.524398
+    ],
+    [
+     13.369911,
+     52.524367
+    ],
+    [
+     13.370004,
+     52.524235
+    ],
+    [
+     13.37003,
+     52.524197
+    ],
+    [
+     13.370064,
+     52.524149
+    ],
+    [
+     13.370112,
      52.524081
     ],
     [
-     13.370578,
-     52.524073
+     13.370192,
+     52.523967
     ],
     [
-     13.37058,
-     52.523494
+     13.370356,
+     52.523735
     ],
     [
-     13.370568,
-     52.523465
+     13.370528,
+     52.523476
+    ],
+    [
+     13.370481,
+     52.52346
     ],
     [
      13.370492,
@@ -532,8 +536,8 @@
      52.51861
     ]
    ],
-   "distanceM": 1049.7,
-   "durationS": 755.8,
+   "distanceM": 1067.2,
+   "durationS": 768.4,
    "provider": "openrouteservice (foot-walking)"
   },
   {
@@ -638,144 +642,189 @@
      52.516388
     ],
     [
-     13.378135,
-     52.516415
+     13.377777,
+     52.516388
     ],
     [
-     13.378214,
-     52.516451
+     13.377588,
+     52.516376
     ],
     [
-     13.379475,
-     52.516533
+     13.377474,
+     52.516369
     ],
     [
-     13.37968,
-     52.516547
+     13.377495,
+     52.516259
     ],
     [
-     13.380566,
-     52.516608
+     13.377516,
+     52.516148
     ],
     [
-     13.380592,
-     52.516552
+     13.37757,
+     52.515959
     ],
     [
-     13.380601,
-     52.516533
+     13.377712,
+     52.515841
     ],
     [
-     13.380616,
-     52.516502
+     13.37779,
+     52.515659
     ],
     [
-     13.380629,
-     52.516475
+     13.377666,
+     52.514741
     ],
     [
-     13.380689,
-     52.51648
+     13.37765,
+     52.514641
     ],
     [
-     13.380795,
-     52.516488
+     13.37764,
+     52.514583
     ],
     [
-     13.380899,
-     52.516494
+     13.377636,
+     52.51456
     ],
     [
-     13.38094,
-     52.516424
+     13.37763,
+     52.514527
     ],
     [
-     13.381014,
-     52.516425
+     13.377627,
+     52.514504
     ],
     [
-     13.381055,
-     52.516357
+     13.377616,
+     52.514436
     ],
     [
-     13.381074,
-     52.516324
+     13.377611,
+     52.514397
     ],
     [
-     13.381097,
-     52.516283
+     13.377896,
+     52.514398
     ],
     [
-     13.381112,
-     52.516222
+     13.37858,
+     52.514399
     ],
     [
-     13.381161,
-     52.516099
+     13.378583,
+     52.51411
     ],
     [
-     13.381322,
-     52.515736
+     13.378586,
+     52.513819
     ],
     [
-     13.381569,
-     52.515274
+     13.37889,
+     52.51382
     ],
     [
-     13.381587,
-     52.515239
+     13.37889,
+     52.51389
+    ]
+   ],
+   "distanceM": 395.7,
+   "durationS": 284.9,
+   "provider": "openrouteservice (foot-walking)"
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "coords": [
+    [
+     13.37889,
+     52.51389
     ],
     [
-     13.381639,
-     52.515234
+     13.37889,
+     52.51382
     ],
     [
-     13.381645,
-     52.515214
+     13.379273,
+     52.513821
     ],
     [
-     13.381671,
-     52.515157
+     13.379613,
+     52.513821
     ],
     [
-     13.381694,
-     52.515106
+     13.379941,
+     52.513823
     ],
     [
-     13.381698,
-     52.515084
+     13.380063,
+     52.513823
     ],
     [
-     13.383146,
-     52.515183
+     13.380145,
+     52.513664
     ],
     [
-     13.384339,
-     52.51526
+     13.380309,
+     52.513697
     ],
     [
-     13.384359,
-     52.515261
+     13.380811,
+     52.513796
     ],
     [
-     13.384432,
-     52.515043
+     13.38169,
+     52.513967
     ],
     [
-     13.384614,
-     52.514503
+     13.381785,
+     52.513985
     ],
     [
-     13.384622,
-     52.514476
+     13.381855,
+     52.513999
     ],
     [
-     13.384636,
-     52.514428
+     13.381915,
+     52.514028
     ],
     [
-     13.384651,
-     52.514379
+     13.381938,
+     52.514033
+    ],
+    [
+     13.382056,
+     52.514058
+    ],
+    [
+     13.382157,
+     52.51408
+    ],
+    [
+     13.382254,
+     52.514061
+    ],
+    [
+     13.382263,
+     52.514044
+    ],
+    [
+     13.382291,
+     52.513996
+    ],
+    [
+     13.382314,
+     52.513956
+    ],
+    [
+     13.38233,
+     52.513926
+    ],
+    [
+     13.383858,
+     52.51426
     ],
     [
      13.384657,
@@ -910,13 +959,13 @@
      52.51333
     ]
    ],
-   "distanceM": 1394.9,
-   "durationS": 1004.3,
+   "distanceM": 1144.7,
+   "durationS": 824.1,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 3,
-   "to": 4,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      13.39306,
@@ -995,41 +1044,36 @@
      52.515852
     ],
     [
-     13.394391,
-     52.515904
+     13.393597,
+     52.515873
     ],
     [
-     13.394565,
-     52.515973
+     13.393593,
+     52.515897
     ],
     [
-     13.39472,
-     52.51583
-    ]
-   ],
-   "distanceM": 422.3,
-   "durationS": 304.1,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 4,
-   "to": 5,
-   "coords": [
-    [
-     13.39472,
-     52.51583
+     13.393949,
+     52.515922
     ],
     [
-     13.394565,
-     52.515973
+     13.394368,
+     52.515952
     ],
     [
-     13.39489,
-     52.516103
+     13.39475,
+     52.516098
     ],
     [
-     13.395217,
-     52.51613
+     13.394898,
+     52.516152
+    ],
+    [
+     13.395043,
+     52.516164
+    ],
+    [
+     13.395144,
+     52.516191
     ],
     [
      13.395207,
@@ -1240,8 +1284,8 @@
      52.52066
     ]
    ],
-   "distanceM": 746.8,
-   "durationS": 537.7,
+   "distanceM": 1167.2,
+   "durationS": 840.3,
    "provider": "openrouteservice (foot-walking)"
   },
   {
@@ -1450,157 +1494,68 @@
      52.519763
     ],
     [
-     13.404924,
-     52.51973
+     13.404902,
+     52.519796
     ],
     [
-     13.40647,
-     52.518659
+     13.404968,
+     52.519827
     ],
     [
-     13.406833,
-     52.518398
+     13.404999,
+     52.519843
     ],
     [
-     13.406875,
-     52.51842
+     13.405033,
+     52.519859
     ],
     [
-     13.406948,
-     52.518458
+     13.405129,
+     52.519905
     ],
     [
-     13.406993,
-     52.518481
+     13.405199,
+     52.519939
     ],
     [
-     13.407038,
-     52.518504
+     13.405251,
+     52.519964
     ],
     [
-     13.407079,
-     52.518525
+     13.405239,
+     52.520013
     ],
     [
-     13.407145,
-     52.518559
+     13.405306,
+     52.520066
     ],
     [
-     13.407175,
-     52.518575
+     13.406566,
+     52.519715
     ],
     [
-     13.407326,
-     52.518522
+     13.406729,
+     52.51979
     ],
     [
-     13.407381,
-     52.518484
+     13.406813,
+     52.519801
     ],
     [
-     13.407458,
-     52.51843
+     13.40698,
+     52.519783
     ],
     [
-     13.407541,
-     52.518362
+     13.407112,
+     52.519719
     ],
     [
-     13.408226,
-     52.51869
+     13.40773,
+     52.520012
     ],
     [
-     13.40833,
-     52.51861
-    ]
-   ],
-   "distanceM": 673,
-   "durationS": 484.5,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 7,
-   "to": 8,
-   "coords": [
-    [
-     13.40833,
-     52.51861
-    ],
-    [
-     13.408226,
-     52.51869
-    ],
-    [
-     13.408456,
-     52.5188
-    ],
-    [
-     13.408503,
-     52.518823
-    ],
-    [
-     13.408674,
-     52.518905
-    ],
-    [
-     13.408773,
-     52.518952
-    ],
-    [
-     13.408834,
-     52.518982
-    ],
-    [
-     13.408882,
-     52.519005
-    ],
-    [
-     13.408822,
-     52.519052
-    ],
-    [
-     13.408634,
-     52.519196
-    ],
-    [
-     13.408778,
-     52.519216
-    ],
-    [
-     13.408691,
-     52.519281
-    ],
-    [
-     13.408636,
-     52.519325
-    ],
-    [
-     13.408734,
-     52.519396
-    ],
-    [
-     13.408781,
-     52.519506
-    ],
-    [
-     13.408783,
-     52.51954
-    ],
-    [
-     13.408688,
-     52.519681
-    ],
-    [
-     13.408666,
-     52.519748
-    ],
-    [
-     13.408724,
-     52.519923
-    ],
-    [
-     13.408701,
-     52.519979
+     13.408324,
+     52.519859
     ],
     [
      13.408645,
@@ -1631,29 +1586,29 @@
      52.5208
     ]
    ],
-   "distanceM": 290.3,
-   "durationS": 209,
+   "distanceM": 753.2,
+   "durationS": 542.3,
    "provider": "openrouteservice (foot-walking)"
   }
  ],
  "totals": {
-  "stops": 8,
-  "distanceM": 5248.700000000001,
-  "walkMinutes": 63,
-  "visitMinutes": 155,
-  "tripMinutes": 278,
+  "stops": 7,
+  "distanceM": 5199.7,
+  "walkMinutes": 62,
+  "visitMinutes": 145,
+  "tripMinutes": 267,
   "entryFeesEur": 0,
-  "unverifiedFees": 8,
+  "unverifiedFees": 7,
   "foodEstimateEur": [
    20,
    35
   ]
  },
  "strings": {
-  "hook": "Only have one day in Berlin? Follow this route.",
+  "hook": "The tallest structure in Germany stands in the middle of Berlin.",
   "title": "Walking Route",
   "subtitle": "",
-  "cta": "Save this itinerary for your next Germany trip.",
+  "cta": "The next train goes to Leipzig, where Bach worked in a church.",
   "start": "Start",
   "stop": "Stop",
   "walked": "Walked",
@@ -1672,130 +1627,14 @@
   "routeOverview": "The complete route",
   "day": "Day",
   "feesNote": "Only verified entry fees.",
-  "foodNote": "Food: rough estimate."
+  "foodNote": "Food: rough estimate.",
+  "overview": "The line runs from the parliament to the tallest structure in the country."
  },
  "attribution": {
   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
   "routing": "Routes: openrouteservice",
   "photos": "Photos: Wikimedia Commons"
  },
- "targetSeconds": 75,
- "generatedAt": "2026-12-24T13:21:18.827Z",
- "speech": {
-  "hook": 3.485917,
-  "start": 2.461063,
-  "overview": 1.941042,
-  "stats": 6.711625,
-  "cta": 2.825208,
-  "heads": [
-   2.620979,
-   1.7675,
-   1.905021,
-   2.668458,
-   1.773167,
-   1.610042,
-   2.310604,
-   2.473583
-  ],
-  "facts": [
-   3.617021,
-   3.562063,
-   5.116229,
-   3.291521,
-   3.852083,
-   3.6105,
-   2.667188,
-   6.372896
-  ]
- },
- "narration": {
-  "file": "episodes/berlin/narration.wav",
-  "engine": "Qwen3-TTS (ryan)",
-  "segments": [
-   {
-    "startFrame": 15,
-    "text": "Only have one day in Berlin? Follow this route."
-   },
-   {
-    "startFrame": 130,
-    "text": "We start at Berlin's main railway station."
-   },
-   {
-    "startFrame": 221,
-    "text": "Stop 1: Reichstag Building."
-   },
-   {
-    "startFrame": 309,
-    "text": "Germany's parliament has met here since 1999."
-   },
-   {
-    "startFrame": 435,
-    "text": "Stop 2: Brandenburg Gate."
-   },
-   {
-    "startFrame": 514,
-    "text": "A Prussian king had this gate built in 1789."
-   },
-   {
-    "startFrame": 638,
-    "text": "Stop 3: Gendarmenmarkt."
-   },
-   {
-    "startFrame": 717,
-    "text": "This square was laid out in 1688 and rebuilt after the war."
-   },
-   {
-    "startFrame": 888,
-    "text": "Stop 4: St. Hedwig's Cathedral."
-   },
-   {
-    "startFrame": 977,
-    "text": "Frederick the Second commissioned this domed cathedral."
-   },
-   {
-    "startFrame": 1093,
-    "text": "Stop 5: Museum Island."
-   },
-   {
-    "startFrame": 1172,
-    "text": "Five museums share one island in the River Spree."
-   },
-   {
-    "startFrame": 1305,
-    "text": "Stop 6: Berlin Cathedral."
-   },
-   {
-    "startFrame": 1384,
-    "text": "This is the largest Protestant church in Germany."
-   },
-   {
-    "startFrame": 1510,
-    "text": "Stop 7: Red Town Hall."
-   },
-   {
-    "startFrame": 1589,
-    "text": "It is named after its red brick front."
-   },
-   {
-    "startFrame": 1690,
-    "text": "Stop 8: Berlin TV Tower."
-   },
-   {
-    "startFrame": 1773,
-    "text": "At 368 metres, it is the tallest structure in Germany."
-   },
-   {
-    "startFrame": 1985,
-    "text": "Here is the complete route."
-   },
-   {
-    "startFrame": 2063,
-    "text": "8 stops, 5.2 km on foot, 4 h 38 min in total."
-   },
-   {
-    "startFrame": 2284,
-    "text": "Save this itinerary for your next Germany trip."
-   }
-  ]
- }
+ "targetSeconds": 69,
+ "generatedAt": "2026-12-25T08:02:05.286Z"
 }

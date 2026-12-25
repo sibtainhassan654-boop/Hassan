@@ -73,44 +73,8 @@
    }
   },
   {
-   "id": "Q265745",
-   "number": 2,
-   "kind": "sight",
-   "name": "St. Michael's Church",
-   "localName": "St. Michael's Church",
-   "coord": [
-    11.57053,
-    48.13885
-   ],
-   "category": "Jesuit church · 1597",
-   "fact": "A Jesuit church built between 1583 and 1597, at the turn from Renaissance to Baroque.",
-   "factSource": {
-    "label": "Wikipedia (de): St. Michael (München)",
-    "url": "https://de.wikipedia.org/wiki/St._Michael_(M%C3%BCnchen)",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "This Jesuit church was finished in 1597.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q265745",
-   "photo": {
-    "file": "episodes/muenchen/photos/02.jpg",
-    "title": "File:München Neuhauser Straße 6 Jesuitenkirche St. Michael BW 2017-03-13 17-12-30.jpg",
-    "artist": "Berthold Werner",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Neuhauser_Stra%C3%9Fe_6_Jesuitenkirche_St._Michael_BW_2017-03-13_17-12-30.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 2166
-   }
-  },
-  {
    "id": "Q167193",
-   "number": 3,
+   "number": 2,
    "kind": "sight",
    "name": "Frauenkirche",
    "localName": "Frauenkirche",
@@ -133,7 +97,7 @@
    "photoSpot": false,
    "wikidata": "Q167193",
    "photo": {
-    "file": "episodes/muenchen/photos/03.jpg",
+    "file": "episodes/muenchen/photos/02.jpg",
     "title": "File:Frauenkirche Munich - View from Peterskirche Tower.jpg",
     "artist": "Diliff",
     "license": "CC BY 2.5",
@@ -146,7 +110,7 @@
   },
   {
    "id": "Q152979",
-   "number": 4,
+   "number": 3,
    "kind": "sight",
    "name": "New Town Hall",
    "localName": "New Town Hall",
@@ -169,7 +133,7 @@
    "photoSpot": true,
    "wikidata": "Q152979",
    "photo": {
-    "file": "episodes/muenchen/photos/04.jpg",
+    "file": "episodes/muenchen/photos/03.jpg",
     "title": "File:Neues Rathaus München 2018 (cropped).jpg",
     "artist": "Steffen Flor",
     "license": "CC BY-SA 4.0",
@@ -182,7 +146,7 @@
   },
   {
    "id": "Q707645",
-   "number": 5,
+   "number": 4,
    "kind": "sight",
    "name": "St. Peter's Church",
    "localName": "St. Peter's Church",
@@ -197,7 +161,7 @@
     "url": "https://de.wikipedia.org/wiki/St._Peter_(M%C3%BCnchen)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Locals call its 91 metre tower Old Peter.",
+   "spokenFact": "This is the oldest parish church in Munich.",
    "visitMinutes": 15,
    "entry": {
     "status": "unknown"
@@ -205,7 +169,7 @@
    "photoSpot": false,
    "wikidata": "Q707645",
    "photo": {
-    "file": "episodes/muenchen/photos/05.jpg",
+    "file": "episodes/muenchen/photos/04.jpg",
     "title": "File:Munich - The Alter Peter tower - 7411.jpg",
     "artist": "Jorge Royan",
     "license": "CC BY-SA 3.0",
@@ -213,12 +177,13 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_-_The_Alter_Peter_tower_-_7411.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1937
+    "height": 1937,
+    "focusY": 5
    }
   },
   {
    "id": "Q686629",
-   "number": 6,
+   "number": 5,
    "kind": "sight",
    "name": "Viktualienmarkt",
    "localName": "Viktualienmarkt",
@@ -241,7 +206,7 @@
    "photoSpot": false,
    "wikidata": "Q686629",
    "photo": {
-    "file": "episodes/muenchen/photos/06.jpg",
+    "file": "episodes/muenchen/photos/05.jpg",
     "title": "File:Viktualienmarkt 2016.jpg",
     "artist": "Wikiolo",
     "license": "CC BY-SA 3.0",
@@ -254,7 +219,7 @@
   },
   {
    "id": "Q152971",
-   "number": 7,
+   "number": 6,
    "kind": "sight",
    "name": "Hofbräuhaus",
    "localName": "Hofbräuhaus",
@@ -277,7 +242,7 @@
    "photoSpot": false,
    "wikidata": "Q152971",
    "photo": {
-    "file": "episodes/muenchen/photos/07.jpg",
+    "file": "episodes/muenchen/photos/06.jpg",
     "title": "File:Hofbrauhaus.JPG",
     "artist": "Kiban",
     "license": "Public domain",
@@ -289,7 +254,7 @@
   },
   {
    "id": "Q686548",
-   "number": 8,
+   "number": 7,
    "kind": "sight",
    "name": "Munich Residence",
    "localName": "Munich Residence",
@@ -312,7 +277,7 @@
    "photoSpot": true,
    "wikidata": "Q686548",
    "photo": {
-    "file": "episodes/muenchen/photos/08.jpg",
+    "file": "episodes/muenchen/photos/07.jpg",
     "title": "File:Aerial image of Munich Residenz.jpg",
     "artist": "Carsten Steger",
     "license": "CC BY-SA 4.0",
@@ -663,81 +628,40 @@
      48.138458
     ],
     [
-     11.57056,
-     48.138512
+     11.571557,
+     48.138148
     ],
     [
-     11.570463,
-     48.138532
+     11.571653,
+     48.138255
     ],
     [
-     11.57061,
-     48.138821
+     11.571864,
+     48.138495
     ],
     [
-     11.57053,
-     48.13885
-    ]
-   ],
-   "distanceM": 350.7,
-   "durationS": 252.5,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 2,
-   "to": 3,
-   "coords": [
-    [
-     11.57053,
-     48.13885
+     11.572088,
+     48.138665
     ],
     [
-     11.57061,
-     48.138821
+     11.572189,
+     48.138714
     ],
     [
-     11.570708,
-     48.138805
+     11.572494,
+     48.138847
     ],
     [
-     11.570921,
-     48.139182
+     11.572857,
+     48.138924
     ],
     [
-     11.571139,
-     48.139568
+     11.572948,
+     48.138943
     ],
     [
-     11.571213,
-     48.139617
-    ],
-    [
-     11.571844,
-     48.139425
-    ],
-    [
-     11.572358,
-     48.139268
-    ],
-    [
-     11.572412,
-     48.139253
-    ],
-    [
-     11.572921,
-     48.139107
-    ],
-    [
-     11.573032,
-     48.139075
-    ],
-    [
-     11.573347,
-     48.139008
-    ],
-    [
-     11.573341,
-     48.138963
+     11.572872,
+     48.138813
     ],
     [
      11.573307,
@@ -756,13 +680,13 @@
      48.13861
     ]
    ],
-   "distanceM": 341.3,
-   "durationS": 245.7,
+   "distanceM": 617.7,
+   "durationS": 444.7,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 3,
-   "to": 4,
+   "from": 2,
+   "to": 3,
    "coords": [
     [
      11.57389,
@@ -842,8 +766,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 4,
-   "to": 5,
+   "from": 3,
+   "to": 4,
    "coords": [
     [
      11.57583,
@@ -911,8 +835,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 5,
-   "to": 6,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      11.57593,
@@ -960,8 +884,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 6,
-   "to": 7,
+   "from": 5,
+   "to": 6,
    "coords": [
     [
      11.57611,
@@ -1117,8 +1041,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 7,
-   "to": 8,
+   "from": 6,
+   "to": 7,
    "coords": [
     [
      11.58016,
@@ -1291,23 +1215,23 @@
   }
  ],
  "totals": {
-  "stops": 8,
-  "distanceM": 3285.0999999999995,
+  "stops": 7,
+  "distanceM": 3210.8,
   "walkMinutes": 39,
-  "visitMinutes": 160,
-  "tripMinutes": 259,
+  "visitMinutes": 145,
+  "tripMinutes": 244,
   "entryFeesEur": 0,
-  "unverifiedFees": 8,
+  "unverifiedFees": 7,
   "foodEstimateEur": [
    20,
    35
   ]
  },
  "strings": {
-  "hook": "Only have one day in Munich? Follow this route.",
+  "hook": "In Munich, Germany, locals call this church tower Old Peter.",
   "title": "Walking Route",
   "subtitle": "",
-  "cta": "Save this itinerary for your next Germany trip.",
+  "cta": "Beer hall or food market: where would you sit down first?",
   "start": "Start",
   "stop": "Stop",
   "walked": "Walked",
@@ -1326,130 +1250,14 @@
   "routeOverview": "The complete route",
   "day": "Day",
   "feesNote": "Only verified entry fees.",
-  "foodNote": "Food: rough estimate."
+  "foodNote": "Food: rough estimate.",
+  "overview": "One gate, one market, one beer hall, one palace."
  },
  "attribution": {
   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
   "routing": "Routes: openrouteservice",
   "photos": "Photos: Wikimedia Commons"
  },
- "targetSeconds": 75,
- "generatedAt": "2026-12-24T12:56:03.056Z",
- "speech": {
-  "hook": 3.445438,
-  "start": 2.529583,
-  "overview": 1.941042,
-  "stats": 6.488021,
-  "cta": 2.825208,
-  "heads": [
-   1.859875,
-   2.343396,
-   2.255708,
-   1.964438,
-   2.426417,
-   1.933042,
-   2.152896,
-   2.151167
-  ],
-  "facts": [
-   3.885542,
-   3.341,
-   3.703542,
-   6.947021,
-   3.455021,
-   3.375646,
-   3.264583,
-   3.845438
-  ]
- },
- "narration": {
-  "file": "episodes/muenchen/narration.wav",
-  "engine": "Qwen3-TTS (ryan)",
-  "segments": [
-   {
-    "startFrame": 15,
-    "text": "Only have one day in Munich? Follow this route."
-   },
-   {
-    "startFrame": 129,
-    "text": "We start at Munich's main railway station."
-   },
-   {
-    "startFrame": 222,
-    "text": "Stop 1: Karlstor."
-   },
-   {
-    "startFrame": 301,
-    "text": "This gate has guarded the old town since around 1300."
-   },
-   {
-    "startFrame": 435,
-    "text": "Stop 2: St. Michael's Church."
-   },
-   {
-    "startFrame": 514,
-    "text": "This Jesuit church was finished in 1597."
-   },
-   {
-    "startFrame": 631,
-    "text": "Stop 3: Frauenkirche."
-   },
-   {
-    "startFrame": 711,
-    "text": "Munich's landmark cathedral was begun in 1468."
-   },
-   {
-    "startFrame": 839,
-    "text": "Stop 4: New Town Hall."
-   },
-   {
-    "startFrame": 919,
-    "text": "It looks medieval, but it was only finished in 1905."
-   },
-   {
-    "startFrame": 1145,
-    "text": "Stop 5: St. Peter's Church."
-   },
-   {
-    "startFrame": 1227,
-    "text": "Locals call its 91 metre tower Old Peter."
-   },
-   {
-    "startFrame": 1348,
-    "text": "Stop 6: Viktualienmarkt."
-   },
-   {
-    "startFrame": 1427,
-    "text": "This food market has been running since 1807."
-   },
-   {
-    "startFrame": 1546,
-    "text": "Stop 7: Hofbräuhaus."
-   },
-   {
-    "startFrame": 1625,
-    "text": "This beer hall once belonged to Bavaria's rulers."
-   },
-   {
-    "startFrame": 1740,
-    "text": "Stop 8: Munich Residence."
-   },
-   {
-    "startFrame": 1819,
-    "text": "Bavaria's rulers lived here for four hundred years."
-   },
-   {
-    "startFrame": 1955,
-    "text": "Here is the complete route."
-   },
-   {
-    "startFrame": 2033,
-    "text": "8 stops, 3.3 km on foot, 4 h 19 min in total."
-   },
-   {
-    "startFrame": 2248,
-    "text": "Save this itinerary for your next Germany trip."
-   }
-  ]
- }
+ "targetSeconds": 69,
+ "generatedAt": "2026-12-25T07:45:21.647Z"
 }
