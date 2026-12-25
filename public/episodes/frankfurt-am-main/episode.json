@@ -53,7 +53,7 @@
     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "Bombed in 1944, it stood as a ruin for decades.",
+   "spokenFact": "Rebuilding only ended in 1981.",
    "visitMinutes": 15,
    "entry": {
     "status": "unknown"
@@ -105,48 +105,13 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Nextower.20130514.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1901
-   }
-  },
-  {
-   "id": "Q195116",
-   "number": 3,
-   "kind": "sight",
-   "name": "Hauptwache",
-   "localName": "Hauptwache",
-   "coord": [
-    8.67877,
-    50.11346
-   ],
-   "category": "Baroque guardhouse · 1730",
-   "fact": "A Baroque guardhouse built in 1729–30. It was taken down for the underground station and reopened in 1968.",
-   "factSource": {
-    "label": "Wikipedia (de): Hauptwache (Frankfurt am Main)",
-    "url": "https://de.wikipedia.org/wiki/Hauptwache_(Frankfurt_am_Main)",
-    "retrieved": "2026-12-24"
-   },
-   "spokenFact": "This old guardhouse was taken down for the underground, then rebuilt.",
-   "visitMinutes": 15,
-   "entry": {
-    "status": "unknown"
-   },
-   "photoSpot": false,
-   "wikidata": "Q195116",
-   "photo": {
-    "file": "episodes/frankfurt-am-main/photos/03.jpg",
-    "title": "File:Hauptwache Wachgebaeude Cafe diagonal.jpg",
-    "artist": "EvaK",
-    "license": "GFDL 1.2",
-    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hauptwache_Wachgebaeude_Cafe_diagonal.jpg",
-    "attributionRequired": true,
-    "width": 1280,
-    "height": 854
+    "height": 1901,
+    "focusY": 77
    }
   },
   {
    "id": "Q896039",
-   "number": 4,
+   "number": 3,
    "kind": "sight",
    "name": "Goethe House",
    "localName": "Goethe House",
@@ -169,7 +134,7 @@
    "photoSpot": false,
    "wikidata": "Q896039",
    "photo": {
-    "file": "episodes/frankfurt-am-main/photos/04.jpg",
+    "file": "episodes/frankfurt-am-main/photos/03.jpg",
     "title": "File:Frankfurt Am Main-Goethe-Haus-Ansicht am Grossen Hirschgraben.jpg",
     "artist": "Mylius",
     "license": "CC BY-SA 3.0",
@@ -177,12 +142,13 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 1920
+    "height": 1920,
+    "focusY": 8
    }
   },
   {
    "id": "Q198106",
-   "number": 5,
+   "number": 4,
    "kind": "sight",
    "name": "St. Paul's Church",
    "localName": "St. Paul's Church",
@@ -205,7 +171,7 @@
    "photoSpot": false,
    "wikidata": "Q198106",
    "photo": {
-    "file": "episodes/frankfurt-am-main/photos/05.jpg",
+    "file": "episodes/frankfurt-am-main/photos/04.jpg",
     "title": "File:Frankfurter-Paulskirche-vor-Dom-Roemer-Areal-2018-Ffm-10054.jpg",
     "artist": "Simsalabimbam",
     "license": "CC BY-SA 4.0",
@@ -218,7 +184,7 @@
   },
   {
    "id": "Q195146",
-   "number": 6,
+   "number": 5,
    "kind": "sight",
    "name": "Römer",
    "localName": "Römer",
@@ -241,20 +207,20 @@
    "photoSpot": true,
    "wikidata": "Q195146",
    "photo": {
-    "file": "episodes/frankfurt-am-main/photos/06.jpg",
-    "title": "File:Frankfurt Am Main-Roemerberg 19-27 von Suedosten-20110307.jpg",
-    "artist": "Mylius",
-    "license": "GFDL 1.2",
-    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+    "file": "episodes/frankfurt-am-main/photos/05.jpg",
+    "title": "File:Frankfurter Römer.jpg",
+    "artist": "Thomas Wolf (Der Wolf im Wald)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurter_R%C3%B6mer.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 853
+    "height": 943
    }
   },
   {
    "id": "Q57341",
-   "number": 7,
+   "number": 6,
    "kind": "sight",
    "name": "Frankfurt Cathedral",
    "localName": "Frankfurt Cathedral",
@@ -277,20 +243,20 @@
    "photoSpot": false,
    "wikidata": "Q57341",
    "photo": {
-    "file": "episodes/frankfurt-am-main/photos/07.jpg",
-    "title": "File:Frankfurt Am Main-St Bartholomaeus-Ansicht vom Nextower-20110812.jpg",
-    "artist": "Mylius",
-    "license": "GFDL 1.2",
-    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-St_Bartholomaeus-Ansicht_vom_Nextower-20110812.jpg",
-    "attributionRequired": true,
+    "file": "episodes/frankfurt-am-main/photos/06.jpg",
+    "title": "File:2015.01.11.150935 Turm Kaiserdom St. Bartholomäus Frankfurt Main.jpg",
+    "artist": "Hermann Luyken",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015.01.11.150935_Turm_Kaiserdom_St._Bartholom%C3%A4us_Frankfurt_Main.jpg",
+    "attributionRequired": false,
     "width": 1280,
     "height": 853
    }
   },
   {
    "id": "Q1313525",
-   "number": 8,
+   "number": 7,
    "kind": "sight",
    "name": "Iron Footbridge",
    "localName": "Iron Footbridge",
@@ -313,15 +279,15 @@
    "photoSpot": true,
    "wikidata": "Q1313525",
    "photo": {
-    "file": "episodes/frankfurt-am-main/photos/08.jpg",
-    "title": "File:Frankfurt Am Main-Eiserner Steg-Ansicht vom Domturm-20101024.jpg",
-    "artist": "Mylius",
-    "license": "GFDL 1.2",
-    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Eiserner_Steg-Ansicht_vom_Domturm-20101024.jpg",
+    "file": "episodes/frankfurt-am-main/photos/07.jpg",
+    "title": "File:Frankfurt-Eiserner Steg-04-2016-gje.jpg",
+    "artist": "Gerd Eichmann",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt-Eiserner_Steg-04-2016-gje.jpg",
     "attributionRequired": true,
     "width": 1280,
-    "height": 720
+    "height": 853
    }
   }
  ],
@@ -997,145 +963,88 @@
      50.11438
     ],
     [
-     8.679283,
-     50.114355
+     8.679362,
+     50.114111
     ],
     [
-     8.679281,
-     50.114341
+     8.679333,
+     50.114023
     ],
     [
-     8.679268,
-     50.114319
+     8.679302,
+     50.113925
     ],
     [
-     8.679254,
-     50.114213
-    ],
-    [
-     8.679262,
-     50.114177
-    ],
-    [
-     8.679246,
-     50.114092
-    ],
-    [
-     8.67924,
-     50.11405
-    ],
-    [
-     8.679226,
-     50.113956
-    ],
-    [
-     8.679219,
-     50.113895
-    ],
-    [
-     8.679212,
-     50.113839
-    ],
-    [
-     8.679113,
+     8.679235,
      50.113726
     ],
     [
-     8.679128,
-     50.113757
+     8.679165,
+     50.113565
     ],
     [
-     8.679103,
-     50.113756
+     8.678982,
+     50.113226
     ],
     [
-     8.67897,
-     50.113472
+     8.679126,
+     50.113083
     ],
     [
-     8.678933,
-     50.113416
+     8.679111,
+     50.113078
     ],
     [
-     8.67877,
-     50.11346
-    ]
-   ],
-   "distanceM": 413.7,
-   "durationS": 297.8,
-   "provider": "openrouteservice (foot-walking)"
-  },
-  {
-   "from": 3,
-   "to": 4,
-   "coords": [
-    [
-     8.67877,
-     50.11346
+     8.679075,
+     50.113064
     ],
     [
-     8.678933,
-     50.113416
+     8.679037,
+     50.11305
     ],
     [
-     8.67885,
-     50.113288
+     8.678977,
+     50.113046
     ],
     [
-     8.678797,
-     50.113225
+     8.679028,
+     50.11302
     ],
     [
-     8.678759,
-     50.113149
+     8.679426,
+     50.112539
     ],
     [
-     8.678838,
-     50.113112
+     8.679429,
+     50.112507
     ],
     [
-     8.678907,
-     50.11308
+     8.679416,
+     50.112485
     ],
     [
-     8.678944,
-     50.113062
+     8.679306,
+     50.11244
     ],
     [
-     8.678885,
-     50.113029
+     8.679334,
+     50.112391
     ],
     [
-     8.678738,
-     50.112943
+     8.678638,
+     50.112128
     ],
     [
-     8.678716,
-     50.112931
+     8.67839,
+     50.111976
     ],
     [
-     8.678706,
-     50.112925
+     8.678075,
+     50.111747
     ],
     [
-     8.678622,
-     50.112984
-    ],
-    [
-     8.677358,
-     50.112219
-    ],
-    [
-     8.677065,
-     50.112003
-    ],
-    [
-     8.677176,
-     50.111943
-    ],
-    [
-     8.677806,
-     50.111615
+     8.677941,
+     50.111658
     ],
     [
      8.677882,
@@ -1158,13 +1067,13 @@
      50.11111
     ]
    ],
-   "distanceM": 374.8,
-   "durationS": 269.8,
+   "distanceM": 739.3,
+   "durationS": 532.3,
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 4,
-   "to": 5,
+   "from": 3,
+   "to": 4,
    "coords": [
     [
      8.6775,
@@ -1280,8 +1189,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 5,
-   "to": 6,
+   "from": 4,
+   "to": 5,
    "coords": [
     [
      8.68086,
@@ -1377,8 +1286,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 6,
-   "to": 7,
+   "from": 5,
+   "to": 6,
    "coords": [
     [
      8.68167,
@@ -1490,8 +1399,8 @@
    "provider": "openrouteservice (foot-walking)"
   },
   {
-   "from": 7,
-   "to": 8,
+   "from": 6,
+   "to": 7,
    "coords": [
     [
      8.685,
@@ -1680,23 +1589,23 @@
   }
  ],
  "totals": {
-  "stops": 8,
-  "distanceM": 4407.7,
-  "walkMinutes": 53,
-  "visitMinutes": 160,
-  "tripMinutes": 273,
+  "stops": 7,
+  "distanceM": 4358.5,
+  "walkMinutes": 52,
+  "visitMinutes": 145,
+  "tripMinutes": 257,
   "entryFeesEur": 0,
-  "unverifiedFees": 8,
+  "unverifiedFees": 7,
   "foodEstimateEur": [
    20,
    35
   ]
  },
  "strings": {
-  "hook": "Only have one day in Frankfurt am Main? Follow this route.",
+  "hook": "Bombed in 1944, this opera house in Frankfurt, Germany, stood as a ruin for decades.",
   "title": "Walking Route",
   "subtitle": "",
-  "cta": "Save this itinerary for your next Germany trip.",
+  "cta": "Would you spend a layover here, or stay at the airport?",
   "start": "Start",
   "stop": "Stop",
   "walked": "Walked",
@@ -1715,130 +1624,14 @@
   "routeOverview": "The complete route",
   "day": "Day",
   "feesNote": "Only verified entry fees.",
-  "foodNote": "Food: rough estimate."
+  "foodNote": "Food: rough estimate.",
+  "overview": "An emperors' church, a poet's house and a parliament."
  },
  "attribution": {
   "map": "© OpenStreetMap contributors · OpenMapTiles · OpenFreeMap",
   "routing": "Routes: openrouteservice",
   "photos": "Photos: Wikimedia Commons"
  },
- "targetSeconds": 75,
- "generatedAt": "2026-12-24T10:47:04.686Z",
- "speech": {
-  "hook": 4.102833,
-  "start": 3.624021,
-  "overview": 1.941042,
-  "stats": 6.971979,
-  "cta": 2.825208,
-  "heads": [
-   2.809729,
-   2.821583,
-   2.679,
-   1.860125,
-   2.507938,
-   1.541729,
-   2.804208,
-   2.554896
-  ],
-  "facts": [
-   4.403688,
-   3.097688,
-   4.10825,
-   3.467042,
-   3.149292,
-   3.057708,
-   2.764438,
-   3.091417
-  ]
- },
- "narration": {
-  "file": "episodes/frankfurt-am-main/narration.wav",
-  "engine": "Qwen3-TTS (ryan)",
-  "segments": [
-   {
-    "startFrame": 15,
-    "text": "Only have one day in Frankfurt am Main? Follow this route."
-   },
-   {
-    "startFrame": 149,
-    "text": "We start at Frankfurt am Main's main railway station."
-   },
-   {
-    "startFrame": 275,
-    "text": "Stop 1: Old Opera House."
-   },
-   {
-    "startFrame": 368,
-    "text": "Bombed in 1944, it stood as a ruin for decades."
-   },
-   {
-    "startFrame": 518,
-    "text": "Stop 2: Eschenheim Tower."
-   },
-   {
-    "startFrame": 612,
-    "text": "This medieval gate tower is almost entirely original."
-   },
-   {
-    "startFrame": 721,
-    "text": "Stop 3: Hauptwache."
-   },
-   {
-    "startFrame": 811,
-    "text": "This old guardhouse was taken down for the underground, then rebuilt."
-   },
-   {
-    "startFrame": 952,
-    "text": "Stop 4: Goethe House."
-   },
-   {
-    "startFrame": 1031,
-    "text": "The Goethe family lived here until 1795."
-   },
-   {
-    "startFrame": 1153,
-    "text": "Stop 5: St. Paul's Church."
-   },
-   {
-    "startFrame": 1237,
-    "text": "Germany's first freely elected parliament met here."
-   },
-   {
-    "startFrame": 1348,
-    "text": "Stop 6: Römer."
-   },
-   {
-    "startFrame": 1428,
-    "text": "This has been the town hall since the 15th century."
-   },
-   {
-    "startFrame": 1537,
-    "text": "Stop 7: Frankfurt Cathedral."
-   },
-   {
-    "startFrame": 1630,
-    "text": "Holy Roman emperors were crowned here."
-   },
-   {
-    "startFrame": 1731,
-    "text": "Stop 8: Iron Footbridge."
-   },
-   {
-    "startFrame": 1817,
-    "text": "People have crossed the Main here on foot since 1868."
-   },
-   {
-    "startFrame": 1930,
-    "text": "Here is the complete route."
-   },
-   {
-    "startFrame": 2008,
-    "text": "8 stops, 4.4 km on foot, 4 h 33 min in total."
-   },
-   {
-    "startFrame": 2237,
-    "text": "Save this itinerary for your next Germany trip."
-   }
-  ]
- }
+ "targetSeconds": 69,
+ "generatedAt": "2026-12-25T07:42:50.888Z"
 }

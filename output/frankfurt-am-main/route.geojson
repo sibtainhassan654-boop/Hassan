@@ -602,9 +602,9 @@
    "properties": {
     "leg": 3,
     "from": "Eschenheim Tower",
-    "to": "Hauptwache",
-    "distance_m": 414,
-    "duration_s": 298,
+    "to": "Goethe House",
+    "distance_m": 739,
+    "duration_s": 532,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -695,152 +695,88 @@
       50.11438
      ],
      [
-      8.679283,
-      50.114355
+      8.679362,
+      50.114111
      ],
      [
-      8.679281,
-      50.114341
+      8.679333,
+      50.114023
      ],
      [
-      8.679268,
-      50.114319
+      8.679302,
+      50.113925
      ],
      [
-      8.679254,
-      50.114213
-     ],
-     [
-      8.679262,
-      50.114177
-     ],
-     [
-      8.679246,
-      50.114092
-     ],
-     [
-      8.67924,
-      50.11405
-     ],
-     [
-      8.679226,
-      50.113956
-     ],
-     [
-      8.679219,
-      50.113895
-     ],
-     [
-      8.679212,
-      50.113839
-     ],
-     [
-      8.679113,
+      8.679235,
       50.113726
      ],
      [
-      8.679128,
-      50.113757
+      8.679165,
+      50.113565
      ],
      [
-      8.679103,
-      50.113756
+      8.678982,
+      50.113226
      ],
      [
-      8.67897,
-      50.113472
+      8.679126,
+      50.113083
      ],
      [
-      8.678933,
-      50.113416
+      8.679111,
+      50.113078
      ],
      [
-      8.67877,
-      50.11346
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 4,
-    "from": "Hauptwache",
-    "to": "Goethe House",
-    "distance_m": 375,
-    "duration_s": 270,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      8.67877,
-      50.11346
+      8.679075,
+      50.113064
      ],
      [
-      8.678933,
-      50.113416
+      8.679037,
+      50.11305
      ],
      [
-      8.67885,
-      50.113288
+      8.678977,
+      50.113046
      ],
      [
-      8.678797,
-      50.113225
+      8.679028,
+      50.11302
      ],
      [
-      8.678759,
-      50.113149
+      8.679426,
+      50.112539
      ],
      [
-      8.678838,
-      50.113112
+      8.679429,
+      50.112507
      ],
      [
-      8.678907,
-      50.11308
+      8.679416,
+      50.112485
      ],
      [
-      8.678944,
-      50.113062
+      8.679306,
+      50.11244
      ],
      [
-      8.678885,
-      50.113029
+      8.679334,
+      50.112391
      ],
      [
-      8.678738,
-      50.112943
+      8.678638,
+      50.112128
      ],
      [
-      8.678716,
-      50.112931
+      8.67839,
+      50.111976
      ],
      [
-      8.678706,
-      50.112925
+      8.678075,
+      50.111747
      ],
      [
-      8.678622,
-      50.112984
-     ],
-     [
-      8.677358,
-      50.112219
-     ],
-     [
-      8.677065,
-      50.112003
-     ],
-     [
-      8.677176,
-      50.111943
-     ],
-     [
-      8.677806,
-      50.111615
+      8.677941,
+      50.111658
      ],
      [
       8.677882,
@@ -868,7 +804,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 5,
+    "leg": 4,
     "from": "Goethe House",
     "to": "St. Paul's Church",
     "distance_m": 302,
@@ -992,7 +928,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 6,
+    "leg": 5,
     "from": "St. Paul's Church",
     "to": "Römer",
     "distance_m": 339,
@@ -1096,7 +1032,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 7,
+    "leg": 6,
     "from": "Römer",
     "to": "Frankfurt Cathedral",
     "distance_m": 300,
@@ -1216,7 +1152,7 @@
   {
    "type": "Feature",
    "properties": {
-    "leg": 8,
+    "leg": 7,
     "from": "Frankfurt Cathedral",
     "to": "Iron Footbridge",
     "distance_m": 517,
@@ -1461,22 +1397,6 @@
    "type": "Feature",
    "properties": {
     "number": 3,
-    "name": "Hauptwache",
-    "kind": "sight",
-    "visit_min": 15
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.67877,
-     50.11346
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 4,
     "name": "Goethe House",
     "kind": "sight",
     "visit_min": 60
@@ -1492,7 +1412,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 5,
+    "number": 4,
     "name": "St. Paul's Church",
     "kind": "sight",
     "visit_min": 15
@@ -1508,7 +1428,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 6,
+    "number": 5,
     "name": "Römer",
     "kind": "sight",
     "visit_min": 10
@@ -1524,7 +1444,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 7,
+    "number": 6,
     "name": "Frankfurt Cathedral",
     "kind": "sight",
     "visit_min": 15
@@ -1540,7 +1460,7 @@
   {
    "type": "Feature",
    "properties": {
-    "number": 8,
+    "number": 7,
     "name": "Iron Footbridge",
     "kind": "sight",
     "visit_min": 15
