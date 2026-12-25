@@ -25,7 +25,7 @@
     "id": "Q704394",
     "number": 0,
     "kind": "start",
-    "name": "Dortmund Hbf",
+    "name": "Dortmund Hauptbahnhof",
     "coord": [
      7.4592831,
      51.5178935
@@ -1055,7 +1055,7 @@
   "displayName": "Dortmund",
   "region": "North Rhine-Westphalia · Germany",
   "station": {
-   "name": "Dortmund Hbf",
+   "name": "Dortmund Hauptbahnhof",
    "coord": [
     7.4592831,
     51.5178935
@@ -1071,7 +1071,7 @@
     "id": "Q704394",
     "number": 0,
     "kind": "start",
-    "name": "Dortmund Hbf",
+    "name": "Dortmund Hauptbahnhof",
     "coord": [
      7.4592831,
      51.5178935

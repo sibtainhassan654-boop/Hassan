@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {isAllowedLicense} from '../pipeline/media/commons';
-import {forMode, stopCount} from '../pipeline/research/itinerary';
+import {forMode, stationName, stopCount} from '../pipeline/research/itinerary';
 import {bestOpenPath} from '../pipeline/route/optimize';
 import {pickFact} from '../pipeline/research/wikidata';
 import {speakable, spokenLines, voicedCues} from '../pipeline/content/content';
@@ -118,4 +118,10 @@ test('a place of remembrance is spoken calmly', () => {
   assert.ok(isSolemn('Stop 3: Holocaust Memorial, 5 minutes on foot.'));
   assert.ok(isSolemn('It remembers the six million Jews murdered under the Nazis.'));
   assert.ok(!isSolemn('Stop 2: Brandenburg Gate, 9 minutes on foot.'));
+});
+
+test('a short station name is spelled out', () => {
+  assert.equal(stationName('Dresden Hbf'), 'Dresden Hauptbahnhof');
+  assert.equal(stationName('Frankfurt (Main) Hbf (tief)'), 'Frankfurt (Main) Hauptbahnhof');
+  assert.equal(stationName('Weiden (Oberpf)'), 'Weiden (Oberpf)');
 });

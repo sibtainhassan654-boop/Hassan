@@ -83,6 +83,9 @@ export interface Research {
   routingProvider: string;
 }
 
+/** "Dresden Hbf (tief)" → "Dresden Hauptbahnhof": the platform level goes, the short form is spelled out for the voice. */
+export const stationName = (n: string) => n.replace(/\s*\((tief|tief gelegen|tiefgleise|hoch|oben|unten)\)$/i, '').replace(/\bHbf\b\.?/, 'Hauptbahnhof');
+
 export const slugify = (s: string) =>
   s
     .toLowerCase()
@@ -201,7 +204,7 @@ export async function researchCity(opts: {
       station = {name: '', coord: centre, usedAsStart: false};
     } else {
       const s = ranked[0];
-      station = {name: s.e.tags.name.replace(/\s*\((tief|tief gelegen|tiefgleise|hoch|oben|unten)\)$/i, ''), coord: s.c, osm: `${s.e.type}/${s.e.id}`, wikidata: s.e.tags.wikidata, usedAsStart: true};
+      station = {name: stationName(s.e.tags.name), coord: s.c, osm: `${s.e.type}/${s.e.id}`, wikidata: s.e.tags.wikidata, usedAsStart: true};
       sources.push({label: `OpenStreetMap: ${s.e.tags.name} station`, url: `https://www.openstreetmap.org/${s.e.type}/${s.e.id}`, retrieved: today()});
     }
   }
