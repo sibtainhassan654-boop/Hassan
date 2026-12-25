@@ -1231,7 +1231,7 @@
   ]
  },
  "strings": {
-  "hook": "Regensburg, Germany, had only this bridge across the Danube for 800 years.",
+  "hook": "Regensburg, Germany, had just one bridge across the Danube for 800 years.",
   "title": "Walking Route",
   "subtitle": "",
   "cta": "What do you think the carved figures at St. James's Church mean?",
@@ -1262,5 +1262,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T00:00:32.892Z"
+ "generatedAt": "2026-12-25T00:00:32.892Z",
+ "speech": {
+  "hook": 5.904833,
+  "start": 2.861229,
+  "overview": 4.4765,
+  "stats": 6.092417,
+  "cta": 3.932875,
+  "heads": [
+   4.177917,
+   4.616146,
+   3.929604,
+   4.005729,
+   3.740042,
+   4.553667,
+   4.622958
+  ],
+  "facts": [
+   4.080083,
+   4.182167,
+   4.409333,
+   3.844438,
+   4.164,
+   3.32775,
+   2.368958
+  ]
+ },
+ "narration": {
+  "file": "episodes/regensburg/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "Regensburg, Germany, had just one bridge across the Danube for 800 years."
+   },
+   {
+    "startFrame": 203,
+    "text": "We start at Regensburg's main railway station."
+   },
+   {
+    "startFrame": 306,
+    "text": "Stop 1: St. Emmeram's Abbey, 11 minutes on foot."
+   },
+   {
+    "startFrame": 440,
+    "text": "This former monastery was founded around the year 739."
+   },
+   {
+    "startFrame": 580,
+    "text": "Stop 2: St. James's Church, 10 minutes on foot."
+   },
+   {
+    "startFrame": 727,
+    "text": "Its 12th-century portal is famous for mysterious carved figures."
+   },
+   {
+    "startFrame": 869,
+    "text": "Stop 3: Neupfarrkirche, 7 minutes on foot."
+   },
+   {
+    "startFrame": 997,
+    "text": "Building began after the Jewish quarter was destroyed in 1519."
+   },
+   {
+    "startFrame": 1147,
+    "text": "Stop 4: Regensburg Cathedral, 3 minutes on foot."
+   },
+   {
+    "startFrame": 1276,
+    "text": "Construction of this Gothic landmark began in 1275."
+   },
+   {
+    "startFrame": 1408,
+    "text": "Stop 5: Porta Praetoria, 4 minutes on foot."
+   },
+   {
+    "startFrame": 1530,
+    "text": "A Roman gate, rediscovered when a brewery was demolished."
+   },
+   {
+    "startFrame": 1672,
+    "text": "Stop 6: Old Town Hall, 4 minutes on foot."
+   },
+   {
+    "startFrame": 1818,
+    "text": "Envoys of the Holy Roman Empire once met here."
+   },
+   {
+    "startFrame": 1935,
+    "text": "Stop 7: Stone Bridge, 5 minutes on foot."
+   },
+   {
+    "startFrame": 2083,
+    "text": "It was built in the 12th century."
+   },
+   {
+    "startFrame": 2187,
+    "text": "A Roman gate, a medieval bridge and an abbey turned palace."
+   },
+   {
+    "startFrame": 2341,
+    "text": "7 stops, 3.7 km on foot, 2 h 55 min in total."
+   },
+   {
+    "startFrame": 2544,
+    "text": "What do you think the carved figures at St. James's Church mean?"
+   }
+  ]
+ }
 }

@@ -7,81 +7,81 @@ This church clock in Nuremberg, Germany, is from 1509, and it still works.
 We start at Nürnberg Hauptbahnhof station.
 
 3
-00:00:06,200 --> 00:00:11,254
+00:00:06,200 --> 00:00:11,346
 Stop 1: St. Lawrence, 11 minutes on foot. The church was badly damaged during the
 
 4
-00:00:11,254 --> 00:00:13,500
+00:00:11,346 --> 00:00:13,633
 Second World War and later restored.
 
 5
-00:00:14,000 --> 00:00:17,625
-Stop 2: Frauenkirche, 5 minutes on foot. Built 1352–1362 at the behest of Emperor
+00:00:14,133 --> 00:00:17,068
+Stop 2: Holy Spirit Hospital, 5 minutes on foot. Founded in 1339 for the sick and
 
 6
-00:00:17,625 --> 00:00:20,533
-Charles IV. Its 'Männleinlaufen' clock of 1509 still works today.
-
-7
-00:00:21,033 --> 00:00:24,441
-Stop 3: Beautiful Fountain, 1 minute on foot. About 19 metres high and shaped like
-
-8
-00:00:24,441 --> 00:00:27,100
-the spire of a Gothic church. The original was finished in 1396.
-
-9
-00:00:27,600 --> 00:00:30,813
-Stop 4: St. Sebaldus, 3 minutes on foot. Along with Frauenkirche and St. Lorenz, it
-
-10
-00:00:30,813 --> 00:00:33,833
-is one of the most important churches of the city, and also one of the oldest.
-
-11
-00:00:34,333 --> 00:00:37,367
-Stop 5: Albrecht Dürer's House, 4 minutes on foot. This half-timbered house was the
-
-12
-00:00:37,367 --> 00:00:40,255
-home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his
-
-13
-00:00:40,255 --> 00:00:40,767
-death in 1528.
-
-14
-00:00:41,267 --> 00:00:44,469
-Stop 6: Nuremberg Castle, 5 minutes on foot. The castle, together with the city
-
-15
-00:00:44,469 --> 00:00:47,833
-walls, is considered to be one of Europe's most formidable medieval fortifications.
-
-16
-00:00:48,333 --> 00:00:51,599
-Stop 7: Holy Spirit Hospital, 12 minutes on foot. Founded in 1339 for the sick and
-
-17
-00:00:51,599 --> 00:00:54,784
+00:00:17,068 --> 00:00:19,967
 the old, and partly built over the river Pegnitz. The imperial regalia were kept
 
-18
-00:00:54,784 --> 00:00:55,700
+7
+00:00:19,967 --> 00:00:20,800
 here from 1424 to 1796.
 
+8
+00:00:21,300 --> 00:00:24,980
+Stop 3: Frauenkirche, 5 minutes on foot. Built 1352–1362 at the behest of Emperor
+
+9
+00:00:24,980 --> 00:00:27,933
+Charles IV. Its 'Männleinlaufen' clock of 1509 still works today.
+
+10
+00:00:28,433 --> 00:00:31,897
+Stop 4: Beautiful Fountain, 1 minute on foot. About 19 metres high and shaped like
+
+11
+00:00:31,897 --> 00:00:34,600
+the spire of a Gothic church. The original was finished in 1396.
+
+12
+00:00:35,100 --> 00:00:38,365
+Stop 5: St. Sebaldus, 3 minutes on foot. Along with Frauenkirche and St. Lorenz, it
+
+13
+00:00:38,365 --> 00:00:41,433
+is one of the most important churches of the city, and also one of the oldest.
+
+14
+00:00:41,933 --> 00:00:45,014
+Stop 6: Albrecht Dürer's House, 4 minutes on foot. This half-timbered house was the
+
+15
+00:00:45,014 --> 00:00:47,947
+home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his
+
+16
+00:00:47,947 --> 00:00:48,467
+death in 1528.
+
+17
+00:00:48,967 --> 00:00:52,218
+Stop 7: Nuremberg Castle, 5 minutes on foot. The castle, together with the city
+
+18
+00:00:52,218 --> 00:00:55,633
+walls, is considered to be one of Europe's most formidable medieval fortifications.
+
 19
-00:00:56,300 --> 00:00:59,000
+00:00:56,233 --> 00:00:58,933
 From the station to the castle, past Dürer's front door.
 
 20
-00:00:59,300 --> 00:01:06,000
-7 stops, 3.4 km on foot, about 40 min of walking and 4 h 40 min in total.
+00:00:59,233 --> 00:01:05,933
+7 stops, 2.8 km on foot, about 33 min of walking and 4 h 33 min in total.
 
 21
-00:01:06,200 --> 00:01:09,216
+00:01:06,133 --> 00:01:09,149
 Next time we go to Weiden, where Catholics and Protestants shared one church until
 
 22
-00:01:09,216 --> 00:01:09,400
+00:01:09,149 --> 00:01:09,333
 1899.

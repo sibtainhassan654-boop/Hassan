@@ -1,91 +1,75 @@
 1
-00:00:00,600 --> 00:00:03,600
-Regensburg, Germany, had only this bridge across the Danube for 800 years.
+00:00:00,500 --> 00:00:06,405
+Regensburg, Germany, had just one bridge across the Danube for 800 years.
 
 2
-00:00:03,720 --> 00:00:06,000
-We start at Regensburg Hauptbahnhof station.
+00:00:06,755 --> 00:00:09,616
+We start at Regensburg's main railway station.
 
 3
-00:00:06,200 --> 00:00:09,410
-Stop 1: St. Emmeram's Abbey, 11 minutes on foot. Founded around 739 as a Benedictine
+00:00:10,183 --> 00:00:14,361
+Stop 1: St. Emmeram's Abbey, 11 minutes on foot.
 
 4
-00:00:09,410 --> 00:00:12,621
-monastery. Its buildings have been the Thurn und Taxis family's main residence since
+00:00:14,667 --> 00:00:18,747
+This former monastery was founded around the year 739.
 
 5
-00:00:12,621 --> 00:00:13,500
-the early 19th century.
+00:00:19,317 --> 00:00:23,933
+Stop 2: St. James's Church, 10 minutes on foot.
 
 6
-00:00:14,000 --> 00:00:17,886
-Stop 2: St. James's Church, 10 minutes on foot. A major Romanesque church, famous
+00:00:24,233 --> 00:00:28,416
+Its 12th-century portal is famous for mysterious carved figures.
 
 7
-00:00:17,886 --> 00:00:21,100
-for the mysterious carved figures of its 12th-century north portal.
+00:00:28,983 --> 00:00:32,913
+Stop 3: Neupfarrkirche, 7 minutes on foot.
 
 8
-00:00:21,600 --> 00:00:24,683
-Stop 3: Neupfarrkirche, 7 minutes on foot. Planned as a Catholic pilgrimage church
+00:00:33,233 --> 00:00:37,643
+Building began after the Jewish quarter was destroyed in 1519.
 
 9
-00:00:24,683 --> 00:00:27,690
-and begun after the destruction of the Jewish quarter in 1519. It later became a
+00:00:38,217 --> 00:00:42,222
+Stop 4: Regensburg Cathedral, 3 minutes on foot.
 
 10
-00:00:27,690 --> 00:00:28,367
-Protestant church.
+00:00:42,533 --> 00:00:46,378
+Construction of this Gothic landmark began in 1275.
 
 11
-00:00:28,867 --> 00:00:31,921
-Stop 4: Regensburg Cathedral, 3 minutes on foot. One of Germany's most important
+00:00:46,950 --> 00:00:50,690
+Stop 5: Porta Praetoria, 4 minutes on foot.
 
 12
-00:00:31,921 --> 00:00:34,785
-Gothic cathedrals. Building began in 1275, and the towers were completed in
+00:00:51,000 --> 00:00:55,164
+A Roman gate, rediscovered when a brewery was demolished.
 
 13
-00:00:34,785 --> 00:00:35,167
-1859–1869.
+00:00:55,717 --> 00:01:00,270
+Stop 6: Old Town Hall, 4 minutes on foot.
 
 14
-00:00:35,667 --> 00:00:38,633
-Stop 5: Porta Praetoria, 4 minutes on foot. Remains of the north gate of a
+00:01:00,600 --> 00:01:03,928
+Envoys of the Holy Roman Empire once met here.
 
 15
-00:00:38,633 --> 00:00:41,559
-2nd-century Roman legionary camp, rediscovered in 1885 when a brewery was
+00:01:04,483 --> 00:01:09,106
+Stop 7: Stone Bridge, 5 minutes on foot.
 
 16
-00:00:41,559 --> 00:00:42,000
-demolished.
+00:01:09,433 --> 00:01:11,802
+It was built in the 12th century.
 
 17
-00:00:42,500 --> 00:00:46,023
-Stop 6: Old Town Hall, 4 minutes on foot. Its Imperial Hall was the meeting place of
-
-18
-00:00:46,023 --> 00:00:48,833
-the envoys to the Perpetual Imperial Diet of the Holy Roman Empire.
-
-19
-00:00:49,333 --> 00:00:52,687
-Stop 7: Stone Bridge, 5 minutes on foot. Built in the 12th century. For more than
-
-20
-00:00:52,687 --> 00:00:55,833
-800 years, until the 1930s, it was the city's only bridge across the Danube.
-
-21
-00:00:56,433 --> 00:00:59,133
+00:01:12,883 --> 00:01:17,360
 A Roman gate, a medieval bridge and an abbey turned palace.
 
-22
-00:00:59,433 --> 00:01:06,133
-7 stops, 3.7 km on foot, about 45 min of walking and 2 h 55 min in total.
+18
+00:01:18,017 --> 00:01:24,109
+7 stops, 3.7 km on foot, 2 h 55 min in total.
 
-23
-00:01:06,333 --> 00:01:09,533
+19
+00:01:24,783 --> 00:01:28,716
 What do you think the carved figures at St. James's Church mean?

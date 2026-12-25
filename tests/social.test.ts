@@ -4,6 +4,7 @@ import {test} from 'node:test';
 import type {EpisodeData} from '../src/types';
 import {checkLayout, checkNumbers, checkPackage, checkSpoken, checkVideoLength, similarity} from '../pipeline/social/checks';
 import {applySpoken, finalRenderProblem} from '../pipeline/social/spoken';
+import {photosOnDisk} from '../pipeline/media/commons';
 import {matchClips} from '../pipeline/media/clips';
 import {episodeIdOf} from '../pipeline/lib/episode';
 import {draftCopy} from '../pipeline/social/draft';
@@ -132,4 +133,12 @@ test('a video without the current safe area is blocked', () => {
 test('a published episode is never rendered again', () => {
   assert.match(publishedProblem('bamberg')!, /already published/);
   assert.equal(publishedProblem('regensburg'), null);
+});
+
+test('photos already on disk are reused, but never with a licence we do not accept', () => {
+  const file = 'episodes/bamberg/photos/01.jpg';
+  const stop = (license: string) => ({photo: {file, title: 'File:Some_house.jpg', license} as never});
+  assert.ok(photosOnDisk('public', [stop('CC BY-SA 4.0')]).has('File:Some house.jpg'));
+  assert.equal(photosOnDisk('public', [stop('GFDL')]).size, 0);
+  assert.equal(photosOnDisk('nowhere', [stop('CC0')]).size, 0);
 });

@@ -2,8 +2,8 @@
 // Only free licences that allow commercial reuse are accepted:
 // Public domain / CC0 / CC BY / CC BY-SA (any version). NC/ND/fair use = rejected.
 // GFDL-only is rejected too: it asks for the full licence text with every copy, which a short video cannot carry.
-import {mkdirSync, writeFileSync} from 'node:fs';
-import {dirname} from 'node:path';
+import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {dirname, join} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fetchBuffer, fetchJson, qs} from '../lib/http';
 import type {PhotoCredit} from '../../src/types';
@@ -188,6 +188,17 @@ export async function choosePhoto(opts: {
     if (r) return r;
   }
   return tryList(await filesNear(opts.coord), true);
+}
+
+/** Photos the episode already has on disk, by Commons title: a new route must not download them again. */
+export function photosOnDisk(publicDir: string, stops: {photo?: PhotoCredit}[]): Map<string, {bytes: Buffer; credit: PhotoCredit}> {
+  const out = new Map<string, {bytes: Buffer; credit: PhotoCredit}>();
+  for (const {photo} of stops) {
+    if (!photo || !isAllowedLicense(photo.license)) continue;
+    const file = join(publicDir, photo.file);
+    if (existsSync(file)) out.set(photo.title.replace(/_/g, ' '), {bytes: readFileSync(file), credit: photo});
+  }
+  return out;
 }
 
 /** Tall photos lose their top and bottom on the card, so keep the upper part: spires and roofs matter most. */

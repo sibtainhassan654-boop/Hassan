@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Regensburg on a dark map, starting at the railway station, with real photos of Alte Kapelle, Regensburg Cathedral, Porta Praetoria and 5 more stops.
+Reel. Alt text: walking route through Regensburg on a dark map, starting at the railway station, with real photos of St. Emmeram's Abbey, St. James's Church, Neupfarrkirche and 4 more stops.
 
 ## Hashtags
 

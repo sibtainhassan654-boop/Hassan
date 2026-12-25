@@ -4,15 +4,15 @@
 
 ## On-screen hook (first 3 seconds)
 
-Regensburg on foot: 8 stops, 3.9 km.
+Regensburg on foot: 7 stops, 3.7 km.
 
 ## Title
 
-Regensburg in One Day: Roman Gate to Stone Bridge
+Regensburg, Germany: Roman Gate to Stone Bridge
 
 ## Title B
 
-Regensburg Old Town Walk: 8 Stops From the Station
+Regensburg Old Town Walk: 7 Stops From the Station
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 
@@ -34,7 +34,7 @@ Subscribe for the next Bavarian old town.
 
 ## Pinned comment
 
-Two of the 8 stops are confirmed free: the Porta Praetoria and the Stone Bridge. What would you add?
+Two of the 7 stops are confirmed free: the Porta Praetoria and the Stone Bridge. What would you add?
 
 ## AI label
 

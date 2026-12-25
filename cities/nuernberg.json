@@ -33,7 +33,8 @@
     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(N%C3%BCrnberg)",
     "retrieved": "2026-12-18"
    },
-   "spokenFact": "Emperor Charles the Fourth had this church built."
+   "spokenFact": "Emperor Charles the Fourth had this church built.",
+   "photo": "File:Nürnberger Frauenkirche Front von WSW.jpg"
   },
   "Q523148": {
    "fact": "This half-timbered house was the home of Albrecht Dürer, Germany's great Renaissance artist, from 1509 until his death in 1528.",
@@ -42,16 +43,19 @@
     "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House",
     "retrieved": "2026-12-18"
    },
-   "spokenFact": "The great Renaissance artist lived here from 1509 until 1528."
+   "spokenFact": "The great Renaissance artist lived here from 1509 until 1528.",
+   "photo": "File:Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033.jpg"
   },
   "Q461314": {
    "spokenFact": "Badly damaged in the Second World War, and rebuilt in the 1950s."
   },
   "Q368576": {
-   "spokenFact": "One of the city's oldest and most important churches."
+   "spokenFact": "One of the city's oldest and most important churches.",
+   "photo": "File:Bild von St. Sebald.JPG"
   },
   "Q707396": {
-   "spokenFact": "It is considered one of Europe's most formidable medieval fortifications."
+   "spokenFact": "It is considered one of Europe's most formidable medieval fortifications.",
+   "photo": "File:Nürnberg Burg ArM.jpg"
   },
   "Q2318048": {
    "spokenFact": "This church was once a Benedictine abbey."

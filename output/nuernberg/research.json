@@ -78,8 +78,44 @@
     }
    },
    {
-    "id": "Q695069",
+    "id": "Q1225005",
     "number": 2,
+    "kind": "sight",
+    "name": "Holy Spirit Hospital",
+    "localName": "Heilig-Geist-Spital Nürnberg",
+    "coord": [
+     11.07916667,
+     49.45277778
+    ],
+    "category": "Hospital of 1339",
+    "fact": "Founded in 1339 for the sick and the old, and partly built over the river Pegnitz. The imperial regalia were kept here from 1424 to 1796.",
+    "factSource": {
+     "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
+     "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
+     "retrieved": "2026-12-25"
+    },
+    "spokenFact": "Part of this medieval hospital stands over the river.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1225005",
+    "photo": {
+     "file": "episodes/nuernberg/photos/02.jpg",
+     "title": "File:Heilig-Geist-Spital Nürnberg Südansicht.jpg",
+     "artist": "Photo: Technokrat",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_S%C3%BCdansicht.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q695069",
+    "number": 3,
     "kind": "sight",
     "name": "Frauenkirche",
     "localName": "Frauenkirche",
@@ -106,7 +142,7 @@
     },
     "wikidata": "Q695069",
     "photo": {
-     "file": "episodes/nuernberg/photos/02.jpg",
+     "file": "episodes/nuernberg/photos/03.jpg",
      "title": "File:Nürnberger Frauenkirche Front von WSW.jpg",
      "artist": "jailbird",
      "license": "CC BY-SA 2.0 de",
@@ -120,7 +156,7 @@
    },
    {
     "id": "Q519595",
-    "number": 3,
+    "number": 4,
     "kind": "sight",
     "name": "Beautiful Fountain",
     "localName": "Schöner Brunnen",
@@ -154,7 +190,7 @@
     },
     "wikidata": "Q519595",
     "photo": {
-     "file": "episodes/nuernberg/photos/03.jpg",
+     "file": "episodes/nuernberg/photos/04.jpg",
      "title": "File:Nürnberg Schöner Brunnen Totale.jpg",
      "artist": "jailbird",
      "license": "CC BY-SA 2.0 de",
@@ -168,7 +204,7 @@
    },
    {
     "id": "Q368576",
-    "number": 4,
+    "number": 5,
     "kind": "sight",
     "name": "St. Sebaldus",
     "localName": "St. Sebald",
@@ -199,11 +235,22 @@
      "type": "way",
      "id": 139460727
     },
-    "wikidata": "Q368576"
+    "wikidata": "Q368576",
+    "photo": {
+     "file": "episodes/nuernberg/photos/05.jpg",
+     "title": "File:Bild von St. Sebald.JPG",
+     "artist": "Keete 37",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bild_von_St._Sebald.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "id": "Q523148",
-    "number": 5,
+    "number": 6,
     "kind": "sight",
     "name": "Albrecht Dürer's House",
     "localName": "Albrecht-Dürer-Haus",
@@ -241,7 +288,7 @@
     },
     "wikidata": "Q523148",
     "photo": {
-     "file": "episodes/nuernberg/photos/05.jpg",
+     "file": "episodes/nuernberg/photos/06.jpg",
      "title": "File:Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033.jpg",
      "artist": "Daderot",
      "license": "CC0",
@@ -255,7 +302,7 @@
    },
    {
     "id": "Q707396",
-    "number": 6,
+    "number": 7,
     "kind": "sight",
     "name": "Nuremberg Castle",
     "localName": "Kaiserburg",
@@ -288,7 +335,7 @@
     },
     "wikidata": "Q707396",
     "photo": {
-     "file": "episodes/nuernberg/photos/06.jpg",
+     "file": "episodes/nuernberg/photos/07.jpg",
      "title": "File:Nürnberg Burg ArM.jpg",
      "artist": "ArtMechanic",
      "license": "CC BY-SA 3.0",
@@ -297,42 +344,6 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 424
-    }
-   },
-   {
-    "id": "Q1225005",
-    "number": 7,
-    "kind": "sight",
-    "name": "Holy Spirit Hospital",
-    "localName": "Heilig-Geist-Spital Nürnberg",
-    "coord": [
-     11.07916667,
-     49.45277778
-    ],
-    "category": "Hospital of 1339",
-    "fact": "Founded in 1339 for the sick and the old, and partly built over the river Pegnitz. The imperial regalia were kept here from 1424 to 1796.",
-    "factSource": {
-     "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
-     "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
-     "retrieved": "2026-12-25"
-    },
-    "spokenFact": "Part of this medieval hospital stands over the river.",
-    "visitMinutes": 10,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": true,
-    "wikidata": "Q1225005",
-    "photo": {
-     "file": "episodes/nuernberg/photos/07.jpg",
-     "title": "File:Heilig-Geist-Spital Nürnberg Südansicht.jpg",
-     "artist": "Photo: Technokrat",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_S%C3%BCdansicht.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
     }
    }
   ],
@@ -599,96 +610,225 @@
       49.45122
      ],
      [
-      11.077847,
-      49.451176
+      11.078781,
+      49.451229
      ],
      [
-      11.077834,
-      49.451271
+      11.079009,
+      49.451227
      ],
      [
-      11.077717,
-      49.451624
+      11.079223,
+      49.451204
      ],
      [
-      11.077662,
-      49.451729
+      11.079467,
+      49.451626
      ],
      [
-      11.077681,
-      49.451812
+      11.079493,
+      49.451671
      ],
      [
-      11.077619,
-      49.451961
+      11.079786,
+      49.451869
      ],
      [
-      11.077582,
-      49.45205
+      11.079823,
+      49.451948
      ],
      [
-      11.077581,
-      49.45216
+      11.079847,
+      49.451997
      ],
      [
-      11.077646,
-      49.452261
+      11.07988,
+      49.452051
      ],
      [
-      11.07782,
-      49.452522
+      11.079904,
+      49.45214
      ],
      [
-      11.077837,
-      49.452548
+      11.079938,
+      49.452277
      ],
      [
-      11.07789,
-      49.452654
+      11.079976,
+      49.452369
      ],
      [
-      11.078018,
-      49.452912
+      11.080212,
+      49.452359
      ],
      [
-      11.07802,
-      49.452922
+      11.080439,
+      49.452349
      ],
      [
-      11.078057,
-      49.453081
+      11.080789,
+      49.452334
      ],
      [
-      11.078056,
-      49.453182
+      11.080806,
+      49.452598
      ],
      [
-      11.078035,
-      49.453238
+      11.080812,
+      49.452647
      ],
      [
-      11.077907,
-      49.453494
+      11.08079,
+      49.452779
      ],
      [
-      11.077875,
-      49.453558
+      11.08078,
+      49.452816
      ],
      [
-      11.077815,
-      49.453677
+      11.080737,
+      49.45293
      ],
      [
-      11.078055,
-      49.453705
+      11.080668,
+      49.452921
      ],
      [
-      11.078043,
-      49.45372
+      11.080514,
+      49.452897
      ],
      [
-      11.077994,
-      49.453874
+      11.079865,
+      49.452758
+     ],
+     [
+      11.079858,
+      49.452771
+     ],
+     [
+      11.079779,
+      49.452752
+     ],
+     [
+      11.079748,
+      49.45281
+     ],
+     [
+      11.07969,
+      49.452799
+     ],
+     [
+      11.079642,
+      49.452887
+     ],
+     [
+      11.07916667,
+      49.45277778
+     ]
+    ],
+    "distanceM": 408.1,
+    "durationS": 293.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      11.07916667,
+      49.45277778
+     ],
+     [
+      11.079642,
+      49.452887
+     ],
+     [
+      11.07969,
+      49.452799
+     ],
+     [
+      11.079748,
+      49.45281
+     ],
+     [
+      11.079779,
+      49.452752
+     ],
+     [
+      11.079858,
+      49.452771
+     ],
+     [
+      11.079865,
+      49.452758
+     ],
+     [
+      11.080514,
+      49.452897
+     ],
+     [
+      11.080668,
+      49.452921
+     ],
+     [
+      11.080737,
+      49.45293
+     ],
+     [
+      11.080729,
+      49.452951
+     ],
+     [
+      11.080712,
+      49.453013
+     ],
+     [
+      11.080629,
+      49.453244
+     ],
+     [
+      11.080591,
+      49.45333
+     ],
+     [
+      11.080506,
+      49.453479
+     ],
+     [
+      11.080389,
+      49.453537
+     ],
+     [
+      11.080395,
+      49.453587
+     ],
+     [
+      11.080299,
+      49.453795
+     ],
+     [
+      11.080253,
+      49.453936
+     ],
+     [
+      11.080071,
+      49.453936
+     ],
+     [
+      11.078743,
+      49.453873
+     ],
+     [
+      11.078749,
+      49.453787
+     ],
+     [
+      11.078528,
+      49.453779
+     ],
+     [
+      11.078513,
+      49.45393
      ],
      [
       11.078236,
@@ -699,13 +839,13 @@
       49.4540458
      ]
     ],
-    "distanceM": 400.6,
-    "durationS": 288.4,
+    "distanceM": 387.1,
+    "durationS": 278.7,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 2,
-    "to": 3,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
       11.0781995,
@@ -757,8 +897,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 3,
-    "to": 4,
+    "from": 4,
+    "to": 5,
     "coords": [
      [
       11.07705556,
@@ -834,8 +974,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 4,
-    "to": 5,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       11.0764359,
@@ -955,8 +1095,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 5,
-    "to": 6,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       11.0737698,
@@ -1102,267 +1242,14 @@
     "distanceM": 417.4,
     "durationS": 300.5,
     "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 6,
-    "to": 7,
-    "coords": [
-     [
-      11.0753908,
-      49.4580789
-     ],
-     [
-      11.075393,
-      49.458095
-     ],
-     [
-      11.075641,
-      49.458083
-     ],
-     [
-      11.07556,
-      49.457884
-     ],
-     [
-      11.075618,
-      49.457872
-     ],
-     [
-      11.075747,
-      49.457835
-     ],
-     [
-      11.075819,
-      49.457815
-     ],
-     [
-      11.076048,
-      49.457717
-     ],
-     [
-      11.076153,
-      49.457672
-     ],
-     [
-      11.076518,
-      49.457602
-     ],
-     [
-      11.076557,
-      49.457597
-     ],
-     [
-      11.076975,
-      49.457566
-     ],
-     [
-      11.077402,
-      49.45751
-     ],
-     [
-      11.077559,
-      49.457393
-     ],
-     [
-      11.077553,
-      49.457254
-     ],
-     [
-      11.077532,
-      49.457076
-     ],
-     [
-      11.077529,
-      49.456997
-     ],
-     [
-      11.078161,
-      49.457069
-     ],
-     [
-      11.078178,
-      49.457028
-     ],
-     [
-      11.078296,
-      49.456991
-     ],
-     [
-      11.078387,
-      49.456752
-     ],
-     [
-      11.078409,
-      49.456702
-     ],
-     [
-      11.078451,
-      49.456669
-     ],
-     [
-      11.078427,
-      49.456446
-     ],
-     [
-      11.078209,
-      49.456317
-     ],
-     [
-      11.078151,
-      49.456312
-     ],
-     [
-      11.078156,
-      49.455925
-     ],
-     [
-      11.078163,
-      49.455804
-     ],
-     [
-      11.078167,
-      49.455783
-     ],
-     [
-      11.078186,
-      49.455703
-     ],
-     [
-      11.078437,
-      49.455718
-     ],
-     [
-      11.078522,
-      49.455336
-     ],
-     [
-      11.078528,
-      49.455305
-     ],
-     [
-      11.078568,
-      49.455118
-     ],
-     [
-      11.078673,
-      49.454597
-     ],
-     [
-      11.079138,
-      49.454584
-     ],
-     [
-      11.079218,
-      49.454566
-     ],
-     [
-      11.079503,
-      49.454476
-     ],
-     [
-      11.079659,
-      49.454449
-     ],
-     [
-      11.080058,
-      49.45444
-     ],
-     [
-      11.080036,
-      49.454191
-     ],
-     [
-      11.080071,
-      49.453936
-     ],
-     [
-      11.080253,
-      49.453936
-     ],
-     [
-      11.080299,
-      49.453795
-     ],
-     [
-      11.080395,
-      49.453587
-     ],
-     [
-      11.080389,
-      49.453537
-     ],
-     [
-      11.080506,
-      49.453479
-     ],
-     [
-      11.080591,
-      49.45333
-     ],
-     [
-      11.080629,
-      49.453244
-     ],
-     [
-      11.080712,
-      49.453013
-     ],
-     [
-      11.080729,
-      49.452951
-     ],
-     [
-      11.080737,
-      49.45293
-     ],
-     [
-      11.080668,
-      49.452921
-     ],
-     [
-      11.080514,
-      49.452897
-     ],
-     [
-      11.079865,
-      49.452758
-     ],
-     [
-      11.079858,
-      49.452771
-     ],
-     [
-      11.079779,
-      49.452752
-     ],
-     [
-      11.079748,
-      49.45281
-     ],
-     [
-      11.07969,
-      49.452799
-     ],
-     [
-      11.079642,
-      49.452887
-     ],
-     [
-      11.07916667,
-      49.45277778
-     ]
-    ],
-    "distanceM": 992.3,
-    "durationS": 714.4,
-    "provider": "openrouteservice (foot-walking)"
    }
   ],
   "totals": {
    "stops": 7,
-   "distanceM": 3365.3,
-   "walkMinutes": 40,
+   "distanceM": 2767.6,
+   "walkMinutes": 33,
    "visitMinutes": 180,
-   "tripMinutes": 280,
+   "tripMinutes": 273,
    "entryFeesEur": 0,
    "unverifiedFees": 6,
    "foodEstimateEur": [
@@ -1402,7 +1289,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 69,
-  "generatedAt": "2026-12-25T01:30:12.257Z"
+  "generatedAt": "2026-12-25T01:55:36.737Z"
  },
  "research": {
   "place": {
@@ -4784,8 +4671,44 @@
     }
    },
    {
-    "id": "Q695069",
+    "id": "Q1225005",
     "number": 2,
+    "kind": "sight",
+    "name": "Holy Spirit Hospital",
+    "localName": "Heilig-Geist-Spital Nürnberg",
+    "coord": [
+     11.07916667,
+     49.45277778
+    ],
+    "category": "Hospital of 1339",
+    "fact": "Founded in 1339 for the sick and the old, and partly built over the river Pegnitz. The imperial regalia were kept here from 1424 to 1796.",
+    "factSource": {
+     "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
+     "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
+     "retrieved": "2026-12-25"
+    },
+    "spokenFact": "Part of this medieval hospital stands over the river.",
+    "visitMinutes": 10,
+    "entry": {
+     "status": "unknown"
+    },
+    "photoSpot": true,
+    "wikidata": "Q1225005",
+    "photo": {
+     "file": "episodes/nuernberg/photos/02.jpg",
+     "title": "File:Heilig-Geist-Spital Nürnberg Südansicht.jpg",
+     "artist": "Photo: Technokrat",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_S%C3%BCdansicht.jpg",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
+   },
+   {
+    "id": "Q695069",
+    "number": 3,
     "kind": "sight",
     "name": "Frauenkirche",
     "localName": "Frauenkirche",
@@ -4812,7 +4735,7 @@
     },
     "wikidata": "Q695069",
     "photo": {
-     "file": "episodes/nuernberg/photos/02.jpg",
+     "file": "episodes/nuernberg/photos/03.jpg",
      "title": "File:Nürnberger Frauenkirche Front von WSW.jpg",
      "artist": "jailbird",
      "license": "CC BY-SA 2.0 de",
@@ -4826,7 +4749,7 @@
    },
    {
     "id": "Q519595",
-    "number": 3,
+    "number": 4,
     "kind": "sight",
     "name": "Beautiful Fountain",
     "localName": "Schöner Brunnen",
@@ -4860,7 +4783,7 @@
     },
     "wikidata": "Q519595",
     "photo": {
-     "file": "episodes/nuernberg/photos/03.jpg",
+     "file": "episodes/nuernberg/photos/04.jpg",
      "title": "File:Nürnberg Schöner Brunnen Totale.jpg",
      "artist": "jailbird",
      "license": "CC BY-SA 2.0 de",
@@ -4874,7 +4797,7 @@
    },
    {
     "id": "Q368576",
-    "number": 4,
+    "number": 5,
     "kind": "sight",
     "name": "St. Sebaldus",
     "localName": "St. Sebald",
@@ -4905,11 +4828,22 @@
      "type": "way",
      "id": 139460727
     },
-    "wikidata": "Q368576"
+    "wikidata": "Q368576",
+    "photo": {
+     "file": "episodes/nuernberg/photos/05.jpg",
+     "title": "File:Bild von St. Sebald.JPG",
+     "artist": "Keete 37",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bild_von_St._Sebald.JPG",
+     "attributionRequired": true,
+     "width": 1280,
+     "height": 960
+    }
    },
    {
     "id": "Q523148",
-    "number": 5,
+    "number": 6,
     "kind": "sight",
     "name": "Albrecht Dürer's House",
     "localName": "Albrecht-Dürer-Haus",
@@ -4947,7 +4881,7 @@
     },
     "wikidata": "Q523148",
     "photo": {
-     "file": "episodes/nuernberg/photos/05.jpg",
+     "file": "episodes/nuernberg/photos/06.jpg",
      "title": "File:Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033.jpg",
      "artist": "Daderot",
      "license": "CC0",
@@ -4961,7 +4895,7 @@
    },
    {
     "id": "Q707396",
-    "number": 6,
+    "number": 7,
     "kind": "sight",
     "name": "Nuremberg Castle",
     "localName": "Kaiserburg",
@@ -4994,7 +4928,7 @@
     },
     "wikidata": "Q707396",
     "photo": {
-     "file": "episodes/nuernberg/photos/06.jpg",
+     "file": "episodes/nuernberg/photos/07.jpg",
      "title": "File:Nürnberg Burg ArM.jpg",
      "artist": "ArtMechanic",
      "license": "CC BY-SA 3.0",
@@ -5003,42 +4937,6 @@
      "attributionRequired": true,
      "width": 1280,
      "height": 424
-    }
-   },
-   {
-    "id": "Q1225005",
-    "number": 7,
-    "kind": "sight",
-    "name": "Holy Spirit Hospital",
-    "localName": "Heilig-Geist-Spital Nürnberg",
-    "coord": [
-     11.07916667,
-     49.45277778
-    ],
-    "category": "Hospital of 1339",
-    "fact": "Founded in 1339 for the sick and the old, and partly built over the river Pegnitz. The imperial regalia were kept here from 1424 to 1796.",
-    "factSource": {
-     "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
-     "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
-     "retrieved": "2026-12-25"
-    },
-    "spokenFact": "Part of this medieval hospital stands over the river.",
-    "visitMinutes": 10,
-    "entry": {
-     "status": "unknown"
-    },
-    "photoSpot": true,
-    "wikidata": "Q1225005",
-    "photo": {
-     "file": "episodes/nuernberg/photos/07.jpg",
-     "title": "File:Heilig-Geist-Spital Nürnberg Südansicht.jpg",
-     "artist": "Photo: Technokrat",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_S%C3%BCdansicht.jpg",
-     "attributionRequired": true,
-     "width": 1280,
-     "height": 960
     }
    }
   ],
@@ -5305,96 +5203,225 @@
       49.45122
      ],
      [
-      11.077847,
-      49.451176
+      11.078781,
+      49.451229
      ],
      [
-      11.077834,
-      49.451271
+      11.079009,
+      49.451227
      ],
      [
-      11.077717,
-      49.451624
+      11.079223,
+      49.451204
      ],
      [
-      11.077662,
-      49.451729
+      11.079467,
+      49.451626
      ],
      [
-      11.077681,
-      49.451812
+      11.079493,
+      49.451671
      ],
      [
-      11.077619,
-      49.451961
+      11.079786,
+      49.451869
      ],
      [
-      11.077582,
-      49.45205
+      11.079823,
+      49.451948
      ],
      [
-      11.077581,
-      49.45216
+      11.079847,
+      49.451997
      ],
      [
-      11.077646,
-      49.452261
+      11.07988,
+      49.452051
      ],
      [
-      11.07782,
-      49.452522
+      11.079904,
+      49.45214
      ],
      [
-      11.077837,
-      49.452548
+      11.079938,
+      49.452277
      ],
      [
-      11.07789,
-      49.452654
+      11.079976,
+      49.452369
      ],
      [
-      11.078018,
-      49.452912
+      11.080212,
+      49.452359
      ],
      [
-      11.07802,
-      49.452922
+      11.080439,
+      49.452349
      ],
      [
-      11.078057,
-      49.453081
+      11.080789,
+      49.452334
      ],
      [
-      11.078056,
-      49.453182
+      11.080806,
+      49.452598
      ],
      [
-      11.078035,
-      49.453238
+      11.080812,
+      49.452647
      ],
      [
-      11.077907,
-      49.453494
+      11.08079,
+      49.452779
      ],
      [
-      11.077875,
-      49.453558
+      11.08078,
+      49.452816
      ],
      [
-      11.077815,
-      49.453677
+      11.080737,
+      49.45293
      ],
      [
-      11.078055,
-      49.453705
+      11.080668,
+      49.452921
      ],
      [
-      11.078043,
-      49.45372
+      11.080514,
+      49.452897
      ],
      [
-      11.077994,
-      49.453874
+      11.079865,
+      49.452758
+     ],
+     [
+      11.079858,
+      49.452771
+     ],
+     [
+      11.079779,
+      49.452752
+     ],
+     [
+      11.079748,
+      49.45281
+     ],
+     [
+      11.07969,
+      49.452799
+     ],
+     [
+      11.079642,
+      49.452887
+     ],
+     [
+      11.07916667,
+      49.45277778
+     ]
+    ],
+    "distanceM": 408.1,
+    "durationS": 293.8,
+    "provider": "openrouteservice (foot-walking)"
+   },
+   {
+    "from": 2,
+    "to": 3,
+    "coords": [
+     [
+      11.07916667,
+      49.45277778
+     ],
+     [
+      11.079642,
+      49.452887
+     ],
+     [
+      11.07969,
+      49.452799
+     ],
+     [
+      11.079748,
+      49.45281
+     ],
+     [
+      11.079779,
+      49.452752
+     ],
+     [
+      11.079858,
+      49.452771
+     ],
+     [
+      11.079865,
+      49.452758
+     ],
+     [
+      11.080514,
+      49.452897
+     ],
+     [
+      11.080668,
+      49.452921
+     ],
+     [
+      11.080737,
+      49.45293
+     ],
+     [
+      11.080729,
+      49.452951
+     ],
+     [
+      11.080712,
+      49.453013
+     ],
+     [
+      11.080629,
+      49.453244
+     ],
+     [
+      11.080591,
+      49.45333
+     ],
+     [
+      11.080506,
+      49.453479
+     ],
+     [
+      11.080389,
+      49.453537
+     ],
+     [
+      11.080395,
+      49.453587
+     ],
+     [
+      11.080299,
+      49.453795
+     ],
+     [
+      11.080253,
+      49.453936
+     ],
+     [
+      11.080071,
+      49.453936
+     ],
+     [
+      11.078743,
+      49.453873
+     ],
+     [
+      11.078749,
+      49.453787
+     ],
+     [
+      11.078528,
+      49.453779
+     ],
+     [
+      11.078513,
+      49.45393
      ],
      [
       11.078236,
@@ -5405,13 +5432,13 @@
       49.4540458
      ]
     ],
-    "distanceM": 400.6,
-    "durationS": 288.4,
+    "distanceM": 387.1,
+    "durationS": 278.7,
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 2,
-    "to": 3,
+    "from": 3,
+    "to": 4,
     "coords": [
      [
       11.0781995,
@@ -5463,8 +5490,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 3,
-    "to": 4,
+    "from": 4,
+    "to": 5,
     "coords": [
      [
       11.07705556,
@@ -5540,8 +5567,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 4,
-    "to": 5,
+    "from": 5,
+    "to": 6,
     "coords": [
      [
       11.0764359,
@@ -5661,8 +5688,8 @@
     "provider": "openrouteservice (foot-walking)"
    },
    {
-    "from": 5,
-    "to": 6,
+    "from": 6,
+    "to": 7,
     "coords": [
      [
       11.0737698,
@@ -5808,313 +5835,21 @@
     "distanceM": 417.4,
     "durationS": 300.5,
     "provider": "openrouteservice (foot-walking)"
-   },
-   {
-    "from": 6,
-    "to": 7,
-    "coords": [
-     [
-      11.0753908,
-      49.4580789
-     ],
-     [
-      11.075393,
-      49.458095
-     ],
-     [
-      11.075641,
-      49.458083
-     ],
-     [
-      11.07556,
-      49.457884
-     ],
-     [
-      11.075618,
-      49.457872
-     ],
-     [
-      11.075747,
-      49.457835
-     ],
-     [
-      11.075819,
-      49.457815
-     ],
-     [
-      11.076048,
-      49.457717
-     ],
-     [
-      11.076153,
-      49.457672
-     ],
-     [
-      11.076518,
-      49.457602
-     ],
-     [
-      11.076557,
-      49.457597
-     ],
-     [
-      11.076975,
-      49.457566
-     ],
-     [
-      11.077402,
-      49.45751
-     ],
-     [
-      11.077559,
-      49.457393
-     ],
-     [
-      11.077553,
-      49.457254
-     ],
-     [
-      11.077532,
-      49.457076
-     ],
-     [
-      11.077529,
-      49.456997
-     ],
-     [
-      11.078161,
-      49.457069
-     ],
-     [
-      11.078178,
-      49.457028
-     ],
-     [
-      11.078296,
-      49.456991
-     ],
-     [
-      11.078387,
-      49.456752
-     ],
-     [
-      11.078409,
-      49.456702
-     ],
-     [
-      11.078451,
-      49.456669
-     ],
-     [
-      11.078427,
-      49.456446
-     ],
-     [
-      11.078209,
-      49.456317
-     ],
-     [
-      11.078151,
-      49.456312
-     ],
-     [
-      11.078156,
-      49.455925
-     ],
-     [
-      11.078163,
-      49.455804
-     ],
-     [
-      11.078167,
-      49.455783
-     ],
-     [
-      11.078186,
-      49.455703
-     ],
-     [
-      11.078437,
-      49.455718
-     ],
-     [
-      11.078522,
-      49.455336
-     ],
-     [
-      11.078528,
-      49.455305
-     ],
-     [
-      11.078568,
-      49.455118
-     ],
-     [
-      11.078673,
-      49.454597
-     ],
-     [
-      11.079138,
-      49.454584
-     ],
-     [
-      11.079218,
-      49.454566
-     ],
-     [
-      11.079503,
-      49.454476
-     ],
-     [
-      11.079659,
-      49.454449
-     ],
-     [
-      11.080058,
-      49.45444
-     ],
-     [
-      11.080036,
-      49.454191
-     ],
-     [
-      11.080071,
-      49.453936
-     ],
-     [
-      11.080253,
-      49.453936
-     ],
-     [
-      11.080299,
-      49.453795
-     ],
-     [
-      11.080395,
-      49.453587
-     ],
-     [
-      11.080389,
-      49.453537
-     ],
-     [
-      11.080506,
-      49.453479
-     ],
-     [
-      11.080591,
-      49.45333
-     ],
-     [
-      11.080629,
-      49.453244
-     ],
-     [
-      11.080712,
-      49.453013
-     ],
-     [
-      11.080729,
-      49.452951
-     ],
-     [
-      11.080737,
-      49.45293
-     ],
-     [
-      11.080668,
-      49.452921
-     ],
-     [
-      11.080514,
-      49.452897
-     ],
-     [
-      11.079865,
-      49.452758
-     ],
-     [
-      11.079858,
-      49.452771
-     ],
-     [
-      11.079779,
-      49.452752
-     ],
-     [
-      11.079748,
-      49.45281
-     ],
-     [
-      11.07969,
-      49.452799
-     ],
-     [
-      11.079642,
-      49.452887
-     ],
-     [
-      11.07916667,
-      49.45277778
-     ]
-    ],
-    "distanceM": 992.3,
-    "durationS": 714.4,
-    "provider": "openrouteservice (foot-walking)"
    }
   ],
   "food": [
    {
-    "name": "Bratwursthäusle Nürnberg",
+    "name": "Bratwurst Röslein",
     "coord": [
-     11.0766541,
-     49.4550003
+     11.0778552,
+     49.4545791
     ],
     "amenity": "restaurant",
     "cuisine": "regional",
-    "openingHours": "Mo-Sa 11:00-22:00; Su 11:00-20:00",
-    "website": "https://bratwursthaeuslenuernberg.de/",
-    "osmUrl": "https://www.openstreetmap.org/way/32500103",
-    "nearStop": "St. Sebaldus"
-   },
-   {
-    "name": "Goldenes Posthorn",
-    "coord": [
-     11.0765869,
-     49.4558002
-    ],
-    "amenity": "restaurant",
-    "cuisine": "regional",
-    "openingHours": "Mo-Su 11:00-23:00",
-    "website": "https://www.goldenes-posthorn.de/",
-    "osmUrl": "https://www.openstreetmap.org/node/2941182521",
-    "nearStop": "St. Sebaldus"
-   },
-   {
-    "name": "Wirtshaus Albrecht",
-    "coord": [
-     11.0771665,
-     49.4549487
-    ],
-    "amenity": "restaurant",
-    "cuisine": "bavarian;german",
-    "openingHours": "Mo-Th,Su 11:30-23:00; Fr-Sa 11:30-24:00",
-    "website": "https://www.wirtshaus-albrecht.de/",
-    "osmUrl": "https://www.openstreetmap.org/node/13664524601",
-    "nearStop": "St. Sebaldus"
-   },
-   {
-    "name": "Eglantine",
-    "coord": [
-     11.0770214,
-     49.4558836
-    ],
-    "amenity": "restaurant",
-    "cuisine": "mediterranean;regional",
-    "openingHours": "Mo-Sa 10:30-20:00",
-    "website": "https://eglantine-nuernberg.de/",
-    "osmUrl": "https://www.openstreetmap.org/node/1870199781",
-    "nearStop": "St. Sebaldus"
+    "openingHours": "11:00-23:00",
+    "website": "https://www.bratwurst-roeslein.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/1806697531",
+    "nearStop": "Beautiful Fountain"
    },
    {
     "name": "Die Wirtschaft",
@@ -6127,7 +5862,46 @@
     "openingHours": "Mo-Sa 11:00-23:00; Su,PH 12:00-20:00",
     "website": "https://www.die-wirtschaft-nuernberg.de/",
     "osmUrl": "https://www.openstreetmap.org/node/8851007462",
-    "nearStop": "St. Sebaldus"
+    "nearStop": "Beautiful Fountain"
+   },
+   {
+    "name": "Wirtshaus Albrecht",
+    "coord": [
+     11.0771665,
+     49.4549487
+    ],
+    "amenity": "restaurant",
+    "cuisine": "bavarian;german",
+    "openingHours": "Mo-Th,Su 11:30-23:00; Fr-Sa 11:30-24:00",
+    "website": "https://www.wirtshaus-albrecht.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/13664524601",
+    "nearStop": "Beautiful Fountain"
+   },
+   {
+    "name": "Restaurant Oberkrainer am Hauptmarkt",
+    "coord": [
+     11.0766194,
+     49.4535598
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional;german",
+    "openingHours": "Mo-Su 11:00-23:00",
+    "website": "https://www.restaurant-hauptmarkt.de/",
+    "osmUrl": "https://www.openstreetmap.org/node/848467314",
+    "nearStop": "Beautiful Fountain"
+   },
+   {
+    "name": "Bratwursthäusle Nürnberg",
+    "coord": [
+     11.0766541,
+     49.4550003
+    ],
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "openingHours": "Mo-Sa 11:00-22:00; Su 11:00-20:00",
+    "website": "https://bratwursthaeuslenuernberg.de/",
+    "osmUrl": "https://www.openstreetmap.org/way/32500103",
+    "nearStop": "Beautiful Fountain"
    }
   ],
   "schedule": [
@@ -6146,80 +5920,80 @@
    {
     "time": "10:26",
     "kind": "walk",
-    "text": "Walk to Frauenkirche (401 m)",
+    "text": "Walk to Holy Spirit Hospital (408 m)",
     "minutes": 5
    },
    {
     "time": "10:31",
-    "kind": "visit",
-    "text": "2. Frauenkirche",
-    "minutes": 15
+    "kind": "photo",
+    "text": "2. Holy Spirit Hospital – photo stop",
+    "minutes": 10
+   },
+   {
+    "time": "10:41",
+    "kind": "walk",
+    "text": "Walk to Frauenkirche (387 m)",
+    "minutes": 5
    },
    {
     "time": "10:46",
+    "kind": "visit",
+    "text": "3. Frauenkirche",
+    "minutes": 15
+   },
+   {
+    "time": "11:01",
     "kind": "walk",
     "text": "Walk to Beautiful Fountain (116 m)",
     "minutes": 1
    },
    {
-    "time": "10:47",
+    "time": "11:02",
     "kind": "photo",
-    "text": "3. Beautiful Fountain – photo stop",
+    "text": "4. Beautiful Fountain – photo stop",
     "minutes": 5
    },
    {
-    "time": "10:52",
+    "time": "11:07",
     "kind": "walk",
     "text": "Walk to St. Sebaldus (211 m)",
     "minutes": 3
    },
    {
-    "time": "10:55",
+    "time": "11:10",
     "kind": "visit",
-    "text": "4. St. Sebaldus",
+    "text": "5. St. Sebaldus",
     "minutes": 15
    },
    {
-    "time": "11:10",
+    "time": "11:25",
     "kind": "walk",
     "text": "Walk to Albrecht Dürer's House (346 m)",
     "minutes": 4
    },
    {
-    "time": "11:14",
+    "time": "11:29",
     "kind": "visit",
-    "text": "5. Albrecht Dürer's House",
+    "text": "6. Albrecht Dürer's House",
     "minutes": 60
    },
    {
-    "time": "12:14",
+    "time": "12:29",
+    "kind": "food",
+    "text": "Optional lunch: Bratwurst Röslein (regional)",
+    "minutes": 60
+   },
+   {
+    "time": "13:29",
     "kind": "walk",
     "text": "Walk to Nuremberg Castle (417 m)",
     "minutes": 5
    },
    {
-    "time": "12:19",
+    "time": "13:34",
     "kind": "photo",
-    "text": "6. Nuremberg Castle – photo stop",
+    "text": "7. Nuremberg Castle – photo stop",
     "minutes": 60
-   },
-   {
-    "time": "13:19",
-    "kind": "food",
-    "text": "Optional lunch: Bratwursthäusle Nürnberg (regional)",
-    "minutes": 60
-   },
-   {
-    "time": "14:19",
-    "kind": "walk",
-    "text": "Walk to Holy Spirit Hospital (992 m)",
-    "minutes": 12
-   },
-   {
-    "time": "14:31",
-    "kind": "photo",
-    "text": "7. Holy Spirit Hospital – photo stop",
-    "minutes": 10
    }
   ],
   "sources": [
@@ -6234,9 +6008,7 @@
     "retrieved": "2026-12-25"
    }
   ],
-  "warnings": [
-   "No freely licensed photo found for \"St. Sebaldus\" – card shows no photo."
-  ],
+  "warnings": [],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }

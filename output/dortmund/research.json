@@ -1010,7 +1010,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 63,
-  "generatedAt": "2026-12-24T23:36:19.238Z"
+  "generatedAt": "2026-12-25T01:47:27.943Z"
  },
  "research": {
   "place": {
@@ -2149,12 +2149,12 @@
    {
     "label": "OpenStreetMap / Nominatim: Dortmund, North Rhine-Westphalia, Germany",
     "url": "https://www.openstreetmap.org/relation/1829065",
-    "retrieved": "2026-12-24"
+    "retrieved": "2026-12-25"
    },
    {
     "label": "OpenStreetMap: Dortmund Hbf station",
     "url": "https://www.openstreetmap.org/node/1458488633",
-    "retrieved": "2026-12-24"
+    "retrieved": "2026-12-25"
    },
    {
     "label": "Wikipedia (de): Dortmunder U",

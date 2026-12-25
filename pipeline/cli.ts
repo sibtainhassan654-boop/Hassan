@@ -4,13 +4,13 @@
 //   [--duration 75] [--preview] [--no-render] [--voiceover]
 import * as turf from '@turf/turf';
 import {Command} from 'commander';
-import {mkdirSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import type {EpisodeData, Language, Stop, TourMode, TripLength} from '../src/types';
 import {buildTimeline, FPS, MIN_SECONDS} from '../src/lib/timeline';
 import {attributionMarkdown, caption, hashtags, narrationCues, scriptMarkdown, toSrt, toVtt} from './content/content';
 import {buildStrings} from './content/i18n';
-import {choosePhoto, defaultFocusY, downloadPhoto} from './media/commons';
+import {choosePhoto, defaultFocusY, downloadPhoto, photosOnDisk} from './media/commons';
 import {cacheGlyphs, cacheTiles, padBbox, tilePadKm} from './map/tiles';
 import {renderEpisode, renderPreviewFrames, renderThumbnail} from './render/render';
 import {episodeId as episodeName} from './lib/episode';
@@ -88,12 +88,29 @@ async function main() {
 
   // 2) Photos
   log('Sourcing licence-verified photos from Wikimedia Commons…');
-  mkdirSync(join(pubDir, 'photos'), {recursive: true});
+  const before = join(pubDir, 'episode.json');
+  const onDisk = photosOnDisk(join(ROOT, 'public'), existsSync(before) ? (JSON.parse(readFileSync(before, 'utf8')) as EpisodeData).stops : []);
+  // collected in a new folder and swapped at the end, so an interrupted run never mixes up photos and credits
+  const newPhotos = join(pubDir, 'photos.new');
+  rmSync(newPhotos, {recursive: true, force: true});
+  mkdirSync(newPhotos, {recursive: true});
   for (const s of r.stops) {
     if (s.kind === 'start') continue;
     const hints = (s as Stop & {_photo?: any})._photo;
     let info = null;
     try {
+      const name = `${String(s.number).padStart(2, '0')}.jpg`;
+      const rel = `${pubRel}/photos/${name}`;
+      const have = hints?.override && onDisk.get(hints.override.replace(/_/g, ' '));
+      if (have) {
+        writeFileSync(join(newPhotos, name), have.bytes);
+        const {focusY: _old, ...credit} = have.credit;
+        const focusY = hints?.focusY ?? defaultFocusY(credit.width, credit.height);
+        s.photo = {...credit, file: rel, ...(focusY === undefined ? {} : {focusY})};
+        console.log(`  ✓ ${s.number}. ${s.name}: ${credit.title} (${credit.license}, already on disk)`);
+        delete (s as Stop & {_photo?: unknown})._photo;
+        continue;
+      }
       info = await choosePhoto({
         override: hints?.override,
         p18: hints?.p18,
@@ -103,8 +120,7 @@ async function main() {
         town: [o.city, r.displayName],
       });
       if (info) {
-        const rel = `${pubRel}/photos/${String(s.number).padStart(2, '0')}.jpg`;
-        s.photo = await downloadPhoto(info, join(ROOT, 'public', rel), rel);
+        s.photo = await downloadPhoto(info, join(newPhotos, name), rel);
         const focusY = hints?.focusY ?? defaultFocusY(s.photo.width, s.photo.height);
         if (focusY !== undefined) s.photo.focusY = focusY;
         console.log(`  ✓ ${s.number}. ${s.name}: ${info.title} (${info.license}, ${info.artist.slice(0, 40)})`);
@@ -190,6 +206,8 @@ async function main() {
       data.narration = {file: `${pubRel}/narration.wav`, engine: nar.engine, segments: cues.map((c) => ({startFrame: Math.round(c.start * FPS), text: c.text}))};
     }
   }
+  rmSync(join(pubDir, 'photos'), {recursive: true, force: true});
+  renameSync(newPhotos, join(pubDir, 'photos'));
   writeFileSync(join(pubDir, 'episode.json'), JSON.stringify(data, null, 1));
   const routeGeo = {
     type: 'FeatureCollection',

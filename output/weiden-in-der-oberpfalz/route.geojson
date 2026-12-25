@@ -434,9 +434,9 @@
    "properties": {
     "leg": 5,
     "from": "Unteres Tor",
-    "to": "St. Sebastian",
-    "distance_m": 325,
-    "duration_s": 234,
+    "to": "International Ceramics Museum",
+    "distance_m": 261,
+    "duration_s": 188,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -467,76 +467,56 @@
       49.677029
      ],
      [
-      12.166137,
-      49.677065
+      12.165979,
+      49.677086
      ],
      [
-      12.166111,
-      49.677099
+      12.165817,
+      49.677197
      ],
      [
-      12.166125,
-      49.677123
+      12.165745,
+      49.677241
      ],
      [
-      12.166158,
-      49.677137
+      12.165679,
+      49.677226
      ],
      [
-      12.166215,
-      49.677129
+      12.165334,
+      49.67743
      ],
      [
-      12.166301,
-      49.677192
+      12.165285,
+      49.677435
      ],
      [
-      12.16673,
-      49.677647
+      12.165022,
+      49.677369
      ],
      [
-      12.166864,
-      49.677821
+      12.164966,
+      49.677448
      ],
      [
-      12.166954,
-      49.678012
+      12.164922,
+      49.677524
      ],
      [
-      12.166977,
-      49.678121
+      12.165024,
+      49.677546
      ],
      [
-      12.166967,
-      49.678182
+      12.164522,
+      49.678161
      ],
      [
-      12.166936,
-      49.678345
+      12.164425,
+      49.678312
      ],
      [
-      12.166958,
-      49.678472
-     ],
-     [
-      12.167159,
-      49.678889
-     ],
-     [
-      12.167219,
-      49.679105
-     ],
-     [
-      12.167219,
-      49.679197
-     ],
-     [
-      12.167301,
-      49.679309
-     ],
-     [
-      12.1674959,
-      49.6792491
+      12.1642212,
+      49.6782566
      ]
     ]
    }
@@ -545,54 +525,34 @@
    "type": "Feature",
    "properties": {
     "leg": 6,
-    "from": "St. Sebastian",
+    "from": "International Ceramics Museum",
     "to": "Flurerturm",
-    "distance_m": 308,
-    "duration_s": 221,
+    "distance_m": 65,
+    "duration_s": 47,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
     "type": "LineString",
     "coordinates": [
      [
-      12.1674959,
-      49.6792491
+      12.1642212,
+      49.6782566
      ],
      [
-      12.167301,
-      49.679309
+      12.164425,
+      49.678312
      ],
      [
-      12.167219,
-      49.679197
+      12.16419,
+      49.678674
      ],
      [
-      12.167022,
-      49.679003
+      12.164225,
+      49.678707
      ],
      [
-      12.166558,
-      49.678445
-     ],
-     [
-      12.165561,
-      49.678745
-     ],
-     [
-      12.165092,
-      49.678875
-     ],
-     [
-      12.164503,
-      49.678932
-     ],
-     [
-      12.16409,
-      49.678902
-     ],
-     [
-      12.164099,
-      49.678861
+      12.164242,
+      49.678762
      ],
      [
       12.16414,
@@ -610,9 +570,9 @@
    "properties": {
     "leg": 7,
     "from": "Flurerturm",
-    "to": "International Ceramics Museum",
-    "distance_m": 65,
-    "duration_s": 47,
+    "to": "St. Josef",
+    "distance_m": 329,
+    "duration_s": 237,
     "provider": "openrouteservice (foot-walking)"
    },
    "geometry": {
@@ -637,38 +597,6 @@
      [
       12.16419,
       49.678674
-     ],
-     [
-      12.164425,
-      49.678312
-     ],
-     [
-      12.1642212,
-      49.6782566
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "leg": 8,
-    "from": "International Ceramics Museum",
-    "to": "St. Josef",
-    "distance_m": 264,
-    "duration_s": 190,
-    "provider": "openrouteservice (foot-walking)"
-   },
-   "geometry": {
-    "type": "LineString",
-    "coordinates": [
-     [
-      12.1642212,
-      49.6782566
-     ],
-     [
-      12.164425,
-      49.678312
      ],
      [
       12.164522,
@@ -785,15 +713,15 @@
    "type": "Feature",
    "properties": {
     "number": 5,
-    "name": "St. Sebastian",
+    "name": "International Ceramics Museum",
     "kind": "sight",
-    "visit_min": 10
+    "visit_min": 60
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     12.1674959,
-     49.6792491
+     12.1642212,
+     49.6782566
     ]
    }
   },
@@ -817,22 +745,6 @@
    "type": "Feature",
    "properties": {
     "number": 7,
-    "name": "International Ceramics Museum",
-    "kind": "sight",
-    "visit_min": 60
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     12.1642212,
-     49.6782566
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "number": 8,
     "name": "St. Josef",
     "kind": "sight",
     "visit_min": 20

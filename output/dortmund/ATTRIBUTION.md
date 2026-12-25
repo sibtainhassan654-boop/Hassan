@@ -1,6 +1,6 @@
 # Sources & attribution – Dortmund
 
-Generated 2026-12-24T23:36:19.238Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T01:47:27.943Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -63,8 +63,8 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - Cafe Extrablatt (cafe, coffee_shop) – https://www.openstreetmap.org/node/2990793180
 
 ## Other sources
-- [OpenStreetMap / Nominatim: Dortmund, North Rhine-Westphalia, Germany](https://www.openstreetmap.org/relation/1829065) (retrieved 2026-12-24)
-- [OpenStreetMap: Dortmund Hbf station](https://www.openstreetmap.org/node/1458488633) (retrieved 2026-12-24)
+- [OpenStreetMap / Nominatim: Dortmund, North Rhine-Westphalia, Germany](https://www.openstreetmap.org/relation/1829065) (retrieved 2026-12-25)
+- [OpenStreetMap: Dortmund Hbf station](https://www.openstreetmap.org/node/1458488633) (retrieved 2026-12-25)
 - [Wikipedia (de): Dortmunder U](https://de.wikipedia.org/wiki/Dortmunder_U) (retrieved 2026-12-24)
 - [Wikipedia (de): Deutsches Fußballmuseum](https://de.wikipedia.org/wiki/Deutsches_Fu%C3%9Fballmuseum) (retrieved 2026-12-24)
 - [Wikipedia (de): Altes Stadthaus (Dortmund)](https://de.wikipedia.org/wiki/Altes_Stadthaus_(Dortmund)) (retrieved 2026-12-24)
