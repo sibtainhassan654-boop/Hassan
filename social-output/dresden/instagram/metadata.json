@@ -1,0 +1,43 @@
+{
+ "episode": "dresden",
+ "platform": "instagram",
+ "video": "dresden-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This church lay in ruins until the 1990s.",
+ "cta": "Send this to someone who loves a comeback.",
+ "pinned": "Did you see Dresden before or after the rebuild?",
+ "keywords": [
+  "Dresden walking route",
+  "one day in Dresden",
+  "things to do in Dresden",
+  "Dresden old town",
+  "Dresden day trip"
+ ],
+ "slot": {
+  "date": "2027-01-28",
+  "time": "09:00"
+ },
+ "title": "Dresden left its Frauenkirche in ruins for almost fifty years.",
+ "hashtags": [
+  "#dresden",
+  "#visitdresden",
+  "#saxony",
+  "#citytrip",
+  "#germanytravel"
+ ],
+ "caption": "Dresden left its Frauenkirche in ruins for almost fifty years.\n\nDestroyed in 1945, rebuilt from the 1990s on. The walk continues to the Zwinger and the Semperoper.\n\nStops: Frauenkirche, Brühl's Terrace, Procession of Princes, Dresden Castle, Zwinger, Semperoper, Golden Rider.\n\nSend this to someone who loves a comeback.\n\nPhotos: Jörg Blobelt, Kora27 (CC BY-SA 4.0); Dr. Meierhofer from de wiki, User:Kolossos, CEphoto, Uwe Aranas, Sebastian Terfloth User:Sese_Ingolstadt (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#dresden #visitdresden #saxony #citytrip #germanytravel",
+ "description": "Reel. Alt text: walking route through Dresden on a dark map, starting at the railway station, with real photos of Frauenkirche, Brühl's Terrace, Procession of Princes and 4 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 88.9,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

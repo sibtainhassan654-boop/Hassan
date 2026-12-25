@@ -1,0 +1,42 @@
+{
+ "episode": "dresden",
+ "platform": "youtube",
+ "video": "dresden-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Dresden’s old town in one walk.",
+ "cta": "Subscribe for the next city on the line.",
+ "pinned": "People call Brühl’s Terrace the Balcony of Europe. Fair or too much?",
+ "keywords": [
+  "Dresden walking route",
+  "one day in Dresden",
+  "things to do in Dresden",
+  "Dresden old town",
+  "Dresden day trip"
+ ],
+ "slot": {
+  "date": "2027-01-30",
+  "time": "19:00"
+ },
+ "title": "Dresden, Germany: From Ruins to This Old Town Walk",
+ "titleB": "Dresden Old Town Walk on Foot, Germany",
+ "hashtags": [
+  "#dresden",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Dresden, Germany: From Ruins to This Old Town Walk",
+ "description": "A one-day route through Dresden: the Frauenkirche, Brühl’s Terrace, the Procession of Princes, Dresden Castle, the Semperoper and the Zwinger.\n\nStops: Frauenkirche, Brühl's Terrace, Procession of Princes, Dresden Castle, Zwinger, Semperoper, Golden Rider.\n7 stops · 4.0 km on foot · 47 min walking\n\nSubscribe for the next city on the line.\n\nPhotos: Jörg Blobelt, Kora27 (CC BY-SA 4.0); Dr. Meierhofer from de wiki, User:Kolossos, CEphoto, Uwe Aranas, Sebastian Terfloth User:Sese_Ingolstadt (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#dresden #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 88.9,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

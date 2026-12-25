@@ -1,0 +1,39 @@
+{
+ "episode": "dresden",
+ "platform": "tiktok",
+ "video": "dresden-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "23,000 porcelain tiles. One picture.",
+ "cta": "Would you walk past or stop?",
+ "pinned": "Porcelain wall or palace courtyard?",
+ "keywords": [
+  "Dresden walking route",
+  "one day in Dresden",
+  "things to do in Dresden",
+  "Dresden old town",
+  "Dresden day trip"
+ ],
+ "slot": {
+  "date": "2027-02-01",
+  "time": "13:00"
+ },
+ "title": "This wall in Dresden is one giant porcelain picture.",
+ "hashtags": [
+  "#dresden",
+  "#germanytravel",
+  "#citytrip",
+  "#daytrip"
+ ],
+ "caption": "This wall in Dresden is one giant porcelain picture. The Procession of Princes, about 23,000 tiles.\nWould you walk past or stop?\n4.0 km, 7 stops, from the station.\nPhotos: Jörg Blobelt, Kora27 (CC BY-SA 4.0); Dr. Meierhofer from de wiki, User:Kolossos, CEphoto, Uwe Aranas, Sebastian Terfloth User:Sese_Ingolstadt (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#dresden #germanytravel #citytrip #daytrip",
+ "description": "Search phrases to say, show or type: Dresden walking route | one day in Dresden | things to do in Dresden | Dresden old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 88.9,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

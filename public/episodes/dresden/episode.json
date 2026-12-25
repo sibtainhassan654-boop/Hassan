@@ -1291,5 +1291,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-24T22:48:46.217Z"
+ "generatedAt": "2026-12-24T22:48:46.217Z",
+ "speech": {
+  "hook": 4.732375,
+  "start": 2.849146,
+  "overview": 3.574354,
+  "stats": 5.959979,
+  "cta": 3.97125,
+  "heads": [
+   4.833979,
+   4.588479,
+   4.262542,
+   4.238063,
+   4.101708,
+   3.645958,
+   4.397979
+  ],
+  "facts": [
+   7.116083,
+   2.806188,
+   4.781646,
+   2.488813,
+   3.926188,
+   3.338917,
+   3.225646
+  ]
+ },
+ "narration": {
+  "file": "episodes/dresden/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "This church in Dresden, Germany, lay in ruins until the 1990s."
+   },
+   {
+    "startFrame": 167,
+    "text": "We start at Dresden's main railway station."
+   },
+   {
+    "startFrame": 270,
+    "text": "Stop 1: Frauenkirche, 20 minutes on foot."
+   },
+   {
+    "startFrame": 424,
+    "text": "Destroyed in 1945, it was rebuilt between 1993 and 2005."
+   },
+   {
+    "startFrame": 655,
+    "text": "Stop 2: Brühl's Terrace, 4 minutes on foot."
+   },
+   {
+    "startFrame": 802,
+    "text": "People call this terrace the Balcony of Europe."
+   },
+   {
+    "startFrame": 903,
+    "text": "Stop 3: Procession of Princes, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1041,
+    "text": "This giant picture is made of 23 thousand porcelain tiles."
+   },
+   {
+    "startFrame": 1202,
+    "text": "Stop 4: Dresden Castle, 3 minutes on foot."
+   },
+   {
+    "startFrame": 1338,
+    "text": "The kings of Saxony once lived here."
+   },
+   {
+    "startFrame": 1438,
+    "text": "Stop 5: Zwinger, 6 minutes on foot."
+   },
+   {
+    "startFrame": 1571,
+    "text": "Augustus the Strong built this for his court festivities."
+   },
+   {
+    "startFrame": 1706,
+    "text": "Stop 6: Semperoper, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1824,
+    "text": "It is named after its architect, Gottfried Semper."
+   },
+   {
+    "startFrame": 1942,
+    "text": "Stop 7: Golden Rider, 11 minutes on foot."
+   },
+   {
+    "startFrame": 2083,
+    "text": "It shows Augustus the Strong as a Roman emperor."
+   },
+   {
+    "startFrame": 2200,
+    "text": "Palaces, porcelain and a church that came back."
+   },
+   {
+    "startFrame": 2327,
+    "text": "7 stops, 4.0 km on foot, 4 h 57 min in total."
+   },
+   {
+    "startFrame": 2526,
+    "text": "Would you have rebuilt the Frauenkirche, or left the ruin standing?"
+   }
+  ]
+ }
 }

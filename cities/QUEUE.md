@@ -17,7 +17,7 @@ Narrator for every episode: Ryan (Excited), set in `voices/active.json`.
 - [x] Köln
 - [x] Leipzig
 - [x] Stuttgart
-- [ ] Dresden
+- [x] Dresden
 - [ ] Düsseldorf
 - [ ] Bremen
 - [ ] Dortmund
