@@ -3,14 +3,21 @@
 | Time | Line |
 |---|---|
 | 00:00. | Until 1886, this was the only bridge in Würzburg, Germany. |
-| 00:03. | We start at Würzburg Hauptbahnhof station. |
-| 00:06. | Stop 1: Würzburg Residence, 16 minutes on foot. The Baroque palace of the prince-bishops, built from 1720 to 1780 to designs by Balthasar Neumann. |
-| 00:14. | Stop 2: Würzburg Cathedral, 7 minutes on foot. The cathedral of St. Kilian is 105 metres long and is the fourth-largest Romanesque church building in Germany. |
-| 00:21. | Stop 3: Falcon House, 4 minutes on foot. An innkeeper's widow had the stucco Rococo façade added in 1751. Burnt out in 1945, it was rebuilt from old photographs. |
-| 00:28. | Stop 4: Marienkapelle, 1 minute on foot. A Gothic church of the 14th century on the market square, built by the townspeople. Officially it is only a chapel. |
-| 00:34. | Stop 5: Old Crane, 5 minutes on foot. A Baroque harbour crane with two arms, built in 1773 on the bank of the River Main. |
-| 00:41. | Stop 6: Old Main Bridge, 5 minutes on foot. Würzburg's oldest bridge over the Main, begun in the 15th century. Until 1886 it was the only river crossing here. |
-| 00:48. | Stop 7: Marienberg Fortress, 14 minutes on foot. A former fortress and palace of the prince-bishops, 100 metres above the River Main. |
-| 00:56. | Palace on one side, fortress on the other, the river in between. |
-| 00:59. | 7 stops, 4.3 km on foot, about 52 min of walking and 5 h 7 min in total. |
-| 01:06. | Come along to Heidelberg, where the university had its own prison. |
+| 00:05. | We start at Würzburg's main railway station. |
+| 00:09. | Stop 1: Würzburg Residence, 16 minutes on foot. |
+| 00:13. | Balthasar Neumann designed this palace for the prince-bishops. |
+| 00:17. | Stop 2: Würzburg Cathedral, 7 minutes on foot. |
+| 00:21. | This is Germany's fourth largest Romanesque church. |
+| 00:26. | Stop 3: Falcon House, 4 minutes on foot. |
+| 00:30. | An innkeeper's widow ordered this façade in 1751. |
+| 00:35. | Stop 4: Marienkapelle, 1 minute on foot. |
+| 00:39. | It looks like a church, but officially it is only a chapel. |
+| 00:43. | Stop 5: Old Crane, 5 minutes on foot. |
+| 00:48. | This harbour crane was built in 1773. |
+| 00:51. | Stop 6: Old Main Bridge, 5 minutes on foot. |
+| 00:56. | Its construction began in the 15th century. |
+| 00:59. | Stop 7: Marienberg Fortress, 14 minutes on foot. |
+| 01:05. | The fortress stands 100 metres above the river. |
+| 01:10. | Palace on one side, fortress on the other, the river in between. |
+| 01:14. | 7 stops, 4.3 km on foot, 5 h 7 min in total. |
+| 01:21. | Come along to Heidelberg, where the university had its own prison. |

@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Würzburg on a dark map, starting at the railway station, with real photos of Stift Haug, Würzburg Residence, Würzburg Cathedral and 5 more stops.
+Reel. Alt text: walking route through Würzburg on a dark map, starting at the railway station, with real photos of Würzburg Residence, Würzburg Cathedral, Falcon House and 4 more stops.
 
 ## Hashtags
 

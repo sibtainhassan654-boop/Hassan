@@ -9,7 +9,7 @@ Narrator for every episode: Ryan (Excited), set in `voices/active.json`.
 - [x] Frankfurt am Main
 - [x] Berlin
 - [x] München
-- [ ] Würzburg (made before the safe area: full render needed before posting)
+- [x] Würzburg
 - [ ] Hamburg (made before the safe area: full render needed before posting)
 - [x] Heidelberg
 - [x] Mannheim

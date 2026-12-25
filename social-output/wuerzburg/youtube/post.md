@@ -8,11 +8,11 @@ Würzburg in one day, station to fortress.
 
 ## Title
 
-Würzburg in One Day: Residence to Marienberg
+Würzburg, Germany: A Palace, a Bridge and a Fortress
 
 ## Title B
 
-Würzburg Walking Route: 8 Stops, 4.4 km
+Würzburg Walking Route: 7 Stops, 4.3 km
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 

@@ -1576,5 +1576,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T07:50:28.163Z"
+ "generatedAt": "2026-12-25T07:50:28.163Z",
+ "speech": {
+  "hook": 5.011833,
+  "start": 2.7,
+  "overview": 3.938958,
+  "stats": 6.411563,
+  "cta": 3.905521,
+  "heads": [
+   4.260792,
+   3.607563,
+   4.096521,
+   3.824813,
+   3.918438,
+   4.259667,
+   5.682188
+  ],
+  "facts": [
+   3.707375,
+   3.821042,
+   3.936938,
+   3.825521,
+   3.329104,
+   2.860813,
+   3.567292
+  ]
+ },
+ "narration": {
+  "file": "episodes/wuerzburg/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "Until 1886, this was the only bridge in Würzburg, Germany."
+   },
+   {
+    "startFrame": 176,
+    "text": "We start at Würzburg's main railway station."
+   },
+   {
+    "startFrame": 274,
+    "text": "Stop 1: Würzburg Residence, 16 minutes on foot."
+   },
+   {
+    "startFrame": 411,
+    "text": "Balthasar Neumann designed this palace for the prince-bishops."
+   },
+   {
+    "startFrame": 539,
+    "text": "Stop 2: Würzburg Cathedral, 7 minutes on foot."
+   },
+   {
+    "startFrame": 657,
+    "text": "This is Germany's fourth largest Romanesque church."
+   },
+   {
+    "startFrame": 789,
+    "text": "Stop 3: Falcon House, 4 minutes on foot."
+   },
+   {
+    "startFrame": 921,
+    "text": "An innkeeper's widow ordered this façade in 1751."
+   },
+   {
+    "startFrame": 1057,
+    "text": "Stop 4: Marienkapelle, 1 minute on foot."
+   },
+   {
+    "startFrame": 1181,
+    "text": "It looks like a church, but officially it is only a chapel."
+   },
+   {
+    "startFrame": 1313,
+    "text": "Stop 5: Old Crane, 5 minutes on foot."
+   },
+   {
+    "startFrame": 1440,
+    "text": "This harbour crane was built in 1773."
+   },
+   {
+    "startFrame": 1557,
+    "text": "Stop 6: Old Main Bridge, 5 minutes on foot."
+   },
+   {
+    "startFrame": 1694,
+    "text": "Its construction began in the 15th century."
+   },
+   {
+    "startFrame": 1797,
+    "text": "Stop 7: Marienberg Fortress, 14 minutes on foot."
+   },
+   {
+    "startFrame": 1976,
+    "text": "The fortress stands 100 metres above the river."
+   },
+   {
+    "startFrame": 2104,
+    "text": "Palace on one side, fortress on the other, the river in between."
+   },
+   {
+    "startFrame": 2242,
+    "text": "7 stops, 4.3 km on foot, 5 h 7 min in total."
+   },
+   {
+    "startFrame": 2454,
+    "text": "Come along to Heidelberg, where the university had its own prison."
+   }
+  ]
+ }
 }
