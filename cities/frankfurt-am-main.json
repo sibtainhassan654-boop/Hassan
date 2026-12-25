@@ -11,7 +11,6 @@
   "Q57341",
   "Q896039",
   "Q1313525",
-  "Q195116",
   "Q883643"
  ],
  "stopCount": 7,
@@ -194,5 +193,8 @@
    "photo": "File:Frankfurt Am Main-Eiserner Steg-Ansicht vom Domturm-20101024.jpg",
    "photoSpot": true
   }
- }
+ },
+ "exclude": [
+  "Q195116"
+ ]
 }
