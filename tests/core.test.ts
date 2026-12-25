@@ -108,6 +108,7 @@ test('years are spoken as words, measurements stay digits', () => {
   assert.equal(speakable('It rises to 1234 metres.'), 'It rises to 1234 metres.');
   assert.equal(speakable('About 1,500 trains a day.'), 'About one thousand five hundred trains a day.');
   assert.equal(speakable('A picture on about 23,000 tiles.'), 'A picture on about twenty-three thousand tiles.');
+  assert.equal(speakable('We start at Weiden station.'), 'We start at Vyden station.');
   assert.equal(speakable('4 h 1 min in total.'), '4 hours 1 minute in total.');
   assert.equal(speakable('It has 1,050 seats and 3.9 km.'), 'It has one thousand and fifty seats and 3.9 kilometres.');
 });

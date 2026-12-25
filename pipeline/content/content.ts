@@ -46,12 +46,16 @@ export function thousandsInWords(n: number): string {
   return `${below(t)} thousand${r ? (r < 100 ? ' and ' : ' ') + below(r) : ''}`;
 }
 
+/** Town names the voice gets wrong, spelled the way they sound. The screen and the subtitles keep the real name. */
+const SAY: Record<string, string> = {Weiden: 'Vyden'};
+
 const STOP_NUMBERS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 export const speakable = (t: string) =>
   t
     // the voice mumbles a digit before some names, but says the word clearly
     .replace(/^Stop (\d+):/, (m, n) => (STOP_NUMBERS[+n] ? `Stop ${STOP_NUMBERS[+n]}:` : m))
     .replace(/(?<![\d,.])(\d{1,3}),(\d{3})(?![\d,]|\.\d)/g, (_, a, b) => thousandsInWords(Number(a + b)))
+    .replace(/\b[A-ZÄÖÜ][a-zäöüß]+\b/g, (w) => SAY[w] ?? w)
     // years only: digits after "in", "since", ... that are not a measurement
     .replace(/\b(in|since|until|from|to|by|of|the|around) (1\d{3}|20\d{2})(s?)\b(?! (?:metres|steps|years|people|kilometres))/gi, (_, w, y, s) => {
       const words = yearInWords(Number(y));
