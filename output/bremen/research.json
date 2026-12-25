@@ -131,19 +131,7 @@
      "status": "unknown"
     },
     "photoSpot": true,
-    "wikidata": "Q112015",
-    "photo": {
-     "file": "episodes/bremen/photos/03.jpg",
-     "title": "File:Stadtmusikanten Bremen.png",
-     "artist": "Wuzur",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtmusikanten_Bremen.png",
-     "attributionRequired": true,
-     "width": 1208,
-     "height": 2212,
-     "focusY": 8
-    }
+    "wikidata": "Q112015"
    },
    {
     "id": "Q531367",
@@ -1205,7 +1193,7 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-25T04:12:17.505Z"
+  "generatedAt": "2026-12-25T04:43:25.177Z"
  },
  "research": {
   "place": {
@@ -1360,19 +1348,7 @@
      "status": "unknown"
     },
     "photoSpot": true,
-    "wikidata": "Q112015",
-    "photo": {
-     "file": "episodes/bremen/photos/03.jpg",
-     "title": "File:Stadtmusikanten Bremen.png",
-     "artist": "Wuzur",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadtmusikanten_Bremen.png",
-     "attributionRequired": true,
-     "width": 1208,
-     "height": 2212,
-     "focusY": 8
-    }
+    "wikidata": "Q112015"
    },
    {
     "id": "Q531367",
@@ -2611,7 +2587,9 @@
     "retrieved": "2026-12-24"
    }
   ],
-  "warnings": [],
+  "warnings": [
+   "No freely licensed photo found for \"Town Musicians of Bremen\" – card shows no photo."
+  ],
   "routingProvider": "openrouteservice (foot-walking)"
  }
 }
