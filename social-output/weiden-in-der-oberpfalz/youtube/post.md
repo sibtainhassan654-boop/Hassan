@@ -8,11 +8,11 @@ Weiden: a Bavarian town most guides skip.
 
 ## Title
 
-Weiden in der Oberpfalz: One Day in an Underrated Town
+Weiden, Germany: One Day in an Underrated Bavarian Town
 
 ## Title B
 
-Underrated Bavaria: Weiden Old Town Walk, 8 Stops
+Underrated Bavaria: Weiden Old Town Walk, 7 Stops
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 

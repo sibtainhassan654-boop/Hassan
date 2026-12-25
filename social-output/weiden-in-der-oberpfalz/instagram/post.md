@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Weiden on a dark map, starting at the railway station, with real photos of Oberes Tor, St. Michael, Altes Rathaus and 5 more stops.
+Reel. Alt text: walking route through Weiden on a dark map, starting at the railway station, with real photos of Oberes Tor, St. Michael, Altes Rathaus and 4 more stops.
 
 ## Hashtags
 

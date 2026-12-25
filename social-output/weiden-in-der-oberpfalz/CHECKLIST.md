@@ -1,8 +1,4 @@
-# Weiden: NOT READY
-
-## Found by the checks
-
-- **Fix first:** The video still says other lines than social/copy/weiden-in-der-oberpfalz.json (it starts with "Only have one day in Weiden? Follow this route."). Render it again.
+# Weiden: READY
 
 ## When
 

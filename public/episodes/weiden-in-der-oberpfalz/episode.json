@@ -958,5 +958,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T01:55:21.727Z"
+ "generatedAt": "2026-12-25T01:55:21.727Z",
+ "speech": {
+  "hook": 5.039167,
+  "start": 1.909333,
+  "overview": 4.887438,
+  "stats": 6.015771,
+  "cta": 3.145021,
+  "heads": [
+   3.993625,
+   3.143979,
+   4.473708,
+   3.447292,
+   4.857396,
+   3.86,
+   4.01925
+  ],
+  "facts": [
+   4.636854,
+   2.995313,
+   6.290104,
+   3.469896,
+   2.984625,
+   3.355104,
+   3.697229
+  ]
+ },
+ "narration": {
+  "file": "episodes/weiden-in-der-oberpfalz/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "You have probably never heard of Weiden, a small town in Bavaria, Germany."
+   },
+   {
+    "startFrame": 177,
+    "text": "We start at Weiden station."
+   },
+   {
+    "startFrame": 251,
+    "text": "Stop 1: Oberes Tor, 11 minutes on foot."
+   },
+   {
+    "startFrame": 380,
+    "text": "The western gateway to the old town, rebuilt in 1911."
+   },
+   {
+    "startFrame": 537,
+    "text": "Stop 2: St. Michael, 1 minute on foot."
+   },
+   {
+    "startFrame": 640,
+    "text": "The composer Max Reger once played in this church."
+   },
+   {
+    "startFrame": 747,
+    "text": "Stop 3: Altes Rathaus, 1 minute on foot."
+   },
+   {
+    "startFrame": 890,
+    "text": "The landmark of Weiden, built between 1539 and 1543."
+   },
+   {
+    "startFrame": 1096,
+    "text": "Stop 4: Unteres Tor, 3 minutes on foot."
+   },
+   {
+    "startFrame": 1208,
+    "text": "The gate you see today was rebuilt in 1635."
+   },
+   {
+    "startFrame": 1330,
+    "text": "Stop 5: International Ceramics Museum, 3 minutes on foot."
+   },
+   {
+    "startFrame": 1485,
+    "text": "Porcelain and ceramics, inside a Baroque building."
+   },
+   {
+    "startFrame": 1592,
+    "text": "Stop 6: Flurerturm, 1 minute on foot."
+   },
+   {
+    "startFrame": 1717,
+    "text": "The last surviving piece of the outer town wall."
+   },
+   {
+    "startFrame": 1835,
+    "text": "Stop 7: St. Josef, 4 minutes on foot."
+   },
+   {
+    "startFrame": 1965,
+    "text": "An Art Nouveau church, built in just 18 months."
+   },
+   {
+    "startFrame": 2096,
+    "text": "Small town, short walk, and a church built in 18 months."
+   },
+   {
+    "startFrame": 2263,
+    "text": "7 stops, 2.0 km on foot, 3 h 39 min in total."
+   },
+   {
+    "startFrame": 2463,
+    "text": "Which small German town should more people know about?"
+   }
+  ]
+ }
 }
