@@ -4,16 +4,19 @@
  "notes": [
   "Photo overrides chosen after visual review (2026-12-18): the automatic picks were an off-site replica train (Transport Museum) and a dark silhouette (St. Lorenz).",
   "Christkindlesmarkt is excluded automatically outside --christmas mode (seasonal, late Nov – 24 Dec).",
-  "Frauenkirche: the automatic sentence from en.wikipedia called it 'brick Gothic', which the German article does not support, so it was replaced with facts both articles state. Dürer's House: replaced a generic sentence with the core fact, worded as the source states it."
+  "Frauenkirche: the automatic sentence from en.wikipedia called it 'brick Gothic', which the German article does not support, so it was replaced with facts both articles state. Dürer's House: replaced a generic sentence with the core fact, worded as the source states it.",
+  "Seven stops since 2026-12-25: the Holy Spirit Hospital and the Beautiful Fountain replace the Transport Museum; the walk stays in the old town."
  ],
  "include": [
   "Q707396",
   "Q523148",
   "Q695069",
-  "Q458915",
-  "Q707357"
+  "Q707357",
+  "Q1225005",
+  "Q368576",
+  "Q519595"
  ],
- "stopCount": 5,
+ "stopCount": 7,
  "stops": {
   "Q458915": {
    "photo": "File:Nürnberg Verkehrsmuseum.jpg",
@@ -52,6 +55,53 @@
   },
   "Q2318048": {
    "spokenFact": "This church was once a Benedictine abbey."
+  },
+  "Q1225005": {
+   "name": "Holy Spirit Hospital",
+   "category": "Hospital of 1339",
+   "kind": "monument",
+   "fact": "Founded in 1339 for the sick and the old, and partly built over the river Pegnitz. The imperial regalia were kept here from 1424 to 1796.",
+   "factSource": {
+    "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
+    "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-25"
+   },
+   "spokenFact": "Part of this medieval hospital stands over the river.",
+   "coord": [
+    11.07916667,
+    49.45277778
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Heilig-Geist-Spital (Nürnberg)",
+    "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-25"
+   },
+   "photo": "File:Heilig-Geist-Spital Nürnberg Südansicht.jpg",
+   "photoSpot": true
+  },
+  "Q519595": {
+   "name": "Beautiful Fountain",
+   "category": "Gothic fountain",
+   "kind": "monument",
+   "fact": "About 19 metres high and shaped like the spire of a Gothic church. The original was finished in 1396; a copy stands here today.",
+   "factSource": {
+    "label": "Wikipedia (de): Schöner Brunnen (Nürnberg)",
+    "url": "https://de.wikipedia.org/wiki/Sch%C3%B6ner_Brunnen_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-25"
+   },
+   "spokenFact": "It is shaped like the spire of a Gothic church.",
+   "coord": [
+    11.07705556,
+    49.45423056
+   ],
+   "coordSource": {
+    "label": "Wikipedia (de): Schöner Brunnen (Nürnberg)",
+    "url": "https://de.wikipedia.org/wiki/Sch%C3%B6ner_Brunnen_(N%C3%BCrnberg)",
+    "retrieved": "2026-12-25"
+   },
+   "photo": "File:Nürnberg Schöner Brunnen Totale.jpg",
+   "photoFocus": 5,
+   "photoSpot": true
   }
  }
 }
