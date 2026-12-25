@@ -16,7 +16,7 @@ See caption.txt
 
 ## Video description
 
-Reel. Alt text: walking route through Nuremberg on a dark map, starting at the railway station, with real photos of Nuremberg Transport Museum, St. Lawrence, Frauenkirche and 5 more stops.
+Reel. Alt text: walking route through Nuremberg on a dark map, starting at the railway station, with real photos of St. Lawrence, Holy Spirit Hospital, Frauenkirche and 4 more stops.
 
 ## Hashtags
 

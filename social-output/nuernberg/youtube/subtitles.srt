@@ -1,83 +1,79 @@
 1
-00:00:00,500 --> 00:00:04,739
-Only have one day in Nuremberg? Follow this route.
+00:00:00,500 --> 00:00:07,030
+This church clock in Nuremberg, Germany, is from 1509, and it still works.
 
 2
-00:00:05,089 --> 00:00:07,791
+00:00:07,380 --> 00:00:10,082
 We start at Nuremberg's main railway station.
 
 3
-00:00:08,350 --> 00:00:10,951
-Stop 1: Nuremberg Transport Museum.
+00:00:10,650 --> 00:00:13,030
+Stop 1: St. Lawrence.
 
 4
-00:00:11,267 --> 00:00:15,442
-It is one of the oldest technical history museums in Europe.
-
-5
-00:00:16,017 --> 00:00:18,625
-Stop 2: St. Lawrence.
-
-6
-00:00:18,933 --> 00:00:23,356
+00:00:13,333 --> 00:00:17,756
 It was badly damaged in the Second World War, and later restored.
 
+5
+00:00:18,317 --> 00:00:21,162
+Stop 2: Holy Spirit Hospital.
+
+6
+00:00:21,467 --> 00:00:24,642
+Part of this medieval hospital stands over the river.
+
 7
-00:00:23,917 --> 00:00:26,172
+00:00:25,217 --> 00:00:27,437
 Stop 3: Frauenkirche.
 
 8
-00:00:26,567 --> 00:00:29,943
-Its clock of 1509 still works today.
+00:00:27,867 --> 00:00:31,793
+Emperor Charles the Fourth had this church built.
 
 9
-00:00:30,517 --> 00:00:33,675
-Stop 4: Altes Rathaus Nürnberg.
+00:00:32,200 --> 00:00:34,698
+Stop 4: Beautiful Fountain.
 
 10
-00:00:34,000 --> 00:00:38,785
-Badly damaged in the Second World War, and rebuilt in the 1950s.
+00:00:35,000 --> 00:00:37,897
+It is shaped like the spire of a Gothic church.
 
 11
-00:00:39,350 --> 00:00:43,014
+00:00:38,450 --> 00:00:40,755
 Stop 5: St. Sebaldus.
 
 12
-00:00:43,333 --> 00:00:46,510
+00:00:41,100 --> 00:00:44,276
 One of the city's oldest and most important churches.
 
 13
-00:00:47,083 --> 00:00:49,770
+00:00:44,850 --> 00:00:47,390
 Stop 6: Albrecht Dürer's House.
 
 14
-00:00:50,100 --> 00:00:54,924
+00:00:47,700 --> 00:00:53,292
 The great Renaissance artist lived here from 1509 until 1528.
 
 15
-00:00:55,483 --> 00:00:57,694
+00:00:53,850 --> 00:00:56,344
 Stop 7: Nuremberg Castle.
 
 16
-00:00:58,133 --> 00:01:02,486
+00:00:56,667 --> 00:01:01,019
 It is considered one of Europe's most formidable medieval fortifications.
 
 17
-00:01:03,050 --> 00:01:06,193
-Stop 8: St. Egidien.
+00:01:01,683 --> 00:01:05,440
+From the station to the castle, past Dürer's front door.
 
 18
-00:01:06,500 --> 00:01:09,466
-This church was once a Benedictine abbey.
+00:01:06,117 --> 00:01:12,167
+7 stops, 2.8 km on foot, 4 h 33 min in total.
 
 19
-00:01:10,117 --> 00:01:12,058
-Here is the complete route.
+00:01:12,850 --> 00:01:18,661
+Next time we go to Weiden, where Catholics and Protestants shared one church until
 
 20
-00:01:12,717 --> 00:01:20,620
-8 stops, 4.0 km on foot, 5 h 58 min in total.
-
-21
-00:01:21,283 --> 00:01:24,054
-Save this itinerary for your next Germany trip.
+00:01:18,661 --> 00:01:19,016
+1899.

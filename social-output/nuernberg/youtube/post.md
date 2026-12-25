@@ -8,11 +8,11 @@ Main station to castle, on foot.
 
 ## Title
 
-Nuremberg in One Day: Station to Castle on Foot
+Nuremberg, Germany: Station to Castle on Foot
 
 ## Title B
 
-Nuremberg Old Town Walk: 8 Stops, 4 km
+Nuremberg, Germany: Old Town Walk With 7 Stops
 
 Shorts have no built-in A/B test. Swap the title by hand if views from search and channel pages stay flat after 7 days.
 
@@ -34,7 +34,7 @@ Subscribe for walking routes that start at the station.
 
 ## Pinned comment
 
-The Transport Museum and Dürer’s House charge entry, so check prices first. Which stop would you cut?
+Dürer’s House charges entry, so check the price first. Which stop would you cut?
 
 ## AI label
 

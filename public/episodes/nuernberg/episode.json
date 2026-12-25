@@ -1288,5 +1288,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-25T01:55:36.737Z"
+ "generatedAt": "2026-12-25T01:55:36.737Z",
+ "speech": {
+  "hook": 6.529813,
+  "start": 2.701854,
+  "overview": 3.756813,
+  "stats": 6.050542,
+  "cta": 6.165729,
+  "heads": [
+   2.380292,
+   2.845417,
+   2.220292,
+   2.347646,
+   2.305417,
+   2.540313,
+   2.4935
+  ],
+  "facts": [
+   4.422354,
+   3.175,
+   3.925917,
+   2.896708,
+   3.176313,
+   5.592313,
+   4.352354
+  ]
+ },
+ "narration": {
+  "file": "episodes/nuernberg/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "This church clock in Nuremberg, Germany, is from 1509, and it still works."
+   },
+   {
+    "startFrame": 221,
+    "text": "We start at Nuremberg's main railway station."
+   },
+   {
+    "startFrame": 320,
+    "text": "Stop 1: St. Lawrence."
+   },
+   {
+    "startFrame": 400,
+    "text": "It was badly damaged in the Second World War, and later restored."
+   },
+   {
+    "startFrame": 550,
+    "text": "Stop 2: Holy Spirit Hospital."
+   },
+   {
+    "startFrame": 644,
+    "text": "Part of this medieval hospital stands over the river."
+   },
+   {
+    "startFrame": 757,
+    "text": "Stop 3: Frauenkirche."
+   },
+   {
+    "startFrame": 836,
+    "text": "Emperor Charles the Fourth had this church built."
+   },
+   {
+    "startFrame": 971,
+    "text": "Stop 4: Beautiful Fountain."
+   },
+   {
+    "startFrame": 1050,
+    "text": "It is shaped like the spire of a Gothic church."
+   },
+   {
+    "startFrame": 1153,
+    "text": "Stop 5: St. Sebaldus."
+   },
+   {
+    "startFrame": 1233,
+    "text": "One of the city's oldest and most important churches."
+   },
+   {
+    "startFrame": 1346,
+    "text": "Stop 6: Albrecht Dürer's House."
+   },
+   {
+    "startFrame": 1431,
+    "text": "The great Renaissance artist lived here from 1509 until 1528."
+   },
+   {
+    "startFrame": 1616,
+    "text": "Stop 7: Nuremberg Castle."
+   },
+   {
+    "startFrame": 1700,
+    "text": "It is considered one of Europe's most formidable medieval fortifications."
+   },
+   {
+    "startFrame": 1851,
+    "text": "From the station to the castle, past Dürer's front door."
+   },
+   {
+    "startFrame": 1983,
+    "text": "7 stops, 2.8 km on foot, 4 h 33 min in total."
+   },
+   {
+    "startFrame": 2186,
+    "text": "Next time we go to Weiden, where Catholics and Protestants shared one church until 1899."
+   }
+  ]
+ }
 }
