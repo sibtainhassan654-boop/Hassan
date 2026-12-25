@@ -19,6 +19,3 @@
 - **12:16** Optional lunch: Feldmann's Bierhaus (german) _(60 min)_
 
 Total: 8 stops · 2.5 km · 30 min walking · 195 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "Town Musicians of Bremen" – card shows no photo.

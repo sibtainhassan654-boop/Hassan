@@ -130,7 +130,19 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q112015"
+   "wikidata": "Q112015",
+   "photo": {
+    "file": "episodes/bremen/photos/03.jpg",
+    "title": "File:Bremer Stadtmusikanten Berührung.jpg",
+    "artist": "Mitumial",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bremer_Stadtmusikanten_Ber%C3%BChrung.jpg",
+    "attributionRequired": true,
+    "width": 1024,
+    "height": 768,
+    "focusY": 5
+   }
   },
   {
    "id": "Q531367",
@@ -1192,5 +1204,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 75,
- "generatedAt": "2026-12-25T05:08:07.713Z"
+ "generatedAt": "2026-12-25T05:12:29.979Z"
 }

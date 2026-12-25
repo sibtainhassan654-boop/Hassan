@@ -1,6 +1,6 @@
 # Sources & attribution – Bremen
 
-Generated 2026-12-25T05:08:07.713Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T05:12:29.979Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -15,6 +15,7 @@ Generated 2026-12-25T05:08:07.713Z. Mode: classic, length: one-day, language: en
 |---|---|---|---|---|
 | 1. Windmill on the Wall | Windmuehle Bremen am Wall.jpg | Charvosi | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Windmuehle_Bremen_am_Wall.jpg) |
 | 2. Town Hall | Rathaus Bremen-msu-2021-8714-3.jpg | Matthias Süßen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Rathaus_Bremen-msu-2021-8714-3.jpg) |
+| 3. Town Musicians of Bremen | Bremer Stadtmusikanten Berührung.jpg | Mitumial | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Bremer_Stadtmusikanten_Ber%C3%BChrung.jpg) |
 | 4. Böttcherstraße | EngelBoettcherstrasse.jpg | Jürgen Howaldt | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:EngelBoettcherstrasse.jpg) |
 | 5. Schütting | "Schütting" am Markt 13, Sitz der Handelskammer Bremen (2023).jpg | JoachimKohler-HB | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:%22Sch%C3%BCtting%22_am_Markt_13,_Sitz_der_Handelskammer_Bremen_(2023).jpg) |
 | 6. Roland Statue | Der Roland, Bremen.jpg | Leon Bovenkerk | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Der_Roland,_Bremen.jpg) |
@@ -85,8 +86,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Herdentorswallmühle](https://de.wikipedia.org/wiki/Herdentorswallm%C3%BChle) (retrieved 2026-12-24)
 - [Wikipedia (de): Bremer Dom](https://de.wikipedia.org/wiki/Bremer_Dom) (retrieved 2026-12-24)
 - [Wikipedia (de): Schütting (Bremen)](https://de.wikipedia.org/wiki/Sch%C3%BCtting_(Bremen)) (retrieved 2026-12-24)
-
-## Research warnings
-- No freely licensed photo found for "Town Musicians of Bremen" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.
