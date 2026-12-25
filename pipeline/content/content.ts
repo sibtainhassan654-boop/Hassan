@@ -47,7 +47,7 @@ export function thousandsInWords(n: number): string {
 }
 
 /** Names the voice gets wrong, spelled the way they sound. The screen and the subtitles keep the real name. */
-const SAY: Record<string, string> = {Weiden: 'Vyden', Gendarmenmarkt: 'Zhandarmenmarkt', Balthasar: 'Balthazar'};
+const SAY: Record<string, string> = {Weiden: 'Vyden', Gendarmenmarkt: 'Zhandarmenmarkt', Balthasar: 'Balthazar', Hannover: 'Hanover'};
 
 const STOP_NUMBERS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 export const speakable = (t: string) =>
