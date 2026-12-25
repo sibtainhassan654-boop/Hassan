@@ -1,0 +1,43 @@
+{
+ "episode": "leipzig",
+ "platform": "instagram",
+ "video": "leipzig-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Bach worked here. Goethe drank nearby.",
+ "cta": "Send this to the friend who knows every classical playlist.",
+ "pinned": "Bach or Goethe: whose table would you join?",
+ "keywords": [
+  "Leipzig walking route",
+  "one day in Leipzig",
+  "things to do in Leipzig",
+  "Leipzig old town",
+  "Leipzig day trip"
+ ],
+ "slot": {
+  "date": "2027-01-27",
+  "time": "09:00"
+ },
+ "title": "Leipzig gave Bach a job and Goethe a tavern.",
+ "hashtags": [
+  "#leipzig",
+  "#visitleipzig",
+  "#saxony",
+  "#citytrip",
+  "#germanytravel"
+ ],
+ "caption": "Leipzig gave Bach a job and Goethe a tavern.\n\nSt. Thomas Church and Auerbachs Keller are both on this loop through the centre.\n\nStops: St. Nicholas Church, Specks Hof, Old Town Hall, Auerbachs Keller, St. Thomas Church, New Town Hall, City-Hochhaus.\n\nSend this to the friend who knows every classical playlist.\n\nPhotos: JesterWr, Joeb07 (CC BY 3.0); Frank Vincentz, Amrei-Marie, Appaloosa (CC BY-SA 3.0); Krzysztof Golik (CC BY-SA 4.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#leipzig #visitleipzig #saxony #citytrip #germanytravel",
+ "description": "Reel. Alt text: walking route through Leipzig on a dark map, starting at the railway station, with real photos of St. Nicholas Church, Specks Hof, Old Town Hall and 4 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 86.9,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

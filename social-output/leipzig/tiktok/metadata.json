@@ -1,0 +1,39 @@
+{
+ "episode": "leipzig",
+ "platform": "tiktok",
+ "video": "leipzig-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Germany’s most underrated big city?",
+ "cta": "Leipzig or Dresden? Pick one.",
+ "pinned": "Leipzig or Dresden? You have to pick.",
+ "keywords": [
+  "Leipzig walking route",
+  "one day in Leipzig",
+  "things to do in Leipzig",
+  "Leipzig old town",
+  "Leipzig day trip"
+ ],
+ "slot": {
+  "date": "2027-01-31",
+  "time": "09:00"
+ },
+ "title": "Leipzig in 7 stops, no car needed.",
+ "hashtags": [
+  "#leipzig",
+  "#germanytravel",
+  "#citytrip",
+  "#daytrip"
+ ],
+ "caption": "Leipzig in 7 stops, no car needed. It starts with the oldest church in the centre and ends at the tallest building in the city.\nLeipzig or Dresden? Pick one.\n2.9 km, 7 stops, from the station.\nPhotos: JesterWr, Joeb07 (CC BY 3.0); Frank Vincentz, Amrei-Marie, Appaloosa (CC BY-SA 3.0); Krzysztof Golik (CC BY-SA 4.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#leipzig #germanytravel #citytrip #daytrip",
+ "description": "Search phrases to say, show or type: Leipzig walking route | one day in Leipzig | things to do in Leipzig | Leipzig old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 86.9,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

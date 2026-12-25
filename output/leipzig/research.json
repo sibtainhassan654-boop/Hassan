@@ -1165,7 +1165,114 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 69,
-  "generatedAt": "2026-12-24T22:15:29.196Z"
+  "generatedAt": "2026-12-24T22:15:29.196Z",
+  "speech": {
+   "hook": 4.489792,
+   "start": 2.790146,
+   "overview": 3.263208,
+   "stats": 6.334583,
+   "cta": 6.453417,
+   "heads": [
+    4.326083,
+    4.608313,
+    3.602979,
+    4.641583,
+    5.115396,
+    4.491896,
+    4.501125
+   ],
+   "facts": [
+    2.700458,
+    3.531708,
+    3.1205,
+    2.182,
+    2.884146,
+    2.761875,
+    4.709667
+   ]
+  },
+  "narration": {
+   "file": "episodes/leipzig/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Goethe made this wine tavern in Leipzig, Germany, world famous."
+    },
+    {
+     "startFrame": 160,
+     "text": "We start at Leipzig's main railway station."
+    },
+    {
+     "startFrame": 261,
+     "text": "Stop 1: St. Nicholas Church, 13 minutes on foot."
+    },
+    {
+     "startFrame": 400,
+     "text": "This is the oldest church in the city centre."
+    },
+    {
+     "startFrame": 501,
+     "text": "Stop 2: Specks Hof, 1 minute on foot."
+    },
+    {
+     "startFrame": 648,
+     "text": "Inside is the city's oldest surviving shopping arcade."
+    },
+    {
+     "startFrame": 771,
+     "text": "Stop 3: Old Town Hall, 2 minutes on foot."
+    },
+    {
+     "startFrame": 888,
+     "text": "This is one of Germany's great Renaissance buildings."
+    },
+    {
+     "startFrame": 999,
+     "text": "Stop 4: Auerbachs Keller, 1 minute on foot."
+    },
+    {
+     "startFrame": 1147,
+     "text": "It plays a part in a scene of Faust."
+    },
+    {
+     "startFrame": 1247,
+     "text": "Stop 5: St. Thomas Church, 4 minutes on foot."
+    },
+    {
+     "startFrame": 1410,
+     "text": "Johann Sebastian Bach worked in this church."
+    },
+    {
+     "startFrame": 1513,
+     "text": "Stop 6: New Town Hall, 7 minutes on foot."
+    },
+    {
+     "startFrame": 1658,
+     "text": "The mayor and the city council work here."
+    },
+    {
+     "startFrame": 1759,
+     "text": "Stop 7: City-Hochhaus, 7 minutes on foot."
+    },
+    {
+     "startFrame": 1903,
+     "text": "At 142 metres, this is Leipzig's tallest building."
+    },
+    {
+     "startFrame": 2065,
+     "text": "This walk connects Bach's church with Goethe's tavern."
+    },
+    {
+     "startFrame": 2183,
+     "text": "7 stops, 2.9 km on foot, 2 h 54 min in total."
+    },
+    {
+     "startFrame": 2393,
+     "text": "After this comes Dresden, and a picture on about 23,000 porcelain tiles."
+    }
+   ]
+  }
  },
  "research": {
   "place": {

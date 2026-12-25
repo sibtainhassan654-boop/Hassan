@@ -1,0 +1,42 @@
+{
+ "episode": "leipzig",
+ "platform": "youtube",
+ "video": "leipzig-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Leipzig on foot: Bach, Goethe, arcades.",
+ "cta": "Subscribe for more of eastern Germany.",
+ "pinned": "Specks Hof is the city’s oldest surviving shopping arcade. Have you been inside?",
+ "keywords": [
+  "Leipzig walking route",
+  "one day in Leipzig",
+  "things to do in Leipzig",
+  "Leipzig old town",
+  "Leipzig day trip"
+ ],
+ "slot": {
+  "date": "2027-01-29",
+  "time": "16:00"
+ },
+ "title": "Bach and Goethe in One Walk: Leipzig, Germany",
+ "titleB": "Leipzig City Centre Walk From the Main Station",
+ "hashtags": [
+  "#leipzig",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Bach and Goethe in One Walk: Leipzig, Germany",
+ "description": "A one-day walk through Leipzig: St. Nicholas Church, Specks Hof, the Old Town Hall, Auerbachs Keller, St. Thomas Church and the City-Hochhaus.\n\nStops: St. Nicholas Church, Specks Hof, Old Town Hall, Auerbachs Keller, St. Thomas Church, New Town Hall, City-Hochhaus.\n7 stops · 2.9 km on foot · 34 min walking\n\nSubscribe for more of eastern Germany.\n\nPhotos: JesterWr, Joeb07 (CC BY 3.0); Frank Vincentz, Amrei-Marie, Appaloosa (CC BY-SA 3.0); Krzysztof Golik (CC BY-SA 4.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#leipzig #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 86.9,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

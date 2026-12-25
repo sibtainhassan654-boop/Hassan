@@ -1,0 +1,16 @@
+# Leipzig: READY
+
+## When
+
+- Instagram Reels: Wednesday, 27 January 2027, 09:00 (German time)
+- TikTok: Sunday, 31 January 2027, 09:00 (German time)
+- YouTube Shorts: Friday, 29 January 2027, 16:00 (German time)
+
+## Before each post
+
+- [ ] Watched the video once with sound
+- [ ] AI label set as written in post.md
+- [ ] Cover chosen (A first, B is the test)
+- [ ] Comment pinned
+- [ ] First 60 minutes: answered every comment
+- [ ] Numbers entered in the tracker after 72 hours and after 7 days
