@@ -1,0 +1,39 @@
+{
+ "episode": "duesseldorf",
+ "platform": "tiktok",
+ "video": "duesseldorf-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Düsseldorf or Cologne? Careful.",
+ "cta": "Pick a side below.",
+ "pinned": "Remember: this is about buildings, not beer.",
+ "keywords": [
+  "Düsseldorf walking route",
+  "one day in Düsseldorf",
+  "things to do in Düsseldorf",
+  "Düsseldorf old town",
+  "Düsseldorf day trip"
+ ],
+ "slot": {
+  "date": "2027-02-22",
+  "time": "13:00"
+ },
+ "title": "I am only asking about the buildings. Düsseldorf or Cologne?",
+ "hashtags": [
+  "#dusseldorf",
+  "#germanytravel",
+  "#architecture",
+  "#daytrip"
+ ],
+ "caption": "I am only asking about the buildings. Düsseldorf or Cologne? This is what Düsseldorf has: a 240-metre tower and Gehry on the river.\nPick a side below.\n4.6 km, 6 stops, from the station.\nPhotos: Kürschner (talk) 16:07, 28 January 2016 (UTC), Fundistephan (Public domain); A.Savin, Till Niermann (CC BY-SA 3.0); TeKappa (CC BY-SA 4.0); Andree Stephan (CC BY 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#dusseldorf #germanytravel #architecture #daytrip",
+ "description": "Search phrases to say, show or type: Düsseldorf walking route | one day in Düsseldorf | things to do in Düsseldorf | Düsseldorf old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 75.3,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

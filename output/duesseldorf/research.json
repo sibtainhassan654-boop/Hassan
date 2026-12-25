@@ -1303,7 +1303,104 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 63,
-  "generatedAt": "2026-12-24T22:53:04.537Z"
+  "generatedAt": "2026-12-24T22:53:04.537Z",
+  "speech": {
+   "hook": 3.821229,
+   "start": 2.766417,
+   "overview": 3.831396,
+   "stats": 5.171729,
+   "cta": 3.524833,
+   "heads": [
+    4.802583,
+    4.097896,
+    4.389896,
+    4.485979,
+    3.530104,
+    3.859333
+   ],
+   "facts": [
+    2.809583,
+    4.743854,
+    3.529896,
+    3.613458,
+    4.535854,
+    2.822479
+   ]
+  },
+  "narration": {
+   "file": "episodes/duesseldorf/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Düsseldorf, Germany, has only one city gate left."
+    },
+    {
+     "startFrame": 140,
+     "text": "We start at Düsseldorf's main railway station."
+    },
+    {
+     "startFrame": 240,
+     "text": "Stop 1: Königsallee, 14 minutes on foot."
+    },
+    {
+     "startFrame": 394,
+     "text": "Locals call this luxury shopping street the Kö."
+    },
+    {
+     "startFrame": 496,
+     "text": "Stop 2: Ratinger Tor, 10 minutes on foot."
+    },
+    {
+     "startFrame": 628,
+     "text": "It was built as a customs gate, two hundred years ago."
+    },
+    {
+     "startFrame": 788,
+     "text": "Stop 3: St. Lambertus, 6 minutes on foot."
+    },
+    {
+     "startFrame": 929,
+     "text": "Its parish festival is behind the big funfair on the Rhine."
+    },
+    {
+     "startFrame": 1052,
+     "text": "Stop 4: Castle Tower, 2 minutes on foot."
+    },
+    {
+     "startFrame": 1196,
+     "text": "Its lowest three floors date from the 13th century."
+    },
+    {
+     "startFrame": 1322,
+     "text": "Stop 5: Rhine Tower, 16 minutes on foot."
+    },
+    {
+     "startFrame": 1437,
+     "text": "At 240 metres, it is the tallest structure in the city."
+    },
+    {
+     "startFrame": 1591,
+     "text": "Stop 6: Neuer Zollhof, 5 minutes on foot."
+    },
+    {
+     "startFrame": 1716,
+     "text": "Architect Frank Gehry designed these buildings."
+    },
+    {
+     "startFrame": 1821,
+     "text": "It starts with luxury shopping and ends with Frank Gehry."
+    },
+    {
+     "startFrame": 1956,
+     "text": "6 stops, 4.6 km on foot, 3 h in total."
+    },
+    {
+     "startFrame": 2131,
+     "text": "See you in Hannover, where a town hall passes for a palace."
+    }
+   ]
+  }
  },
  "research": {
   "place": {

@@ -1,0 +1,42 @@
+{
+ "episode": "duesseldorf",
+ "platform": "youtube",
+ "video": "duesseldorf-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Düsseldorf: old gate to Gehry on foot.",
+ "cta": "Subscribe for the next city on the Rhine.",
+ "pinned": "The Ratinger Tor is the only city gate left. Did you notice it before?",
+ "keywords": [
+  "Düsseldorf walking route",
+  "one day in Düsseldorf",
+  "things to do in Düsseldorf",
+  "Düsseldorf old town",
+  "Düsseldorf day trip"
+ ],
+ "slot": {
+  "date": "2027-02-20",
+  "time": "19:00"
+ },
+ "title": "Düsseldorf, Germany: From the Kö to Frank Gehry",
+ "titleB": "Düsseldorf Walking Route: Old Gate to Gehry",
+ "hashtags": [
+  "#dusseldorf",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Düsseldorf, Germany: From the Kö to Frank Gehry",
+ "description": "A one-day walk through Düsseldorf: Königsallee, Ratinger Tor, St. Lambertus, the Rhine Tower and Frank Gehry’s Neuer Zollhof.\n\nStops: Königsallee, Ratinger Tor, St. Lambertus, Castle Tower, Rhine Tower, Neuer Zollhof.\n6 stops · 4.6 km on foot · 55 min walking\n\nSubscribe for the next city on the Rhine.\n\nPhotos: Kürschner (talk) 16:07, 28 January 2016 (UTC), Fundistephan (Public domain); A.Savin, Till Niermann (CC BY-SA 3.0); TeKappa (CC BY-SA 4.0); Andree Stephan (CC BY 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#dusseldorf #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 75.3,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

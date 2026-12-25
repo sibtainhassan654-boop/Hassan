@@ -1,0 +1,43 @@
+{
+ "episode": "duesseldorf",
+ "platform": "instagram",
+ "video": "duesseldorf-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Yes, these buildings are supposed to lean.",
+ "cta": "Send this to an architect. Or someone who hates modern buildings.",
+ "pinned": "Love it or hate it? No middle answers.",
+ "keywords": [
+  "Düsseldorf walking route",
+  "one day in Düsseldorf",
+  "things to do in Düsseldorf",
+  "Düsseldorf old town",
+  "Düsseldorf day trip"
+ ],
+ "slot": {
+  "date": "2027-02-18",
+  "time": "09:00"
+ },
+ "title": "Frank Gehry designed these buildings on the Rhine.",
+ "hashtags": [
+  "#dusseldorf",
+  "#visitdusseldorf",
+  "#rhineland",
+  "#architecture",
+  "#germanytravel"
+ ],
+ "caption": "Frank Gehry designed these buildings on the Rhine.\n\nThe Neuer Zollhof is the last stop, after the Kö, one surviving city gate and the old Castle Tower.\n\nStops: Königsallee, Ratinger Tor, St. Lambertus, Castle Tower, Rhine Tower, Neuer Zollhof.\n\nSend this to an architect. Or someone who hates modern buildings.\n\nPhotos: Kürschner (talk) 16:07, 28 January 2016 (UTC), Fundistephan (Public domain); A.Savin, Till Niermann (CC BY-SA 3.0); TeKappa (CC BY-SA 4.0); Andree Stephan (CC BY 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#dusseldorf #visitdusseldorf #rhineland #architecture #germanytravel",
+ "description": "Reel. Alt text: walking route through Düsseldorf on a dark map, starting at the railway station, with real photos of Königsallee, Ratinger Tor, St. Lambertus and 3 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 75.3,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}
