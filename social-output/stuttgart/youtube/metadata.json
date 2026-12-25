@@ -1,0 +1,42 @@
+{
+ "episode": "stuttgart",
+ "platform": "youtube",
+ "video": "stuttgart-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Stuttgart without the car museums.",
+ "cta": "Subscribe for more of southern Germany.",
+ "pinned": "No car museum on this list. Should there be one?",
+ "keywords": [
+  "Stuttgart walking route",
+  "one day in Stuttgart",
+  "things to do in Stuttgart",
+  "Stuttgart old town",
+  "Stuttgart day trip"
+ ],
+ "slot": {
+  "date": "2027-02-13",
+  "time": "19:00"
+ },
+ "title": "Stuttgart, Germany on Foot: Castles, Art and a Food Hall",
+ "titleB": "Stuttgart City Walk, No Car Museum",
+ "hashtags": [
+  "#stuttgart",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Stuttgart, Germany on Foot: Castles, Art and a Food Hall",
+ "description": "A one-day walk through Stuttgart: the Staatsgalerie, the State Theatre, the New Palace, Schlossplatz, the Old Castle and the Market Hall.\n\nStops: State Theatre, Staatsgalerie, New Palace, Schlossplatz, Old Castle, Schillerplatz, Market Hall.\n7 stops · 2.8 km on foot · 34 min walking\n\nSubscribe for more of southern Germany.\n\nPhotos: Andreas Praefcke (CC BY 3.0); Julian Herzog (Website) (CC BY 4.0); Carsten Steger (CC BY-SA 4.0); MSeses (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#stuttgart #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 84.1,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

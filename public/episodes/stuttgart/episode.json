@@ -1275,5 +1275,112 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 69,
- "generatedAt": "2026-12-24T22:11:13.526Z"
+ "generatedAt": "2026-12-24T22:11:13.526Z",
+ "speech": {
+  "hook": 5.022229,
+  "start": 3.052292,
+  "overview": 4.359125,
+  "stats": 6.486083,
+  "cta": 4.092833,
+  "heads": [
+   4.147771,
+   4.097938,
+   4.318417,
+   3.5945,
+   3.191792,
+   4.070292,
+   4.257917
+  ],
+  "facts": [
+   3.06025,
+   3.922583,
+   2.902583,
+   4.322729,
+   2.745729,
+   3.585958,
+   3.065083
+  ]
+ },
+ "narration": {
+  "file": "episodes/stuttgart/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "This castle in Stuttgart, Germany, once had water all around it."
+   },
+   {
+    "startFrame": 176,
+    "text": "We start at Stuttgart's main railway station."
+   },
+   {
+    "startFrame": 285,
+    "text": "Stop 1: State Theatre, 14 minutes on foot."
+   },
+   {
+    "startFrame": 418,
+    "text": "This is the home of the Stuttgart Ballet."
+   },
+   {
+    "startFrame": 526,
+    "text": "Stop 2: Staatsgalerie, 3 minutes on foot."
+   },
+   {
+    "startFrame": 659,
+    "text": "This is one of Germany's most important art collections."
+   },
+   {
+    "startFrame": 794,
+    "text": "Stop 3: New Palace, 7 minutes on foot."
+   },
+   {
+    "startFrame": 933,
+    "text": "The kings of Württemberg once lived here."
+   },
+   {
+    "startFrame": 1037,
+    "text": "Stop 4: Schlossplatz, 4 minutes on foot."
+   },
+   {
+    "startFrame": 1155,
+    "text": "This is the largest square in the city centre."
+   },
+   {
+    "startFrame": 1302,
+    "text": "Stop 5: Old Castle, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1407,
+    "text": "Its story begins around the year 1200."
+   },
+   {
+    "startFrame": 1508,
+    "text": "Stop 6: Schillerplatz, 1 minute on foot."
+   },
+   {
+    "startFrame": 1639,
+    "text": "The poet Schiller has stood here since 1839."
+   },
+   {
+    "startFrame": 1764,
+    "text": "Stop 7: Market Hall, 2 minutes on foot."
+   },
+   {
+    "startFrame": 1901,
+    "text": "This food hall opened in 1914."
+   },
+   {
+    "startFrame": 2012,
+    "text": "One castle, one palace, and a poet on his own square."
+   },
+   {
+    "startFrame": 2164,
+    "text": "7 stops, 2.8 km on foot, 5 h 34 min in total."
+   },
+   {
+    "startFrame": 2379,
+    "text": "Which one would you move into: the Old Castle or the New Palace?"
+   }
+  ]
+ }
 }

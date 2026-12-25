@@ -1,0 +1,39 @@
+{
+ "episode": "stuttgart",
+ "platform": "tiktok",
+ "video": "stuttgart-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "A food hall from 1914. Still open.",
+ "cta": "What is the first thing you would buy?",
+ "pinned": "Hungry already? What is your order?",
+ "keywords": [
+  "Stuttgart walking route",
+  "one day in Stuttgart",
+  "things to do in Stuttgart",
+  "Stuttgart old town",
+  "Stuttgart day trip"
+ ],
+ "slot": {
+  "date": "2027-02-15",
+  "time": "13:00"
+ },
+ "title": "Go to this food hall in Stuttgart hungry.",
+ "hashtags": [
+  "#stuttgart",
+  "#germanytravel",
+  "#citytrip",
+  "#daytrip"
+ ],
+ "caption": "Go to this food hall in Stuttgart hungry. The Market Hall opened in 1914. It is the last stop, on purpose.\nWhat is the first thing you would buy?\n2.8 km, 7 stops, from the station.\nPhotos: Andreas Praefcke (CC BY 3.0); Julian Herzog (Website) (CC BY 4.0); Carsten Steger (CC BY-SA 4.0); MSeses (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#stuttgart #germanytravel #citytrip #daytrip",
+ "description": "Search phrases to say, show or type: Stuttgart walking route | one day in Stuttgart | things to do in Stuttgart | Stuttgart old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 84.1,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

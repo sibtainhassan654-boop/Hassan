@@ -1,0 +1,43 @@
+{
+ "episode": "stuttgart",
+ "platform": "instagram",
+ "video": "stuttgart-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "This castle once had water all around it.",
+ "cta": "Save this for a day when it is not about cars.",
+ "pinned": "Stuttgart is more than cars. What would you show first?",
+ "keywords": [
+  "Stuttgart walking route",
+  "one day in Stuttgart",
+  "things to do in Stuttgart",
+  "Stuttgart old town",
+  "Stuttgart day trip"
+ ],
+ "slot": {
+  "date": "2027-02-11",
+  "time": "09:00"
+ },
+ "title": "Stuttgart’s Old Castle used to be surrounded by water.",
+ "hashtags": [
+  "#stuttgart",
+  "#visitstuttgart",
+  "#badenwurttemberg",
+  "#citytrip",
+  "#germanytravel"
+ ],
+ "caption": "Stuttgart’s Old Castle used to be surrounded by water.\n\nNow it sits between a square with a Schiller monument and a food hall from 1914.\n\nStops: State Theatre, Staatsgalerie, New Palace, Schlossplatz, Old Castle, Schillerplatz, Market Hall.\n\nSave this for a day when it is not about cars.\n\nPhotos: Andreas Praefcke (CC BY 3.0); Julian Herzog (Website) (CC BY 4.0); Carsten Steger (CC BY-SA 4.0); MSeses (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#stuttgart #visitstuttgart #badenwurttemberg #citytrip #germanytravel",
+ "description": "Reel. Alt text: walking route through Stuttgart on a dark map, starting at the railway station, with real photos of State Theatre, Staatsgalerie, New Palace and 4 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 84.1,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}
