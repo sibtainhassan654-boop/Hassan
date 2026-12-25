@@ -28,13 +28,16 @@
   "#castle",
   "#germanytravel"
  ],
- "caption": "Heidelberg University used to lock up its own students.\n\nThe student prison is still there, now part of the university museum. It is stop 2 on the way to the castle.\n\n1. St. Peter's Church\n2. Student Prison\n3. Knight's House\n4. Church of the Holy Spirit\n5. Old Bridge\n6. Heidelberg Castle\n\n6 stops · 4.5 km on foot · 54 min walking · 4 h 54 min with visits\n\nTag someone who would have ended up in there.\n\nCheck opening hours and entry before you go.\n\nPhotos via Wikimedia Commons: BishkekRocks (CC BY-SA 3.0); Ribax, Holger Uwe Schmitt, Motatcho (CC BY-SA 4.0); Memorino (CC BY 3.0). Map © OpenStreetMap contributors.\n\n#heidelberg #visitheidelberg #badenwurttemberg #castle #germanytravel",
+ "caption": "Heidelberg University used to lock up its own students.\n\nThe student prison is still there, now part of the university museum. It is stop 2 on the way to the castle.\n\n1. St. Peter's Church\n2. Student Prison\n3. Knight's House\n4. Church of the Holy Spirit\n5. Old Bridge\n6. Heidelberg Castle\n\n6 stops · 4.5 km on foot · 54 min walking · 4 h 54 min with visits\n\nTag someone who would have ended up in there.\n\nCheck opening hours and entry before you go.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\nPhotos via Wikimedia Commons: BishkekRocks (CC BY-SA 3.0); Ribax, Holger Uwe Schmitt, Motatcho (CC BY-SA 4.0); Memorino (CC BY 3.0). Map © OpenStreetMap contributors.\n\n#heidelberg #visitheidelberg #badenwurttemberg #castle #germanytravel",
  "description": "Reel. Alt text: walking route through Heidelberg on a dark map, starting at the railway station, with real photos of St. Peter's Church, Student Prison, Knight's House and 3 more stops.",
  "timezone": "Europe/Berlin",
- "durationSeconds": 63.5,
+ "durationSeconds": 73.6,
  "aiDisclosure": {
-  "required": false,
-  "how": "No AI voice in this episode."
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
  },
  "madeForKids": false
 }

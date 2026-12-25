@@ -36,4 +36,4 @@ Castle first or bridge first? Wrong answers welcome.
 
 ## AI label
 
-No AI voice in this episode.
+Turn on "AI-generated content" in the posting screen. TikTok asks for it on realistic AI audio.

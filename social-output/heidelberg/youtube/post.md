@@ -38,4 +38,4 @@ The station is a walk from the old town. Would you take the tram for the first p
 
 ## AI label
 
-No AI voice in this episode.
+YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the "AI use" question at upload and answer for the finished video.

@@ -1,67 +1,67 @@
 1
-00:00:00,600 --> 00:00:03,600
+00:00:00,500 --> 00:00:05,141
 In Heidelberg, Germany, the university had its own prison for students.
 
 2
-00:00:03,720 --> 00:00:06,000
-We start at Heidelberg Hauptbahnhof station.
+00:00:05,491 --> 00:00:08,254
+We start at Heidelberg's main railway station.
 
 3
-00:00:06,200 --> 00:00:10,629
-Stop 1: St. Peter's Church, 30 minutes on foot. The oldest church in Heidelberg's
+00:00:08,817 --> 00:00:13,767
+Stop 1: St. Peter's Church, 30 minutes on foot.
 
 4
-00:00:10,629 --> 00:00:13,800
-old town, and officially the university church since 1896.
+00:00:14,100 --> 00:00:16,545
+This is the oldest church in the old town.
 
 5
-00:00:14,300 --> 00:00:18,154
-Stop 2: Student Prison, 4 minutes on foot. The university once locked up its own
+00:00:17,450 --> 00:00:21,256
+Stop 2: Student Prison, 4 minutes on foot.
 
 6
-00:00:18,154 --> 00:00:20,900
-students here. Today it is part of the university museum.
+00:00:21,567 --> 00:00:25,184
+Today it is part of the university museum.
 
 7
-00:00:21,400 --> 00:00:26,498
-Stop 3: Knight's House, 3 minutes on foot. The oldest surviving residential house in
+00:00:25,750 --> 00:00:30,251
+Stop 3: Knight's House, 3 minutes on foot.
 
 8
-00:00:26,498 --> 00:00:27,833
-Heidelberg's old town.
+00:00:30,567 --> 00:00:33,624
+This is the oldest surviving house in the old town.
 
 9
-00:00:28,333 --> 00:00:31,488
-Stop 4: Church of the Holy Spirit, 1 minute on foot. The largest and most important
+00:00:34,183 --> 00:00:37,865
+Stop 4: Church of the Holy Spirit, 1 minute on foot.
 
 10
-00:00:31,488 --> 00:00:34,567
-church in Heidelberg: a Gothic hall church of red sandstone on the market square.
+00:00:38,167 --> 00:00:41,754
+The city's largest church stands right on the market square.
 
 11
-00:00:35,067 --> 00:00:39,123
-Stop 5: Old Bridge, 3 minutes on foot. Built of red sandstone in 1788 under Elector
+00:00:42,317 --> 00:00:45,676
+Stop 5: Old Bridge, 3 minutes on foot.
 
 12
-00:00:39,123 --> 00:00:41,567
-Karl Theodor. It is the ninth bridge on this spot.
+00:00:46,000 --> 00:00:48,906
+It is the ninth bridge on this very spot.
 
 13
-00:00:42,067 --> 00:00:45,891
-Stop 6: Heidelberg Castle, 13 minutes on foot. One of the most famous ruins in
+00:00:49,483 --> 00:00:54,256
+Stop 6: Heidelberg Castle, 13 minutes on foot.
 
 14
-00:00:45,891 --> 00:00:49,667
-Germany and the landmark of Heidelberg, built of red Neckar valley sandstone.
+00:00:54,567 --> 00:00:57,450
+This is one of the most famous ruins in Germany.
 
 15
-00:00:50,267 --> 00:00:52,967
+00:00:58,117 --> 00:01:01,418
 Save your legs: the castle ruin comes last.
 
 16
-00:00:53,267 --> 00:00:59,967
-6 stops, 4.5 km on foot, about 54 min of walking and 4 h 54 min in total.
+00:01:02,083 --> 00:01:08,879
+6 stops, 4.5 km on foot, 4 h 54 min in total.
 
 17
-00:01:00,167 --> 00:01:03,367
+00:01:09,550 --> 00:01:12,862
 What would a student have to do today to get locked up?

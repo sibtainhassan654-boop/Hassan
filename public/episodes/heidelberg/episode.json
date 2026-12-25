@@ -1473,5 +1473,102 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 63,
- "generatedAt": "2026-12-24T23:16:08.436Z"
+ "generatedAt": "2026-12-24T23:16:08.436Z",
+ "speech": {
+  "hook": 4.641271,
+  "start": 2.762625,
+  "overview": 3.301396,
+  "stats": 6.795542,
+  "cta": 3.312042,
+  "heads": [
+   4.95,
+   3.806208,
+   4.500667,
+   3.681833,
+   3.359771,
+   4.772458
+  ],
+  "facts": [
+   2.445396,
+   3.617708,
+   3.057688,
+   3.587188,
+   2.906375,
+   2.883833
+  ]
+ },
+ "narration": {
+  "file": "episodes/heidelberg/narration.wav",
+  "engine": "Qwen3-TTS (ryan)",
+  "segments": [
+   {
+    "startFrame": 15,
+    "text": "In Heidelberg, Germany, the university had its own prison for students."
+   },
+   {
+    "startFrame": 165,
+    "text": "We start at Heidelberg's main railway station."
+   },
+   {
+    "startFrame": 265,
+    "text": "Stop 1: St. Peter's Church, 30 minutes on foot."
+   },
+   {
+    "startFrame": 423,
+    "text": "This is the oldest church in the old town."
+   },
+   {
+    "startFrame": 524,
+    "text": "Stop 2: Student Prison, 4 minutes on foot."
+   },
+   {
+    "startFrame": 647,
+    "text": "Today it is part of the university museum."
+   },
+   {
+    "startFrame": 773,
+    "text": "Stop 3: Knight's House, 3 minutes on foot."
+   },
+   {
+    "startFrame": 917,
+    "text": "This is the oldest surviving house in the old town."
+   },
+   {
+    "startFrame": 1026,
+    "text": "Stop 4: Church of the Holy Spirit, 1 minute on foot."
+   },
+   {
+    "startFrame": 1145,
+    "text": "The city's largest church stands right on the market square."
+   },
+   {
+    "startFrame": 1270,
+    "text": "Stop 5: Old Bridge, 3 minutes on foot."
+   },
+   {
+    "startFrame": 1380,
+    "text": "It is the ninth bridge on this very spot."
+   },
+   {
+    "startFrame": 1485,
+    "text": "Stop 6: Heidelberg Castle, 13 minutes on foot."
+   },
+   {
+    "startFrame": 1637,
+    "text": "This is one of the most famous ruins in Germany."
+   },
+   {
+    "startFrame": 1744,
+    "text": "Save your legs: the castle ruin comes last."
+   },
+   {
+    "startFrame": 1863,
+    "text": "6 stops, 4.5 km on foot, 4 h 54 min in total."
+   },
+   {
+    "startFrame": 2087,
+    "text": "What would a student have to do today to get locked up?"
+   }
+  ]
+ }
 }

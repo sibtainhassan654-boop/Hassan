@@ -36,4 +36,4 @@ What would you have been locked up for?
 
 ## AI label
 
-No AI voice in this episode.
+Turn on "AI info" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.

@@ -1,9 +1,4 @@
-# Heidelberg: NOT READY
-
-## Found by the checks
-
-- Note: No narration track recorded in the episode data. If the video has an AI voice, keep the AI labels on.
-- **Fix first:** Final video not rendered yet (output/heidelberg/heidelberg.mp4).
+# Heidelberg: READY
 
 ## When
 
