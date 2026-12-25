@@ -46,8 +46,8 @@ export function thousandsInWords(n: number): string {
   return `${below(t)} thousand${r ? (r < 100 ? ' and ' : ' ') + below(r) : ''}`;
 }
 
-/** Town names the voice gets wrong, spelled the way they sound. The screen and the subtitles keep the real name. */
-const SAY: Record<string, string> = {Weiden: 'Vyden'};
+/** Names the voice gets wrong, spelled the way they sound. The screen and the subtitles keep the real name. */
+const SAY: Record<string, string> = {Weiden: 'Vyden', Gendarmenmarkt: 'Zhandarmenmarkt'};
 
 const STOP_NUMBERS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 export const speakable = (t: string) =>
