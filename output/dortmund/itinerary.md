@@ -15,6 +15,3 @@
 - **13:32** 6. Old City Hall – photo stop _(10 min)_
 
 Total: 6 stops · 2.6 km · 31 min walking · 221 min incl. stops.
-
-## Warnings
-- No freely licensed photo found for "Old City Hall" – card shows no photo.

@@ -241,7 +241,19 @@
     "status": "unknown"
    },
    "photoSpot": true,
-   "wikidata": "Q95437"
+   "wikidata": "Q95437",
+   "photo": {
+    "file": "episodes/dortmund/photos/06.jpg",
+    "title": "File:Stadthaus Dortmund.jpg",
+    "artist": "Lucas Kaufmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stadthaus_Dortmund.jpg",
+    "attributionRequired": true,
+    "width": 1125,
+    "height": 1393,
+    "focusY": 8
+   }
   }
  ],
  "legs": [
@@ -1009,5 +1021,5 @@
   "photos": "Photos: Wikimedia Commons"
  },
  "targetSeconds": 63,
- "generatedAt": "2026-12-25T03:19:38.523Z"
+ "generatedAt": "2026-12-25T04:04:03.536Z"
 }

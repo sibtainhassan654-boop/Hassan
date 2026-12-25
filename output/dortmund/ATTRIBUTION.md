@@ -1,6 +1,6 @@
 # Sources & attribution – Dortmund
 
-Generated 2026-12-25T03:19:38.523Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T04:04:03.536Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
@@ -18,6 +18,7 @@ Generated 2026-12-25T03:19:38.523Z. Mode: classic, length: one-day, language: en
 | 3. St. Reinold's Church | Reinoldikirche Dortmund 03.jpg | H.Helmlechner | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Reinoldikirche_Dortmund_03.jpg) |
 | 4. St. Mary's Church | Marienkirche-DSCN6357.jpg | Mathias Bigge | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:Marienkirche-DSCN6357.jpg) |
 | 5. Old Market | Alte Markt Dortmund.JPG | Lucas Kaufmann | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Alte_Markt_Dortmund.JPG) |
+| 6. Old City Hall | Stadthaus Dortmund.jpg | Lucas Kaufmann | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Stadthaus_Dortmund.jpg) |
 
 Photos are used unmodified except for scaling/cropping and an animated zoom ("Ken Burns" effect) in the video.
 
@@ -71,8 +72,5 @@ Text facts quoted from Wikipedia are available under [CC BY-SA 4.0](https://crea
 - [Wikipedia (de): Alter Markt (Dortmund)](https://de.wikipedia.org/wiki/Alter_Markt_(Dortmund)) (retrieved 2026-12-24)
 - [Wikipedia (de): St. Reinoldi (Dortmund)](https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)) (retrieved 2026-12-24)
 - [Wikipedia (de): Marienkirche (Dortmund)](https://de.wikipedia.org/wiki/Marienkirche_(Dortmund)) (retrieved 2026-12-24)
-
-## Research warnings
-- No freely licensed photo found for "Old City Hall" – card shows no photo.
 
 Fonts: Playfair Display & Inter (SIL Open Font License). Video made with Remotion.
