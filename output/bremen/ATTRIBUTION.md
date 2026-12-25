@@ -1,6 +1,6 @@
 # Sources & attribution – Bremen
 
-Generated 2026-12-25T04:43:25.177Z. Mode: classic, length: one-day, language: en.
+Generated 2026-12-25T05:08:07.713Z. Mode: classic, length: one-day, language: en.
 
 ## Map data
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [ODbL](https://opendatacommons.org/licenses/odbl/).
