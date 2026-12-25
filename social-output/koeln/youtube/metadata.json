@@ -1,0 +1,42 @@
+{
+ "episode": "koeln",
+ "platform": "youtube",
+ "video": "koeln-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Cologne beyond the cathedral.",
+ "cta": "Subscribe for the next Rhine city.",
+ "pinned": "The cathedral is 157 metres tall. Would you climb the tower?",
+ "keywords": [
+  "Cologne walking route",
+  "one day in Cologne",
+  "things to do in Cologne",
+  "Cologne old town",
+  "Cologne day trip"
+ ],
+ "slot": {
+  "date": "2027-02-04",
+  "time": "19:00"
+ },
+ "title": "Roman Cologne to the Cathedral: A Day in Germany on Foot",
+ "titleB": "Cologne Walking Route: Beyond the Cathedral",
+ "hashtags": [
+  "#cologne",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Roman Cologne to the Cathedral: A Day in Germany on Foot",
+ "description": "A one-day walk through Cologne: the cathedral, Museum Ludwig, the Hohenzollern Bridge, Great St. Martin, the Town Hall, St. Mary’s in the Capitol and the Roman Tower.\n\nTHE ROUTE (one day, from Köln Hauptbahnhof)\n1. Cologne Cathedral: One of the largest Gothic cathedrals. At 157 metres it is the fourth-tallest church in the world.\n2. Museum Ludwig: Art of the 20th and 21st centuries, with Europe's largest Pop Art collection and the world's third-largest Picasso collection.\n3. Hohenzollern Bridge: Germany's busiest railway bridge, with 1,500 trains a day. Walkways run along both sides of the tracks.\n4. Great St. Martin: One of the most important of Cologne's twelve great Romanesque churches, close to the bank of the Rhine.\n5. Cologne Town Hall: Regarded as the oldest town hall in Germany, with a documented building history of 800 years.\n6. St. Mary's in the Capitol: The largest of Cologne's twelve Romanesque basilicas, on the site of an earlier Roman temple.\n7. Roman Tower: A watchtower of the Roman city wall, decorated with mosaics.\n\n7 stops · 3.9 km on foot · 46 min walking · 4 h 1 min with visits\nFree: Hohenzollern Bridge. Check opening hours and entry before you go.\n\nSubscribe for the next Rhine city.\n\nPHOTO CREDITS (Wikimedia Commons, cropped and animated)\n1. Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_nachts_2013.jpg\n2. Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Museum_Ludwig_K%C3%B6ln_-_S%C3%BCdansicht.jpg\n3. Sandeepdattaraju, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cologne_Cathedral_and_Hohenzollern_Bridge_at_blue_hour.jpg\n4. Thomas Robbin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fischmarkt.jpg\n5. Arminia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rathaus-K%C3%B6ln.JPG\n6. Cmcmcm1, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_St._Maria_im_Kapitol_(Au%C3%9Fenansicht)_(6).jpg\n7. VollwertBIT, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Roemerturm_Koeln2007.jpg\n\nSOURCES\nFacts: Wikipedia (de): Kölner Dom; Wikipedia (de): Museum Ludwig; Wikipedia (de): Hohenzollernbrücke (Köln); Wikipedia (de): Groß St. Martin; Wikipedia (de): Rathaus Köln; Wikipedia (de): St. Maria im Kapitol; Wikipedia (de): Römerturm (Köln). Text from Wikipedia: CC BY-SA 4.0.\nMap data © OpenStreetMap contributors (ODbL). Routes: openrouteservice.\nThe narrator is an AI voice. The photos, route and facts are real and sourced.\n\n#cologne #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 87.7,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

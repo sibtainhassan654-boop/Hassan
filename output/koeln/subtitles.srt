@@ -1,79 +1,75 @@
 1
-00:00:00,600 --> 00:00:03,600
+00:00:00,500 --> 00:00:03,918
 There is a Roman tower in the middle of Cologne, Germany.
 
 2
-00:00:03,720 --> 00:00:06,000
-We start at Köln Hauptbahnhof station.
+00:00:04,268 --> 00:00:06,848
+We start at Cologne's main railway station.
 
 3
-00:00:06,200 --> 00:00:09,804
-Stop 1: Cologne Cathedral, 2 minutes on foot. One of the largest Gothic cathedrals.
+00:00:07,417 --> 00:00:12,598
+Stop 1: Cologne Cathedral, 2 minutes on foot.
 
 4
-00:00:09,804 --> 00:00:12,367
-At 157 metres it is the fourth-tallest church in the world.
+00:00:12,900 --> 00:00:17,809
+At 157 metres, it is one of the tallest churches in the world.
 
 5
-00:00:12,867 --> 00:00:15,979
-Stop 2: Museum Ludwig, 3 minutes on foot. Art of the 20th and 21st centuries, with
+00:00:18,383 --> 00:00:23,194
+Stop 2: Museum Ludwig, 3 minutes on foot.
 
 6
-00:00:15,979 --> 00:00:18,749
-Europe's largest Pop Art collection and the world's third-largest Picasso
+00:00:23,500 --> 00:00:26,346
+It has the largest Pop Art collection in Europe.
 
 7
-00:00:18,749 --> 00:00:19,167
-collection.
+00:00:26,917 --> 00:00:31,218
+Stop 3: Hohenzollern Bridge, 5 minutes on foot.
 
 8
-00:00:19,667 --> 00:00:23,231
-Stop 3: Hohenzollern Bridge, 5 minutes on foot. Germany's busiest railway bridge,
+00:00:31,433 --> 00:00:35,300
+About 1,500 trains cross this bridge every day.
 
 9
-00:00:23,231 --> 00:00:26,267
-with 1,500 trains a day. Walkways run along both sides of the tracks.
+00:00:35,583 --> 00:00:39,298
+Stop 4: Great St. Martin, 8 minutes on foot.
 
 10
-00:00:26,767 --> 00:00:30,674
-Stop 4: Great St. Martin, 8 minutes on foot. One of the most important of Cologne's
+00:00:39,600 --> 00:00:43,759
+It is one of twelve great Romanesque churches in Cologne.
 
 11
-00:00:30,674 --> 00:00:33,733
-twelve great Romanesque churches, close to the bank of the Rhine.
+00:00:44,317 --> 00:00:49,215
+Stop 5: Cologne Town Hall, 2 minutes on foot.
 
 12
-00:00:34,233 --> 00:00:37,872
-Stop 5: Cologne Town Hall, 2 minutes on foot. Regarded as the oldest town hall in
+00:00:49,533 --> 00:00:52,839
+It is considered the oldest town hall in Germany.
 
 13
-00:00:37,872 --> 00:00:40,433
-Germany, with a documented building history of 800 years.
+00:00:53,417 --> 00:00:57,680
+Stop 6: St. Mary's in the Capitol, 7 minutes on foot.
 
 14
-00:00:40,933 --> 00:00:44,584
-Stop 6: St. Mary's in the Capitol, 7 minutes on foot. The largest of Cologne's
+00:00:58,000 --> 00:01:01,132
+This church stands on the site of a Roman temple.
 
 15
-00:00:44,584 --> 00:00:47,767
-twelve Romanesque basilicas, on the site of an earlier Roman temple.
+00:01:01,683 --> 00:01:06,240
+Stop 7: Roman Tower, 19 minutes on foot.
 
 16
-00:00:48,267 --> 00:00:53,939
-Stop 7: Roman Tower, 19 minutes on foot. A watchtower of the Roman city wall,
+00:01:06,567 --> 00:01:09,880
+This mosaic watchtower was part of the Roman city wall.
 
 17
-00:00:53,939 --> 00:00:55,633
-decorated with mosaics.
-
-18
-00:00:56,233 --> 00:00:58,933
+00:01:10,550 --> 00:01:15,974
 Roman stones, Gothic towers, Picasso: that is the whole route.
 
-19
-00:00:59,233 --> 00:01:05,933
-7 stops, 3.9 km on foot, about 46 min of walking and 4 h 1 min in total.
+18
+00:01:16,650 --> 00:01:22,935
+7 stops, 3.9 km on foot, 4 h 1 min in total.
 
-20
-00:01:06,133 --> 00:01:09,333
+19
+00:01:23,617 --> 00:01:26,955
 Would you start at the cathedral, or keep it for the end?

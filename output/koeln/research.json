@@ -1449,7 +1449,114 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 69,
-  "generatedAt": "2026-12-24T22:05:05.659Z"
+  "generatedAt": "2026-12-24T22:05:05.659Z",
+  "speech": {
+   "hook": 3.418313,
+   "start": 2.579479,
+   "overview": 5.424313,
+   "stats": 6.284708,
+   "cta": 3.338313,
+   "heads": [
+    5.180896,
+    4.811021,
+    4.301042,
+    3.714375,
+    4.898125,
+    4.262938,
+    4.556583
+   ],
+   "facts": [
+    4.909292,
+    2.84575,
+    3.499646,
+    4.158813,
+    3.305354,
+    3.131729,
+    3.312896
+   ]
+  },
+  "narration": {
+   "file": "episodes/koeln/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "There is a Roman tower in the middle of Cologne, Germany."
+    },
+    {
+     "startFrame": 128,
+     "text": "We start at Cologne's main railway station."
+    },
+    {
+     "startFrame": 223,
+     "text": "Stop 1: Cologne Cathedral, 2 minutes on foot."
+    },
+    {
+     "startFrame": 387,
+     "text": "At 157 metres, it is one of the tallest churches in the world."
+    },
+    {
+     "startFrame": 552,
+     "text": "Stop 2: Museum Ludwig, 3 minutes on foot."
+    },
+    {
+     "startFrame": 705,
+     "text": "It has the largest Pop Art collection in Europe."
+    },
+    {
+     "startFrame": 807,
+     "text": "Stop 3: Hohenzollern Bridge, 5 minutes on foot."
+    },
+    {
+     "startFrame": 946,
+     "text": "About 1,500 trains cross this bridge every day."
+    },
+    {
+     "startFrame": 1067,
+     "text": "Stop 4: Great St. Martin, 8 minutes on foot."
+    },
+    {
+     "startFrame": 1188,
+     "text": "It is one of twelve great Romanesque churches in Cologne."
+    },
+    {
+     "startFrame": 1330,
+     "text": "Stop 5: Cologne Town Hall, 2 minutes on foot."
+    },
+    {
+     "startFrame": 1486,
+     "text": "It is considered the oldest town hall in Germany."
+    },
+    {
+     "startFrame": 1603,
+     "text": "Stop 6: St. Mary's in the Capitol, 7 minutes on foot."
+    },
+    {
+     "startFrame": 1740,
+     "text": "This church stands on the site of a Roman temple."
+    },
+    {
+     "startFrame": 1851,
+     "text": "Stop 7: Roman Tower, 19 minutes on foot."
+    },
+    {
+     "startFrame": 1997,
+     "text": "This mosaic watchtower was part of the Roman city wall."
+    },
+    {
+     "startFrame": 2117,
+     "text": "Roman stones, Gothic towers, Picasso: that is the whole route."
+    },
+    {
+     "startFrame": 2300,
+     "text": "7 stops, 3.9 km on foot, 4 h 1 min in total."
+    },
+    {
+     "startFrame": 2509,
+     "text": "Would you start at the cathedral, or keep it for the end?"
+    }
+   ]
+  }
  },
  "research": {
   "place": {

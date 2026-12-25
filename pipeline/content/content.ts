@@ -36,11 +36,22 @@ export function yearInWords(y: number): string {
   return `${twoDigits(a)} ${b === 0 ? 'hundred' : b < 10 ? `oh ${ONES[b]}` : twoDigits(b)}`;
 }
 
+/** 1500 -> "one thousand five hundred", 23000 -> "twenty-three thousand": the voice misread "1,500" as "5,500". */
+export function thousandsInWords(n: number): string {
+  const below = (x: number): string => {
+    const h = Math.floor(x / 100); const r = x % 100;
+    return [h ? `${ONES[h]} hundred` : '', r ? twoDigits(r) : ''].filter(Boolean).join(' and ');
+  };
+  const t = Math.floor(n / 1000); const r = n % 1000;
+  return `${below(t)} thousand${r ? (r < 100 ? ' and ' : ' ') + below(r) : ''}`;
+}
+
 const STOP_NUMBERS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 export const speakable = (t: string) =>
   t
     // the voice mumbles a digit before some names, but says the word clearly
     .replace(/^Stop (\d+):/, (m, n) => (STOP_NUMBERS[+n] ? `Stop ${STOP_NUMBERS[+n]}:` : m))
+    .replace(/(?<![\d,.])(\d{1,3}),(\d{3})(?![\d,]|\.\d)/g, (_, a, b) => thousandsInWords(Number(a + b)))
     // years only: digits after "in", "since", ... that are not a measurement
     .replace(/\b(in|since|until|from|to|by|of|the|around) (1\d{3}|20\d{2})(s?)\b(?! (?:metres|steps|years|people|kilometres))/gi, (_, w, y, s) => {
       const words = yearInWords(Number(y));
@@ -49,8 +60,8 @@ export const speakable = (t: string) =>
     .replace(/\s*\([^)]*\)/g, '')
     .replace(/\bSt\. /g, 'Saint ')
     .replace(/(\d+(?:\.\d)?) km\b/g, '$1 kilometres')
-    .replace(/(\d+) min\b/g, '$1 minutes')
-    .replace(/(\d+) h\b/g, '$1 hours')
+    .replace(/\b(\d+) min\b/g, (_, n) => `${n} minute${n === '1' ? '' : 's'}`)
+    .replace(/\b(\d+) h\b/g, (_, n) => `${n} hour${n === '1' ? '' : 's'}`)
     .replace(/€(\d+)/g, '$1 euros')
     .replace(/(\d{4})–(\d{4})/g, '$1 to $2');
 

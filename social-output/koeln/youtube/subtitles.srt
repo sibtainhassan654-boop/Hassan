@@ -1,0 +1,75 @@
+1
+00:00:00,500 --> 00:00:03,918
+There is a Roman tower in the middle of Cologne, Germany.
+
+2
+00:00:04,268 --> 00:00:06,848
+We start at Cologne's main railway station.
+
+3
+00:00:07,417 --> 00:00:12,598
+Stop 1: Cologne Cathedral, 2 minutes on foot.
+
+4
+00:00:12,900 --> 00:00:17,809
+At 157 metres, it is one of the tallest churches in the world.
+
+5
+00:00:18,383 --> 00:00:23,194
+Stop 2: Museum Ludwig, 3 minutes on foot.
+
+6
+00:00:23,500 --> 00:00:26,346
+It has the largest Pop Art collection in Europe.
+
+7
+00:00:26,917 --> 00:00:31,218
+Stop 3: Hohenzollern Bridge, 5 minutes on foot.
+
+8
+00:00:31,433 --> 00:00:35,300
+About 1,500 trains cross this bridge every day.
+
+9
+00:00:35,583 --> 00:00:39,298
+Stop 4: Great St. Martin, 8 minutes on foot.
+
+10
+00:00:39,600 --> 00:00:43,759
+It is one of twelve great Romanesque churches in Cologne.
+
+11
+00:00:44,317 --> 00:00:49,215
+Stop 5: Cologne Town Hall, 2 minutes on foot.
+
+12
+00:00:49,533 --> 00:00:52,839
+It is considered the oldest town hall in Germany.
+
+13
+00:00:53,417 --> 00:00:57,680
+Stop 6: St. Mary's in the Capitol, 7 minutes on foot.
+
+14
+00:00:58,000 --> 00:01:01,132
+This church stands on the site of a Roman temple.
+
+15
+00:01:01,683 --> 00:01:06,240
+Stop 7: Roman Tower, 19 minutes on foot.
+
+16
+00:01:06,567 --> 00:01:09,880
+This mosaic watchtower was part of the Roman city wall.
+
+17
+00:01:10,550 --> 00:01:15,974
+Roman stones, Gothic towers, Picasso: that is the whole route.
+
+18
+00:01:16,650 --> 00:01:22,935
+7 stops, 3.9 km on foot, 4 h 1 min in total.
+
+19
+00:01:23,617 --> 00:01:26,955
+Would you start at the cathedral, or keep it for the end?
