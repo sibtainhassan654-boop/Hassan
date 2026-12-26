@@ -25,7 +25,7 @@ export function goodOptions(list: Option[] | undefined, link: boolean): {good: O
   for (const o of (Array.isArray(list) ? list : []).slice(0, 4)) {
     const text = String(o?.text ?? '').replace(/https?:\/\/\S+/g, '').trim();
     const p = [...styleProblems(text), ...(xLength(text) > 280 - (link ? 24 : 0) ? [`too long (${xLength(text)}, allowed ${280 - (link ? 24 : 0)})`] : []), ...(text.length < 40 ? ['too short'] : [])];
-    p.length ? bad.push(`"${text.slice(0, 60)}": ${p.join(', ')}`) : good.push({stance: String(o.stance ?? 'Take').slice(0, 40), text});
+    p.length ? bad.push(`"${text.slice(0, 60)}": ${p.join(', ')}`) : good.push({stance: String(o.stance ?? 'Take').slice(0, 70), text});
   }
   return {good, bad};
 }
@@ -94,7 +94,7 @@ export async function commentVideo(db: Db, s: Settings, id: number, o: {ask?: As
   if (v.status === 'drafted') throw new Error('There is already a commentary on this video.');
   if (v.platform === 'instagram' && v.description.length < 40) throw new Error('Instagram confirms nothing about this video. Describe in a few sentences what it shows.');
   const save = (status: string, postId: number | null, note: string) => db.sql.prepare('UPDATE videos SET status = ?, postId = ?, note = ? WHERE id = ?').run(status, postId, note.slice(0, 400), id);
-  save('working', null, '');
+  save('working', null, `since ${new Date().toISOString()}`);
   try {
     const job: Omit<Job, 'ask'> = {topic: VIDEO_TOPIC[v.category] ?? 'news', validUntil: addDays(berlinDate(now), v.rights === 'reusable' ? 14 : 3), videoId: id, baseSources: [{url: v.url, claim: `${v.title}, by ${v.owner}`}]};
     let r: {postId: number | null; note: string};
@@ -166,6 +166,10 @@ export async function addFree(db: Db, source: string, query: string, o: {why?: s
 
 /** One round of the studio: find videos once a day, comment on the best event and the best video */
 export async function studioRun(db: Db, s: Settings, say: (l: string) => void, ask: Ask = askClaude): Promise<void> {
+  // a computer that was switched off in the middle of a job must not block that subject for ever
+  const hourAgo = `since ${new Date(Date.now() - 36e5).toISOString()}`;
+  db.sql.prepare("UPDATE videos SET status = 'new', note = NULL WHERE status = 'working' AND note < ?").run(hourAgo);
+  db.sql.prepare("UPDATE news SET status = 'new', note = NULL WHERE status = 'drafting' AND note < ?").run(hourAgo);
   const today = berlinDate(new Date());
   if (s.videos.enabled && db.get('videos:day') !== today) {
     try { const n = await discoverVideos(db, s, say, {ask}); db.set('videos:day', today); say(`${n} new videos in the studio`); } catch (e) { db.log('error', `videos: ${(e as Error).message}`); say(`videos: ${(e as Error).message}`); }

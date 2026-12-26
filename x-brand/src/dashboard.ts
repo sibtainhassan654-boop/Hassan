@@ -88,7 +88,7 @@ export function serve(c: Ctx, port: number) {
       if (name === 'comment') {
         const {id: raw, kind} = JSON.parse(body || '{}'), id = Number(raw);
         if (!Number.isInteger(id)) return json(400, {error: 'unknown'});
-        c.db.sql.prepare(kind === 'video' ? "UPDATE videos SET status = 'working' WHERE id = ? AND status = 'new'" : "UPDATE news SET status = 'drafting' WHERE id = ? AND status = 'new'").run(id);
+        c.db.sql.prepare(kind === 'video' ? "UPDATE videos SET status = 'working', note = ? WHERE id = ? AND status = 'new'" : "UPDATE news SET status = 'drafting', note = ? WHERE id = ? AND status = 'new'").run(`since ${new Date().toISOString()}`, id);
         start(kind === 'video' ? 'comment-video' : 'comment-event', String(id));
         return json(200, {message: 'Three versions are being written and checked. They appear at the top in a few minutes. An edited clip takes longer.'});
       }

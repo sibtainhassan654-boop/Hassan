@@ -167,9 +167,10 @@ export class Db {
   export(file: string) {
     const out: Row = {xbrand: 1, at: new Date().toISOString()};
     for (const t of TABLES) out[t] = this.sql.prepare(`SELECT * FROM ${t}`).all();
-    // AI pictures cost money, so they travel along. Everything else is drawn again for free.
+    // AI pictures cost money and edited clips take long, so they travel along. Everything else is drawn again for free.
     const dir = join(dirname(this.file), 'media');
-    out.pictures = Object.fromEntries((existsSync(dir) ? readdirSync(dir) : []).filter((f) => AI_FILE.test(f)).map((f) => [f, readFileSync(join(dir, f)).toString('base64')]));
+    const clips = new Set(this.posts("status IN ('review','planned')").flatMap((p) => p.visuals.map((v) => v.file)));
+    out.pictures = Object.fromEntries((existsSync(dir) ? readdirSync(dir) : []).filter((f) => AI_FILE.test(f) && (f.startsWith('ai-') || clips.has(f))).map((f) => [f, readFileSync(join(dir, f)).toString('base64')]));
     writeFileSync(file, JSON.stringify(out, null, 1));
   }
   import(file: string) {
@@ -195,7 +196,7 @@ export class Db {
     }
   }
 }
-const AI_FILE = /^ai-\d+\.(png|jpg|webp)$/;
+const AI_FILE = /^(ai-\d+\.(png|jpg|webp)|clip-[a-z0-9-]+\.mp4)$/;
 const OLD_TOPICS = {tools: 'ai', travel: 'germany', ideas: 'facts', work: 'growth'};
 export const cardVisual = (c: Card): Visual => { const {kind, alt, ...data} = c; return {kind: 'graphic', template: kind, aspect: '16:9', data, alt}; };
 export const fingerprint = (texts: string[]) => normal(texts.join(' ')) || texts.join(' ');
