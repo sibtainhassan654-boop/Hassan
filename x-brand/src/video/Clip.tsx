@@ -9,15 +9,14 @@ const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
 export function Clip(p: ClipProps) {
   const f = useCurrentFrame(), {fps} = useVideoConfig(), t = f / fps, {look} = p;
-  const W = 1016, H = Math.min(760, Math.round(W / p.ratio));
+  const W = 1080, H = Math.min(760, Math.round(W / p.ratio));
   const now = (l: Note[]) => l.find((n) => t >= n.from && t < n.to);
   const note = now(p.notes), sub = now(p.subtitles), g = look.display === 'gloock';
   const fade = note ? interpolate(t, [note.from, note.from + 0.25, note.to - 0.25, note.to], [0, 1, 1, 0], clamp) : 0;
   return (
     <AbsoluteFill style={{background: look.bg, color: look.ink, fontFamily: 'Archivo'}}>
       <style>{p.fonts}</style>
-      <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: 64, background: look.spine, color: look.spineInk, writingMode: 'vertical-rl', transform: 'rotate(180deg)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '40px 0', fontSize: 25, fontWeight: 650}}><span>{p.section}</span><span>{p.handle ? `@${p.handle}` : ''}</span></div>
-      <div style={{position: 'absolute', left: 64, right: 0, top: 0, bottom: 0, display: 'flex', flexDirection: 'column'}}>
+      <div style={{position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column'}}>
         <div style={{padding: '38px 48px 26px', fontFamily: g ? 'Gloock' : 'Archivo', fontWeight: g ? 400 : 850, fontStretch: g ? undefined : '76%', fontSize: p.title.length > 34 ? 60 : 74, lineHeight: 1.05}}>{p.title}</div>
         <div style={{position: 'relative', width: W, height: H, background: '#000', overflow: 'hidden', flex: 'none'}}>
           <OffthreadVideo src={staticFile(p.file)} startFrom={Math.round(p.start * fps)} endAt={Math.round(p.end * fps) + 2} muted={p.mute} style={{width: '100%', height: '100%', objectFit: 'contain'}} />

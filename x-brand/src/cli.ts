@@ -11,7 +11,7 @@ import {engageRun} from './engage.ts';
 import {notifier} from './notify.ts';
 import {addDrafts, fillCalendar, missing} from './plan.ts';
 import {research} from './news.ts';
-import {addFree, commentNews, commentVideo, discoverVideos, studioRun} from './studio.ts';
+import {addFree, commentNews, commentVideo, discoverVideos, discoverViral, studioRun} from './studio.ts';
 import {makeReports} from './report.ts';
 import {closeBrowser} from './render.ts';
 import {prepareVisuals} from './visuals.ts';
@@ -35,6 +35,7 @@ const HELP = `npm run xb -- <command>
   images              image model, budget and spending (asks Gemini, free)
   backup              saves a copy of the database in data/backups
   news                researches events and videos, drafts at most two commentaries for your choice
+  viral               looks for viral posts to quote
   videos              looks for new videos     free commons|nasa <words>   finds free footage
   comment-video <id> | comment-event <id>   writes three versions of a commentary
   engage              finds posts, drafts comments and answers (sends nothing)
@@ -104,6 +105,7 @@ async function main() {
     case 'news': { await withLock(async () => { await research(db, s, say).catch((e) => say(e.message)); await studioRun(db, s, say); return true; }) ?? say('Another run is still working.'); return; }
     case 'comment-event': case 'comment-video': { const r = cmd === 'comment-event' ? await commentNews(db, s, Number(rest[0])) : await commentVideo(db, s, Number(rest[0]), {say}); say(r.postId ? `commentary ${r.postId} waits for your choice` : `no commentary: ${r.note}`); return; }
     case 'videos': { say(`${await discoverVideos(db, s, say)} new videos`); return; }
+    case 'viral': { say(`${await discoverViral(db, s)} viral posts found`); return; }
     case 'free': { const ids = await addFree(db, rest[0], rest.slice(1).join(' '), {category: rest[0] === 'nasa' ? 'technology' : 'film'}); say(ids.length ? `added: ${ids.join(', ')}` : 'nothing free found'); return; }
     case 'engage': { const {channel} = await connect({...c, notify: async () => {}}); await engageRun(c, channel, flag('--light')); return; }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }

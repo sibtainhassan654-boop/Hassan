@@ -121,8 +121,8 @@
     "enabled": true,
     "maxAgeHours": 18,
     "perRun": 10,
-    "draftsPerRun": 2,
-    "draftsPerDay": 6,
+    "draftsPerRun": 4,
+    "draftsPerDay": 12,
     "countries": [
       "Germany",
       "Pakistan",
@@ -137,6 +137,8 @@
   "videos": {
     "enabled": true,
     "maxAgeDays": 4,
-    "perRun": 7
+    "perRun": 4,
+    "viralPerRun": 14,
+    "viralMaxAgeDays": 7
   }
 }

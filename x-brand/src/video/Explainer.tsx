@@ -65,7 +65,7 @@ function Cinematic(p: ExplainerProps) {
       </div>
       <div style={{position: 'absolute', left: 64, right: 64, top: 56, fontSize: 66, lineHeight: 1.05, fontFamily: gloock ? 'Gloock' : 'Archivo', fontWeight: gloock ? 400 : 850, fontStretch: gloock ? undefined : '76%', opacity: interpolate(f, [8, 28], [0, 1], clamp)}}>{p.title}</div>
       {line && <div style={{position: 'absolute', left: 64, right: 64, top: 1000, opacity: show}}><div style={{fontSize: 48, fontWeight: 800, fontStretch: '80%', color: '#f0b35a'}}>{line.title}</div><div style={{fontSize: 38, lineHeight: 1.3, marginTop: 8}}>{line.text}</div></div>}
-      <div style={{position: 'absolute', left: 64, right: 64, bottom: 34, fontSize: 21, opacity: 0.75, display: 'flex', justifyContent: 'space-between', gap: 24}}><span>{[`Photo: ${p.credit}`, p.source && `Source: ${p.source}`].filter(Boolean).join('. ')}</span><span style={{whiteSpace: 'nowrap'}}>{p.handle ? `@${p.handle}` : ''}</span></div>
+      <div style={{position: 'absolute', left: 64, right: 64, bottom: 34, fontSize: 21, opacity: 0.75, display: 'flex', justifyContent: 'space-between', gap: 24}}><span>{[`Photo: ${p.credit}`, p.source && `Source: ${p.source}`].filter(Boolean).join('. ')}</span></div>
     </AbsoluteFill>
   );
 }
@@ -88,12 +88,9 @@ function Page(p: ExplainerProps) {
   const show = step < 0 ? 0 : step >= n ? 1 : interpolate(local, [0, 10], [0, 1], clamp);
   const gloock = look.display === 'gloock';
   return (
-    <AbsoluteFill style={{background: look.bg, color: look.ink, fontFamily: 'Archivo', display: 'grid', gridTemplateColumns: '64px minmax(0,1fr)'}}>
+    <AbsoluteFill style={{background: look.bg, color: look.ink, fontFamily: 'Archivo'}}>
       <style>{p.fonts}</style>
-      <div style={{background: look.spine, color: look.spineInk, writingMode: 'vertical-rl', transform: 'rotate(180deg)', display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '40px 0', fontSize: 25, fontWeight: 650}}>
-        <span>{p.section}</span><span>{p.handle ? `@${p.handle}` : ''}</span>
-      </div>
-      <div style={{padding: 56, display: 'flex', flexDirection: 'column', gap: 34, minWidth: 0}}>
+      <div style={{padding: 60, height: '100%', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 34, minWidth: 0}}>
         <div style={{fontFamily: gloock ? 'Gloock' : 'Archivo', fontWeight: gloock ? 400 : 850, fontStretch: gloock ? undefined : '76%', fontSize: titleSize, lineHeight: 1.03, letterSpacing: '-.008em'}}>{p.title}</div>
         {p.scene === 'dolly-zoom' ? (
           <div style={{opacity: reveal}}><DollyZoom look={look} t={t} /><TopView look={look} t={t} /></div>

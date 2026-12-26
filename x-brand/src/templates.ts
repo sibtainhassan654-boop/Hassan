@@ -1,4 +1,4 @@
-// The look of the account: like pages of one magazine. Every page has a spine with the section name and the handle.
+// The look of the account. Plain pages without any label at the side (the owner does not want a strip with name and section).
 // Two typefaces: Gloock for culture, Archivo (narrow and heavy) for tech and politics. Every section has its own colours.
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
@@ -68,8 +68,7 @@ const TEMPLATES: Record<string, {about: string; draw: T}> = {
 export const TEMPLATE_INFO = Object.fromEntries(Object.entries(TEMPLATES).map(([k, v]) => [k, v.about]));
 
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}html,body{height:100%}
-body{font-family:Archivo;font-weight:450;background:var(--bg);color:var(--ink);display:grid;grid-template-columns:var(--sp) minmax(0,1fr);font-feature-settings:"lnum";-webkit-font-smoothing:antialiased}
-.spine{background:var(--spine);color:var(--spineInk);writing-mode:vertical-rl;transform:rotate(180deg);display:flex;justify-content:space-between;align-items:center;padding:40px 0;font-size:25px;font-weight:650}
+body{font-family:Archivo;font-weight:450;background:var(--bg);color:var(--ink);font-feature-settings:"lnum";-webkit-font-smoothing:antialiased}
 main{display:flex;flex-direction:column;height:100vh;padding:var(--pad);gap:var(--gap);min-width:0}
 h1{font-weight:400;line-height:1.04;text-wrap:balance;letter-spacing:-.008em}
 .gloock h1,.gloock .big{font-family:Gloock}.archivo h1,.archivo .big{font-weight:800;font-stretch:76%;line-height:.98;letter-spacing:-.012em}
@@ -100,9 +99,9 @@ for(const i of document.images)if(!i.naturalWidth)out.push('a picture is missing
 export interface PageInput {template: string; data: Record<string, any>; topic: string; aspect: Aspect; handle: string}
 function shell(look: Look, a: Aspect, handle: string, inner: string, cls = ''): string {
   const [w, h] = SIZE[a], wide = a === '16:9';
-  const vars = {bg: look.bg, ink: look.ink, accent: look.accent, second: look.second, spine: look.spine, spineInk: look.spineInk, sp: '64px', pad: wide ? '64px' : '60px', gap: wide ? '34px' : '40px', when: wide ? '200px' : '210px'};
+  const vars = {bg: look.bg, ink: look.ink, accent: look.accent, second: look.second, pad: wide ? '64px' : '60px', gap: wide ? '34px' : '40px', when: wide ? '200px' : '210px'};
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>${fontFaces()}:root{${Object.entries(vars).map(([k, v]) => `--${k}:${v}`).join(';')}}${CSS}</style></head>
-<body class="${look.display} ${wide ? '' : 'tall'} ${cls}" data-min="${wide ? 26 : 28}" style="width:${w}px;height:${h}px"><div class="spine"><span>${esc(look.name)}</span><span>${handle ? '@' + esc(handle.replace(/^@/, '')) : ''}</span></div>${inner}<script>${FIT}</script></body></html>`;
+<body class="${look.display} ${wide ? '' : 'tall'} ${cls}" data-min="${wide ? 26 : 28}" style="width:${w}px;height:${h}px">${inner}<script>${FIT}</script></body></html>`;
 }
 export function pageHtml(p: PageInput): string {
   const t = Object.hasOwn(TEMPLATES, p.template) ? TEMPLATES[p.template] : null;

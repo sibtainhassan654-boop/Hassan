@@ -19,7 +19,7 @@ export interface VideoItem {
   status: 'new' | 'working' | 'drafted' | 'dismissed'; postId: number | null; note: string | null; foundAt: string;
 }
 type NewVideo = Omit<VideoItem, 'id' | 'status' | 'postId' | 'note' | 'foundAt'>;
-export const VIDEO_CATEGORIES = ['sport', 'film', 'speech', 'world', 'technology', 'viral', 'culture'];
+export const VIDEO_CATEGORIES = ['viral', 'comedy', 'film', 'politics', 'conflict', 'accident', 'sport', 'speech', 'world', 'technology', 'culture'];
 const UA = {'User-Agent': 'x-brand/1.0 (personal publishing tool)'};
 const plain = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const WHY_LINK: Record<string, string> = {

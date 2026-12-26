@@ -55,11 +55,12 @@ The account does not report news. Events and videos are material, the product is
 | Source | What happens |
 |---|---|
 | Wikimedia Commons with CC0, public domain, CC BY or CC BY-SA | may be downloaded and edited, with credit in the picture |
-| NASA's own library, unless the description names another owner | may be downloaded and edited, with credit |
 | YouTube, also with a Creative Commons licence | link only, because YouTube does not allow downloads |
 | X | quote of the original post |
 | TikTok, Reddit | link only, title and author confirmed by the platform |
 | Instagram | link only. Instagram confirms nothing, so you describe the video yourself |
+
+**Viral posts:** every run looks for X posts with a video that people share now (comedy, film, politics, conflict, accidents without serious harm, sport). X confirms author and date. They become quote reposts with one of three short captions: the video plays under the caption, the maker keeps the credit. Clips from other websites are never downloaded and uploaded: that breaks copyright and can cost the account.
 
 For linked videos, Claude has **not** seen the pictures. It uses the title, the description and what reliable pages write, and says nothing about pictures that no source describes. Free footage is really looked at: 18 to 36 frames, then a clip of at most 75 seconds with your notes, optional rings on the picture, the original sound, real captions if the source has them, and visible credit. Watermarks are never removed.
 

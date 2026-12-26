@@ -9,10 +9,8 @@
   {"id": "UCUFoQUaVRt3MVFxqwPUMLCQ", "name": "StudioBinder", "category": "film", "country": "United States"},
   {"id": "UCknLrEdhRCp1aegoMqRaCZg", "name": "DW News", "category": "world", "country": "Germany"},
   {"id": "UC5O114-PQNYkurlTg6hekZw", "name": "United Nations", "category": "speech", "country": "World"},
-  {"id": "UCw-kH-Od73XDAt7qtH9uBYA", "name": "World Economic Forum", "category": "world", "country": "World"},
   {"id": "UC7vVhkEfw4nOGp8TyDk7RcQ", "name": "Boston Dynamics", "category": "technology", "country": "United States"},
   {"id": "UCP7jMXSY2xbc3KCAE0MHQ-A", "name": "Google DeepMind", "category": "technology", "country": "United Kingdom"},
   {"id": "UCXZCJLdBC09xxGZ6gcdrc6A", "name": "OpenAI", "category": "technology", "country": "United States"},
-  {"id": "UCrDwWp7EBBv4NwvScIpBDOA", "name": "Anthropic", "category": "technology", "country": "United States"},
-  {"id": "UCLA_DiR1FfKNvjuUpBHmylQ", "name": "NASA", "category": "technology", "country": "United States"}
+  {"id": "UCrDwWp7EBBv4NwvScIpBDOA", "name": "Anthropic", "category": "technology", "country": "United States"}
 ]
