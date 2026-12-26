@@ -40,31 +40,31 @@
   "topics": {
     "ai": {
       "name": "AI and technology",
-      "share": 0.2
+      "share": 0.18
     },
     "film": {
-      "name": "Film, series and cinematography",
-      "share": 0.2
-    },
-    "news": {
-      "name": "News and society",
-      "share": 0.12
+      "name": "Film and cinematography",
+      "share": 0.22
     },
     "politics": {
-      "name": "Politics and world affairs",
-      "share": 0.15
+      "name": "Politics and geopolitics",
+      "share": 0.18
     },
     "sport": {
       "name": "Sport",
+      "share": 0.14
+    },
+    "news": {
+      "name": "Society and culture",
       "share": 0.1
     },
     "germany": {
       "name": "Germany, student life, travel",
-      "share": 0.1
+      "share": 0.08
     },
     "growth": {
       "name": "Growth and productivity",
-      "share": 0.08
+      "share": 0.05
     },
     "facts": {
       "name": "Interesting facts",
@@ -97,9 +97,9 @@
   "dashboardPort": 4850,
   "dailyMix": {
     "text": 3,
-    "graphic": 2,
+    "graphic": 1,
     "cinematic": 1,
-    "analysis": 1
+    "analysis": 2
   },
   "approvalTopics": [
     "politics",
@@ -122,16 +122,21 @@
     "maxAgeHours": 18,
     "perRun": 10,
     "draftsPerRun": 2,
-    "draftsPerDay": 5,
+    "draftsPerDay": 6,
     "countries": [
       "Germany",
       "Pakistan",
       "France",
-      "United Kingdom",
+      "Europe",
       "United States",
-      "European Union",
+      "United Kingdom",
       "India",
       "Middle East"
     ]
+  },
+  "videos": {
+    "enabled": true,
+    "maxAgeDays": 4,
+    "perRun": 7
   }
 }

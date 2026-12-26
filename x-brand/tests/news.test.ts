@@ -6,7 +6,10 @@ after(closeBrowser);
 const {actions, weakest} = await import('../src/actions.ts');
 const {postInput} = await import('../src/buffer.ts');
 const {run} = await import('../src/engine.ts');
-const {checkMedia, draftNews, monitor, news, parseFeed, readFeeds, verification} = await import('../src/news.ts');
+const {checkMedia, monitor, news, parseFeed, readFeeds, verification} = await import('../src/news.ts');
+const {commentNews, commentVideo, goodOptions} = await import('../src/studio.ts');
+const {addVideo, download, fromLink, parseSrt, readChannels, searchCommons, searchNasa} = await import('../src/videos.ts');
+const {checkEdit} = await import('../src/clip.ts');
 const {addDrafts, fillCalendar, NEEDS_OK} = await import('../src/plan.ts');
 const {addDays, berlinDate} = await import('../src/time.ts');
 
@@ -40,46 +43,99 @@ test('news desk: invented items are dropped, social media is no source, the same
   const [n] = news(c.db); assert.equal(n.sources.length, 2); assert.deepEqual(n.media.map((m) => m.kind), ['youtube']); assert.match(n.verification!, /2 publishers/);
   assert.equal(await monitor(c.db, c.s, () => {}, {ask: async () => { throw new Error('must not ask'); }, http, list: [F]}), 0, 'headlines already seen are not sent again');
 });
-const post = (x = {}) => JSON.stringify({format: 'short', texts: ['The budget passed after three rounds. What changes first is the money for schools. https://evil.example/x (DW)'], sources: [{url: 'https://www.dw.com/x', claim: 'passed'}], ...x});
+const take = (x = {}) => JSON.stringify({angle: 'a', facts: 'f', speculation: 's', options: [{stance: 'Sceptical', text: 'Passing it was the easy half. I would watch which ministry quietly gives the money back in spring.'}, {stance: 'Hopeful', text: 'Three rounds of arguing is what a budget should look like. Boring would have worried me more.'}, {stance: 'Question', text: 'If schools get the money first, who decides which school? That fight could be louder than this one.'}], sources: [{url: 'https://www.dw.com/x', claim: 'passed'}], visuals: [], ...x});
 async function drafted(c: any, x = {}, verdict = 'confirmed', cat = 'politics') {
   await monitor(c.db, c.s, () => {}, {ask: async () => answer({category: cat}), http, list: [F]});
   let k = 0;
-  return draftNews(c.db, c.s, news(c.db)[0].id, async () => (k++ % 2 ? `[{"index":0,"verdict":"${verdict}"}]` : post(x)));
+  return commentNews(c.db, c.s, news(c.db)[0].id, async () => (k++ % 2 ? `[{"index":0,"verdict":"${verdict}"}]` : take(x)));
 }
-test('a news post never leaves without the owner, whatever its topic', async () => {
+test('commentary never leaves without the owner, who chooses between versions', async () => {
   for (const cat of ['politics', 'sport', 'film']) {
     const {f, api} = fake(); const {c} = ctx(api);
     const r = await drafted(c, {}, 'confirmed', cat); await actions.approve(c, {}); await run(c, {});
     assert.equal(f.remote.length, 0, cat);
-    const p = c.db.getPost(r.postId!)!; assert.deepEqual(p.problems, [NEEDS_OK]); assert.ok(!p.texts[0].includes('evil.example')); assert.equal(p.validUntil, addDays(berlinDate(new Date()), cat === 'film' ? 2 : 1));
+    const p = c.db.getPost(r.postId!)!; assert.deepEqual(p.problems, [NEEDS_OK]); assert.equal(p.options!.length, 3); assert.equal(p.about!.speculation, 's');
+    await actions.chooseOption(c, {id: p.id, index: 2}); await actions.acceptPost(c, {id: p.id}); await run(c, {});
+    assert.deepEqual(f.remote.map((x) => x.text), [p.options![2].text]);
+    await assert.rejects(actions.chooseOption(c, {id: p.id, index: 0}), /before the approval/);
   }
 });
-test('unconfirmed news cannot simply be approved, old checks are repeated, old news expires', async () => {
-  const {c} = ctx(fake().api);
-  const r = await drafted(c, {}, 'wrong'); await assert.rejects(actions.acceptPost(c, {id: r.postId}), /not confirmed/);
-  c.db.setPost(r.postId!, {verified: 'confirmed', problems: [NEEDS_OK], checkedAt: new Date(Date.now() - 9 * 36e5).toISOString()});
+test('versions with invented experience, clichés or foreign links are taken out', () => {
+  const r = goodOptions([{stance: 'a', text: 'I watched this match in the stadium last night and it changed everything for me.'}, {stance: 'b', text: 'This is a game changer for everybody who likes football and tactics.'}, {stance: 'c', text: 'The press worked because nobody expected a full back to start it. https://evil.example/x'}], true);
+  assert.equal(r.bad.length, 2); assert.equal(r.good.length, 1); assert.ok(!r.good[0].text.includes('http'));
+});
+test('one correction after a failed check, then it stays blocked', async () => {
+  const {c} = ctx(fake().api); await monitor(c.db, c.s, () => {}, {ask: async () => answer(), http, list: [F]});
+  const asked: string[] = []; let k = 0;
+  const r = await commentNews(c.db, c.s, news(c.db)[0].id, async (_s, p) => { asked.push(p); return [take(), '[{"index":0,"verdict":"wrong","reason":"it was four rounds"}]', take(), '[{"index":0,"verdict":"wrong","reason":"still"}]'][k++]; });
+  assert.match(asked[2], /it was four rounds/); assert.match(asked[1], /guessesAndOpinions/);
+  await assert.rejects(actions.acceptPost(c, {id: r.postId}), /not confirmed/);
+});
+test('a single wrong version is dropped, the confirmed ones stay', async () => {
+  const {c} = ctx(fake().api); await monitor(c.db, c.s, () => {}, {ask: async () => answer(), http, list: [F]}); let k = 0;
+  const r = await commentNews(c.db, c.s, news(c.db)[0].id, async () => (k++ % 2 ? '[{"index":0,"verdict":"wrong","reason":"x","badVersions":["Sceptical"]}]' : take()));
+  const p = c.db.getPost(r.postId!)!; assert.deepEqual(p.options!.map((o) => o.stance), ['Hopeful', 'Question']); assert.equal(p.texts[0], p.options![0].text); assert.equal(p.verified, 'confirmed');
+  const {c: d} = ctx(fake().api); await monitor(d.db, d.s, () => {}, {ask: async () => answer(), http, list: [F]}); k = 0;
+  const q = await commentNews(d.db, d.s, news(d.db)[0].id, async () => (k++ % 2 ? '[{"index":0,"verdict":"wrong","reason":"x","badVersions":["Nobody"]}]' : take()));
+  assert.equal(d.db.getPost(q.postId!)!.verified, 'unverified', 'an unknown name proves nothing');
+});
+test('nothing to say is a valid answer', async () => {
+  const {c} = ctx(fake().api); await monitor(c.db, c.s, () => {}, {ask: async () => answer(), http, list: [F]});
+  const r = await commentNews(c.db, c.s, news(c.db)[0].id, async () => '{"skip":"only a headline"}'); assert.equal(r.postId, null); assert.match(r.note, /only a headline/); assert.equal(c.db.posts().length, 0);
+});
+test('old checks are repeated, old subjects expire', async () => {
+  const {c} = ctx(fake().api); const r = await drafted(c);
+  c.db.setPost(r.postId!, {checkedAt: new Date(Date.now() - 15 * 36e5).toISOString()});
   assert.match(await actions.acceptPost(c, {id: r.postId}), /checked again/); assert.equal(c.db.getPost(r.postId!)!.status, 'review');
   c.db.setPost(r.postId!, {validUntil: '2020-01-01'}); fillCalendar(c.db, c.s); assert.equal(c.db.getPost(r.postId!)!.status, 'expired');
 });
-test('one correction after a failed check, then it stops', async () => {
-  const {c} = ctx(fake().api); await monitor(c.db, c.s, () => {}, {ask: async () => answer(), http, list: [F]});
-  const asked: string[] = []; let k = 0;
-  const r = await draftNews(c.db, c.s, news(c.db)[0].id, async (_s, p) => { asked.push(p); return [post(), '[{"index":0,"verdict":"wrong","reason":"it was four rounds"}]', post({texts: ['The budget passed after four rounds. Money for schools changes first. (DW)']}), '[{"index":0,"verdict":"confirmed"}]'][k++]; });
-  assert.match(asked[2], /it was four rounds/); assert.equal(c.db.getPost(r.postId!)!.verified, 'confirmed'); assert.match(c.db.getPost(r.postId!)!.texts[0], /four rounds/);
+
+// ---- videos
+const json = (x: unknown) => new Response(JSON.stringify(x));
+const base = {platform: 'commons', remoteId: 'File:A.webm', url: 'https://commons.wikimedia.org/wiki/File:A.webm', title: 'A', description: '', owner: 'B', publishedAt: null, category: 'film', country: 'World', licence: 'Public domain', rightsNote: '', captions: null, credit: 'B', verified: '', why: '', seconds: 20} as const;
+test('rights: only footage with a free licence on record can ever be downloaded', async () => {
+  const no = async () => { throw new Error('must not load'); };
+  await assert.rejects(download({id: 1, rights: 'link only', download: 'https://upload.wikimedia.org/a.webm'}, 'x', no as any), /only be linked/);
+  await assert.rejects(download({id: 1, rights: 'reusable', download: 'https://evil.example/a.webm'}, 'x', no as any), /not on the list/);
+  await assert.rejects(download({id: 1, rights: 'reusable', download: null}, 'x', no as any), /only be linked/);
+  const page = (l: string, a = 'Anna') => ({title: 'File:X.webm', index: 1, videoinfo: [{url: 'https://upload.wikimedia.org/x.webm', descriptionurl: 'https://commons.wikimedia.org/x', duration: 30, extmetadata: {LicenseShortName: {value: l}, Artist: {value: a}}}]});
+  const r = await searchCommons('x', async () => json({query: {pages: [page('CC BY 4.0'), page('CC BY-NC 4.0'), page('CC BY-ND 4.0'), page('Fair use'), page('CC BY 4.0', ''), page('Public domain', '')]}}));
+  assert.deepEqual(r.map((v) => v.licence), ['CC BY 4.0', 'Public domain']); assert.ok(r.every((v) => v.rights === 'reusable'));
 });
-test('a graphic that does not fit is shortened once, then left out', async () => {
-  const {c} = ctx(fake().api); await monitor(c.db, c.s, () => {}, {ask: async () => answer(), http, list: [F]});
-  const bad = post({format: 'image', visuals: [{kind: 'graphic', template: 'timeline', aspect: '16:9', alt: 'x', data: {title: 'T', events: Array.from({length: 7}, () => ({when: 'a very long date with many words', text: 'far too many words for one line of this small picture '.repeat(6)}))}}]});
-  const asked: string[] = [];
-  const r = await draftNews(c.db, c.s, news(c.db)[0].id, async (_s, p) => { asked.push(p); return asked.length <= 2 ? bad : '[{"index":0,"verdict":"confirmed"}]'; });
-  assert.match(asked[1], /fewer or shorter words/); const p = c.db.getPost(r.postId!)!; assert.equal(p.visuals.length, 0); assert.equal(p.format, 'short'); assert.equal(p.verified, 'confirmed');
+test('rights: links from every platform stay links, and unconfirmed ones are refused', async () => {
+  const ok = async () => json({title: 'T', author_name: 'Bundesliga', html: '<p lang="en">hello there</p>', author_url: 'https://x.com/a'});
+  for (const u of ['https://www.youtube.com/watch?v=abcdefghijk', 'https://youtu.be/abcdefghijk', 'https://www.youtube.com/shorts/abcdefghijk', 'https://x.com/a/status/2130855774960189781', 'https://www.tiktok.com/@a.b/video/7300000000000000000', 'https://www.reddit.com/r/soccer/comments/abc12/x/', 'https://www.instagram.com/reel/Abc_12/']) { const v = await fromLink(u, ok); assert.equal(v.rights, 'link only', u); assert.equal(v.download, null); }
+  assert.match((await fromLink('https://www.instagram.com/reel/Abc/', ok)).verified, /NOT confirmed/);
+  await assert.rejects(fromLink('https://www.youtube.com/watch?v=abcdefghijk', async () => new Response('', {status: 404})), /does not confirm/);
+  await assert.rejects(fromLink('https://pirate.example/goal.mp4', ok), /Use a link/);
 });
-test('no AI pictures for conflicts', async () => {
-  const {c} = ctx(fake().api);
-  const r = await drafted(c, {format: 'image', visuals: [{kind: 'ai', aspect: '16:9', style: 'print', prompt: 'x', alt: 'x', fallback: {template: 'poster', data: {title: 'x'}, alt: 'x'}}]}, 'confirmed', 'conflict');
-  assert.equal(c.db.getPost(r.postId!)!.visuals.length, 0);
+test('NASA: footage that names another owner is not taken', async () => {
+  const items = [['a', 'A calm walk outside the station.'], ['b', 'Launch. Courtesy of SpaceX.'], ['c', 'Music by Someone'], ['d', 'Image © Other']].map(([nasa_id, description]) => ({data: [{nasa_id, title: nasa_id, description}]}));
+  const r = await searchNasa('x', async (u) => (String(u).includes('search?') ? json({collection: {items}}) : json(['http://images-assets.nasa.gov/video/a/a~orig.mp4', 'http://images-assets.nasa.gov/video/a/a~medium.mp4', 'http://images-assets.nasa.gov/video/a/a.srt'])));
+  assert.deepEqual(r.map((v) => v.remoteId), ['a']); assert.match(r[0].download!, /^https:.*~medium\.mp4$/); assert.match(r[0].captions!, /\.srt$/);
 });
-test('urgent news takes the place of a weaker post, without losing or doubling anything', async () => {
+test('official channels: feed is read, old videos are left out, one broken channel is no problem', async () => {
+  const e = (id: string, h: number) => `<entry><yt:videoId>${id}</yt:videoId><title>Goal &amp; more</title><published>${new Date(Date.now() - h * 36e5).toISOString()}</published><media:description>d</media:description></entry>`;
+  const L = [{id: 'c1', name: 'One', category: 'sport', country: 'Germany'}, {id: 'c2', name: 'Two', category: 'film', country: 'France'}];
+  const r = await readChannels(4, L, async (u) => (String(u).endsWith('c2') ? new Response('', {status: 500}) : new Response(e('aaaaaaaaaaa', 5) + e('bbbbbbbbbbb', 500))));
+  assert.deepEqual(r.videos.map((v) => v.title), ['Goal & more']); assert.deepEqual(r.failed, ['Two']);
+});
+test('a linked video keeps its original link, an X video becomes a quote', async () => {
+  for (const [platform, remoteId, url] of [['youtube', 'abcdefghijk', 'https://www.youtube.com/watch?v=abcdefghijk'], ['x', '2130855774960189781', 'https://x.com/a/status/2130855774960189781']] as const) {
+    const {c} = ctx(fake().api); const id = addVideo(c.db, {...base, platform, remoteId, url, rights: 'link only', download: null} as any)!; let k = 0;
+    assert.equal(addVideo(c.db, {...base, platform, remoteId, url, rights: 'link only', download: null} as any), null, 'known already');
+    const r = await commentVideo(c.db, c.s, id, {ask: async (_s, p) => { if (!k) assert.match(p, /YOU HAVE NOT SEEN THE VIDEO/); return k++ % 2 ? '[{"index":0,"verdict":"confirmed"}]' : take(); }});
+    const p = c.db.getPost(r.postId!)!; assert.deepEqual(p.problems, [NEEDS_OK]);
+    if (platform === 'x') { assert.equal(p.quoteId, remoteId); assert.ok(!p.texts[0].includes('http')); } else assert.ok(p.options!.every((o) => o.text.endsWith(url)));
+  }
+});
+test('clip rules: own notes are a must, length and note size are limited, captions are read', () => {
+  const e = {start: 10, end: 40, title: 'T', notes: [{from: 0, to: 5, text: 'Look at the hand.', x: 0.5, y: 0.5}, {from: 28, to: 50, text: 'Later.', x: 3, y: 0}]};
+  const r = checkEdit(e, 100); assert.equal(r.notes[1].to, 30); assert.equal(r.notes[1].x, undefined); assert.equal(r.notes[0].x, 0.5);
+  assert.throws(() => checkEdit({...e, notes: []}, 100), /only be a copy/); assert.throws(() => checkEdit({...e, end: 200}, 300), /longer than/); assert.throws(() => checkEdit({...e, start: 99}, 100), /shorter/);
+  assert.deepEqual(parseSrt('1\r\n00:00:01,500 --> 00:00:03,000\r\nHello <i>there</i>\r\n\r\n2\n00:01:00,000 --> 00:01:02,000\nAgain'), [{from: 1.5, to: 3, text: 'Hello there'}, {from: 60, to: 62, text: 'Again'}]);
+});
+test('an urgent commentary takes the place of a weaker post, without losing or doubling anything', async () => {
   const {f, api} = fake(); const {c} = ctx(api); delete c.now;
   addDrafts(c.db, c.s, drafts(24)); await actions.approve(c, {}); await run(c, {});
   assert.equal(f.remote.length, 10); const before = new Set(f.remote.map((r) => r.text));

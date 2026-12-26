@@ -1,14 +1,12 @@
 // The news desk. Titles, links and times come from the publishers' own feeds. Claude sorts, translates and looks for a second source.
-// Nothing found here is ever published without the owner's click.
+// Everything here is research for commentary, see studio.ts. No headline is ever published as news.
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {ROOT, type Settings} from './config.ts';
-import type {Db, Draft, Visual} from './db.ts';
-import {addDrafts} from './plan.ts';
+import type {Db} from './db.ts';
 import {similarity} from './text.ts';
-import {addDays, berlinDate, berlinTime} from './time.ts';
-import {makeVisual} from './visuals.ts';
-import {askClaude, cleanVisuals, factCheck, jsonFrom, promptFile, verdictOf, type Verdict} from './writer.ts';
+import {berlinDate, berlinTime} from './time.ts';
+import {askClaude, jsonFrom, promptFile} from './writer.ts';
 import {LINK, lookupPost} from './xapi.ts';
 
 export interface Feed {name: string; publisher: string; lang: string; url: string}
@@ -19,7 +17,6 @@ export interface NewsItem {
   sources: {url: string; publisher: string; from: 'feed' | 'web'; at?: string; title?: string}[]; media: Media[]; publishedAt: string; foundAt: string; status: 'new' | 'drafting' | 'drafted' | 'dismissed'; postId: number | null; note: string | null; verification?: string;
 }
 export const CATEGORIES = ['breaking', 'politics', 'conflict', 'sport', 'film', 'technology', 'viral', 'economy'];
-const TOPIC: Record<string, string> = {politics: 'politics', conflict: 'politics', sport: 'sport', film: 'film', technology: 'ai'};
 export const feeds = (): Feed[] => JSON.parse(readFileSync(join(ROOT, 'news-feeds.json'), 'utf8'));
 
 const clean = (s: string) => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ')
@@ -124,58 +121,11 @@ export async function monitor(db: Db, s: Settings, say: (l: string) => void, o: 
   return n;
 }
 
-/** Turns one development into a post. It always lands in "Needs your look". */
-export async function draftNews(db: Db, s: Settings, id: number, ask: typeof askClaude = askClaude, now = new Date()): Promise<{postId: number | null; note: string}> {
-  const n = news(db, 'id = ?', id)[0];
-  if (!n) throw new Error('This news item does not exist.');
-  if (n.status === 'drafted') throw new Error('There is already a post for this.');
-  const done = (postId: number | null, note: string) => { db.sql.prepare('UPDATE news SET status = ?, postId = ?, note = ? WHERE id = ?').run(postId ? 'drafted' : 'new', postId, note, id); return {postId, note}; };
-  try {
-    const item = JSON.stringify({title: n.title, summary: n.summary, country: n.country, category: n.category, claim: n.claim, verification: n.verification, context: n.commentary, suggestedFormat: n.format, sources: n.sources, media: n.media.map(({url, kind, id: mediaId, title, owner, at, note}) => ({url, kind, id: mediaId, title, owner, at, note}))}, null, 1);
-    let draft!: Draft, v: Verdict | undefined;
-    // a graphic whose words do not fit is found out now, not when the owner wants to publish
-    const draw = async (list: Visual[]): Promise<Visual[]> => { const out: Visual[] = []; for (const [i, x] of list.entries()) out.push(x.kind === 'graphic' ? await makeVisual({db, s, handle: db.get('channelName') ?? s.handle, paid: false}, {id: `n${id}`, topic: draft.topic}, x, i) : x); return out; };
-    // one correction is allowed: the writer hears what the fact check found, then everything is checked again from the start
-    for (let round = 0; round < 2; round++) {
-      const correction = round ? `\n\nYour first version was stopped by the fact check:\n${JSON.stringify({texts: draft.texts, visuals: draft.visuals})}\nReason: ${v?.reason}\nCorrect exactly that, or leave the doubtful part out. Fewer details are better than a wrong one.` : '';
-      const a = jsonFrom<Draft & {skip?: string; quote?: string | number | null}>(await ask(s, promptFile('news-post.md', {NOW: `${berlinDate(now)} ${berlinTime(now)}`, ITEM: item + correction}), true));
-      if (a.skip) { db.sql.prepare("UPDATE news SET status = 'dismissed', note = ? WHERE id = ?").run(String(a.skip).slice(0, 300), id); return {postId: null, note: a.skip}; }
-      let visuals: Visual[] = cleanVisuals(a.visuals);
-      if (n.category === 'conflict') visuals = visuals.filter((v) => v.kind !== 'ai');
-      const quoteId = n.media.find((m) => m.kind === 'x post' && m.id === String(a.quote ?? ''))?.id;
-      // only links to the checked media may stand in the text
-      const texts = (a.texts ?? []).slice(0, 1).map((t) => t.replace(/https?:\/\/\S+/g, (u) => (n.media.some((m) => m.url === u.replace(/[).,]+$/, '')) ? u : '')).trim());
-      draft = {topic: TOPIC[n.category] ?? 'news', format: visuals.length ? 'image' : a.format === 'image' ? 'short' : a.format, texts, hook: a.hook, visuals, sources: [...(a.sources ?? []), ...n.sources.map((x) => ({url: x.url, claim: x.title ?? n.title}))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 8),
-        validUntil: addDays(berlinDate(now), ['film', 'technology', 'viral'].includes(n.category) ? 2 : 1), newsId: id, quoteId, ownerOk: false, personal: false};
-      try { draft.visuals = await draw(draft.visuals ?? []); } catch (e) {
-        v = {index: 0, verdict: 'unclear', reason: `The graphic cannot be used: ${(e as Error).message}. Use fewer or shorter words in it.`};
-        if (!round) continue;
-        draft.visuals = []; draft.format = 'short'; // the text alone is enough
-      }
-      v = (await factCheck(s, [draft], ask)).find((x) => x.index === 0);
-      if (verdictOf(v) !== 'unverified') break;
-    }
-    const r = addDrafts(db, s, [{...draft, verified: verdictOf(v), note: v?.reason}]);
-    if (r.refused.length) return done(null, r.refused[0]);
-    return done(db.posts('newsId = ?', id).at(-1)!.id, v?.reason ?? '');
-  } catch (e) { done(null, (e as Error).message.slice(0, 300)); throw e; }
-}
-
-/** One round: read, sort, and draft the most important ones */
-export async function newsRun(db: Db, s: Settings, say: (l: string) => void, ask: typeof askClaude = askClaude): Promise<void> {
+/** Reads the feeds and sorts them. The result is research material for the studio, never a post by itself. */
+export async function research(db: Db, s: Settings, say: (l: string) => void, ask: typeof askClaude = askClaude): Promise<void> {
   if (!s.news.enabled) return;
   const n = await monitor(db, s, say, {ask});
-  if (n) say(`${n} developments in the news feed`);
-  const today = berlinDate(new Date());
-  let left = Math.min(s.news.draftsPerRun, s.news.draftsPerDay - db.posts('newsId IS NOT NULL').filter((p) => berlinDate(new Date(p.createdAt)) === today).length);
-  const used = new Set<string>();
-  for (const x of news(db, "status = 'new' AND note IS NULL AND importance >= 3 AND foundAt > ?", new Date(Date.now() - 8 * 36e5).toISOString()).sort((a, b) => b.importance - a.importance)) {
-    if (left <= 0) break;
-    // different subjects, and nothing that only one publisher reports
-    if (used.has(x.category) || new Set(x.sources.map(publisherKey)).size < 2) continue;
-    used.add(x.category); left--;
-    try { const r = await draftNews(db, s, x.id, ask); say(r.postId ? `news post ${r.postId} waits for your approval: ${x.title}` : `no post about "${x.title}": ${r.note}`); } catch (e) { db.log('error', `news ${x.id}: ${(e as Error).message}`); }
-  }
-  // old news is only noise
+  if (n) say(`${n} events in the research feed`);
+  // old events are only noise
   db.sql.prepare("DELETE FROM news WHERE foundAt < ? AND status <> 'drafted'").run(new Date(Date.now() - 7 * 864e5).toISOString());
 }

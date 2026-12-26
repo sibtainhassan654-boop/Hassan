@@ -14,6 +14,7 @@ import {thumbnail} from './render.ts';
 import {altOf, MEDIA, roleOf, studioInfo} from './visuals.ts';
 import {people, preparedToday} from './engage.ts';
 import {CATEGORIES, news} from './news.ts';
+import {VIDEO_CATEGORIES, videos} from './videos.ts';
 import {profile} from './writer.ts';
 import {berlinTime} from './time.ts';
 import {xLength} from './text.ts';
@@ -27,7 +28,7 @@ export function state(c: Ctx, link: (file: string) => string = (f) => `/media/${
   const pinned = db.get('channelId');
   const posts = db.posts("status <> 'rejected'").slice(-400).map((p) => {
     const visuals = p.visuals.map((v) => ({kind: v.kind, part: v.part ?? 0, template: v.template, aspect: v.aspect, data: v.data, style: v.style, alt: altOf(v), credit: v.credit, cost: v.costUsd, usedFallback: v.usedFallback, error: v.error, video: !!v.file?.endsWith('.mp4'), url: v.file && existsSync(join(MEDIA, v.file)) ? link(v.file) : null}));
-    return {id: p.id, topic: p.topic, format: p.format, texts: p.texts, lengths: p.texts.map(xLength), hook: p.hook, sources: p.sources, status: p.status, dueAt: p.dueAt, sentAt: p.sentAt, link: p.link, error: p.error, metrics: p.metrics, score: score(p), problems: p.problems, note: p.note, verified: p.verified, visuals, role: roleOf(p), day: p.day, newsId: p.newsId, quoteId: p.quoteId, validUntil: p.validUntil, needsOk: p.problems.includes(NEEDS_OK) && p.problems.length === 1, experiment: p.experiment, variant: p.variant};
+    return {id: p.id, topic: p.topic, format: p.format, texts: p.texts, lengths: p.texts.map(xLength), hook: p.hook, sources: p.sources, status: p.status, dueAt: p.dueAt, sentAt: p.sentAt, link: p.link, error: p.error, metrics: p.metrics, score: score(p), problems: p.problems, note: p.note, verified: p.verified, visuals, role: roleOf(p), day: p.day, newsId: p.newsId, videoId: p.videoId, options: p.options, about: p.about && {...p.about, seen: undefined}, quoteId: p.quoteId, validUntil: p.validUntil, needsOk: p.problems.includes(NEEDS_OK) && p.problems.length === 1, experiment: p.experiment, variant: p.variant};
   });
   return {
     now: new Date().toISOString(), handle, mode: mode(db), approvedAt: db.get('approved'), lastRun: db.get('lastRun'),
@@ -37,6 +38,7 @@ export function state(c: Ctx, link: (file: string) => string = (f) => `/media/${
     spend: db.sql.prepare('SELECT at, model, purpose, status, estUsd, error FROM spend ORDER BY id DESC LIMIT 40').all(),
     gallery: (db.sql.prepare('SELECT * FROM media ORDER BY id DESC LIMIT 60').all() as any[]).filter((m) => existsSync(join(MEDIA, m.file))).map((m) => ({...m, url: link(m.file)})),
     posts, engagements: db.engagements("status <> 'found' OR kind <> 'outbound' OR source = 'added by hand'").slice(0, 200).map((e) => ({...e, link: e.action === 'like' ? likeLink(e.remoteId) : e.kind === 'outbound' && e.suggestion ? replyLink(e.remoteId, e.suggestion) : null})),
+    videos: videos(db).slice(0, 120), videoChannels: JSON.parse(db.get('videos:channels') ?? 'null'), videoCategories: VIDEO_CATEGORIES,
     news: news(db).slice(0, 120), newsFeeds: JSON.parse(db.get('news:feeds') ?? 'null'), categories: CATEGORIES,
     today: {comments: preparedToday(db), goal: 10}, people: people(db).slice(0, 12), profile: profile(true),
     found: db.engagements("kind = 'outbound' AND status = 'found'").length,
@@ -82,13 +84,13 @@ export function serve(c: Ctx, port: number) {
       const name = path.replace('/api/', '');
       const start = (...args: string[]) => spawn(process.execPath, ['--disable-warning=ExperimentalWarning', join(ROOT, 'src', 'cli.ts'), ...args], {cwd: ROOT, detached: true, stdio: 'ignore', windowsHide: true}).unref();
       if (name === 'run') { start('run', '--light'); return json(200, {message: 'A run has started. New results appear here in a moment.'}); }
-      if (name === 'newsRun') { start('news'); return json(200, {message: 'Reading the news feeds. New developments appear here in a few minutes.'}); }
-      if (name === 'newsDraft') {
-        const id = Number(JSON.parse(body || '{}').id);
+      if (name === 'newsRun') { start('news'); return json(200, {message: 'Looking for events and videos. They appear here in a few minutes.'}); }
+      if (name === 'comment') {
+        const {id: raw, kind} = JSON.parse(body || '{}'), id = Number(raw);
         if (!Number.isInteger(id)) return json(400, {error: 'unknown'});
-        c.db.sql.prepare("UPDATE news SET status = 'drafting' WHERE id = ? AND status = 'new'").run(id);
-        start('news-draft', String(id));
-        return json(200, {message: 'The post is being written and checked. It appears under "Needs your look" in two or three minutes.'});
+        c.db.sql.prepare(kind === 'video' ? "UPDATE videos SET status = 'working' WHERE id = ? AND status = 'new'" : "UPDATE news SET status = 'drafting' WHERE id = ? AND status = 'new'").run(id);
+        start(kind === 'video' ? 'comment-video' : 'comment-event', String(id));
+        return json(200, {message: 'Three versions are being written and checked. They appear at the top in a few minutes. An edited clip takes longer.'});
       }
       if (name === 'writeTopic') {
         const topic = String(JSON.parse(body || '{}').topic);

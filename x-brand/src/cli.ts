@@ -10,7 +10,8 @@ import {connect, mode, run, withLock, type Ctx} from './engine.ts';
 import {engageRun} from './engage.ts';
 import {notifier} from './notify.ts';
 import {addDrafts, fillCalendar, missing} from './plan.ts';
-import {draftNews, newsRun} from './news.ts';
+import {research} from './news.ts';
+import {addFree, commentNews, commentVideo, discoverVideos, studioRun} from './studio.ts';
 import {makeReports} from './report.ts';
 import {closeBrowser} from './render.ts';
 import {prepareVisuals} from './visuals.ts';
@@ -33,7 +34,9 @@ const HELP = `npm run xb -- <command>
   recheck [ids]       checks facts again      pictures   draws what is missing (--free: never spends money)
   images              image model, budget and spending (asks Gemini, free)
   backup              saves a copy of the database in data/backups
-  news                reads the news feeds, drafts at most two posts for your approval
+  news                researches events and videos, drafts at most two commentaries for your choice
+  videos              looks for new videos     free commons|nasa <words>   finds free footage
+  comment-video <id> | comment-event <id>   writes three versions of a commentary
   engage              finds posts, drafts comments and answers (sends nothing)
   report              makes the weekly and monthly reports that are due
   snapshot <file>     saves the dashboard as one read-only file
@@ -70,7 +73,7 @@ async function main() {
     }
     case 'run': {
       const [dry, light] = [flag('--dry-run'), flag('--light')];
-      const done = await withLock(async () => { await run(c, {dry, light}, {recheck: async () => { const r = await recheck(db, s); if (r.passed + r.failed) say(`${r.passed} posts passed the fact check, ${r.failed} did not`); }, news: () => newsRun(db, s, say), write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
+      const done = await withLock(async () => { await run(c, {dry, light}, {recheck: async () => { const r = await recheck(db, s); if (r.passed + r.failed) say(`${r.passed} posts passed the fact check, ${r.failed} did not`); }, news: async () => { await research(db, s, say); await studioRun(db, s, say); }, write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
       if (!done) say('Another run is still working. Nothing done.');
       return;
     }
@@ -98,8 +101,10 @@ async function main() {
       say(`${fillCalendar(db, s)} posts got a time`);
       return;
     }
-    case 'news': { await withLock(async () => { await newsRun(db, s, say); return true; }) ?? say('Another run is still working.'); return; }
-    case 'news-draft': { const r = await draftNews(db, s, Number(rest[0])); say(r.postId ? `post ${r.postId} waits for your approval` : `no post: ${r.note}`); return; }
+    case 'news': { await withLock(async () => { await research(db, s, say).catch((e) => say(e.message)); await studioRun(db, s, say); return true; }) ?? say('Another run is still working.'); return; }
+    case 'comment-event': case 'comment-video': { const r = cmd === 'comment-event' ? await commentNews(db, s, Number(rest[0])) : await commentVideo(db, s, Number(rest[0]), {say}); say(r.postId ? `commentary ${r.postId} waits for your choice` : `no commentary: ${r.note}`); return; }
+    case 'videos': { say(`${await discoverVideos(db, s, say)} new videos`); return; }
+    case 'free': { const ids = await addFree(db, rest[0], rest.slice(1).join(' '), {category: rest[0] === 'nasa' ? 'technology' : 'film'}); say(ids.length ? `added: ${ids.join(', ')}` : 'nothing free found'); return; }
     case 'engage': { const {channel} = await connect({...c, notify: async () => {}}); await engageRun(c, channel, flag('--light')); return; }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }
     case 'snapshot': { writeFileSync(file(), await snapshot(c)); say('saved'); return; }

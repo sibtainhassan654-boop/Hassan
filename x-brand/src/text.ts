@@ -45,7 +45,7 @@ const CLICHES: [RegExp, string][] = [
 ];
 // The account must not claim things that never happened to the owner.
 const PERSONAL = [
-  /\b(i|we)(?:'ve| have)? (?:just |once |recently |finally |accidentally |also |never |always )?(went|visited|built|learned|learnt|tried|spent|moved|worked|used|made|grew|earned|saved|lost|failed|met|asked|took|got|passed|studied|discovered|realized|started|quit|shipped|launched|tested|travell?ed|lived|been|done|seen|found)\b/i,
+  /\b(i|we)(?:'ve| have)? (?:just |once |recently |finally |accidentally |also |never |always )?(went|visited|built|learned|learnt|tried|spent|moved|worked|used|made|grew|earned|saved|lost|failed|met|asked|took|got|passed|studied|discovered|realized|started|quit|shipped|launched|tested|travell?ed|lived|been|done|seen|found|watched|saw|heard|attended|played|loved|cried|remembered|grew up)\b/i,
   /\bwhen (i|we) (was|were|first|moved|arrived|started)\b/i,
   /\bmy (first|last|trip|exam|professor|landlord|flatmate|roommate|friend|boss|client|startup|company|journey|semester|university|city|team|followers|morning|workflow|setup|job)\b/i,
   /\b(last (week|month|year|night)|yesterday),? (i|we)\b/i,

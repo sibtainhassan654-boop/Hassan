@@ -20,8 +20,9 @@ const MAX_IMAGE = 4.8 * 1024 * 1024; // X takes 5 MB
 export {cardVisual};
 
 /** Which of the daily roles a post fills */
-export function roleOf(p: {visuals?: Visual[]}): Role {
+export function roleOf(p: {visuals?: Visual[]; videoId?: number | null}): Role {
   const v = p.visuals?.[0];
+  if (p.videoId) return 'analysis';
   if (!v) return 'text';
   if (v.kind === 'ai') return 'cinematic';
   if (v.kind === 'photo' || v.kind === 'video' || v.template === 'palette' || v.template === 'camera') return 'analysis';
@@ -101,6 +102,7 @@ export async function generateImage(o: MakeOptions, r: {idea: string; style: str
 
 export async function makeVisual(o: MakeOptions, post: {id: number | string; topic: string}, v: Visual, index: number): Promise<Visual> {
   if (v.file && existsSync(join(MEDIA, v.file))) return v;
+  if (v.template === 'clip') throw new Error('the edited clip is missing. Make the commentary on this video again');
   mkdirSync(MEDIA, {recursive: true});
   const name = `post-${post.id}-${index}-${Date.now().toString(36)}`;
   const out: Visual = {...v, assetId: undefined, error: undefined};

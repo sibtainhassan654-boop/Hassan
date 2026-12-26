@@ -31,7 +31,9 @@ export function draftProblems(db: Db, s: Settings, d: Draft, ownId?: number): st
   if (d.verified === 'confirmed' && !sources.length) out.push('marked as confirmed, but has no source');
   // a post with numbers and no source is a claim nobody checked
   if (d.verified === 'opinion' && !sources.length && /\d{3,}|\d\s?%|[€$£]\s?\d|\d\s?(euro|percent|million|billion)/i.test(texts.join(' ').replace(/\b20[2-3]\d\b/g, ''))) out.push('has figures but no source');
-  if ((s.approvalTopics.includes(d.topic) || d.newsId || d.quoteId) && !d.ownerOk) out.push(NEEDS_OK);
+  if ((s.approvalTopics.includes(d.topic) || d.newsId || d.videoId || d.quoteId) && !d.ownerOk) out.push(NEEDS_OK);
+  const link = texts.length === 1 && d.videoId ? /https:\/\/\S+$/.exec(texts[0].trim())?.[0] : undefined;
+  if (/https?:\/\//.test(link ? texts[0].replace(link, '') : texts.join(' '))) out.push('has a link that was not checked');
   for (const p of db.posts("status NOT IN ('rejected','expired')")) {
     if (p.id === ownId) continue;
     const sim = similarity(texts.join(' '), p.texts.join(' '));
@@ -72,7 +74,7 @@ export function fillCalendar(db: Db, s: Settings, now = new Date()): number {
   const soon = now.getTime() + 20 * 60000;
   return db.tx(() => {
     // news that nobody approved in time
-    for (const p of db.posts("status = 'review' AND newsId IS NOT NULL AND validUntil < ?", today)) db.setPost(p.id, {status: 'expired', note: 'the news is old by now'});
+    for (const p of db.posts("status = 'review' AND (newsId IS NOT NULL OR videoId IS NOT NULL) AND validUntil < ?", today)) db.setPost(p.id, {status: 'expired', note: 'the subject is old by now'});
     for (const p of db.posts("status = 'planned'")) {
       if (p.validUntil && p.validUntil < today) { db.setPost(p.id, {status: 'expired', dueAt: null, note: 'its date has passed'}); continue; }
       // the computer was off, or publishing was not allowed yet: find a new time

@@ -3,7 +3,7 @@ export interface Photo {bytes: Buffer; mime: string; credit: string; page: strin
 const FREE = /^(cc0|public domain|pd\b|cc by(-sa)? \d(\.\d)?)/i; // no "NC" and no "ND"
 const plain = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#0?39;|&quot;/g, "'").replace(/\s+/g, ' ').trim();
 /** Wikimedia asks busy clients to slow down (429). Wait and try again, a few times at most. */
-const polite = async (http: typeof fetch, url: string | URL, init: RequestInit, waits = [4000, 12000, 25000]) => {
+export const polite = async (http: typeof fetch, url: string | URL, init: RequestInit, waits = [4000, 12000, 25000]) => {
   for (let i = 0; ; i++) {
     const r = await http(url, init);
     if (r.status !== 429 || i >= waits.length) return r;

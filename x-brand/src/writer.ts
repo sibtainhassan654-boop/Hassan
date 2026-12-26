@@ -80,14 +80,14 @@ export function writerBrief(db: Db, s: Settings, n: number, now = new Date(), on
   });
 }
 
-export interface Verdict {index: number; verdict: string; reason?: string}
+export interface Verdict {index: number; verdict: string; reason?: string; badVersions?: string[]}
 export const verdictOf = (v?: Verdict): Draft['verified'] => (v?.verdict === 'confirmed' ? 'confirmed' : v?.verdict === 'opinion' ? 'opinion' : 'unverified');
 /** Pictures and prices are made here, never taken from the text of an answer */
 export const cleanVisuals = (v?: Visual[]): Visual[] => (Array.isArray(v) ? v : []).map(({kind, part, template, aspect, data, prompt, style, commons, alt, fallback}) => ({kind, part, template, aspect, data, prompt, style, commons, alt, fallback}));
 
 /** A separate Claude tries to prove every claim wrong, in the text and inside the graphics */
-export async function factCheck(s: Settings, drafts: Pick<Draft, 'texts' | 'card' | 'visuals' | 'sources' | 'topic'>[], ask: typeof askClaude = askClaude): Promise<Verdict[]> {
-  const posts = drafts.map((d, index) => ({index, topic: d.topic, texts: d.texts, graphics: d.card ?? (d.visuals ?? []).map((v) => ({shows: v.data, caption: v.kind === 'ai' ? undefined : v.alt, replacement: v.fallback?.data})), sources: d.sources}));
+export async function factCheck(s: Settings, drafts: Pick<Draft, 'texts' | 'card' | 'visuals' | 'sources' | 'topic' | 'about' | 'options'>[], ask: typeof askClaude = askClaude): Promise<Verdict[]> {
+  const posts = drafts.map((d, index) => ({index, topic: d.topic, texts: d.options?.length ? d.options.map((o) => `[${o.stance}] ${o.text}`) : d.texts, declared: d.about && {facts: d.about.facts, guessesAndOpinions: d.about.speculation, originOfVideo: d.about.authentic || undefined, seenInFrames: d.about.seen}, graphics: d.card ?? (d.visuals ?? []).map((v) => ({shows: v.data, caption: v.kind === 'ai' ? undefined : v.alt, replacement: v.fallback?.data})), sources: d.sources}));
   const r = jsonFrom<Verdict[]>(await ask(s, promptFile('verify.md', {TODAY: berlinDate(new Date()), POSTS: JSON.stringify(posts, null, 1)}), true));
   if (!Array.isArray(r)) throw new Error('the fact check gave no usable answer');
   return r;

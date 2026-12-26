@@ -1,6 +1,6 @@
 # x-brand
 
-A small digital magazine for one personal X account: researches, writes, fact-checks, draws, schedules through [Buffer](https://buffer.com), and learns from the results. It has nothing to do with Stationwalk: own folder, own database, own Buffer account. The Buffer client refuses every channel that is not an X account.
+A personal commentary account on X, made with care: researches, writes, fact-checks, draws, schedules through [Buffer](https://buffer.com), and learns from the results. It has nothing to do with Stationwalk: own folder, own database, own Buffer account. The Buffer client refuses every channel that is not an X account.
 
 **This GitHub repository is public.** Drafts, pictures, strategy, results and the database are in `data/`, keys are in `.env`. Both stay on your computer.
 
@@ -20,11 +20,11 @@ A small digital magazine for one personal X account: researches, writes, fact-ch
 
 ## A day
 
-Seven posts (6 to 8): three texts, two graphics, one AI image, one visual analysis (palette, camera drawing, photo or animation). Up to three threads a week. One full run in the morning, two short checks (`--light`).
+Seven posts (6 to 8): three texts, one graphic, one AI image, two for videos and visual analysis. Up to three threads a week. One full run in the morning, two short checks (`--light`).
 
 1. **Results** come in from Buffer.
 2. **Changed facts** are checked again.
-3. **News desk:** reads the feeds, see below.
+3. **Studio:** researches events and videos and drafts commentary, see below.
 4. **Writing:** Claude Code researches and writes what the week still lacks.
 5. **Fact check:** a second, separate Claude tries to prove every claim wrong, inside the graphics too. Whatever it does not confirm stays out of the calendar.
 6. **Calendar:** each day gets its mix of kinds and topics, German time, a few minutes earlier or later each day.
@@ -36,26 +36,36 @@ Seven posts (6 to 8): three texts, two graphics, one AI image, one visual analys
 ## What always needs you
 
 - Publishing at all: `approve`, once.
-- Every post about politics, every news post and every quote post. Without your click they never leave the review list.
+- Every post about politics, every commentary on an event or video, and every quote post. Without your click they never leave the review list.
 - Every post whose facts were not confirmed. "I checked the facts myself" is a separate button and is written to the log.
 - Every reply. Answers to people who wrote to you go through Buffer after your click. For other people's posts X opens with the text filled in.
 
 Not built, on purpose: automatic likes, follows, direct messages, replies.
 
-## News desk
+## Commentary and Video Discovery Studio
 
-- Reads 22 public feeds of publishers in English, German, French and Urdu (`news-feeds.json`): news, politics, sport, film, technology. Titles, links and times come from the feeds, not from a model.
-- Claude groups headlines about the same event, translates them into English, looks for a second independent publisher and suggests an angle and a format.
-- **Status** is counted by the program: "Reported by 3 publishers" means three different ones. BBC and BBC Urdu are one. Allegations are marked as such.
-- At most two news posts per run and five a day are drafted. Each goes through the separate fact check. If it fails, the writer may correct it once. If it fails again, it stays blocked.
-- News needs your approval, in every category. A check older than six hours is repeated first. After one day (two for film, technology and viral subjects) a news post expires.
-- **Approve and publish next** puts an approved news post out within minutes. The least important evergreen post gives up its place and returns to the calendar later. The number of posts in Buffer stays the same.
-- **Videos** (trailers, highlights, news clips) are never downloaded. YouTube or X itself confirms title and owner, then the post links or quotes the original. X posts older than the news are marked.
-- **Own films:** animated explainers, and slow camera moves over freely licensed photos with printed credit.
-- No AI pictures for conflicts. For news, politics and sport they must be drawn and carry a visible note.
-- Not built: downloading third-party clips, even free ones. Live scores.
+The account does not report news. Events and videos are material, the product is a thought.
 
-Windows runs the news desk at 09:35, 11:35, 17:05 and 19:35, and with every normal run.
+**Research:** 22 public feeds of publishers in four languages (`news-feeds.json`), 16 official YouTube channels through YouTube's public feeds (`video-channels.json`), a web search for videos on X, YouTube and TikTok, and archives with free footage. Titles, dates and owners come from the platforms, not from a model. The program counts how many different publishers report an event.
+
+**Commentary:** each one comes in up to three versions with different positions, for example sceptical, hopeful, open question. All of them pass the fact check, and facts are listed apart from guesses. You take the one that is really yours, change it, approve it. Nothing goes out before that. Without a choice it expires (events 2 days, linked videos 3, free footage 14).
+
+**Rights** are settled before anything is downloaded:
+
+| Source | What happens |
+|---|---|
+| Wikimedia Commons with CC0, public domain, CC BY or CC BY-SA | may be downloaded and edited, with credit in the picture |
+| NASA's own library, unless the description names another owner | may be downloaded and edited, with credit |
+| YouTube, also with a Creative Commons licence | link only, because YouTube does not allow downloads |
+| X | quote of the original post |
+| TikTok, Reddit | link only, title and author confirmed by the platform |
+| Instagram | link only. Instagram confirms nothing, so you describe the video yourself |
+
+For linked videos, Claude has **not** seen the pictures. It uses the title, the description and what reliable pages write, and says nothing about pictures that no source describes. Free footage is really looked at: 18 to 36 frames, then a clip of at most 75 seconds with your notes, optional rings on the picture, the original sound, real captions if the source has them, and visible credit. Watermarks are never removed.
+
+**Approve and publish next** puts a commentary out within minutes. The least important evergreen post gives up its place and returns later.
+
+Not possible: understanding speech without captions, live scores, automatic search inside Instagram, TikTok and Reddit (their official interfaces need an application). Windows runs the studio at 09:35, 11:35, 17:05 and 19:35, and with every normal run.
 
 ## Pictures
 
