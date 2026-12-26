@@ -35,7 +35,8 @@ export interface Post extends Draft {
 }
 export interface Engagement {
   id: number; kind: 'outbound' | 'comment' | 'mention'; remoteId: string; author: string; authorName: string; text: string; url: string; publishedAt: string | null;
-  source: string; reason: string; understanding: string; suggestion: string; status: 'found' | 'suggested' | 'approved' | 'sending' | 'sent' | 'rejected' | 'failed'; error: string | null; createdAt: string; channelId: string | null;
+  source: string; reason: string; understanding: string; suggestion: string; action: 'reply' | 'like'; /** the first draft, before the owner changed it */ draft: string;
+  status: 'found' | 'suggested' | 'approved' | 'sending' | 'sent' | 'rejected' | 'failed'; error: string | null; createdAt: string; channelId: string | null;
 }
 
 const SCHEMA = `
@@ -83,6 +84,9 @@ export class Db {
       this.sql.exec("BEGIN; ALTER TABLE posts ADD COLUMN visuals TEXT NOT NULL DEFAULT '[]'; ALTER TABLE posts ADD COLUMN ownerOk INTEGER NOT NULL DEFAULT 0; COMMIT;");
     }
     this.sql.exec(SCHEMA);
+    const eng = (this.sql.prepare('PRAGMA table_info(engagements)').all() as Row[]).map((c) => c.name);
+    if (!eng.includes('action')) this.sql.exec("ALTER TABLE engagements ADD COLUMN action TEXT NOT NULL DEFAULT 'reply'");
+    if (!eng.includes('draft')) this.sql.exec("ALTER TABLE engagements ADD COLUMN draft TEXT NOT NULL DEFAULT ''");
     if (old) this.modernize();
   }
   /** Old cards become visuals, old topics get their new names. Also needed after importing an older export. */

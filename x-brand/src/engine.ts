@@ -75,6 +75,11 @@ export async function sync(c: Ctx, channel: XChannel): Promise<Remote[]> {
     const twin = remote.find((r) => !used.has(r.id) && normal(r.text) === normal(p.texts[0]) && r.dueAt && Math.abs(Date.parse(r.dueAt) - Date.parse(p.dueAt!)) < 120000);
     if (twin) { used.add(twin.id); c.db.setPost(p.id, {status: 'scheduled', bufferId: twin.id, error: null}); } else c.db.setPost(p.id, {status: 'planned'});
   }
+  // posts that another computer or an older copy of this database already sent: take them over, never send them again
+  for (const p of c.db.posts("bufferId IS NULL AND status IN ('planned','review','failed','expired')")) {
+    const twin = remote.find((r) => !used.has(r.id) && ['scheduled', 'sending', 'sent'].includes(r.status) && normal(r.text) === normal(p.texts[0]));
+    if (twin) { used.add(twin.id); c.db.setPost(p.id, {status: 'scheduled', bufferId: twin.id, dueAt: twin.dueAt ?? twin.sentAt, channelId: channel.id, error: null}); }
+  }
   for (const p of c.db.posts("bufferId IS NOT NULL AND status IN ('scheduled','published')")) {
     const r = byId.get(p.bufferId!);
     if (!r) {

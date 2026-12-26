@@ -32,6 +32,7 @@ const HELP = `npm run xb -- <command>
   recheck [ids]       checks facts again      pictures   draws what is missing (--free: never spends money)
   images              image model, budget and spending (asks Gemini, free)
   backup              saves a copy of the database in data/backups
+  engage              finds posts, drafts comments and answers (sends nothing)
   report              makes the weekly and monthly reports that are due
   snapshot <file>     saves the dashboard as one read-only file
   export <file> | import <file>   moves everything to another computer
@@ -95,6 +96,7 @@ async function main() {
       say(`${fillCalendar(db, s)} posts got a time`);
       return;
     }
+    case 'engage': { const {channel} = await connect({...c, notify: async () => {}}); await engageRun(c, channel, flag('--light')); return; }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }
     case 'snapshot': { writeFileSync(file(), await snapshot(c)); say('saved'); return; }
     case 'export': { db.export(file()); say('Saved. This file is private, do not put it on GitHub.'); return; }

@@ -12,9 +12,11 @@ import {groups, judgeExperiments, lookOf, measured, score, slotsFor} from './lea
 import {NEEDS_OK} from './plan.ts';
 import {thumbnail} from './render.ts';
 import {altOf, MEDIA, roleOf, studioInfo} from './visuals.ts';
+import {people, preparedToday} from './engage.ts';
+import {profile} from './writer.ts';
 import {berlinTime} from './time.ts';
 import {xLength} from './text.ts';
-import {replyLink, xApiReady} from './xapi.ts';
+import {likeLink, replyLink, xApiReady} from './xapi.ts';
 
 export function state(c: Ctx, link: (file: string) => string = (f) => `/media/${f}`) {
   const {db, s} = c;
@@ -33,7 +35,8 @@ export function state(c: Ctx, link: (file: string) => string = (f) => `/media/${
     dailyMix: s.dailyMix, shares: Object.fromEntries(Object.entries(s.topics).map(([k, v]) => [k, Math.round(v.share * 100)])), images: {...s.images, ready: provider(s.images.provider).ready(), prices: Object.fromEntries(Object.entries(PRICES).map(([k, p]) => [k, (p.imageTokens * p.imagePerM) / 1e6]))}, studio: studioInfo(db, s),
     spend: db.sql.prepare('SELECT at, model, purpose, status, estUsd, error FROM spend ORDER BY id DESC LIMIT 40').all(),
     gallery: (db.sql.prepare('SELECT * FROM media ORDER BY id DESC LIMIT 60').all() as any[]).filter((m) => existsSync(join(MEDIA, m.file))).map((m) => ({...m, url: link(m.file)})),
-    posts, engagements: db.engagements("status <> 'found' OR kind <> 'outbound' OR source = 'added by hand'").slice(0, 200).map((e) => ({...e, link: e.kind === 'outbound' && e.suggestion ? replyLink(e.remoteId, e.suggestion) : null})),
+    posts, engagements: db.engagements("status <> 'found' OR kind <> 'outbound' OR source = 'added by hand'").slice(0, 200).map((e) => ({...e, link: e.action === 'like' ? likeLink(e.remoteId) : e.kind === 'outbound' && e.suggestion ? replyLink(e.remoteId, e.suggestion) : null})),
+    today: {comments: preparedToday(db), goal: 10}, people: people(db).slice(0, 12), profile: profile(true),
     found: db.engagements("kind = 'outbound' AND status = 'found'").length,
     followers: db.sql.prepare('SELECT * FROM followers ORDER BY date').all(),
     learned: {n: m.length, topics: groups(m, (p) => p.topic), formats: groups(m, (p) => p.format), looks: groups(m, lookOf), hooks: groups(m, (p) => p.hook), times: groups(m, (p) => `${berlinTime(new Date(p.sentAt!)).slice(0, 2)}:00`)},

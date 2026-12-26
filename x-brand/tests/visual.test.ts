@@ -142,15 +142,15 @@ test('pictures reach Buffer with description and AI label, and are uploaded agai
   await actions.resume(c, {}); await run(c, {}, {visuals: make(c)});
   assert.equal(f.log.filter((l) => l.startsWith('upload')).length, 4);
 });
-test('the daily mix: two texts, two graphics, one AI picture, one analysis', () => {
+test('the daily mix: three texts, two graphics, one AI picture, one analysis', () => {
   const {c} = ctx(fake().api);
   const palette: Visual = {kind: 'graphic', template: 'palette', aspect: '16:9', alt: 'x', data: {title: 'T', colors: [1, 2, 3].map((i) => ({hex: '#11223' + i, name: 'n', use: 'u'}))}};
-  const kinds = [undefined, undefined, undefined, undefined, [picture], [picture], [picture], [picture], [aiPicture], [aiPicture], [palette], [palette]] as (Visual[] | undefined)[];
-  const r = addDrafts(c.db, c.s, drafts(12).map((d, i) => ({...d, format: kinds[i] ? 'image' : 'short', visuals: kinds[i]})));
-  assert.equal(r.added, 12, r.refused.join()); fillCalendar(c.db, c.s, NOW);
+  const kinds = [undefined, undefined, undefined, undefined, undefined, undefined, [picture], [picture], [picture], [picture], [aiPicture], [aiPicture], [palette], [palette]] as (Visual[] | undefined)[];
+  const r = addDrafts(c.db, c.s, drafts(14).map((d, i) => ({...d, format: kinds[i] ? 'image' : 'short', visuals: kinds[i]})));
+  assert.equal(r.added, 14, r.refused.join()); fillCalendar(c.db, c.s, NOW);
   for (const day of new Set(c.db.posts().map((p) => berlinDate(new Date(p.dueAt!))))) {
     const n = Object.groupBy(c.db.posts().filter((p) => berlinDate(new Date(p.dueAt!)) === day).map(roleOf), (x) => x);
-    assert.deepEqual([n.text?.length, n.graphic?.length, n.cinematic?.length, n.analysis?.length], [2, 2, 1, 1], day);
+    assert.deepEqual([n.text?.length, n.graphic?.length, n.cinematic?.length, n.analysis?.length], [3, 2, 1, 1], day);
   }
 });
 test('an old database is copied and brought up to date without losing anything', () => {

@@ -59,14 +59,14 @@ test('calendar: right number per day, gaps, one thread a day, fixed days, no dou
   const p = c.db.posts('dueAt IS NOT NULL');
   const per = Map.groupBy(p, (x) => berlinDate(new Date(x.dueAt!)));
   for (const [, v] of per) assert.ok(v.length <= c.s.postsPerDay.target);
-  assert.equal(per.get(berlinDate(NOW))!.length, 6);
+  assert.equal(per.get(berlinDate(NOW))!.length, c.s.postsPerDay.target);
   const t = p.map((x) => Date.parse(x.dueAt!)).sort((a, b) => a - b);
   for (let i = 1; i < t.length; i++) assert.ok(t[i] - t[i - 1] > 45 * 60000);
   assert.equal(per.get(day3)!.filter((x) => x.format === 'thread').length, 1);
   const before = JSON.stringify(c.db.posts().map((x) => x.dueAt));
   fillCalendar(c.db, c.s, NOW);
   assert.equal(JSON.stringify(c.db.posts().map((x) => x.dueAt)), before, 'a second run must not move anything');
-  assert.ok(missing(c.db, c.s, NOW) <= 6);
+  assert.ok(missing(c.db, c.s, NOW) <= 12);
 });
 test('missed posts get a new time, outdated ones are dropped', () => {
   const {c} = ctx(fake().api);
@@ -90,11 +90,11 @@ function results(c: any, list: {time: string; likes: number; variant?: string}[]
 }
 test('posting times only change with enough results, and better times win', () => {
   const {c} = ctx(fake().api);
-  results(c, [{time: '18:30', likes: 50}]);
+  results(c, [{time: '18:50', likes: 50}]);
   assert.deepEqual(slotsFor(c.db, c.s), c.s.slots);
-  for (const t of c.s.slots) results(c, Array.from({length: 9}, () => ({time: t, likes: t === '18:30' ? 40 : t === '07:40' ? 0 : 5})));
+  for (const t of c.s.slots) results(c, Array.from({length: 9}, () => ({time: t, likes: t === '18:50' ? 40 : t === '07:40' ? 0 : 5})));
   const s = slotsFor(c.db, c.s);
-  assert.equal(s.length, 6); assert.ok(s.includes('18:30')); assert.ok(!s.includes('07:40'), s.join());
+  assert.equal(s.length, c.s.slots.length); assert.ok(s.includes('18:50')); assert.ok(!s.includes('07:40'), s.join());
 });
 test('experiments: no winner by luck, a clear winner is named', () => {
   assert.ok(luck([1, 2, 3, 4, 5, 6], [2, 1, 4, 3, 6, 5]) > 0.5);

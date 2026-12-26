@@ -1,5 +1,7 @@
 // Everything the owner can do, for the dashboard and the command line alike
-import {changeSettings} from './config.ts';
+import {mkdirSync, rmSync, writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {changeSettings, DATA} from './config.ts';
 import {connect, emergencyStop, freshUploads, mode, type Ctx} from './engine.ts';
 import {addByHand, approve, setFollowers} from './engage.ts';
 import {PRICES} from './images/budget.ts';
@@ -126,6 +128,9 @@ export const actions: Record<string, (c: Ctx, a: any) => Promise<string>> = {
   async approveReply(c, a) { return (await approve(c, Number(a.id), String(a.text ?? ''))) === 'sent' ? 'Sent through Buffer.' : 'open-x'; },
   async rejectReply(c, a) { c.db.setEngagement(Number(a.id), {status: 'rejected'}); return 'Rejected.'; },
   async replyDone(c, a) { c.db.setEngagement(Number(a.id), {status: 'sent'}); return 'Marked as posted.'; },
-  async addPost(c, a) { addByHand(c.db, String(a.url ?? ''), String(a.text ?? '')); return 'Added. A reply is drafted in the next run.'; },
+  /** The like itself happens on X, with the owner's own click */
+  async likeOpened(c, a) { const e = c.db.engagements('id = ?', Number(a.id))[0]; if (e?.action !== 'like') throw new Error('This is not a like.'); c.db.setEngagement(e.id, {status: 'sent'}); return 'X opens. Press "Like" there.'; },
+  async saveProfile(c, a) { const t = String(a.text ?? '').trim(); if (t.length > 4000) throw new Error('Please keep it under 4000 letters.'); mkdirSync(DATA, {recursive: true}); if (t) writeFileSync(join(DATA, 'profile.md'), t + '\n'); else rmSync(join(DATA, 'profile.md'), {force: true}); return t ? 'Saved. New posts and comments may use these facts.' : 'Removed. No personal facts are used.'; },
+  async addPost(c, a) { await addByHand(c.db, String(a.url ?? ''), String(a.text ?? '')); return 'Added. A reply is drafted in the next run.'; },
   async followers(c, a) { setFollowers(c.db, Number(a.count), 'entered by hand'); return 'Saved.'; },
 };

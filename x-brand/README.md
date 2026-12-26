@@ -20,7 +20,7 @@ A small digital magazine for one personal X account: researches, writes, fact-ch
 
 ## A day
 
-Six posts: two texts, two graphics, one AI image, one visual analysis (palette, camera drawing, photo or animation). Up to three threads a week. One full run in the morning, two short checks (`--light`).
+Seven posts (6 to 8): three texts, two graphics, one AI image, one visual analysis (palette, camera drawing, photo or animation). Up to three threads a week. One full run in the morning, two short checks (`--light`).
 
 1. **Results** come in from Buffer.
 2. **Changed facts** are checked again.
@@ -29,7 +29,7 @@ Six posts: two texts, two graphics, one AI image, one visual analysis (palette, 
 5. **Calendar:** each day gets its mix of kinds and topics, German time, a few minutes earlier or later each day.
 6. **Pictures** are made. An AI image is looked at by Claude before it may be used.
 7. **Buffer** is filled up to the limit of the plan.
-8. **Comments and mentions** get a draft answer for you.
+8. **Conversations:** at least 10 comment drafts for other people's posts, posts worth a like, and answers to people who wrote to you. All of it waits for your click.
 9. **Reports** every week and month, from measured numbers only.
 
 ## What always needs you
@@ -67,10 +67,10 @@ AI images are marked as AI-generated for X through Buffer, and their description
 
 | | |
 |---|---|
-| Buffer free plan | 10 waiting posts and 1 waiting thread. That is a bit more than one and a half days. The rest of the week waits on this computer and needs a run. |
+| Buffer free plan | 10 waiting posts and 1 waiting thread. That is a bit less than one and a half days. The rest of the week waits on this computer and needs a run. |
 | Buffer requests | 1,000 in 30 days. Three runs a day need roughly 800. |
 | Followers | Buffer does not give this number. Enter it by hand, or set `X_BEARER_TOKEN`. |
-| Finding posts to answer | Needs the paid X API (`X_BEARER_TOKEN`, reading only). Without it you paste posts into the dashboard. |
+| Finding posts to answer | Claude searches the web for links, then X's official embed service confirms text, author and date of each post. Posts are up to 10 days old. The paid X API (`X_BEARER_TOKEN`, reading only) finds newer ones. |
 | Fact check | Careful, but not infallible. It can only use pages it can reach. |
 | Political allowance | `approvalTopics` in `settings.json`. Leave politics in it. |
 
@@ -82,7 +82,7 @@ Posting times change only when every starting time has 8 results. Experiments ne
 
 ## Your own facts
 
-Write a few true sentences about yourself into `data/profile.md`. Only then may posts say "I".
+Dashboard, Settings, "About you": write a few true sentences. Only then may posts and comments say "I". Your changes to comment drafts teach the system how you write.
 
 ## Backup and moving
 

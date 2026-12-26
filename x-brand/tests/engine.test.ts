@@ -6,8 +6,9 @@ const {BufferError, createBuffer, postInput} = await import('../src/buffer.ts');
 const {emergencyStop, mode, run, withLock} = await import('../src/engine.ts');
 const {actions} = await import('../src/actions.ts');
 const {addDrafts} = await import('../src/plan.ts');
-const {addByHand, approve, choose, readInbox, suggest} = await import('../src/engage.ts');
+const {addByHand, approve, choose, discoverOnWeb, readInbox, suggest, voice} = await import('../src/engage.ts');
 const {jsonFrom, writeMore, writerBrief} = await import('../src/writer.ts');
+const {lookupPost} = await import('../src/xapi.ts');
 const {serve} = await import('../src/dashboard.ts');
 
 async function ready(n = 30, o = {}) {
@@ -45,6 +46,13 @@ test('a lost answer does not lead to a second post', async () => {
   await run(c, {}); await run(c, {});
   assert.equal(f.remote.length, 3); assert.equal(new Set(f.remote.map((r) => r.text)).size, 3);
   assert.equal(c.db.posts("status = 'scheduled'").length, 3);
+});
+test('an older copy of the database never sends a post again', async () => {
+  const {f, c, api} = await ready(12); await run(c, {});
+  Object.assign(f.remote[0], {status: 'sent', sentAt: f.remote[0].dueAt});
+  const {c: old} = ctx(api); addDrafts(old.db, old.s, drafts(12)); await actions.approve(old, {});
+  await run(old, {}); await run(old, {});
+  assert.equal(new Set(f.remote.map((r) => r.text)).size, f.remote.length); assert.equal(old.db.posts("status = 'published'").length, 1);
 });
 test('a request that never arrived is sent again', async () => {
   const {f, c, api} = await ready(1);
@@ -139,15 +147,38 @@ test('threads carry every part, the first one also as text', () => {
 test('replies: drafted, checked, and sent only after a click, once', async () => {
   const {f, api} = fake(); const {c} = ctx(api);
   await readInbox(c.db, api, (await api.account()).x[0]);
-  addByHand(c.db, 'https://x.com/bob/status/2119794293376504149', 'Agents need reliable tool orchestration before production.');
+  await addByHand(c.db, 'https://x.com/bob/status/2119794293376504149', 'Agents need reliable tool orchestration before production.', async () => null);
   const [bob, anna] = c.db.engagements();
   const r = await suggest(c.db, c.s, async (_s, prompt, web) => { assert.equal(web, false); assert.ok(prompt.includes('regional line')); return JSON.stringify([{id: anna.id, understanding: 'u', reply: 'For a first regional line in Bavaria, the one along the Alps towards Garmisch is hard to beat. Summer or winter?'}, {id: bob.id, understanding: 'u', reply: 'Great post!'}]); });
-  assert.deepEqual(r, {made: 1, refused: 1}); assert.equal(f.replies.length, 0);
+  assert.deepEqual(r, {made: 1, likes: 0, refused: 1}); assert.equal(f.replies.length, 0);
   const two = await Promise.allSettled([approve(c, anna.id, 'The line towards Garmisch, in winter.'), approve(c, anna.id, 'The line towards Garmisch, in winter.')]);
   assert.equal(two.filter((x) => x.status === 'fulfilled').length, 1); assert.equal(f.replies.length, 1);
   assert.equal(await approve(c, bob.id, 'How do you handle a timeout when the call may have gone through?'), 'open-x');
   assert.equal(f.replies.length, 1, 'posts of other people are never answered through the API');
-  assert.throws(() => addByHand(c.db, 'https://evil.example/x.com/a/status/2119794293376504149', 'some long enough text'));
+  await assert.rejects(addByHand(c.db, 'https://evil.example/x.com/a/status/2119794293376504149', 'some long enough text'), /not a link/);
+});
+const idAt = (ms: number) => String(BigInt(ms - 1288834974657) << 22n);
+test('web discovery: only posts that X confirms, fresh ones, nobody twice in a few days', async () => {
+  const {c} = ctx(fake().api); const now = Date.now();
+  const ids = [1, 2, 3, 4].map((h) => idAt(now - h * 36e5)), old = idAt(now - 40 * 864e5);
+  c.db.addEngagement({kind: 'outbound', remoteId: '99', author: 'Busy', text: 'x', url: 'u', source: 's', status: 'sent'});
+  const post = (id: string, author: string) => ({id, author, authorName: '', text: `A long thought about lenses and light by ${author}, what would you change?`, followers: -1, publishedAt: new Date(Number(BigInt(id) >> 22n) + 1288834974657).toISOString(), likes: 0, replies: 0, url: 'u'});
+  const n = await discoverOnWeb(c.db, c.s, 'me', async () => JSON.stringify([`https://x.com/anna/status/${ids[0]}`, `https://x.com/gone/status/${ids[1]}`, `https://x.com/busy/status/${ids[2]}`, `https://x.com/old/status/${old}`, 'https://evil.example/status/1', `https://x.com/me/status/${ids[3]}`].map((url) => ({url}))), async (u) => { const [, a, id] = /com\/(\w+)\/status\/(\d+)/.exec(u)!; return a === 'gone' ? null : post(id, a); });
+  assert.equal(n, 1); assert.equal(c.db.engagements("status = 'found'")[0].author, 'anna');
+});
+test('likes are only suggested, and the owner\'s changes become the voice', async () => {
+  const {f, api} = fake(); const {c} = ctx(api);
+  for (const [i, a] of ['ann', 'ben'].entries()) c.db.addEngagement({kind: 'outbound', remoteId: String(i), author: a, text: 'Handheld cameras make every kitchen look like a crime scene somehow.', url: 'u', source: 'x'});
+  const [ben, ann] = c.db.engagements();
+  const r = await suggest(c.db, c.s, async () => JSON.stringify([{id: ann.id, action: 'like', understanding: 'nice'}, {id: ben.id, action: 'reply', understanding: 'u', reply: 'Is it the handheld camera, or that kitchens are always lit from above in those scenes?'}]));
+  assert.deepEqual(r, {made: 1, likes: 1, refused: 0}); await assert.rejects(approve(c, ann.id, 'hello there my friend'), /like/);
+  await approve(c, ben.id, 'Could be the light though. Kitchens are always lit from above in those scenes.');
+  assert.match(voice(c.db), /the owner made it: "Could be the light/); assert.equal(f.replies.length, 0);
+});
+test('X\'s own answer about a post is read correctly', async () => {
+  const ok = await lookupPost('https://x.com/chrisrnj/status/2130855774960189781', async () => new Response(JSON.stringify({author_name: 'chris', author_url: 'https://x.com/chrisrnj', html: '<blockquote><p lang="en">If they&#39;re lit by candles &amp; more<br>where is <a href="https://x.com/hashtag/a">#this</a> from <a href="https://t.co/x">https://t.co/x</a></p>&mdash; chris</blockquote>'})));
+  assert.equal(ok!.text, "If they're lit by candles & more\nwhere is #this from"); assert.equal(ok!.publishedAt.slice(0, 10), '2026-12-10');
+  assert.equal(await lookupPost('https://x.com/a/status/2130855774960189781', async () => new Response('', {status: 404})), null);
 });
 test('search results: old, tiny, sensitive and repeated authors are left out', () => {
   const now = Date.now(); const {c} = ctx(fake().api);

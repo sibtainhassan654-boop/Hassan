@@ -53,9 +53,9 @@ export function jsonFrom<T>(text: string): T {
 export const promptFile = (name: string, values: Record<string, string>) =>
   readFileSync(join(ROOT, 'prompts', name), 'utf8').replace(/\{\{(\w+)\}\}/g, (all, k: string) => values[k] ?? all);
 /** Things about the owner that may be used in posts. Written by the owner, private. */
-export function profile(): string {
+export function profile(raw = false): string {
   const f = join(DATA, 'profile.md');
-  return existsSync(f) ? readFileSync(f, 'utf8').trim() : 'No facts given yet. Write no personal experiences at all.';
+  return existsSync(f) ? readFileSync(f, 'utf8').trim() : raw ? '' : 'No facts given yet. Write no personal experiences at all.';
 }
 
 export function writerBrief(db: Db, s: Settings, n: number, now = new Date(), only?: string): string {
