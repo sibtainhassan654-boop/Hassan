@@ -10,6 +10,7 @@ import {connect, mode, run, withLock, type Ctx} from './engine.ts';
 import {engageRun} from './engage.ts';
 import {notifier} from './notify.ts';
 import {addDrafts, fillCalendar, missing} from './plan.ts';
+import {draftNews, newsRun} from './news.ts';
 import {makeReports} from './report.ts';
 import {closeBrowser} from './render.ts';
 import {prepareVisuals} from './visuals.ts';
@@ -32,6 +33,7 @@ const HELP = `npm run xb -- <command>
   recheck [ids]       checks facts again      pictures   draws what is missing (--free: never spends money)
   images              image model, budget and spending (asks Gemini, free)
   backup              saves a copy of the database in data/backups
+  news                reads the news feeds, drafts at most two posts for your approval
   engage              finds posts, drafts comments and answers (sends nothing)
   report              makes the weekly and monthly reports that are due
   snapshot <file>     saves the dashboard as one read-only file
@@ -68,7 +70,7 @@ async function main() {
     }
     case 'run': {
       const [dry, light] = [flag('--dry-run'), flag('--light')];
-      const done = await withLock(async () => { await run(c, {dry, light}, {recheck: async () => { const r = await recheck(db, s); if (r.passed + r.failed) say(`${r.passed} posts passed the fact check, ${r.failed} did not`); }, write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
+      const done = await withLock(async () => { await run(c, {dry, light}, {recheck: async () => { const r = await recheck(db, s); if (r.passed + r.failed) say(`${r.passed} posts passed the fact check, ${r.failed} did not`); }, news: () => newsRun(db, s, say), write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
       if (!done) say('Another run is still working. Nothing done.');
       return;
     }
@@ -96,6 +98,8 @@ async function main() {
       say(`${fillCalendar(db, s)} posts got a time`);
       return;
     }
+    case 'news': { await withLock(async () => { await newsRun(db, s, say); return true; }) ?? say('Another run is still working.'); return; }
+    case 'news-draft': { const r = await draftNews(db, s, Number(rest[0])); say(r.postId ? `post ${r.postId} waits for your approval` : `no post: ${r.note}`); return; }
     case 'engage': { const {channel} = await connect({...c, notify: async () => {}}); await engageRun(c, channel, flag('--light')); return; }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }
     case 'snapshot': { writeFileSync(file(), await snapshot(c)); say('saved'); return; }

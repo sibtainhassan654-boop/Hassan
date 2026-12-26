@@ -40,23 +40,31 @@
   "topics": {
     "ai": {
       "name": "AI and technology",
-      "share": 0.25
+      "share": 0.2
     },
     "film": {
-      "name": "Film and cinematography",
-      "share": 0.25
+      "name": "Film, series and cinematography",
+      "share": 0.2
+    },
+    "news": {
+      "name": "News and society",
+      "share": 0.12
     },
     "politics": {
       "name": "Politics and world affairs",
-      "share": 0.2
+      "share": 0.15
+    },
+    "sport": {
+      "name": "Sport",
+      "share": 0.1
     },
     "germany": {
       "name": "Germany, student life, travel",
-      "share": 0.15
+      "share": 0.1
     },
     "growth": {
       "name": "Growth and productivity",
-      "share": 0.1
+      "share": 0.08
     },
     "facts": {
       "name": "Interesting facts",
@@ -94,7 +102,8 @@
     "analysis": 1
   },
   "approvalTopics": [
-    "politics"
+    "politics",
+    "news"
   ],
   "images": {
     "provider": "gemini",
@@ -107,5 +116,22 @@
   },
   "video": {
     "enabled": true
+  },
+  "news": {
+    "enabled": true,
+    "maxAgeHours": 18,
+    "perRun": 10,
+    "draftsPerRun": 2,
+    "draftsPerDay": 5,
+    "countries": [
+      "Germany",
+      "Pakistan",
+      "France",
+      "United Kingdom",
+      "United States",
+      "European Union",
+      "India",
+      "Middle East"
+    ]
   }
 }

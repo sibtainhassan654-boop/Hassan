@@ -6,7 +6,7 @@ import type {Card, Db, Post, Visual} from './db.ts';
 import {drawCard} from './cards.ts';
 import {DATA, type Role, type Settings} from './config.ts';
 import {book, budget, BudgetError, settle} from './images/budget.ts';
-import {buildPrompt, STYLES} from './images/prompt.ts';
+import {buildPrompt, DRAWN_ONLY, STYLES} from './images/prompt.ts';
 import {ImageError, provider, type ImageProvider} from './images/provider.ts';
 import {commonsPhoto} from './photo.ts';
 import {browserPath, screenshot, shrink} from './render.ts';
@@ -115,7 +115,14 @@ export async function makeVisual(o: MakeOptions, post: {id: number | string; top
     if (!o.s.video.enabled) throw new Error('animations are switched off');
     const {renderVideo} = await import('./video/render.ts');
     out.file = `${name}.mp4`; out.aspect = '4:5';
-    await renderVideo({scene: v.template ?? 'steps', data: v.data ?? {}, topic: post.topic, handle: o.handle, file: join(MEDIA, out.file)});
+    // an own edit with a freely licensed photo: slow camera move, short lines of text, printed credit
+    let photo: string | undefined;
+    if (v.template === 'cinematic') {
+      if (!v.commons) throw new Error('the cinematic edit has no photo');
+      const p = await commonsPhoto(v.commons, o.http);
+      photo = `data:${p.mime};base64,${p.bytes.toString('base64')}`; out.credit = p.credit;
+    }
+    await renderVideo({scene: v.template ?? 'steps', photo, credit: out.credit, data: v.data ?? {}, topic: post.topic, handle: o.handle, file: join(MEDIA, out.file)});
     return out;
   }
   // AI image
@@ -125,7 +132,7 @@ export async function makeVisual(o: MakeOptions, post: {id: number | string; top
     if (g.note) throw new Error(`the picture did not pass the inspection: ${g.note}`);
     Object.assign(out, {file: g.file, provider: o.s.images.provider, model: o.s.images.model, costUsd: g.usd});
     const bytes = readFileSync(join(MEDIA, g.file)), mime = `image/${g.file.endsWith('png') ? 'png' : g.file.endsWith('webp') ? 'webp' : 'jpeg'}`;
-    if (post.topic === 'politics') {
+    if (DRAWN_ONLY.includes(post.topic)) {
       // politics: the note is part of the picture, so that it survives screenshots
       out.file = `${name}.png`;
       await screenshot(framedHtml({image: `data:${mime};base64,${bytes.toString('base64')}`, topic: post.topic, aspect: v.aspect, handle: o.handle, caption: v.data?.caption, note: 'AI-generated illustration, not a photo'}), v.aspect, join(MEDIA, out.file));

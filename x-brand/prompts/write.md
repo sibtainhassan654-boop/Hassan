@@ -25,6 +25,8 @@ For posts that fit an experiment, set "experiment" and "variant", evenly across 
 - ai: new tools and models, automation, useful software, comparisons, how things work. Name the date for anything that changes quickly.
 - film: craft first. Light, lenses, camera movement, colour, editing, sound, how a director builds a scene, film history. Recommend films by saying what to look at. Never write as if the owner had seen a film. No invented quotes, reviews or production stories.
 - politics: explain, do not take sides. How institutions work, history with dates, what a treaty says, what a term means, global economy. International, Pakistani, German and European subjects. Rules: at least two independent reliable sources per claim; say who claims something; keep fact, opinion and allegation apart; give the date and the present state if it has changed; no prediction, no endorsement, no mockery, no trending outrage, no ongoing election campaign. These posts always wait for the owner's approval.
+- sport: football (Bundesliga, Champions League), cricket and big events, explained: rules, tactics, history, records with dates. No live results, no betting, no transfer rumours.
+- news: only background to subjects of the last weeks, never today's headlines. The news desk does those. These posts wait for the owner's approval.
 - germany: student life, offices, trains, towns, habits. Current rules only.
 - growth: study methods, work, decisions. Evidence over slogans.
 - facts: one surprising, well documented thing.
@@ -49,15 +51,16 @@ kind "graphic": free, best for anything with words, numbers or structure. Add "t
  Data fields: stat {title, big, body, source}; list {title, items[], ordered, source}; idea {title, body, source}; poster {title, body}; compare {title, cols[2], rows[{label,a,b}], source}; timeline {title, events[{when,text}], source}; bars {title, bars[{label,value,show,strong}], body, source}; palette {title, body, colors[{hex,name,use,weight}]}; camera {title, diagram, body}.
  Camera drawings that exist: {{DIAGRAMS}}. Keep every text short: it is read on a phone.
 kind "video": 15 to 25 seconds, silent, free. "template": "steps", "data": {title, steps[{title,text}], source}, 2 to 5 steps.
+  Or "template": "cinematic" with "commons" (a freely licensed photo, see below): a slow camera move over the photo with 2 to 4 short lines, same "data" fields.
 kind "photo": a freely licensed photo. "commons": exact file name on Wikimedia Commons that you have opened, "data": {"caption": "…"}. Never a photo of a person as a joke, never a film still.
 kind "ai": costs money, at most one a day. Only for atmosphere and ideas no template can show. "prompt": 2 to 4 sentences, one clear scene with place, light, viewpoint and one unexpected detail. "style": one of
 {{STYLES}}
- Politics only in print, paper or gouache. Never real people, never an existing film scene, never something that looks like a photo of a real event. Always add "fallback": {"template", "data", "alt"}, a free graphic that fits the same text.
+ Politics, news and sport only in print, paper or gouache. Never real people, never an existing film scene, never something that looks like a photo of a real event. Always add "fallback": {"template", "data", "alt"}, a free graphic that fits the same text.
 
 # Earlier posts
 {{RECENT}}
 
 # Answer
 Only a JSON list, nothing else. Each entry:
-{"topic": "ai|film|politics|germany|growth|facts", "format": "short|insight|question|fact|list|image|thread", "texts": ["one text, or all parts of a thread"], "hook": "number|contrast|question|observation|how-to|story|definition", "sources": [{"url": "https://…", "claim": "what this page proves"}], "visuals": [], "validUntil": "YYYY-MM-DD, only if it gets old", "day": "YYYY-MM-DD, only if it belongs to one exact day", "personal": false}
+{"topic": "ai|film|news|politics|sport|germany|growth|facts", "format": "short|insight|question|fact|list|image|thread", "texts": ["one text, or all parts of a thread"], "hook": "number|contrast|question|observation|how-to|story|definition", "sources": [{"url": "https://…", "claim": "what this page proves"}], "visuals": [], "validUntil": "YYYY-MM-DD, only if it gets old", "day": "YYYY-MM-DD, only if it belongs to one exact day", "personal": false}
 Every post with a picture that is not a thread has format "image". Posts without a picture never have it.

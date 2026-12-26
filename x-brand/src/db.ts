@@ -24,6 +24,9 @@ export interface Draft {
   topic: string; format: 'short' | 'insight' | 'question' | 'fact' | 'list' | 'image' | 'thread';
   texts: string[]; hook?: string; sources?: Source[]; card?: Card; visuals?: Visual[]; personal?: boolean;
   /** the owner has explicitly allowed this post (needed for politics) */ ownerOk?: boolean;
+  /** from the news desk: always needs the owner */ newsId?: number;
+  /** X post that this post quotes */ quoteId?: string;
+  /** last fact check */ checkedAt?: string;
   /** last day the text is still true or relevant, YYYY-MM-DD */ validUntil?: string;
   /** publish on exactly this day */ day?: string; slot?: string;
   experiment?: string; variant?: string; verified?: 'confirmed' | 'opinion' | 'unverified'; note?: string;
@@ -57,11 +60,14 @@ CREATE TABLE IF NOT EXISTS log (id INTEGER PRIMARY KEY, at TEXT NOT NULL, level 
 CREATE TABLE IF NOT EXISTS spend (id INTEGER PRIMARY KEY, at TEXT NOT NULL, day TEXT NOT NULL, provider TEXT NOT NULL, model TEXT NOT NULL, postId INTEGER, purpose TEXT NOT NULL,
   status TEXT NOT NULL, estUsd REAL NOT NULL, tokensIn INTEGER, tokensOut INTEGER, error TEXT);
 CREATE TABLE IF NOT EXISTS media (id INTEGER PRIMARY KEY, at TEXT NOT NULL, file TEXT NOT NULL, kind TEXT NOT NULL, topic TEXT NOT NULL, aspect TEXT NOT NULL, template TEXT, prompt TEXT, style TEXT, provider TEXT, model TEXT, estUsd REAL, alt TEXT NOT NULL, credit TEXT, postId INTEGER, note TEXT);
+CREATE TABLE IF NOT EXISTS news (id INTEGER PRIMARY KEY, title TEXT NOT NULL, summary TEXT NOT NULL, country TEXT NOT NULL, category TEXT NOT NULL, claim TEXT NOT NULL, importance INTEGER NOT NULL, commentary TEXT NOT NULL, format TEXT NOT NULL,
+  sources TEXT NOT NULL, media TEXT NOT NULL, publishedAt TEXT NOT NULL, foundAt TEXT NOT NULL, status TEXT NOT NULL, postId INTEGER, note TEXT);
+CREATE TABLE IF NOT EXISTS news_seen (url TEXT PRIMARY KEY, at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 `;
-const TABLES = ['posts', 'metric_history', 'engagements', 'followers', 'experiments', 'reports', 'log', 'state', 'spend', 'media'];
+const TABLES = ['posts', 'metric_history', 'engagements', 'followers', 'experiments', 'reports', 'log', 'state', 'spend', 'media', 'news', 'news_seen'];
 type Row = Record<string, any>;
-const POST_COLS = ['topic', 'format', 'texts', 'hook', 'sources', 'card', 'visuals', 'personal', 'ownerOk', 'validUntil', 'day', 'slot', 'experiment', 'variant', 'verified', 'note', 'status', 'dueAt', 'bufferId', 'assetId', 'channelId', 'link', 'error', 'attempts', 'sentAt', 'metrics', 'metricsAt', 'problems'];
+const POST_COLS = ['topic', 'format', 'texts', 'hook', 'sources', 'card', 'visuals', 'personal', 'ownerOk', 'newsId', 'quoteId', 'checkedAt', 'validUntil', 'day', 'slot', 'experiment', 'variant', 'verified', 'note', 'status', 'dueAt', 'bufferId', 'assetId', 'channelId', 'link', 'error', 'attempts', 'sentAt', 'metrics', 'metricsAt', 'problems'];
 const JSONS = new Set(['texts', 'sources', 'card', 'visuals', 'metrics', 'problems']);
 const enc = (k: string, v: unknown) => (v === undefined || v === null ? null : JSONS.has(k) ? JSON.stringify(v) : typeof v === 'boolean' ? Number(v) : v) as any;
 
@@ -84,6 +90,8 @@ export class Db {
       this.sql.exec("BEGIN; ALTER TABLE posts ADD COLUMN visuals TEXT NOT NULL DEFAULT '[]'; ALTER TABLE posts ADD COLUMN ownerOk INTEGER NOT NULL DEFAULT 0; COMMIT;");
     }
     this.sql.exec(SCHEMA);
+    const cols = (this.sql.prepare('PRAGMA table_info(posts)').all() as Row[]).map((c) => c.name);
+    for (const [name, type] of [['newsId', 'INTEGER'], ['quoteId', 'TEXT'], ['checkedAt', 'TEXT']]) if (!cols.includes(name)) this.sql.exec(`ALTER TABLE posts ADD COLUMN ${name} ${type}`);
     const eng = (this.sql.prepare('PRAGMA table_info(engagements)').all() as Row[]).map((c) => c.name);
     if (!eng.includes('action')) this.sql.exec("ALTER TABLE engagements ADD COLUMN action TEXT NOT NULL DEFAULT 'reply'");
     if (!eng.includes('draft')) this.sql.exec("ALTER TABLE engagements ADD COLUMN draft TEXT NOT NULL DEFAULT ''");

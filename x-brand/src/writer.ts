@@ -80,10 +80,10 @@ export function writerBrief(db: Db, s: Settings, n: number, now = new Date(), on
   });
 }
 
-interface Verdict {index: number; verdict: string; reason?: string}
-const verdictOf = (v?: Verdict): Draft['verified'] => (v?.verdict === 'confirmed' ? 'confirmed' : v?.verdict === 'opinion' ? 'opinion' : 'unverified');
+export interface Verdict {index: number; verdict: string; reason?: string}
+export const verdictOf = (v?: Verdict): Draft['verified'] => (v?.verdict === 'confirmed' ? 'confirmed' : v?.verdict === 'opinion' ? 'opinion' : 'unverified');
 /** Pictures and prices are made here, never taken from the text of an answer */
-const cleanVisuals = (v?: Visual[]): Visual[] => (Array.isArray(v) ? v : []).map(({kind, part, template, aspect, data, prompt, style, commons, alt, fallback}) => ({kind, part, template, aspect, data, prompt, style, commons, alt, fallback}));
+export const cleanVisuals = (v?: Visual[]): Visual[] => (Array.isArray(v) ? v : []).map(({kind, part, template, aspect, data, prompt, style, commons, alt, fallback}) => ({kind, part, template, aspect, data, prompt, style, commons, alt, fallback}));
 
 /** A separate Claude tries to prove every claim wrong, in the text and inside the graphics */
 export async function factCheck(s: Settings, drafts: Pick<Draft, 'texts' | 'card' | 'visuals' | 'sources' | 'topic'>[], ask: typeof askClaude = askClaude): Promise<Verdict[]> {
@@ -104,7 +104,7 @@ export async function recheck(db: Db, s: Settings, ids?: number[], ask: typeof a
     if (JSON.stringify([p.texts, p.visuals]) !== JSON.stringify([old.texts, old.visuals]) || !['review', 'planned'].includes(p.status)) continue;
     const v = verdicts.find((x) => x.index === i), verified = verdictOf(v);
     const problems = draftProblems(db, s, {...p, verified}, p.id);
-    db.setPost(p.id, {verified, note: v?.reason ?? 'no verdict', problems, status: problems.length ? 'review' : 'planned', ...(problems.length ? {dueAt: null} : {})});
+    db.setPost(p.id, {checkedAt: new Date().toISOString(), verified, note: v?.reason ?? 'no verdict', problems, status: problems.length ? 'review' : 'planned', ...(problems.length ? {dueAt: null} : {})});
     verified === 'unverified' ? r.failed++ : r.passed++;
   }
   return r;

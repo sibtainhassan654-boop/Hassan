@@ -13,7 +13,9 @@ export function buildPrompt(idea: string, style: string, o: {topic?: string; asp
   const s = STYLES[style];
   if (!s) throw new Error(`unknown image style "${style}"`);
   // a political picture must never look like a photo of something that happened
-  if (o.topic === 'politics' && !ILLUSTRATED.includes(style)) throw new Error('Political images must be clearly drawn. Use the style print, paper or gouache.');
+  if (DRAWN_ONLY.includes(o.topic ?? '') && !ILLUSTRATED.includes(style)) throw new Error('Pictures about news and politics must be clearly drawn. Use the style print, paper or gouache.');
   return `${idea.trim().replace(/\s+/g, ' ')}\n\nVisual style: ${s.look}\nFormat: ${o.aspect ?? '16:9'}.\n${RULES}`;
 }
+/** topics where a picture must never look like a photo of a real event */
+export const DRAWN_ONLY = ['politics', 'news', 'sport'];
 export const ILLUSTRATED = ['print', 'paper', 'gouache'];

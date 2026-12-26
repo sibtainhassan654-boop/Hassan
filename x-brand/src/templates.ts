@@ -12,6 +12,8 @@ export const LOOKS: Record<string, Look> = {
   film: {name: 'Film', bg: '#16120f', ink: '#f2e7d6', accent: '#e8963a', second: '#33291f', spine: '#e8963a', spineInk: '#16120f', display: 'gloock'},
   politics: {name: 'World affairs', bg: '#e2e7ed', ink: '#14233a', accent: '#b8291d', second: '#c9d2dd', spine: '#b8291d', spineInk: '#ffffff', display: 'archivo'},
   germany: {name: 'Germany', bg: '#f2c230', ink: '#17140d', accent: '#8f1d12', second: '#dfae1c', spine: '#17140d', spineInk: '#f2c230', display: 'gloock'},
+  news: {name: 'News', bg: '#f3f0e8', ink: '#15171c', accent: '#0a5cab', second: '#dedacd', spine: '#0a5cab', spineInk: '#ffffff', display: 'archivo'},
+  sport: {name: 'Sport', bg: '#cfe64a', ink: '#142012', accent: '#0c5a35', second: '#bad03a', spine: '#0c5a35', spineInk: '#ffffff', display: 'archivo'},
   growth: {name: 'Getting better', bg: '#46203a', ink: '#f8e8df', accent: '#f5a184', second: '#5e3150', spine: '#f5a184', spineInk: '#46203a', display: 'gloock'},
   facts: {name: 'Good to know', bg: '#1d3b8b', ink: '#f5f2e8', accent: '#ffcb52', second: '#2d4da3', spine: '#ffcb52', spineInk: '#1d3b8b', display: 'gloock'},
 };

@@ -2,7 +2,7 @@
 import {AbsoluteFill, Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 
 export interface ExplainerProps {
-  scene: 'dolly-zoom' | 'steps'; title: string; section: string; handle: string; source?: string;
+  scene: 'dolly-zoom' | 'steps' | 'cinematic'; photo?: string; credit?: string; title: string; section: string; handle: string; source?: string;
   steps: {title: string; text: string}[];
   look: {bg: string; ink: string; accent: string; second: string; spine: string; spineInk: string; display: string};
   fonts: string;
@@ -48,7 +48,32 @@ function TopView({look, t}: {look: ExplainerProps['look']; t: number}) {
   );
 }
 
+/** Slow push into a still photo with one line of text at a time, in a wide film frame */
+function Cinematic(p: ExplainerProps) {
+  const f = useCurrentFrame();
+  const {durationInFrames} = useVideoConfig();
+  const zoom = interpolate(f, [0, durationInFrames], [1.04, 1.22]);
+  const line = f < INTRO ? null : p.steps[Math.min(p.steps.length - 1, Math.floor((f - INTRO) / STEP))];
+  const local = (f - INTRO) % STEP;
+  const show = f >= INTRO + p.steps.length * STEP ? 1 : interpolate(local, [0, 14, STEP - 12, STEP], [0, 1, 1, 0], clamp);
+  const gloock = p.look.display === 'gloock';
+  return (
+    <AbsoluteFill style={{background: '#0b0a09', color: '#f4ecdf', fontFamily: 'Archivo'}}>
+      <style>{p.fonts}</style>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 190, height: 760, overflow: 'hidden'}}>
+        <img src={p.photo} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${zoom}) translateX(${interpolate(f, [0, durationInFrames], [-1.5, 1.5])}%)`}} />
+      </div>
+      <div style={{position: 'absolute', left: 64, right: 64, top: 56, fontSize: 66, lineHeight: 1.05, fontFamily: gloock ? 'Gloock' : 'Archivo', fontWeight: gloock ? 400 : 850, fontStretch: gloock ? undefined : '76%', opacity: interpolate(f, [8, 28], [0, 1], clamp)}}>{p.title}</div>
+      {line && <div style={{position: 'absolute', left: 64, right: 64, top: 1000, opacity: show}}><div style={{fontSize: 48, fontWeight: 800, fontStretch: '80%', color: '#f0b35a'}}>{line.title}</div><div style={{fontSize: 38, lineHeight: 1.3, marginTop: 8}}>{line.text}</div></div>}
+      <div style={{position: 'absolute', left: 64, right: 64, bottom: 34, fontSize: 21, opacity: 0.75, display: 'flex', justifyContent: 'space-between', gap: 24}}><span>{[`Photo: ${p.credit}`, p.source && `Source: ${p.source}`].filter(Boolean).join('. ')}</span><span style={{whiteSpace: 'nowrap'}}>{p.handle ? `@${p.handle}` : ''}</span></div>
+    </AbsoluteFill>
+  );
+}
+
 export function Explainer(p: ExplainerProps) {
+  return p.scene === 'cinematic' ? <Cinematic {...p} /> : <Page {...p} />;
+}
+function Page(p: ExplainerProps) {
   const f = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
   const {look} = p;

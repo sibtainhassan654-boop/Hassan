@@ -9,7 +9,7 @@ import {addDays, berlin, berlinDate, clock, minutes, weekday} from './time.ts';
 export const ACTIVE = "status IN ('planned','sending','scheduled')";
 const FORMATS = ['short', 'insight', 'question', 'fact', 'list', 'image', 'thread'];
 
-export const NEEDS_OK = 'politics: waits for your approval';
+export const NEEDS_OK = 'waits for your approval';
 /** All words inside the data of a graphic */
 const words = (x: unknown): string[] => (typeof x === 'string' ? [x] : Array.isArray(x) ? x.flatMap(words) : x && typeof x === 'object' ? Object.entries(x).filter(([k]) => !['hex', 'diagram'].includes(k)).flatMap(([, v]) => words(v)) : []);
 export function draftProblems(db: Db, s: Settings, d: Draft, ownId?: number): string[] {
@@ -31,7 +31,7 @@ export function draftProblems(db: Db, s: Settings, d: Draft, ownId?: number): st
   if (d.verified === 'confirmed' && !sources.length) out.push('marked as confirmed, but has no source');
   // a post with numbers and no source is a claim nobody checked
   if (d.verified === 'opinion' && !sources.length && /\d{3,}|\d\s?%|[€$£]\s?\d|\d\s?(euro|percent|million|billion)/i.test(texts.join(' ').replace(/\b20[2-3]\d\b/g, ''))) out.push('has figures but no source');
-  if (s.approvalTopics.includes(d.topic) && !d.ownerOk) out.push(NEEDS_OK);
+  if ((s.approvalTopics.includes(d.topic) || d.newsId || d.quoteId) && !d.ownerOk) out.push(NEEDS_OK);
   for (const p of db.posts("status NOT IN ('rejected','expired')")) {
     if (p.id === ownId) continue;
     const sim = similarity(texts.join(' '), p.texts.join(' '));
@@ -49,7 +49,7 @@ export function addDrafts(db: Db, s: Settings, drafts: Draft[]): {added: number;
     const problems = draftProblems(db, s, d);
     const name = `"${String(d.texts?.[0] ?? '').slice(0, 60)}"`;
     if (problems.some((p) => /too close|empty text|unknown/.test(p))) { r.refused.push(`${name}: ${problems.join(', ')}`); continue; }
-    try { db.addPost({...d, status: problems.length ? 'review' : 'planned', problems}); } catch (e) {
+    try { db.addPost({checkedAt: d.verified && d.verified !== 'unverified' ? new Date().toISOString() : undefined, ...d, status: problems.length ? 'review' : 'planned', problems}); } catch (e) {
       if (!/UNIQUE/.test(String(e))) throw e;
       r.refused.push(`${name}: exactly this text already exists`); continue;
     }
@@ -71,6 +71,8 @@ export function fillCalendar(db: Db, s: Settings, now = new Date()): number {
   const today = berlinDate(now);
   const soon = now.getTime() + 20 * 60000;
   return db.tx(() => {
+    // news that nobody approved in time
+    for (const p of db.posts("status = 'review' AND newsId IS NOT NULL AND validUntil < ?", today)) db.setPost(p.id, {status: 'expired', note: 'the news is old by now'});
     for (const p of db.posts("status = 'planned'")) {
       if (p.validUntil && p.validUntil < today) { db.setPost(p.id, {status: 'expired', dueAt: null, note: 'its date has passed'}); continue; }
       // the computer was off, or publishing was not allowed yet: find a new time

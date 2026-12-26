@@ -18,7 +18,7 @@ export interface XChannel {id: string; name: string; connected: boolean; problem
 export interface Account {organizationId: string; x: XChannel[]; others: string[]; channelLimit: number; channelCount: number; scheduledLimit: number; threadLimit: number}
 export interface Remote {id: string; status: string; text: string; dueAt: string | null; sentAt: string | null; link: string | null; error: string | null; metrics: Record<string, number> | null; metricsAt: string | null}
 export interface Media {part: number; type: 'image' | 'video'; id: string; alt: string; /** video: moment for the cover picture, in ms */ cover?: number}
-export interface Outgoing {channelId: string; texts: string[]; dueAt: string; media?: Media[]; aiLabel: boolean}
+export interface Outgoing {channelId: string; texts: string[]; dueAt: string; media?: Media[]; aiLabel: boolean; /** quote post: the X post that is shown below the text */ quoteId?: string}
 export interface InboxItem {id: string; kind: 'comment' | 'mention'; text: string; author: string; authorName: string; url: string; publishedAt: string | null}
 export interface BufferApi {
   account(): Promise<Account>;
@@ -48,6 +48,7 @@ export function postInput(p: Outgoing) {
   const assets = assetsOf(0);
   const twitter: Record<string, unknown> = {isAiGenerated: p.aiLabel};
   if (p.texts.length > 1) twitter.thread = p.texts.map((text, i) => ({text, assets: assetsOf(i)}));
+  if (p.quoteId) twitter.retweet = {id: p.quoteId, comment: p.texts[0]};
   return {channelId: p.channelId, text: p.texts[0], schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false, aiAssisted: true, dueAt: p.dueAt, assets, metadata: {twitter}};
 }
 

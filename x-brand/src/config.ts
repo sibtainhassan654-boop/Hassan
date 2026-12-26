@@ -19,6 +19,7 @@ export interface Settings {
   /** budgets in euros. They count estimated costs; Google's own balance can differ. */
   images: {provider: string; model: string; perDay: number; dayBudget: number; monthBudget: number; totalBudget: number; inspect: boolean};
   video: {enabled: boolean};
+  news: {enabled: boolean; maxAgeHours: number; perRun: number; draftsPerRun: number; draftsPerDay: number; countries: string[]};
   engagement: {discoverPerDay: number; suggestPerDay: number; likesPerDay: number; webSearch: boolean; webMaxAgeDays: number; sameAuthorDays: number; maxAgeHours: number; minFollowers: number; searches: string[]};
   dashboardPort: number;
 }

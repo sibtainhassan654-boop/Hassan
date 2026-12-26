@@ -1,0 +1,9 @@
+[Unit]
+Description=x-brand news desk
+
+[Timer]
+OnCalendar=*-*-* 09,11,17,19:35:00 Europe/Berlin
+Persistent=true
+
+[Install]
+WantedBy=timers.target

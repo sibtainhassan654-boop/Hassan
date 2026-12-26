@@ -2,14 +2,20 @@
 import {mkdirSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {changeSettings, DATA} from './config.ts';
-import {connect, emergencyStop, freshUploads, mode, type Ctx} from './engine.ts';
+import {connect, emergencyStop, freshUploads, mode, push, sync, withLock, type Ctx} from './engine.ts';
 import {addByHand, approve, setFollowers} from './engage.ts';
 import {PRICES} from './images/budget.ts';
 import {draftProblems, fillCalendar, NEEDS_OK} from './plan.ts';
 import {generateImage, makeVisual, MEDIA, visualProblems} from './visuals.ts';
 import type {Post, Visual} from './db.ts';
-import {berlin} from './time.ts';
+import {berlin, berlinDate, berlinTime} from './time.ts';
 
+/** The post that can wait best: today or tonight, evergreen, not chosen by the owner, not a thread */
+export function weakest(list: Post[], now: number, mustFree: boolean): Post | undefined {
+  const cost = (p: Post) => (p.topic === 'politics' || p.newsId ? 100 : 0) + (p.format === 'thread' ? 60 : 0) + (p.validUntil ? 50 : 0) + (p.visuals.some((v) => v.kind === 'ai' && !v.usedFallback) ? 15 : 0) + (p.visuals.length ? 6 : 0) + (p.day ? 8 : 0) + (Date.parse(p.dueAt!) - now) / 36e5 / 2;
+  const near = list.filter((p) => Date.parse(p.dueAt!) < now + 30 * 36e5 && (!mustFree || p.status === 'scheduled')).sort((a, b) => cost(a) - cost(b));
+  return near[0] && cost(near[0]) < 60 ? near[0] : mustFree ? list.filter((p) => p.status === 'scheduled').sort((a, b) => Date.parse(b.dueAt!) - Date.parse(a.dueAt!))[0] : undefined;
+}
 const need = (c: Ctx, id: unknown): Post => {
   const p = c.db.getPost(Number(id));
   if (!p) throw new Error('This post does not exist.');
@@ -57,6 +63,11 @@ export const actions: Record<string, (c: Ctx, a: any) => Promise<string>> = {
     if (p.status !== 'review') throw new Error('This post is not in review.');
     // a failed or missing fact check can only be overruled with the separate button "I checked the facts myself"
     if ((p.verified === 'unverified' || !p.verified) && a.checked !== true) throw new Error('Its facts are not confirmed. Check them again, edit the text, or confirm that you checked them yourself.');
+    // news gets old quickly: a check from this morning is not enough in the evening
+    if (p.newsId && a.checked !== true && Date.now() - Date.parse(p.checkedAt ?? p.createdAt) > 6 * 36e5) {
+      c.db.setPost(p.id, {status: 'review', dueAt: null, verified: 'unverified', note: RECHECK, problems: ['its last fact check is more than six hours old']});
+      return 'This news was checked more than six hours ago. It is checked again now. Please approve it afterwards.';
+    }
     const next = {...p, personal: true, ownerOk: true, verified: a.checked === true ? ((p.sources ?? []).length ? 'confirmed' as const : 'opinion' as const) : p.verified};
     const hard = draftProblems(c.db, c.s, next, p.id);
     if (hard.length) throw new Error(`Please edit it first: ${hard.join(', ')}`);
@@ -65,6 +76,37 @@ export const actions: Record<string, (c: Ctx, a: any) => Promise<string>> = {
     fillCalendar(c.db, c.s);
     return 'Accepted.';
   },
+  /** An approved news post goes out next. A less important post gives up its place and comes back later. */
+  async urgentPost(c, a) {
+    const p = need(c, a.id);
+    if (!p.newsId) throw new Error('Only news posts can jump the queue.');
+    if (p.status === 'review') { const m = await actions.acceptPost(c, a); if (c.db.getPost(p.id)!.status !== 'planned') return m; }
+    if (c.db.getPost(p.id)!.status !== 'planned') throw new Error('This post is already on its way.');
+    if (mode(c.db) !== 'on') throw new Error('Publishing is paused or stopped.');
+    const done = await withLock(async () => {
+      const {account, channel} = await connect(c);
+      if (!channel?.connected || channel.problem) throw new Error(channel?.problem ?? 'X is not connected.');
+      const remote = await sync(c, channel);
+      const now = Date.now();
+      const visuals: Visual[] = [];
+      for (const [i, v] of c.db.getPost(p.id)!.visuals.entries()) visuals.push(await makeVisual({db: c.db, s: c.s, handle: channel.name, paid: true}, p, v, i));
+      c.db.setPost(p.id, {visuals});
+      const out = weakest(c.db.posts("status IN ('planned','scheduled') AND dueAt IS NOT NULL").filter((x) => x.id !== p.id && Date.parse(x.dueAt!) > now + 10 * 60000), now, remote.filter((r) => r.status === 'scheduled').length >= account.scheduledLimit);
+      if (out) { await outOfBuffer(c, out); c.db.setPost(out.id, {status: 'planned', bufferId: null, dueAt: null, day: undefined, slot: undefined, note: `gave its place to news post ${p.id}`}); }
+      const others = c.db.posts("status IN ('planned','scheduled','sending','published') AND dueAt IS NOT NULL").filter((x) => x.id !== p.id).map((x) => Date.parse(x.sentAt ?? x.dueAt!));
+      let due = now + 7 * 60000;
+      while (others.some((t) => Math.abs(t - due) < 20 * 60000)) due += 60000;
+      c.db.setPost(p.id, {dueAt: new Date(due).toISOString(), day: berlinDate(new Date(due)), slot: undefined});
+      // only this one post, so that nothing else changes on the way
+      const r = await push(c, {...account, scheduledLimit: Infinity}, channel, [], false, p.id);
+      if (!r.sent) throw new Error(c.db.getPost(p.id)!.error ?? 'Buffer did not take the post.');
+      c.db.log('info', `urgent news post ${p.id} for ${berlinTime(new Date(due))}${out ? `, post ${out.id} moved back` : ''}`);
+      return `It goes out at ${berlinTime(new Date(due))}.${out ? ` "${out.texts[0].slice(0, 50)}" moves to a later day.` : ''}`;
+    });
+    fillCalendar(c.db, c.s);
+    return done ?? 'A run is working right now. Try again in a few minutes.';
+  },
+  async dismissNews(c, a) { c.db.sql.prepare("UPDATE news SET status = 'dismissed' WHERE id = ? AND status <> 'drafted'").run(Number(a.id)); return 'Removed from the feed.'; },
   async rejectPost(c, a) { const p = need(c, a.id); await outOfBuffer(c, p); c.db.setPost(p.id, {status: 'rejected', bufferId: null, dueAt: null}); fillCalendar(c.db, c.s); return 'Removed.'; },
   async retryPost(c, a) { const p = need(c, a.id); if (p.status !== 'failed') throw new Error('Only failed posts can be tried again.'); c.db.setPost(p.id, {status: 'planned', dueAt: null, bufferId: null, error: null, attempts: 0}); fillCalendar(c.db, c.s); return 'It gets a new time.'; },
   async movePost(c, a) {

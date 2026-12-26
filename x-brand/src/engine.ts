@@ -125,17 +125,17 @@ const aiLabel = (c: Ctx, p: Post) => c.s.aiLabel || usesAi(p.visuals);
 const pictureReady = (p: Post) => p.visuals.every((v) => v.file && existsSync(join(MEDIA, v.file)));
 /** What createPost would get, without sending */
 export function preview(c: Ctx, p: Post, channelId: string) {
-  return postInput({channelId, texts: p.texts, dueAt: p.dueAt!, media: p.visuals.map((v) => ({part: v.part ?? 0, type: typeOf(v.file ?? ''), id: `(${v.file ?? 'not made yet'})`, alt: altOf(v)})), aiLabel: aiLabel(c, p)});
+  return postInput({channelId, texts: p.texts, dueAt: p.dueAt!, media: p.visuals.map((v) => ({part: v.part ?? 0, type: typeOf(v.file ?? ''), id: `(${v.file ?? 'not made yet'})`, alt: altOf(v)})), aiLabel: aiLabel(c, p), quoteId: p.quoteId ?? undefined});
 }
 
 /** Fills Buffer up to the limit of the plan, next posts first */
-export async function push(c: Ctx, account: Account, channel: XChannel, remote: Remote[], dry: boolean): Promise<{sent: number; open: number}> {
+export async function push(c: Ctx, account: Account, channel: XChannel, remote: Remote[], dry: boolean, only?: number): Promise<{sent: number; open: number}> {
   const waiting = remote.filter((r) => r.status === 'scheduled' || r.status === 'sending');
   let room = account.scheduledLimit - waiting.length;
   const threadIds = new Set(c.db.posts("format = 'thread' AND status = 'scheduled'").map((p) => p.bufferId));
   let threads = account.threadLimit - waiting.filter((r) => threadIds.has(r.id)).length;
   const soon = nowOf(c).getTime() + 5 * 60000;
-  const list = c.db.posts("status = 'planned' AND dueAt IS NOT NULL").filter((p) => Date.parse(p.dueAt!) > soon);
+  const list = c.db.posts("status = 'planned' AND dueAt IS NOT NULL").filter((p) => Date.parse(p.dueAt!) > soon && (only === undefined || p.id === only));
   let sent = 0;
   if (list.length && room > 0 && await c.buffer.atLimit(channel.id, list[0].dueAt!)) { c.say("X's posting limit is reached for now. The next run tries again."); return {sent, open: list.length}; }
   for (const p of list) {
@@ -153,7 +153,7 @@ export async function push(c: Ctx, account: Account, channel: XChannel, remote: 
       if (mode(c.db) !== 'on') break;
       if (c.db.getPost(p.id)?.status !== 'planned') continue;
       c.db.setPost(p.id, {status: 'sending', attempts: p.attempts + 1, channelId: channel.id});
-      const id = await c.buffer.create({channelId: channel.id, texts: p.texts, dueAt: p.dueAt!, media: visuals.map((v) => ({part: v.part ?? 0, type: typeOf(v.file!), id: v.assetId!, alt: altOf(v), cover: coverOf(v)})), aiLabel: aiLabel(c, p)});
+      const id = await c.buffer.create({channelId: channel.id, texts: p.texts, dueAt: p.dueAt!, media: visuals.map((v) => ({part: v.part ?? 0, type: typeOf(v.file!), id: v.assetId!, alt: altOf(v), cover: coverOf(v)})), aiLabel: aiLabel(c, p), quoteId: p.quoteId ?? undefined});
       c.db.setPost(p.id, {status: 'scheduled', bufferId: id, error: null});
       // "stop" was pressed while this post was on its way: take it back too
       if (mode(c.db) === 'stopped') { await pullBack(c); break; }
@@ -194,7 +194,7 @@ export async function emergencyStop(c: Ctx) {
 
 export interface RunOptions {dry?: boolean; light?: boolean}
 /** `extra` = the steps that need Claude or the X API. They are passed in so that tests can leave them out. */
-export async function run(c: Ctx, o: RunOptions, extra: {write?: () => Promise<void>; recheck?: () => Promise<void>; visuals?: Partial<MakeOptions>; engage?: (ch: XChannel | undefined) => Promise<void>; report?: () => Promise<void>} = {}): Promise<void> {
+export async function run(c: Ctx, o: RunOptions, extra: {news?: () => Promise<void>; write?: () => Promise<void>; recheck?: () => Promise<void>; visuals?: Partial<MakeOptions>; engage?: (ch: XChannel | undefined) => Promise<void>; report?: () => Promise<void>} = {}): Promise<void> {
   const step = async (name: string, f: () => Promise<void>) => {
     try { await f(); } catch (e) {
       const m = (e as Error).message;
@@ -210,6 +210,7 @@ export async function run(c: Ctx, o: RunOptions, extra: {write?: () => Promise<v
   const m = mode(c.db);
   if (m === 'stopped' && !o.dry) { c.say('Emergency stop is active. Results were updated, nothing else was done.'); c.db.set('lastRun', nowOf(c).toISOString()); return; }
   if (!o.dry && extra.recheck) await step('checking facts', extra.recheck);
+  if (!o.dry && extra.news) await step('news', extra.news);
   if (!o.dry && extra.write && !o.light) await step('writing', extra.write);
   await step('planning', async () => { const n = fillCalendar(c.db, c.s, nowOf(c)); if (n) c.say(`${n} posts got a time`); });
   if (!o.dry) await step('pictures', async () => {

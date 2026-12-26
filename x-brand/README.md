@@ -24,22 +24,38 @@ Seven posts (6 to 8): three texts, two graphics, one AI image, one visual analys
 
 1. **Results** come in from Buffer.
 2. **Changed facts** are checked again.
-3. **Writing:** Claude Code researches and writes what the week still lacks.
-4. **Fact check:** a second, separate Claude tries to prove every claim wrong, inside the graphics too. Whatever it does not confirm stays out of the calendar.
-5. **Calendar:** each day gets its mix of kinds and topics, German time, a few minutes earlier or later each day.
-6. **Pictures** are made. An AI image is looked at by Claude before it may be used.
-7. **Buffer** is filled up to the limit of the plan.
-8. **Conversations:** at least 10 comment drafts for other people's posts, posts worth a like, and answers to people who wrote to you. All of it waits for your click.
-9. **Reports** every week and month, from measured numbers only.
+3. **News desk:** reads the feeds, see below.
+4. **Writing:** Claude Code researches and writes what the week still lacks.
+5. **Fact check:** a second, separate Claude tries to prove every claim wrong, inside the graphics too. Whatever it does not confirm stays out of the calendar.
+6. **Calendar:** each day gets its mix of kinds and topics, German time, a few minutes earlier or later each day.
+7. **Pictures** are made. An AI image is looked at by Claude before it may be used.
+8. **Buffer** is filled up to the limit of the plan.
+9. **Conversations:** at least 10 comment drafts for other people's posts, posts worth a like, and answers to people who wrote to you. All of it waits for your click.
+10. **Reports** every week and month, from measured numbers only.
 
 ## What always needs you
 
 - Publishing at all: `approve`, once.
-- Every political post. Without your click it never leaves the review list.
+- Every post about politics, every news post and every quote post. Without your click they never leave the review list.
 - Every post whose facts were not confirmed. "I checked the facts myself" is a separate button and is written to the log.
 - Every reply. Answers to people who wrote to you go through Buffer after your click. For other people's posts X opens with the text filled in.
 
 Not built, on purpose: automatic likes, follows, direct messages, replies.
+
+## News desk
+
+- Reads 22 public feeds of publishers in English, German, French and Urdu (`news-feeds.json`): news, politics, sport, film, technology. Titles, links and times come from the feeds, not from a model.
+- Claude groups headlines about the same event, translates them into English, looks for a second independent publisher and suggests an angle and a format.
+- **Status** is counted by the program: "Reported by 3 publishers" means three different ones. BBC and BBC Urdu are one. Allegations are marked as such.
+- At most two news posts per run and five a day are drafted. Each goes through the separate fact check. If it fails, the writer may correct it once. If it fails again, it stays blocked.
+- News needs your approval, in every category. A check older than six hours is repeated first. After one day (two for film, technology and viral subjects) a news post expires.
+- **Approve and publish next** puts an approved news post out within minutes. The least important evergreen post gives up its place and returns to the calendar later. The number of posts in Buffer stays the same.
+- **Videos** (trailers, highlights, news clips) are never downloaded. YouTube or X itself confirms title and owner, then the post links or quotes the original. X posts older than the news are marked.
+- **Own films:** animated explainers, and slow camera moves over freely licensed photos with printed credit.
+- No AI pictures for conflicts. For news, politics and sport they must be drawn and carry a visible note.
+- Not built: downloading third-party clips, even free ones. Live scores.
+
+Windows runs the news desk at 09:35, 11:35, 17:05 and 19:35, and with every normal run.
 
 ## Pictures
 
@@ -76,7 +92,7 @@ AI images are marked as AI-generated for X through Buffer, and their description
 
 ## Settings: `settings.json`
 
-`topics` (shares), `dailyMix` (kinds a day), `slots` (posting times), `threadsPerWeek`, `images` (model and budgets), `video.enabled`, `approvalTopics`, `engagement`. Changes from the dashboard are kept in `data/settings.local.json` and win.
+`topics` (shares), `news` (countries, age, number of drafts), `dailyMix` (kinds a day), `slots` (posting times), `threadsPerWeek`, `images` (model and budgets), `video.enabled`, `approvalTopics`, `engagement`. Changes from the dashboard are kept in `data/settings.local.json` and win.
 
 Posting times change only when every starting time has 8 results. Experiments need at least 10 posts per variant and a clear difference.
 
@@ -89,7 +105,7 @@ Dashboard, Settings, "About you": write a few true sentences. Only then may post
 - `npm run xb -- backup` copies the database into `data/backups`. Before every upgrade of its structure this happens by itself.
 - `export` and `import` move everything, finished AI images too. Run `pictures --free` afterwards to draw the graphics again.
 
-**To a server:** copy the project to `/opt/x-brand` for a user `xbrand`, `npm ci`, install Claude Code and Chrome or Chromium, create `.env` (`chmod 600 .env`). On the laptop run `install-task.ps1 -Remove`. Only one computer may run it. Then `sudo cp deploy/linux/* /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now x-brand.timer x-brand-dashboard`. Dashboard: `ssh -L 4850:localhost:4850 xbrand@your-server`.
+**To a server:** copy the project to `/opt/x-brand` for a user `xbrand`, `npm ci`, install Claude Code and Chrome or Chromium, create `.env` (`chmod 600 .env`). On the laptop run `install-task.ps1 -Remove`. Only one computer may run it. Then `sudo cp deploy/linux/* /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now x-brand.timer x-brand-news.timer x-brand-dashboard`. Dashboard: `ssh -L 4850:localhost:4850 xbrand@your-server`.
 
 ## Tests
 

@@ -175,5 +175,5 @@ test('settings from the dashboard are checked', async () => {
   const {c} = ctx(fake().api);
   await assert.rejects(actions.settings(c, {model: 'unknown'}), /no known price/);
   await assert.rejects(actions.settings(c, {perDay: 99}), /between/);
-  await assert.rejects(actions.settings(c, {shares: {ai: 50, film: 20, politics: 20, germany: 20, growth: 5, facts: 5}}), /add up to 100/);
+  await assert.rejects(actions.settings(c, {shares: {ai: 50, film: 20, news: 5, sport: 5, politics: 20, germany: 20, growth: 5, facts: 5}}), /add up to 100/);
 });

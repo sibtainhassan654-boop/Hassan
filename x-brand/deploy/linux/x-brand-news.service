@@ -1,0 +1,14 @@
+[Unit]
+Description=x-brand news desk: reads feeds and prepares posts for approval
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=xbrand
+WorkingDirectory=/opt/x-brand
+ExecStart=/usr/bin/env node --disable-warning=ExperimentalWarning src/cli.ts news
+Environment=PATH=/usr/local/bin:/usr/bin:/bin:/home/xbrand/.local/bin
+TimeoutStartSec=1h
+NoNewPrivileges=true
+PrivateTmp=true
