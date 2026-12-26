@@ -130,15 +130,15 @@
   },
   "Q471310": {
    "name": "St. Reinold's Church",
-   "category": "Oldest church in the centre",
+   "category": "Landmark church",
    "kind": "church",
-   "fact": "The oldest surviving church in the historic centre and a landmark of Dortmund.",
+   "fact": "A landmark in the middle of Dortmund. When its tower was finished in 1454, it was known as the Wonder of Westphalia.",
    "factSource": {
     "label": "Wikipedia (de): St. Reinoldi (Dortmund)",
     "url": "https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)",
     "retrieved": "2026-12-24"
    },
-   "spokenFact": "This landmark is the oldest church in the centre.",
+   "spokenFact": "In 1454, its tower was called the Wonder of Westphalia.",
    "coord": [
     7.46763,
     51.51477
