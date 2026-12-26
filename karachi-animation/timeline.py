@@ -3,10 +3,10 @@ import json,os
 HERE=os.path.dirname(os.path.abspath(__file__))
 # key: (speaker, caption, estimated seconds used until voices/durations.json exists)
 LINES={
-'h1':('hero','Haan ammi, main theek hoon.\nKarachi mein sab set hai!',3.6),
+'h1':('hero','Haan ammi, main bilkul theek hoon.\nKarachi mein sab set hai!',3.6),
 'h2':('hero','Abey yaar! Abhi toh aayi thi!',2.0),
 'u1':('uncle','Beta, yeh Karachi hai!',1.7),
-'t1':('thief','Phone nikaal, jaldi!',1.5),
+'t1':('thief','Oye! Phone nikaal! Jaldi!',1.5),
 'h3':('hero','Us mein ammi ki\ntasveerein thin...',2.6),
 't2':('thief','Bhai! Sirf 2% battery?!\nCharger bhi do!',3.2),
 'h4':('hero','Light hi nahi hai, bhai!',1.8),

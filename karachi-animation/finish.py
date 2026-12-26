@@ -80,7 +80,7 @@ for k in LINES:
     p=os.path.join(Q.HERE,'voices',k+'.wav')
     if os.path.exists(p):
         with wave.open(p) as w: x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768; sr=w.getframerate()
-        x=np.interp(np.arange(int(len(x)*SR/sr))/SR,np.arange(len(x))/sr,x); add(AT[k],x/max(1e-6,np.sqrt((x[np.abs(x)>.02]**2).mean())),.17)
+        x=np.interp(np.arange(int(len(x)*SR/sr))/SR,np.arange(len(x))/sr,x); add(AT[k],x,1.2)
     else: mumble(AT[k],AT[k]+D[k],{'hero':170,'thief':110,'uncle':130}[LINES[k][0]])
     duck=np.minimum(duck,1-.62*env(T,AT[k]-.12,AT[k]+D[k]+.15,.12))
 mix+=bed*duck
