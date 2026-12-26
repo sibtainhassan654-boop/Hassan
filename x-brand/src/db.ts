@@ -1,4 +1,4 @@
-import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {DatabaseSync} from 'node:sqlite';
 import {DATA, redact} from './config.ts';
@@ -7,15 +7,29 @@ import {normal} from './text.ts';
 export type PostStatus = 'review' | 'planned' | 'sending' | 'scheduled' | 'published' | 'failed' | 'rejected' | 'expired';
 export interface Card {kind: 'stat' | 'list' | 'idea'; title: string; big?: string; body?: string; items?: string[]; ordered?: boolean | string; source?: string; alt: string}
 export interface Source {url: string; claim: string}
+export type Aspect = '16:9' | '4:5' | '1:1';
+/** One picture or video of a post. "file" appears when it has been made. */
+export interface Visual {
+  kind: 'graphic' | 'ai' | 'photo' | 'video';
+  /** which part of a thread it belongs to, 0 = the first */ part?: number;
+  template?: string; aspect: Aspect; data?: Record<string, any>;
+  /** ai */ prompt?: string; style?: string;
+  /** photo: file name on Wikimedia Commons */ commons?: string;
+  alt: string;
+  /** free graphic that is used when an AI image is not possible */ fallback?: {template: string; data: Record<string, any>; alt: string};
+  file?: string; assetId?: string; provider?: string; model?: string; costUsd?: number; credit?: string; error?: string; usedFallback?: boolean;
+}
 /** What a writer (Claude or a person) hands in */
 export interface Draft {
   topic: string; format: 'short' | 'insight' | 'question' | 'fact' | 'list' | 'image' | 'thread';
-  texts: string[]; hook?: string; sources?: Source[]; card?: Card; personal?: boolean;
+  texts: string[]; hook?: string; sources?: Source[]; card?: Card; visuals?: Visual[]; personal?: boolean;
+  /** the owner has explicitly allowed this post (needed for politics) */ ownerOk?: boolean;
   /** last day the text is still true or relevant, YYYY-MM-DD */ validUntil?: string;
   /** publish on exactly this day */ day?: string; slot?: string;
   experiment?: string; variant?: string; verified?: 'confirmed' | 'opinion' | 'unverified'; note?: string;
 }
 export interface Post extends Draft {
+  visuals: Visual[]; ownerOk: boolean;
   id: number; status: PostStatus; dueAt: string | null; bufferId: string | null; assetId: string | null; channelId: string | null; link: string | null;
   error: string | null; attempts: number; sentAt: string | null; metrics: Record<string, number> | null; metricsAt: string | null; problems: string[]; createdAt: string;
 }
@@ -26,7 +40,7 @@ export interface Engagement {
 
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS posts (
-  id INTEGER PRIMARY KEY, topic TEXT NOT NULL, format TEXT NOT NULL, texts TEXT NOT NULL, hook TEXT, sources TEXT NOT NULL DEFAULT '[]', card TEXT, personal INTEGER NOT NULL DEFAULT 0,
+  id INTEGER PRIMARY KEY, topic TEXT NOT NULL, format TEXT NOT NULL, texts TEXT NOT NULL, hook TEXT, sources TEXT NOT NULL DEFAULT '[]', card TEXT, personal INTEGER NOT NULL DEFAULT 0, visuals TEXT NOT NULL DEFAULT '[]', ownerOk INTEGER NOT NULL DEFAULT 0,
   validUntil TEXT, day TEXT, slot TEXT, experiment TEXT, variant TEXT, verified TEXT, note TEXT,
   fingerprint TEXT NOT NULL UNIQUE, status TEXT NOT NULL, dueAt TEXT, bufferId TEXT UNIQUE, assetId TEXT, channelId TEXT, link TEXT, error TEXT, attempts INTEGER NOT NULL DEFAULT 0,
   sentAt TEXT, metrics TEXT, metricsAt TEXT, problems TEXT NOT NULL DEFAULT '[]', createdAt TEXT NOT NULL);
@@ -39,12 +53,15 @@ CREATE TABLE IF NOT EXISTS followers (date TEXT PRIMARY KEY, count INTEGER NOT N
 CREATE TABLE IF NOT EXISTS experiments (name TEXT PRIMARY KEY, question TEXT NOT NULL, variants TEXT NOT NULL, startedAt TEXT NOT NULL, endedAt TEXT, result TEXT);
 CREATE TABLE IF NOT EXISTS reports (id TEXT PRIMARY KEY, kind TEXT NOT NULL, createdAt TEXT NOT NULL, body TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS log (id INTEGER PRIMARY KEY, at TEXT NOT NULL, level TEXT NOT NULL, message TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS spend (id INTEGER PRIMARY KEY, at TEXT NOT NULL, day TEXT NOT NULL, provider TEXT NOT NULL, model TEXT NOT NULL, postId INTEGER, purpose TEXT NOT NULL,
+  status TEXT NOT NULL, estUsd REAL NOT NULL, tokensIn INTEGER, tokensOut INTEGER, error TEXT);
+CREATE TABLE IF NOT EXISTS media (id INTEGER PRIMARY KEY, at TEXT NOT NULL, file TEXT NOT NULL, kind TEXT NOT NULL, topic TEXT NOT NULL, aspect TEXT NOT NULL, template TEXT, prompt TEXT, style TEXT, provider TEXT, model TEXT, estUsd REAL, alt TEXT NOT NULL, credit TEXT, postId INTEGER, note TEXT);
 CREATE TABLE IF NOT EXISTS state (key TEXT PRIMARY KEY, value TEXT NOT NULL);
 `;
-const TABLES = ['posts', 'metric_history', 'engagements', 'followers', 'experiments', 'reports', 'log', 'state'];
+const TABLES = ['posts', 'metric_history', 'engagements', 'followers', 'experiments', 'reports', 'log', 'state', 'spend', 'media'];
 type Row = Record<string, any>;
-const POST_COLS = ['topic', 'format', 'texts', 'hook', 'sources', 'card', 'personal', 'validUntil', 'day', 'slot', 'experiment', 'variant', 'verified', 'note', 'status', 'dueAt', 'bufferId', 'assetId', 'channelId', 'link', 'error', 'attempts', 'sentAt', 'metrics', 'metricsAt', 'problems'];
-const JSONS = new Set(['texts', 'sources', 'card', 'metrics', 'problems']);
+const POST_COLS = ['topic', 'format', 'texts', 'hook', 'sources', 'card', 'visuals', 'personal', 'ownerOk', 'validUntil', 'day', 'slot', 'experiment', 'variant', 'verified', 'note', 'status', 'dueAt', 'bufferId', 'assetId', 'channelId', 'link', 'error', 'attempts', 'sentAt', 'metrics', 'metricsAt', 'problems'];
+const JSONS = new Set(['texts', 'sources', 'card', 'visuals', 'metrics', 'problems']);
 const enc = (k: string, v: unknown) => (v === undefined || v === null ? null : JSONS.has(k) ? JSON.stringify(v) : typeof v === 'boolean' ? Number(v) : v) as any;
 
 export class Db {
@@ -55,7 +72,30 @@ export class Db {
     if (file !== ':memory:') mkdirSync(dirname(file), {recursive: true});
     this.sql = new DatabaseSync(file);
     this.sql.exec('PRAGMA busy_timeout = 10000;' + (file === ':memory:' ? '' : 'PRAGMA journal_mode = WAL;'));
+    this.migrate();
+  }
+  /** Brings an older database up to date. A copy of the old one is kept in data/backups. */
+  private migrate() {
+    const has = (table: string) => !!this.sql.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?").get(table);
+    const old = has('posts') && !(this.sql.prepare('PRAGMA table_info(posts)').all() as Row[]).some((c) => c.name === 'visuals');
+    if (old) {
+      if (this.file !== ':memory:') this.backup('before-visuals');
+      this.sql.exec("BEGIN; ALTER TABLE posts ADD COLUMN visuals TEXT NOT NULL DEFAULT '[]'; ALTER TABLE posts ADD COLUMN ownerOk INTEGER NOT NULL DEFAULT 0; COMMIT;");
+    }
     this.sql.exec(SCHEMA);
+    if (old) this.modernize();
+  }
+  /** Old cards become visuals, old topics get their new names. Also needed after importing an older export. */
+  private modernize() {
+    for (const p of this.posts("card IS NOT NULL AND visuals = '[]'")) this.setPost(p.id, {visuals: [cardVisual(p.card!)], card: undefined});
+    for (const [a, b] of Object.entries(OLD_TOPICS)) this.sql.prepare('UPDATE posts SET topic = ? WHERE topic = ?').run(b, a);
+  }
+  backup(name: string): string {
+    const dir = join(dirname(this.file), 'backups');
+    mkdirSync(dir, {recursive: true});
+    const file = join(dir, `${new Date().toISOString().replace(/[:.]/g, '-')}-${name}.db`);
+    this.sql.prepare('VACUUM INTO ?').run(file);
+    return file;
   }
   close() { this.sql.close(); }
   tx<T>(f: () => T): T {
@@ -65,7 +105,7 @@ export class Db {
 
   // ---- posts
   private post(r: Row): Post {
-    const o: Row = {...r, personal: !!r.personal};
+    const o: Row = {...r, personal: !!r.personal, ownerOk: !!r.ownerOk};
     for (const k of JSONS) o[k] = r[k] ? JSON.parse(r[k]) : k === 'card' || k === 'metrics' ? null : [];
     return o as Post;
   }
@@ -74,7 +114,7 @@ export class Db {
   }
   getPost(id: number): Post | undefined { return this.posts('id = ?', id)[0]; }
   addPost(d: Draft & {status: PostStatus; problems?: string[]}): number {
-    const row: Row = {...d, sources: d.sources ?? [], problems: d.problems ?? [], personal: d.personal ?? false, attempts: 0};
+    const row: Row = {...d, sources: d.sources ?? [], visuals: d.visuals ?? [], ownerOk: d.ownerOk ?? false, problems: d.problems ?? [], personal: d.personal ?? false, attempts: 0};
     const cols = [...POST_COLS, 'fingerprint', 'createdAt'];
     return Number(this.sql.prepare(`INSERT INTO posts (${cols}) VALUES (${cols.map(() => '?')})`)
       .run(...POST_COLS.map((k) => enc(k, row[k])), fingerprint(d.texts), new Date().toISOString()).lastInsertRowid);
@@ -109,6 +149,9 @@ export class Db {
   export(file: string) {
     const out: Row = {xbrand: 1, at: new Date().toISOString()};
     for (const t of TABLES) out[t] = this.sql.prepare(`SELECT * FROM ${t}`).all();
+    // AI pictures cost money, so they travel along. Everything else is drawn again for free.
+    const dir = join(dirname(this.file), 'media');
+    out.pictures = Object.fromEntries((existsSync(dir) ? readdirSync(dir) : []).filter((f) => AI_FILE.test(f)).map((f) => [f, readFileSync(join(dir, f)).toString('base64')]));
     writeFileSync(file, JSON.stringify(out, null, 1));
   }
   import(file: string) {
@@ -125,6 +168,16 @@ export class Db {
         }
       }
     });
+    this.modernize();
+    const dir = join(dirname(this.file), 'media');
+    for (const [f, b] of Object.entries((d.pictures ?? {}) as Record<string, string>)) {
+      if (!AI_FILE.test(f)) continue;
+      mkdirSync(dir, {recursive: true});
+      writeFileSync(join(dir, f), Buffer.from(b, 'base64'));
+    }
   }
 }
+const AI_FILE = /^ai-\d+\.(png|jpg|webp)$/;
+const OLD_TOPICS = {tools: 'ai', travel: 'germany', ideas: 'facts', work: 'growth'};
+export const cardVisual = (c: Card): Visual => { const {kind, alt, ...data} = c; return {kind: 'graphic', template: kind, aspect: '16:9', data, alt}; };
 export const fingerprint = (texts: string[]) => normal(texts.join(' ')) || texts.join(' ');

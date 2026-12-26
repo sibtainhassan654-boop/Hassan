@@ -15,6 +15,10 @@ if ([version]((& $node --version).TrimStart('v')) -lt [version]'22.18.0') { thro
 if (-not (Test-Path (Join-Path $root '.env'))) { throw 'The file .env is missing. Copy .env.example to .env and put your Buffer key there.' }
 if (-not (Test-Path (Join-Path $root 'node_modules'))) { throw 'Please run "npm ci" first.' }
 
+$browsers = @("${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe", "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe", "$env:ProgramFiles\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe", "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe")
+if (-not ($browsers | Where-Object { Test-Path $_ })) { Write-Warning 'Neither Edge nor Chrome was found. Graphics need one of them.' }
+if (-not (Get-Command claude -ErrorAction SilentlyContinue)) { Write-Warning 'Claude Code was not found. Without it no new posts are written.' }
+
 function New-Action([string]$extra) {
   $command = "Set-Location -LiteralPath '$($root -replace "'", "''")'; & '$($node -replace "'", "''")' --disable-warning=ExperimentalWarning src\cli.ts run$extra"
   $encoded = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($command))

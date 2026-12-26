@@ -53,7 +53,7 @@ test('facts need sources and confirmation', () => {
 test('calendar: right number per day, gaps, one thread a day, fixed days, no double times', () => {
   const {c} = ctx(fake().api);
   const day3 = addDays(berlinDate(NOW), 3);
-  const r = addDrafts(c.db, c.s, [...drafts(40), {topic: 'ai', format: 'thread', texts: ['Alpha thread about owls and moonlight', 'Second part here', 'Third part here'], verified: 'opinion', day: day3}, {topic: 'work', format: 'thread', texts: ['Beta thread about teapots and gravity', 'Another part two', 'Another part three'], verified: 'opinion', day: day3}]);
+  const r = addDrafts(c.db, c.s, [...drafts(40), {topic: 'ai', format: 'thread', texts: ['Alpha thread about owls and moonlight', 'Second part here', 'Third part here'], verified: 'opinion', day: day3}, {topic: 'film', format: 'thread', texts: ['Beta thread about teapots and gravity', 'Another part two', 'Another part three'], verified: 'opinion', day: day3}]);
   assert.equal(r.refused.length + r.review, 0, r.refused.join());
   fillCalendar(c.db, c.s, NOW);
   const p = c.db.posts('dueAt IS NOT NULL');

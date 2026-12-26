@@ -17,7 +17,8 @@ export class BufferError extends Error {
 export interface XChannel {id: string; name: string; connected: boolean; problem?: string; premium: boolean}
 export interface Account {organizationId: string; x: XChannel[]; others: string[]; channelLimit: number; channelCount: number; scheduledLimit: number; threadLimit: number}
 export interface Remote {id: string; status: string; text: string; dueAt: string | null; sentAt: string | null; link: string | null; error: string | null; metrics: Record<string, number> | null; metricsAt: string | null}
-export interface Outgoing {channelId: string; texts: string[]; dueAt: string; assetId?: string; alt?: string; aiLabel: boolean}
+export interface Media {part: number; type: 'image' | 'video'; id: string; alt: string; /** video: moment for the cover picture, in ms */ cover?: number}
+export interface Outgoing {channelId: string; texts: string[]; dueAt: string; media?: Media[]; aiLabel: boolean}
 export interface InboxItem {id: string; kind: 'comment' | 'mention'; text: string; author: string; authorName: string; url: string; publishedAt: string | null}
 export interface BufferApi {
   account(): Promise<Account>;
@@ -42,9 +43,11 @@ function httpError(status: number, body: string, wait: number): BufferError {
 
 /** The exact createPost input. For threads, Buffer wants every post in `thread` and the first one again in `text`. */
 export function postInput(p: Outgoing) {
-  const assets = p.assetId ? [{image: {id: p.assetId, metadata: {altText: p.alt ?? ''}}}] : [];
+  // X allows 1000 letters in a picture description.
+  const assetsOf = (part: number) => (p.media ?? []).filter((m) => m.part === part).map((m) => (m.type === 'video' ? {video: {id: m.id, metadata: {thumbnailOffset: m.cover ?? 4000}}} : {image: {id: m.id, metadata: {altText: m.alt.slice(0, 1000)}}}));
+  const assets = assetsOf(0);
   const twitter: Record<string, unknown> = {isAiGenerated: p.aiLabel};
-  if (p.texts.length > 1) twitter.thread = p.texts.map((text, i) => ({text, assets: i ? [] : assets}));
+  if (p.texts.length > 1) twitter.thread = p.texts.map((text, i) => ({text, assets: assetsOf(i)}));
   return {channelId: p.channelId, text: p.texts[0], schedulingType: 'automatic', mode: 'customScheduled', needsApproval: false, aiAssisted: true, dueAt: p.dueAt, assets, metadata: {twitter}};
 }
 
@@ -144,15 +147,15 @@ export function createBuffer(o: {key: string; fetch?: typeof fetch; waits?: numb
         try {
           let r: Response, body: string;
           try {
-            r = await http(UPLOADS, {method: 'POST', body: new Uint8Array(bytes), signal: AbortSignal.timeout(120000), headers: {...auth, 'Tus-Resumable': '1.0.0', 'Content-Type': 'application/offset+octet-stream', 'Upload-Length': String(bytes.length), 'Upload-Metadata': `filename ${b64(basename(file))},organizationId ${b64(org)}`}});
+            r = await http(UPLOADS, {method: 'POST', body: new Uint8Array(bytes), signal: AbortSignal.timeout(300000), headers: {...auth, 'Tus-Resumable': '1.0.0', 'Content-Type': 'application/offset+octet-stream', 'Upload-Length': String(bytes.length), 'Upload-Metadata': `filename ${b64(basename(file))},organizationId ${b64(org)}`}});
             body = await r.text();
-          } catch { throw new BufferError('temporary', 'the image upload was interrupted'); }
+          } catch { throw new BufferError('temporary', 'the upload was interrupted'); }
           if (!r.ok) throw httpError(r.status, body, Number(r.headers.get('retry-after')) || 0);
           const a = JSON.parse(body) as {id?: string; status?: string};
-          if (!a.id || a.status !== 'ready') throw new BufferError('temporary', 'Buffer is not ready with the image');
+          if (!a.id || a.status !== 'ready') throw new BufferError('temporary', 'Buffer is not ready with the file');
           return a.id;
         } catch (e) {
-          const x = e instanceof BufferError ? e : new BufferError('temporary', 'unreadable answer to the image upload');
+          const x = e instanceof BufferError ? e : new BufferError('temporary', 'unreadable answer to the upload');
           if (x.kind !== 'temporary' || i >= waits.length || x.waitSeconds > 60) throw x;
           await sleep(waits[i]);
         }

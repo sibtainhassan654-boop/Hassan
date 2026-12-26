@@ -1,8 +1,11 @@
 // Everything the owner can do, for the dashboard and the command line alike
-import {connect, emergencyStop, mode, type Ctx} from './engine.ts';
+import {changeSettings} from './config.ts';
+import {connect, emergencyStop, freshUploads, mode, type Ctx} from './engine.ts';
 import {addByHand, approve, setFollowers} from './engage.ts';
-import {draftProblems, fillCalendar} from './plan.ts';
-import type {Post} from './db.ts';
+import {PRICES} from './images/budget.ts';
+import {draftProblems, fillCalendar, NEEDS_OK} from './plan.ts';
+import {generateImage, makeVisual, MEDIA, visualProblems} from './visuals.ts';
+import type {Post, Visual} from './db.ts';
 import {berlin} from './time.ts';
 
 const need = (c: Ctx, id: unknown): Post => {
@@ -12,7 +15,19 @@ const need = (c: Ctx, id: unknown): Post => {
 };
 async function outOfBuffer(c: Ctx, p: Post) {
   if (['published', 'sending'].includes(p.status)) throw new Error(p.status === 'published' ? 'This post is already online.' : 'This post is being sent right now. Try again in a minute.');
-  if (p.status === 'scheduled' && p.bufferId) await c.buffer.remove(p.bufferId);
+  if (p.status === 'scheduled' && p.bufferId) { await c.buffer.remove(p.bufferId); p.visuals = freshUploads(p.visuals); c.db.setPost(p.id, {visuals: p.visuals}); }
+}
+export const RECHECK = 'waiting for a new fact check';
+const handleOf = (c: Ctx) => c.db.get('channelName') ?? c.s.handle;
+/** Saves a change. If facts could have changed, the post leaves the calendar until they are checked again. */
+function save(c: Ctx, p: Post, change: {texts?: string[]; visuals?: Visual[]}): string {
+  const next = {...p, ...change, personal: true, ownerOk: false};
+  const facts = p.sources?.length || p.verified === 'unverified' || !p.verified || /\d/.test([...next.texts, JSON.stringify(next.visuals.map((v) => v.data))].join(' '));
+  const verified = facts ? 'unverified' as const : p.verified;
+  const problems = draftProblems(c.db, c.s, {...next, verified}, p.id);
+  c.db.setPost(p.id, {...change, personal: true, ownerOk: false, verified, problems, status: problems.length ? 'review' : 'planned', bufferId: null, error: null, ...(facts ? {note: RECHECK} : {}), ...(problems.length ? {dueAt: null} : {})});
+  fillCalendar(c.db, c.s);
+  return facts ? 'Saved. The facts are checked again now, then it returns to the calendar.' : problems.length ? `Saved, but it stays in review: ${problems.join(', ')}` : 'Saved.';
 }
 
 export const actions: Record<string, (c: Ctx, a: any) => Promise<string>> = {
@@ -30,22 +45,21 @@ export const actions: Record<string, (c: Ctx, a: any) => Promise<string>> = {
   async editPost(c, a) {
     const p = need(c, a.id);
     const texts = (Array.isArray(a.texts) ? a.texts : [a.texts]).map((t: unknown) => String(t).trim()).filter(Boolean);
-    // the owner's own edit may be personal; a changed fact is now the owner's responsibility
-    const next = {...p, texts, personal: true, verified: p.verified === 'unverified' || !p.verified ? 'unverified' as const : p.verified};
-    const problems = draftProblems(c.db, c.s, next, p.id);
-    if (problems.some((x) => /too long|empty|too close|parts/.test(x))) throw new Error(problems.join(', '));
+    const hard = draftProblems(c.db, c.s, {...p, texts, personal: true}, p.id).filter((x) => /too long|empty|too close|parts/.test(x));
+    if (hard.length) throw new Error(hard.join(', '));
     await outOfBuffer(c, p);
-    c.db.setPost(p.id, {texts, personal: true, problems, status: problems.length ? 'review' : 'planned', bufferId: null, error: null, ...(problems.length ? {dueAt: null} : {})});
-    fillCalendar(c.db, c.s);
-    return problems.length ? `Saved, but it stays in review: ${problems.join(', ')}` : 'Saved.';
+    return save(c, p, {texts});
   },
   async acceptPost(c, a) {
     const p = need(c, a.id);
     if (p.status !== 'review') throw new Error('This post is not in review.');
-    const next = {...p, personal: true, verified: (p.sources ?? []).length ? 'confirmed' as const : 'opinion' as const};
+    // a failed or missing fact check can only be overruled with the separate button "I checked the facts myself"
+    if ((p.verified === 'unverified' || !p.verified) && a.checked !== true) throw new Error('Its facts are not confirmed. Check them again, edit the text, or confirm that you checked them yourself.');
+    const next = {...p, personal: true, ownerOk: true, verified: a.checked === true ? ((p.sources ?? []).length ? 'confirmed' as const : 'opinion' as const) : p.verified};
     const hard = draftProblems(c.db, c.s, next, p.id);
     if (hard.length) throw new Error(`Please edit it first: ${hard.join(', ')}`);
-    c.db.setPost(p.id, {status: 'planned', problems: [], verified: next.verified, personal: true, note: 'accepted by you'});
+    c.db.log('info', `post ${p.id} accepted by the owner${a.checked === true ? ', facts confirmed by the owner' : ''}`);
+    c.db.setPost(p.id, {status: 'planned', problems: [], verified: next.verified, personal: true, ownerOk: true, note: a.checked === true ? 'you confirmed the facts yourself' : p.problems.includes(NEEDS_OK) ? 'approved by you' : 'accepted by you'});
     fillCalendar(c.db, c.s);
     return 'Accepted.';
   },
@@ -62,6 +76,52 @@ export const actions: Record<string, (c: Ctx, a: any) => Promise<string>> = {
     c.db.setPost(p.id, {status: 'planned', bufferId: null, dueAt: due.toISOString(), day: m[1]});
     return 'Moved.';
   },
+
+  async recheckPost(c, a) { const p = need(c, a.id); await outOfBuffer(c, p); c.db.setPost(p.id, {status: 'review', dueAt: null, bufferId: null, verified: 'unverified', note: RECHECK, problems: ['its facts are not confirmed yet']}); return 'The facts are being checked. This takes a minute or two.'; },
+
+  // ---- studio
+  /** One paid AI picture for the gallery */
+  async makeImage(c, a) {
+    if (!c.s.topics[a.topic]) throw new Error('Choose a topic.');
+    if (String(a.idea ?? '').trim().length < 20) throw new Error('Describe the picture in one or two sentences.');
+    const g = await generateImage({db: c.db, s: c.s, handle: handleOf(c), paid: true}, {idea: String(a.idea), style: String(a.style), aspect: a.aspect === '4:5' ? '4:5' : a.aspect === '1:1' ? '1:1' : '16:9', topic: a.topic, purpose: 'studio', postId: null, alt: String(a.idea).slice(0, 400)});
+    return `Done, about $${g.usd.toFixed(3)}.${g.note ? ` Look closely: ${g.note}` : ''}`;
+  },
+  /** Draws the picture of a post again. AI pictures cost money and count for the daily limit. */
+  async redraw(c, a) {
+    const p = need(c, a.id), i = Number(a.index) || 0, v = p.visuals[i];
+    if (!v) throw new Error('This post has no such picture.');
+    const next = await makeVisual({db: c.db, s: c.s, handle: handleOf(c), paid: true}, p, {...v, file: undefined, usedFallback: undefined}, i);
+    await outOfBuffer(c, p);
+    const visuals = p.visuals.map((x, k) => (k === i ? next : x));
+    c.db.setPost(p.id, {visuals, ...(p.status === 'scheduled' ? {status: 'planned' as const, bufferId: null} : {})});
+    return next.usedFallback ? `A free graphic was made instead: ${next.error}` : 'New picture made.';
+  },
+  /** Changes the words inside a graphic */
+  async editGraphic(c, a) {
+    const p = need(c, a.id), i = Number(a.index) || 0, v = p.visuals[i];
+    if (!v || !['graphic', 'video', 'photo'].includes(v.kind)) throw new Error('This picture has no text to change.');
+    const draft: Visual = {...v, data: a.data, alt: String(a.alt || v.alt), file: undefined};
+    const bad = visualProblems([draft], p.texts.length, p.topic);
+    if (bad.length) throw new Error(bad.join(', '));
+    const next = await makeVisual({db: c.db, s: c.s, handle: handleOf(c), paid: false}, p, draft, i);
+    await outOfBuffer(c, p);
+    return save(c, p, {visuals: p.visuals.map((x, k) => (k === i ? next : x))});
+  },
+  /** Puts an AI picture from the gallery on a post */
+  async usePicture(c, a) {
+    const p = need(c, a.id), m = c.db.sql.prepare('SELECT * FROM media WHERE id = ?').get(Number(a.media)) as any;
+    if (!m) throw new Error('This picture does not exist.');
+    if (p.texts.length > 1) throw new Error('Choose a single post, not a thread.');
+    if (p.topic === 'politics' && m.topic !== 'politics') throw new Error('Political posts need a picture that was made for politics.');
+    await outOfBuffer(c, p);
+    const old = p.visuals[0];
+    const fallback = old?.fallback ?? (old?.kind === 'graphic' ? {template: old.template!, data: old.data ?? {}, alt: old.alt} : {template: 'poster', data: {title: p.texts[0].split(/[.\n]/)[0].slice(0, 80)}, alt: p.texts[0].slice(0, 200)});
+    const v: Visual = {kind: 'ai', aspect: m.aspect, prompt: m.prompt, style: m.style, alt: `AI-generated image: ${m.alt}`, fallback, file: m.file, provider: m.provider, model: m.model, costUsd: m.estUsd};
+    c.db.setPost(p.id, {visuals: [v], format: 'image', ...(p.status === 'scheduled' ? {status: 'planned' as const, bufferId: null} : {})});
+    return 'The picture is on the post.';
+  },
+  async settings(c, a) { c.s = Object.assign(c.s, changeSettings(c.s, a, Object.keys(PRICES))); c.db.log('info', 'settings changed'); return 'Saved. The next run uses the new settings.'; },
 
   async approveReply(c, a) { return (await approve(c, Number(a.id), String(a.text ?? ''))) === 'sent' ? 'Sent through Buffer.' : 'open-x'; },
   async rejectReply(c, a) { c.db.setEngagement(Number(a.id), {status: 'rejected'}); return 'Rejected.'; },

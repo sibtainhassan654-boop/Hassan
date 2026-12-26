@@ -2,12 +2,13 @@
 import {closeSync, existsSync, mkdirSync, openSync, readFileSync, statSync, unlinkSync, writeSync} from 'node:fs';
 import {join} from 'node:path';
 import {BufferError, postInput, type Account, type BufferApi, type Remote, type XChannel} from './buffer.ts';
-import {drawCard} from './cards.ts';
 import {DATA, type Settings} from './config.ts';
-import type {Db, Post} from './db.ts';
+import type {Db, Post, Visual} from './db.ts';
 import {judgeExperiments} from './learn.ts';
 import type {Notify} from './notify.ts';
+import {budgetAlert} from './images/budget.ts';
 import {ACTIVE, draftProblems, fillCalendar} from './plan.ts';
+import {altOf, MEDIA, prepareVisuals, usesAi, type MakeOptions} from './visuals.ts';
 import {normal} from './text.ts';
 
 export interface Ctx {db: Db; s: Settings; buffer: BufferApi; notify: Notify; say: (line: string) => void; now?: () => Date}
@@ -111,10 +112,15 @@ export async function sync(c: Ctx, channel: XChannel): Promise<Remote[]> {
   return remote;
 }
 
-/** What createPost would get, without sending. Draws the image as well. */
-export function preview(c: Ctx, p: Post, channelId: string, handle: string) {
-  if (p.card) drawCard(p.card, p.topic, handle, p.id);
-  return postInput({channelId, texts: p.texts, dueAt: p.dueAt!, assetId: p.card ? `(image of post ${p.id})` : undefined, alt: p.card?.alt, aiLabel: c.s.aiLabel});
+/** "steps" animations are complete near the end, the others show their drawing after four seconds */
+const coverOf = (v: Visual) => (v.kind === 'video' ? (v.template === 'steps' ? 2500 + (v.data?.steps?.length ?? 2) * 4000 - 300 : 4000) : undefined);
+const typeOf = (file: string) => (file.endsWith('.mp4') ? 'video' as const : 'image' as const);
+/** AI pictures are always disclosed, whatever the setting for texts says */
+const aiLabel = (c: Ctx, p: Post) => c.s.aiLabel || usesAi(p.visuals);
+const pictureReady = (p: Post) => p.visuals.every((v) => v.file && existsSync(join(MEDIA, v.file)));
+/** What createPost would get, without sending */
+export function preview(c: Ctx, p: Post, channelId: string) {
+  return postInput({channelId, texts: p.texts, dueAt: p.dueAt!, media: p.visuals.map((v) => ({part: v.part ?? 0, type: typeOf(v.file ?? ''), id: `(${v.file ?? 'not made yet'})`, alt: altOf(v)})), aiLabel: aiLabel(c, p)});
 }
 
 /** Fills Buffer up to the limit of the plan, next posts first */
@@ -132,19 +138,17 @@ export async function push(c: Ctx, account: Account, channel: XChannel, remote: 
     if (p.format === 'thread' && threads <= 0) continue;
     const problems = draftProblems(c.db, c.s, p, p.id);
     if (problems.length) { if (!dry) c.db.setPost(p.id, {status: 'review', dueAt: null, problems}); c.say(`post ${p.id} goes back to review: ${problems.join(', ')}`); continue; }
-    if (dry) { preview(c, p, channel.id, channel.name); c.say(`would schedule post ${p.id} for ${p.dueAt}: ${p.texts[0].slice(0, 60)}`); sent++; room--; if (p.format === 'thread') threads--; continue; }
+    if (!pictureReady(p) && !dry) { c.say(`post ${p.id} waits for its picture`); continue; }
+    if (dry) { preview(c, p, channel.id); c.say(`would schedule post ${p.id} for ${p.dueAt}${p.visuals.length ? ` with ${p.visuals.map((v) => v.file ?? 'picture still to be made').join(', ')}` : ''}: ${p.texts[0].replace(/\s+/g, ' ').slice(0, 60)}`); sent++; room--; if (p.format === 'thread') threads--; continue; }
     if (mode(c.db) !== 'on') { c.say('stopped by a switch'); break; }
     try {
-      let assetId = p.assetId ?? undefined;
-      if (p.card && !assetId) {
-        assetId = await c.buffer.upload(drawCard(p.card, p.topic, channel.name, p.id));
-        c.db.setPost(p.id, {assetId});
-      }
+      const visuals = structuredClone(p.visuals);
+      for (const v of visuals) if (!v.assetId) { v.assetId = await c.buffer.upload(join(MEDIA, v.file!)); c.db.setPost(p.id, {visuals}); }
       // a click on "stop" during the upload must still count, and an edit or reject too
       if (mode(c.db) !== 'on') break;
       if (c.db.getPost(p.id)?.status !== 'planned') continue;
       c.db.setPost(p.id, {status: 'sending', attempts: p.attempts + 1, channelId: channel.id});
-      const id = await c.buffer.create({channelId: channel.id, texts: p.texts, dueAt: p.dueAt!, assetId, alt: p.card?.alt, aiLabel: c.s.aiLabel});
+      const id = await c.buffer.create({channelId: channel.id, texts: p.texts, dueAt: p.dueAt!, media: visuals.map((v) => ({part: v.part ?? 0, type: typeOf(v.file!), id: v.assetId!, alt: altOf(v), cover: coverOf(v)})), aiLabel: aiLabel(c, p)});
       c.db.setPost(p.id, {status: 'scheduled', bufferId: id, error: null});
       // "stop" was pressed while this post was on its way: take it back too
       if (mode(c.db) === 'stopped') { await pullBack(c); break; }
@@ -154,7 +158,7 @@ export async function push(c: Ctx, account: Account, channel: XChannel, remote: 
       if (x.kind === 'unknown') { c.db.setPost(p.id, {error: x.message}); c.say(`post ${p.id}: the answer got lost. The next run checks Buffer first.`); break; }
       const tries = c.db.getPost(p.id)!.attempts;
       const final = x.kind === 'invalid' || (x.kind === 'temporary' && tries >= 5);
-      c.db.setPost(p.id, {status: final ? 'failed' : 'planned', error: x.message, ...(x.kind === 'invalid' && p.assetId ? {assetId: null} : {})});
+      c.db.setPost(p.id, {status: final ? 'failed' : 'planned', error: x.message, ...(x.kind === 'invalid' && p.visuals.length ? {visuals: c.db.getPost(p.id)!.visuals.map((v) => ({...v, assetId: undefined}))} : {})});
       if (x.kind === 'limit') { c.say(`Buffer's limit is reached: ${x.message}`); break; }
       if (x.kind === 'auth') { await warnOnce(c, 'auth', 'Buffer access problem', x.message); break; }
       if (final) await c.notify('A post could not be scheduled', `Post ${p.id}: ${x.message}`);
@@ -164,12 +168,14 @@ export async function push(c: Ctx, account: Account, channel: XChannel, remote: 
   return {sent, open: c.db.posts("status = 'planned'").length};
 }
 
+/** Buffer deletes a file when no post uses it any more, so it has to be uploaded again */
+export const freshUploads = (v: Visual[]): Visual[] => v.map((x) => ({...x, assetId: undefined}));
 /** Takes the waiting posts back out of Buffer. Used by the emergency stop. */
 export async function pullBack(c: Ctx): Promise<{back: number; failed: number}> {
   const r = {back: 0, failed: 0};
   for (const p of c.db.posts("status = 'scheduled' AND bufferId IS NOT NULL")) {
     if (Date.parse(p.dueAt!) < Date.now()) continue; // already going out
-    try { await c.buffer.remove(p.bufferId!); c.db.setPost(p.id, {status: 'planned', bufferId: null}); r.back++; } catch (e) { r.failed++; c.db.log('error', `post ${p.id} could not be taken back: ${(e as Error).message}`); }
+    try { await c.buffer.remove(p.bufferId!); c.db.setPost(p.id, {status: 'planned', bufferId: null, visuals: freshUploads(p.visuals)}); r.back++; } catch (e) { r.failed++; c.db.log('error', `post ${p.id} could not be taken back: ${(e as Error).message}`); }
   }
   return r;
 }
@@ -183,7 +189,7 @@ export async function emergencyStop(c: Ctx) {
 
 export interface RunOptions {dry?: boolean; light?: boolean}
 /** `extra` = the steps that need Claude or the X API. They are passed in so that tests can leave them out. */
-export async function run(c: Ctx, o: RunOptions, extra: {write?: () => Promise<void>; engage?: (ch: XChannel | undefined) => Promise<void>; report?: () => Promise<void>} = {}): Promise<void> {
+export async function run(c: Ctx, o: RunOptions, extra: {write?: () => Promise<void>; recheck?: () => Promise<void>; visuals?: Partial<MakeOptions>; engage?: (ch: XChannel | undefined) => Promise<void>; report?: () => Promise<void>} = {}): Promise<void> {
   const step = async (name: string, f: () => Promise<void>) => {
     try { await f(); } catch (e) {
       const m = (e as Error).message;
@@ -198,8 +204,15 @@ export async function run(c: Ctx, o: RunOptions, extra: {write?: () => Promise<v
   });
   const m = mode(c.db);
   if (m === 'stopped' && !o.dry) { c.say('Emergency stop is active. Results were updated, nothing else was done.'); c.db.set('lastRun', nowOf(c).toISOString()); return; }
+  if (!o.dry && extra.recheck) await step('checking facts', extra.recheck);
   if (!o.dry && extra.write && !o.light) await step('writing', extra.write);
   await step('planning', async () => { const n = fillCalendar(c.db, c.s, nowOf(c)); if (n) c.say(`${n} posts got a time`); });
+  if (!o.dry) await step('pictures', async () => {
+    const r = await prepareVisuals({db: c.db, s: c.s, handle: channel?.name ?? c.db.get('channelName') ?? c.s.handle, paid: true, say: c.say, ...extra.visuals}, nowOf(c));
+    if (r.made + r.failed + r.waiting) c.say(`pictures: ${r.made} made, ${r.waiting} wait for the image budget, ${r.failed} failed`);
+    const alert = budgetAlert(c.db, c.s);
+    if (alert) await c.notify('Image budget', alert);
+  });
   await step('sending', async () => {
     if (!account) return;
     if (!channel?.connected) {

@@ -11,8 +11,12 @@ import {engageRun} from './engage.ts';
 import {notifier} from './notify.ts';
 import {addDrafts, fillCalendar, missing} from './plan.ts';
 import {makeReports} from './report.ts';
+import {closeBrowser} from './render.ts';
+import {prepareVisuals} from './visuals.ts';
+import {provider} from './images/provider.ts';
+import {budget, PRICES} from './images/budget.ts';
 import {berlinDate, berlinTime} from './time.ts';
-import {writeMore} from './writer.ts';
+import {recheck, writeMore} from './writer.ts';
 
 const HELP = `npm run xb -- <command>
 
@@ -25,6 +29,9 @@ const HELP = `npm run xb -- <command>
   stop                emergency stop: also takes waiting posts back from Buffer
   dashboard           control page at http://localhost:4850
   add <file.json>     adds posts from a file        write   lets Claude write what is missing
+  recheck [ids]       checks facts again      pictures   draws what is missing (--free: never spends money)
+  images              image model, budget and spending (asks Gemini, free)
+  backup              saves a copy of the database in data/backups
   report              makes the weekly and monthly reports that are due
   snapshot <file>     saves the dashboard as one read-only file
   export <file> | import <file>   moves everything to another computer
@@ -60,12 +67,27 @@ async function main() {
     }
     case 'run': {
       const [dry, light] = [flag('--dry-run'), flag('--light')];
-      const done = await withLock(async () => { await run(c, {dry, light}, {write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
+      const done = await withLock(async () => { await run(c, {dry, light}, {recheck: async () => { const r = await recheck(db, s); if (r.passed + r.failed) say(`${r.passed} posts passed the fact check, ${r.failed} did not`); }, write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
       if (!done) say('Another run is still working. Nothing done.');
       return;
     }
     case 'approve': case 'pause': case 'resume': case 'stop': return say(await actions[cmd](c, {}));
-    case 'write': { await writeMore(db, s, say); say(`${fillCalendar(db, s)} posts got a time`); return; }
+    case 'recheck': {
+      const ids = rest.map(Number).filter(Boolean);
+      const r = await recheck(db, s, ids.length ? ids : undefined); fillCalendar(db, s);
+      say(`${r.passed} passed, ${r.failed} did not`);
+      return;
+    }
+    case 'pictures': { const r = await prepareVisuals({db, s, handle: db.get('channelName') ?? s.handle, paid: !flag('--free'), say}, new Date(), 9, flag('--free') ? -1 : 30); say(`${r.made} made, ${r.waiting} wait, ${r.failed} failed`); return; }
+    case 'images': {
+      const b = budget(db, s), p = PRICES[s.images.model];
+      say(`Model: ${s.images.model}   Offered to your key: ${await provider(s.images.provider).available(s.images.model) ? 'yes' : 'NO'}   About $${p ? ((p.imageTokens * p.imagePerM) / 1e6).toFixed(4) : '?'} a picture`);
+      say(`Estimated spending: today €${b.today.toFixed(3)} (${b.requestsToday} of ${s.images.perDay}), month €${b.month.toFixed(3)} of €${s.images.monthBudget}, total €${b.total.toFixed(3)} of €${s.images.totalBudget}${b.blocked ? `   Paused: ${b.blocked}` : ''}`);
+      say('These are estimates. Your real balance is in Google AI Studio.');
+      return;
+    }
+    case 'backup': { say(db.backup('by-hand')); return; }
+    case 'write': { const topic = rest[rest.indexOf('--topic') + 1]; await writeMore(db, s, say, undefined, flag('--topic') ? topic : undefined); say(`${fillCalendar(db, s)} posts got a time`); return; }
     case 'add': {
       const r = addDrafts(db, s, JSON.parse(readFileSync(file(), 'utf8')) as Draft[]);
       say(`${r.added} good, ${r.review} for review, ${r.refused.length} refused`); r.refused.forEach((x) => say(`  ${x}`));
@@ -74,7 +96,7 @@ async function main() {
       return;
     }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }
-    case 'snapshot': { writeFileSync(file(), snapshot(c)); say('saved'); return; }
+    case 'snapshot': { writeFileSync(file(), await snapshot(c)); say('saved'); return; }
     case 'export': { db.export(file()); say('Saved. This file is private, do not put it on GitHub.'); return; }
     case 'import': { db.import(file()); say(`${db.posts().length} posts taken over`); return; }
     case 'notify-test': { await c.notify('x-brand test', 'Messages work.'); say('sent'); return; }
@@ -93,4 +115,4 @@ main().catch((e) => {
   console.error(redact((e as Error).message));
   db.log('error', `${cmd}: ${(e as Error).message}`);
   process.exitCode = e instanceof BufferError && e.kind === 'auth' ? 2 : 1;
-}).finally(() => { if (cmd !== 'dashboard') db.close(); });
+}).finally(async () => { await closeBrowser(); if (cmd !== 'dashboard') db.close(); });

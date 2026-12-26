@@ -28,6 +28,7 @@ export function groups(posts: Post[], by: (p: Post) => string | null | undefined
     return {name, n: v.length, mean: sum / v.length, adjusted: (sum + 5 * mid) / (v.length + 5)};
   }).sort((a, b) => b.adjusted - a.adjusted);
 }
+export const lookOf = (p: Post) => { const v = p.visuals?.[0]; return !v ? 'text only' : v.kind === 'ai' && !v.usedFallback ? `AI: ${v.style}` : v.usedFallback ? `graphic: ${v.fallback?.template}` : v.kind === 'graphic' ? `graphic: ${v.template}` : v.kind; };
 export const measured = (db: Db) => db.posts("status = 'published' AND metrics IS NOT NULL").filter((p) => score(p) !== null);
 
 const nearest = (time: string, pool: string[]) => pool.reduce((a, b) => (Math.abs(minutes(b) - minutes(time)) < Math.abs(minutes(a) - minutes(time)) ? b : a));

@@ -130,9 +130,9 @@ test('reading is repeated after a short failure, creating is not', async () => {
   assert.equal(reads, 3); assert.equal(creates, 1);
 });
 test('threads carry every part, the first one also as text', () => {
-  const i = postInput({channelId: 'x1', texts: ['one', 'two'], dueAt: 'd', assetId: 'as', alt: 'alt', aiLabel: false}) as any;
+  const i = postInput({channelId: 'x1', texts: ['one', 'two'], dueAt: 'd', media: [{part: 0, type: 'image', id: 'as', alt: 'alt'}, {part: 1, type: 'image', id: 'as2', alt: 'b'}], aiLabel: false}) as any;
   assert.equal(i.text, 'one'); assert.deepEqual(i.metadata.twitter.thread.map((t: any) => t.text), ['one', 'two']);
-  assert.equal(i.metadata.twitter.thread[0].assets[0].image.id, 'as'); assert.equal(i.schedulingType, 'automatic');
+  assert.equal(i.metadata.twitter.thread[0].assets[0].image.id, 'as'); assert.equal(i.metadata.twitter.thread[1].assets[0].image.id, 'as2'); assert.equal(i.schedulingType, 'automatic');
 });
 
 // ---- replies
