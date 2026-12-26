@@ -1205,7 +1205,124 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 75,
-  "generatedAt": "2026-12-25T05:12:29.979Z"
+  "generatedAt": "2026-12-25T05:12:29.979Z",
+  "speech": {
+   "hook": 4.684063,
+   "start": 2.663625,
+   "overview": 3.469146,
+   "stats": 6.634833,
+   "cta": 2.573083,
+   "heads": [
+    2.396292,
+    1.671375,
+    3.033021,
+    2.230458,
+    2.077583,
+    2.792313,
+    2.198146,
+    1.504854
+   ],
+   "facts": [
+    3.364979,
+    4.099646,
+    4.124958,
+    2.932188,
+    2.882708,
+    4.714479,
+    2.781833,
+    3.28025
+   ]
+  },
+  "narration": {
+   "file": "episodes/bremen/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "Welcome to Bremen, Germany: hold the donkey's front legs and make a wish."
+    },
+    {
+     "startFrame": 166,
+     "text": "We start at Bremen's main railway station."
+    },
+    {
+     "startFrame": 263,
+     "text": "Stop 1: Windmill on the Wall."
+    },
+    {
+     "startFrame": 344,
+     "text": "This windmill stands in a park in the middle of the city."
+    },
+    {
+     "startFrame": 462,
+     "text": "Stop 2: Town Hall."
+    },
+    {
+     "startFrame": 541,
+     "text": "This town hall has been World Heritage since 2004."
+    },
+    {
+     "startFrame": 681,
+     "text": "Stop 3: Town Musicians of Bremen."
+    },
+    {
+     "startFrame": 781,
+     "text": "The four animals come from a fairy tale by the Brothers Grimm."
+    },
+    {
+     "startFrame": 922,
+     "text": "Stop 4: Böttcherstraße."
+    },
+    {
+     "startFrame": 1001,
+     "text": "This whole street is famous for its architecture."
+    },
+    {
+     "startFrame": 1106,
+     "text": "Stop 5: Schütting."
+    },
+    {
+     "startFrame": 1185,
+     "text": "Bremen's merchants once met in this guild house."
+    },
+    {
+     "startFrame": 1288,
+     "text": "Stop 6: Roland Statue."
+    },
+    {
+     "startFrame": 1382,
+     "text": "This stone knight has guarded the market since 1404."
+    },
+    {
+     "startFrame": 1541,
+     "text": "Stop 7: Bremen Cathedral."
+    },
+    {
+     "startFrame": 1620,
+     "text": "Building began here in the 11th century."
+    },
+    {
+     "startFrame": 1721,
+     "text": "Stop 8: Schnoor."
+    },
+    {
+     "startFrame": 1800,
+     "text": "These narrow lanes go back to the Middle Ages."
+    },
+    {
+     "startFrame": 1919,
+     "text": "Four animals, one windmill and lanes from the Middle Ages."
+    },
+    {
+     "startFrame": 2042,
+     "text": "8 stops, 2.5 km on foot, 3 h 15 min in total."
+    },
+    {
+     "startFrame": 2262,
+     "text": "So, what did you wish for at the donkey?"
+    }
+   ]
+  }
  },
  "research": {
   "place": {

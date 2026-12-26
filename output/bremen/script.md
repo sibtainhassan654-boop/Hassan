@@ -3,15 +3,23 @@
 | Time | Line |
 |---|---|
 | 00:00. | Welcome to Bremen, Germany: hold the donkey's front legs and make a wish. |
-| 00:03. | We start at Bremen Hauptbahnhof station. |
-| 00:06. | Stop 1: Windmill on the Wall, 10 minutes on foot. A windmill in the park along Bremen's old ramparts. It has been a listed monument since 1953. |
-| 00:14. | Stop 2: Town Hall, 7 minutes on foot. One of the most important buildings of Brick Gothic and Weser Renaissance in Europe. UNESCO World Heritage since 2004. |
-| 00:21. | Stop 3: Town Musicians of Bremen, 1 minute on foot. Gerhard Marcks's bronze of the four animals from the Grimms' fairy tale. Visitors hold the donkey's front legs and make a wish. |
-| 00:28. | Stop 4: Böttcherstraße, 3 minutes on foot. A 108-metre street famous for its architecture. Most of the buildings date from 1922 to 1931. |
-| 00:34. | Stop 5: Schütting, 1 minute on foot. The former guild house of Bremen's merchants, opposite the town hall. The Chamber of Commerce has been here since 1849. |
-| 00:41. | Stop 6: Roland Statue, 2 minutes on foot. A stone knight put up in 1404 as a sign of the city's market rights. UNESCO World Heritage together with the town hall. |
-| 00:48. | Stop 7: Bremen Cathedral, 2 minutes on foot. A sandstone cathedral built from the 11th century and rebuilt in the Gothic style from the 13th century. |
-| 00:55. | Stop 8: Schnoor, 5 minutes on foot. A quarter of narrow lanes dating back to the High Middle Ages. Its oldest houses are from the early 15th century. |
-| 01:02. | Four animals, one windmill and lanes from the Middle Ages. |
-| 01:05. | 8 stops, 2.5 km on foot, about 30 min of walking and 3 h 15 min in total. |
-| 01:12. | So, what did you wish for at the donkey? |
+| 00:05. | We start at Bremen's main railway station. |
+| 00:08. | Stop 1: Windmill on the Wall. |
+| 00:11. | This windmill stands in a park in the middle of the city. |
+| 00:15. | Stop 2: Town Hall. |
+| 00:18. | This town hall has been World Heritage since 2004. |
+| 00:22. | Stop 3: Town Musicians of Bremen. |
+| 00:26. | The four animals come from a fairy tale by the Brothers Grimm. |
+| 00:30. | Stop 4: Böttcherstraße. |
+| 00:33. | This whole street is famous for its architecture. |
+| 00:36. | Stop 5: Schütting. |
+| 00:39. | Bremen's merchants once met in this guild house. |
+| 00:42. | Stop 6: Roland Statue. |
+| 00:46. | This stone knight has guarded the market since 1404. |
+| 00:51. | Stop 7: Bremen Cathedral. |
+| 00:54. | Building began here in the 11th century. |
+| 00:57. | Stop 8: Schnoor. |
+| 01:00. | These narrow lanes go back to the Middle Ages. |
+| 01:03. | Four animals, one windmill and lanes from the Middle Ages. |
+| 01:08. | 8 stops, 2.5 km on foot, 3 h 15 min in total. |
+| 01:15. | So, what did you wish for at the donkey? |

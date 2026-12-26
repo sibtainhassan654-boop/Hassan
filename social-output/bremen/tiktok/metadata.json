@@ -1,0 +1,39 @@
+{
+ "episode": "bremen",
+ "platform": "tiktok",
+ "video": "bremen-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "A windmill in the middle of a city.",
+ "cta": "Have you been? Did you find it?",
+ "pinned": "Windmill or Schnoor for the photo?",
+ "keywords": [
+  "Bremen walking route",
+  "one day in Bremen",
+  "things to do in Bremen",
+  "Bremen old town",
+  "Bremen day trip"
+ ],
+ "slot": {
+  "date": "2027-02-20",
+  "time": "17:00"
+ },
+ "title": "Bremen has a windmill in a park in the city centre.",
+ "hashtags": [
+  "#bremen",
+  "#germanytravel",
+  "#oldtown",
+  "#daytrip"
+ ],
+ "caption": "Bremen has a windmill in a park in the city centre. You pass it before you even reach the old town.\nHave you been? Did you find it?\n2.5 km, 8 stops, from the station.\nPhotos: Charvosi (Public domain); Matthias Süßen, Mitumial, JoachimKohler-HB, Leon Bovenkerk (CC BY-SA 4.0); Jürgen Howaldt (CC BY-SA 2.0 de); Ulamm (talk) (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#bremen #germanytravel #oldtown #daytrip",
+ "description": "Search phrases to say, show or type: Bremen walking route | one day in Bremen | things to do in Bremen | Bremen old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 78.7,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

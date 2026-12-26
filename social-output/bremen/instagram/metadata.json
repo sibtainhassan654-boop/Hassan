@@ -1,0 +1,43 @@
+{
+ "episode": "bremen",
+ "platform": "instagram",
+ "video": "bremen-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Hold the donkey’s front legs. Make a wish.",
+ "cta": "Send this to someone who still believes in wishes.",
+ "pinned": "What did you wish for? You do not have to say.",
+ "keywords": [
+  "Bremen walking route",
+  "one day in Bremen",
+  "things to do in Bremen",
+  "Bremen old town",
+  "Bremen day trip"
+ ],
+ "slot": {
+  "date": "2027-02-16",
+  "time": "18:00"
+ },
+ "title": "There is a right way to touch the donkey in Bremen.",
+ "hashtags": [
+  "#bremen",
+  "#visitbremen",
+  "#hanseatic",
+  "#oldtown",
+  "#germanytravel"
+ ],
+ "caption": "There is a right way to touch the donkey in Bremen.\n\nHold the front legs and make a wish. Then walk on to a World Heritage town hall and the narrow lanes of the Schnoor.\n\nStops: Windmill on the Wall, Town Hall, Town Musicians of Bremen, Böttcherstraße, Schütting, Roland Statue, Bremen Cathedral, Schnoor.\n\nSend this to someone who still believes in wishes.\n\nPhotos: Charvosi (Public domain); Matthias Süßen, Mitumial, JoachimKohler-HB, Leon Bovenkerk (CC BY-SA 4.0); Jürgen Howaldt (CC BY-SA 2.0 de); Ulamm (talk) (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#bremen #visitbremen #hanseatic #oldtown #germanytravel",
+ "description": "Reel. Alt text: walking route through Bremen on a dark map, starting at the railway station, with real photos of Windmill on the Wall, Town Hall, Town Musicians of Bremen and 5 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 78.7,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

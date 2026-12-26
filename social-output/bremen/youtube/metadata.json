@@ -1,0 +1,42 @@
+{
+ "episode": "bremen",
+ "platform": "youtube",
+ "video": "bremen-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Bremen in one day, fairy tale included.",
+ "cta": "Subscribe for more of northern Germany.",
+ "pinned": "The lanes of the Schnoor go back to the Middle Ages. How narrow is too narrow?",
+ "keywords": [
+  "Bremen walking route",
+  "one day in Bremen",
+  "things to do in Bremen",
+  "Bremen old town",
+  "Bremen day trip"
+ ],
+ "slot": {
+  "date": "2027-02-18",
+  "time": "19:00"
+ },
+ "title": "Germany’s Fairy Tale City: One Day in Bremen",
+ "titleB": "Bremen Old Town Walk: 8 Stops From the Station",
+ "hashtags": [
+  "#bremen",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Germany’s Fairy Tale City: One Day in Bremen",
+ "description": "A one-day walk through Bremen: the Windmill on the Wall, the Town Musicians, the World Heritage Town Hall, the cathedral, Böttcherstraße and the Schnoor quarter.\n\nStops: Windmill on the Wall, Town Hall, Town Musicians of Bremen, Böttcherstraße, Schütting, Roland Statue, Bremen Cathedral, Schnoor.\n8 stops · 2.5 km on foot · 30 min walking\n\nSubscribe for more of northern Germany.\n\nPhotos: Charvosi (Public domain); Matthias Süßen, Mitumial, JoachimKohler-HB, Leon Bovenkerk (CC BY-SA 4.0); Jürgen Howaldt (CC BY-SA 2.0 de); Ulamm (talk) (CC BY-SA 3.0), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#bremen #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 78.7,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}
