@@ -7,3 +7,4 @@ assets/reference/
 output/face_test*
 # episode videos now contain the user-supplied photo face: keep them out of this public repo
 output/ep*.mp4
+output/road_*
