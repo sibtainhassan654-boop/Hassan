@@ -281,7 +281,7 @@ _env={}
 def VOX(k,u):
     # mouth follows the loudness of the recorded line when it exists
     f=os.path.join(Q.HERE,'voices',k+'.env')
-    if k not in _env: _env[k]=[float(x) for x in open(f)] if os.path.exists(f) else None
+    if k not in _env: _env[k]=[float(x) for x in open(f).read().split()] if os.path.exists(f) else None
     if _env[k]: return _env[k][min(len(_env[k])-1,int(u*30))]
     return abs(sin(u*17)*sin(u*7.3+1))
 def _old(t,a,b): return abs(sin(t*17)*sin(t*7.3+1))if a<=t<b else 0
