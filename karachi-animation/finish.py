@@ -82,7 +82,7 @@ for k in LINES:
         with wave.open(p) as w: x=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768; sr=w.getframerate()
         x=np.interp(np.arange(int(len(x)*SR/sr))/SR,np.arange(len(x))/sr,x); add(AT[k],x,1.2)
     else: mumble(AT[k],AT[k]+D[k],{'hero':170,'thief':110,'uncle':130}[LINES[k][0]])
-    duck=np.minimum(duck,1-.62*env(T,AT[k]-.12,AT[k]+D[k]+.15,.12))
+    duck=np.minimum(duck,1-.78*env(T,AT[k]-.12,AT[k]+D[k]+.15,.12))
 mix+=bed*duck
 # snatch, sad trombone, sparkle, cheer
 t=tt(.22); add(Q.SN-.05,lp(rng.standard_normal(len(t)),5)*np.sin(np.pi*t/.22)**2,.5)
