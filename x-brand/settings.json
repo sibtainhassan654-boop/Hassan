@@ -139,6 +139,6 @@
     "maxAgeDays": 4,
     "perRun": 4,
     "viralPerRun": 14,
-    "viralMaxAgeDays": 7
+    "viralMaxAgeHours": 48
   }
 }

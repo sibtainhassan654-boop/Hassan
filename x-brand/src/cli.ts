@@ -105,7 +105,7 @@ async function main() {
     case 'news': { await withLock(async () => { await research(db, s, say).catch((e) => say(e.message)); await studioRun(db, s, say); return true; }) ?? say('Another run is still working.'); return; }
     case 'comment-event': case 'comment-video': { const r = cmd === 'comment-event' ? await commentNews(db, s, Number(rest[0])) : await commentVideo(db, s, Number(rest[0]), {say}); say(r.postId ? `commentary ${r.postId} waits for your choice` : `no commentary: ${r.note}`); return; }
     case 'videos': { say(`${await discoverVideos(db, s, say)} new videos`); return; }
-    case 'viral': { say(`${await discoverViral(db, s)} viral posts found`); return; }
+    case 'viral': { say(`${await discoverViral(db, s, {kinds: rest.length ? rest : undefined})} viral posts found`); return; }
     case 'free': { const ids = await addFree(db, rest[0], rest.slice(1).join(' '), {category: rest[0] === 'nasa' ? 'technology' : 'film'}); say(ids.length ? `added: ${ids.join(', ')}` : 'nothing free found'); return; }
     case 'engage': { const {channel} = await connect({...c, notify: async () => {}}); await engageRun(c, channel, flag('--light')); return; }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }

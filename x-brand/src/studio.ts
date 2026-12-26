@@ -6,7 +6,7 @@ import {checkEdit, contactSheet, MAX_SECONDS, moments, probe, renderClip} from '
 import {DATA, type Settings} from './config.ts';
 import type {Db, Draft, Option, Visual} from './db.ts';
 import {voice} from './engage.ts';
-import {news} from './news.ts';
+import {news, readFeeds} from './news.ts';
 import {addDrafts} from './plan.ts';
 import {styleProblems, xLength} from './text.ts';
 import {addDays, berlinDate, berlinTime} from './time.ts';
@@ -97,7 +97,7 @@ export async function commentVideo(db: Db, s: Settings, id: number, o: {ask?: As
   const save = (status: string, postId: number | null, note: string) => db.sql.prepare('UPDATE videos SET status = ?, postId = ?, note = ? WHERE id = ?').run(status, postId, note.slice(0, 400), id);
   save('working', null, `since ${new Date().toISOString()}`);
   try {
-    const job: Omit<Job, 'ask'> = {topic: VIDEO_TOPIC[v.category] ?? 'news', validUntil: addDays(berlinDate(now), v.rights === 'reusable' ? 14 : 3), videoId: id, baseSources: [{url: v.url, claim: `${v.title}, by ${v.owner}`}]};
+    const job: Omit<Job, 'ask'> = {topic: VIDEO_TOPIC[v.category] ?? 'news', validUntil: addDays(berlinDate(now), v.rights === 'reusable' ? 14 : v.platform === 'x' ? 1 : 3), videoId: id, baseSources: [{url: v.url, claim: `${v.title}, by ${v.owner}`}]};
     let r: {postId: number | null; note: string};
     if (v.rights === 'link only') {
       r = await produce(db, s, {...job, ...(v.platform === 'x' ? {quoteId: v.remoteId, short: true} : {link: v.url}), ask: async (c) => jsonFrom<Take>(await ask(s, promptFile(v.platform === 'x' ? 'caption.md' : 'video-take.md', {VOICE_RULES: rules(db), NOW: stamp(now), ITEM: itemOf(v) + c}), true))}, ask);
@@ -157,22 +157,24 @@ export async function discoverVideos(db: Db, s: Settings, say: (l: string) => vo
   for (const p of (pick.free ?? []).slice(0, 3)) try { n += (await addFree(db, 'commons', p.query, {why: p.why, category: cat(p.category, 'culture')}, http)).length; } catch (e) { say(`free footage "${p.query}": ${(e as Error).message}`); }
   return n;
 }
+const idAt = (ms: number) => String(BigInt(Math.round(ms) - 1288834974657) << 22n);
 /** things nobody should turn into a caption */
 const HARM = /\b(died|dies|dead|death|killed|fatal|murder\w*|corpse|suicide|rape\w*|beheaded|tot|getötet|gestorben|tödlich)\b/i;
 /** Posts with a video that people share right now. X itself confirms that the post exists, its author and its date. */
-export async function discoverViral(db: Db, s: Settings, o: {ask?: Ask; http?: typeof fetch; now?: Date} = {}): Promise<number> {
+export async function discoverViral(db: Db, s: Settings, o: {ask?: Ask; http?: typeof fetch; now?: Date; kinds?: string[]} = {}): Promise<number> {
   const now = o.now ?? new Date();
   const since = new Date(now.getTime() - 20 * 36e5).toISOString();
-  const missing = ['comedy', 'film', 'politics', 'conflict', 'accident', 'sport', 'viral'].filter((k) => videos(db, "platform = 'x' AND category = ? AND foundAt > ?", k, since).length < 2);
-  const found = jsonFrom<{url: string; category: string; country: string; why: string; official?: boolean}[]>(await (o.ask ?? askClaude)(s, promptFile('viral.md', {NOW: stamp(now), COUNTRIES: s.news.countries.join(', '), COUNT: String(s.videos.viralPerRun + 6), DAYS: String(s.videos.viralMaxAgeDays), IDNOW: String(BigInt(now.getTime() - 1288834974657) << 22n).slice(0, 5), MISSING: missing.join(', ') || 'none, take the best of all kinds', KNOWN: videos(db, "platform = 'x'").slice(0, 60).map((v) => v.url).join(' ') || 'nothing yet'}), true));
+  // fresh headlines tell what people are talking about today
+  const ideas = await readFeeds(db, {...s, news: {...s.news, maxAgeHours: 20}}, undefined, o.http, now).then((x) => x.fresh.filter((h) => ['en', 'de', 'fr'].includes(h.lang)).slice(0, 90).map((h) => `${h.publisher}: ${h.title}`), () => []);
+  const missing = o.kinds ?? ['comedy', 'film', 'politics', 'conflict', 'accident', 'sport', 'viral'].filter((k) => videos(db, "platform = 'x' AND category = ? AND foundAt > ?", k, since).length < 2);
+  const found = jsonFrom<{url: string; category: string; country: string; why: string; official?: boolean}[]>(await (o.ask ?? askClaude)(s, promptFile('viral.md', {NOW: stamp(now), COUNTRIES: s.news.countries.join(', '), COUNT: String(s.videos.viralPerRun + 6), HOURS: String(s.videos.viralMaxAgeHours), IDNOW: idAt(now.getTime()), IDMIN: idAt(now.getTime() - s.videos.viralMaxAgeHours * 36e5), DATES: `${addDays(berlinDate(now), -1)}, ${berlinDate(now)}`, NOWLIST: ideas.join('\n') || 'none', MISSING: missing.join(', ') || 'none, take the best of all kinds', KNOWN: videos(db, "platform = 'x'").slice(0, 60).map((v) => v.url).join(' ') || 'nothing yet'}), true));
   let n = 0;
   for (const p of (Array.isArray(found) ? found : []).slice(0, 30)) {
     if (n >= s.videos.viralPerRun) break;
     try {
       if (!LINK.test(String(p.url))) continue;
       const x = await lookupPost(String(p.url), o.http ?? fetch);
-      const film = p.category === 'film';
-      if (!x || !x.media || HARM.test(`${x.text} ${p.why}`) || now.getTime() - Date.parse(x.publishedAt) > (film ? 90 : s.videos.viralMaxAgeDays) * 864e5) { db.log('info', `viral post left out: ${p.url} (${!x ? 'gone' : !x.media ? 'no video or picture' : HARM.test(`${x.text} ${p.why}`) ? 'deaths or harm' : `from ${x.publishedAt.slice(0, 10)}`})`); continue; }
+      if (!x || !x.media || HARM.test(`${x.text} ${p.why}`) || now.getTime() - Date.parse(x.publishedAt) > s.videos.viralMaxAgeHours * 36e5) { db.log('info', `viral post left out: ${p.url} (${!x ? 'gone' : !x.media ? 'no video or picture' : HARM.test(`${x.text} ${p.why}`) ? 'deaths or harm' : `from ${x.publishedAt.slice(0, 10)}`})`); continue; }
       const id = addVideo(db, {platform: 'x', remoteId: x.id, url: x.url, title: (x.text.replace(/https?:\/\/\S+/g, '').trim() || 'Video post').slice(0, 200), description: x.text, owner: `@${x.author}`, publishedAt: x.publishedAt, category: VIDEO_CATEGORIES.includes(p.category) ? p.category : 'viral', country: String(p.country || 'World').slice(0, 40), rights: 'link only', licence: 'stays with the owner', rightsNote: 'Quote repost: the video plays under your caption and the maker keeps the credit.', download: null, captions: null, credit: `@${x.author}`, verified: `Author and date confirmed by X. ${p.official ? 'Said to be the original source.' : 'Not known whether this is the first source.'}`, why: String(p.why ?? '').slice(0, 300), seconds: null});
       if (id) n++;
     } catch { /* X did not answer for this one */ }
@@ -206,7 +208,7 @@ export async function studioRun(db: Db, s: Settings, say: (l: string) => void, a
   const lastTopic = db.posts('videoId IS NOT NULL').at(-1)?.topic;
   const vids = videos(db, "status = 'new' AND note IS NULL AND foundAt > ?", recent).sort((a, b) => Number(VIDEO_TOPIC[a.category] === lastTopic) - Number(VIDEO_TOPIC[b.category] === lastTopic));
   // mostly viral posts with captions, one longer thought
-  const viral = vids.filter((v) => v.platform === 'x'), kinds = new Set<string>();
+  const viral = vids.filter((v) => v.platform === 'x' && Date.now() - Date.parse(v.publishedAt!) < s.videos.viralMaxAgeHours * 36e5).sort((a, b) => b.publishedAt!.localeCompare(a.publishedAt!)), kinds = new Set<string>();
   for (const v of viral) { if (left <= 1) break; if (kinds.has(v.category)) continue; kinds.add(v.category); await attempt(v.title, () => commentVideo(db, s, v.id, {ask, say})); }
   const other = vids.find((v) => v.platform !== 'x');
   if (left > 1 && other) await attempt(other.title, () => commentVideo(db, s, other.id, {ask, say}));

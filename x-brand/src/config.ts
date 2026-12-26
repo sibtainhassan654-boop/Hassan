@@ -20,7 +20,7 @@ export interface Settings {
   images: {provider: string; model: string; perDay: number; dayBudget: number; monthBudget: number; totalBudget: number; inspect: boolean};
   video: {enabled: boolean};
   news: {enabled: boolean; maxAgeHours: number; perRun: number; draftsPerRun: number; draftsPerDay: number; countries: string[]};
-  videos: {enabled: boolean; maxAgeDays: number; perRun: number; viralPerRun: number; viralMaxAgeDays: number};
+  videos: {enabled: boolean; maxAgeDays: number; perRun: number; viralPerRun: number; viralMaxAgeHours: number};
   engagement: {discoverPerDay: number; suggestPerDay: number; likesPerDay: number; webSearch: boolean; webMaxAgeDays: number; sameAuthorDays: number; maxAgeHours: number; minFollowers: number; searches: string[]};
   dashboardPort: number;
 }
