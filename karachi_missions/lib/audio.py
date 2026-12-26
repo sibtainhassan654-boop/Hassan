@@ -19,6 +19,7 @@ VOICES = {
     # speaker: (espeak voice, pitch 0-99, speed wpm, ffmpeg post filter)
     'chacha': ('ur+m3', 32, 150, 'asetrate=44100*0.94,aresample=44100,atempo=1.06,equalizer=f=2500:t=q:w=1:g=4'),
     'vendor': ('ur+m1', 58, 170, 'equalizer=f=3000:t=q:w=1:g=3'),
+    'rickshawala': ('ur+m1', 44, 178, 'asetrate=44100*1.02,aresample=44100,equalizer=f=1800:t=q:w=1:g=3,volume=1.2'),
     'conductor': ('ur+m7', 70, 205, 'asetrate=44100*1.06,aresample=44100,atempo=0.95,highpass=f=300,lowpass=f=5000,volume=1.4'),
 }
 
@@ -141,6 +142,25 @@ def sfx_bus_horn(dur=1.4):
         tone = sum(osc(f * k, d, 'saw') / k for k in (1, 1.5, 2))
         out.append(tone * adsr(len(tone), 0.02, 0.05, 0.8, 0.06) * 0.35)
     return np.concatenate(out)[:int(dur * SR)]
+
+
+def sfx_car_horn(dur=0.7, double=True):
+    """Small-car horn: two detuned square tones, 'peep-peeeep'."""
+    def peep(d):
+        tone = osc(420, d, 'square') * 0.5 + osc(505, d, 'square') * 0.5
+        return lowpass(tone, 2500) * adsr(len(tone), 0.01, 0.03, 0.9, 0.04) * 0.45
+    if not double:
+        return peep(dur)
+    return np.concatenate([peep(0.16), np.zeros(int(0.07 * SR)), peep(dur)])
+
+
+def sfx_car_pass(dur=1.2):
+    """A car zooming past close by: engine + tyre noise with a doppler-ish sweep."""
+    t = t_(dur)
+    env = np.exp(-((t - dur * 0.45) / (dur * 0.18)) ** 2)
+    f = lambda tt: 140 - 50 * np.tanh((tt - dur * 0.45) * 8)
+    eng = osc(f, dur, 'saw') * 0.25
+    return (lowpass(noise(dur), 1800) * 0.8 + eng) * env
 
 
 def sfx_rickshaw(dur=2.0):
@@ -305,6 +325,7 @@ SFX = {
     'mission_start': sfx_mission_start, 'mission_fail': sfx_mission_fail, 'bonus': sfx_bonus,
     'meow': sfx_meow, 'cup_crash': sfx_cup_crash, 'zap': sfx_zap, 'thud': sfx_thud,
     'scratch': sfx_scratch, 'step': sfx_step, 'coin': sfx_coin,
+    'car_horn': sfx_car_horn, 'car_pass': sfx_car_pass,
 }
 
 
