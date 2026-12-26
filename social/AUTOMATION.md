@@ -3,7 +3,15 @@
 One new episode a day on Instagram, TikTok and YouTube, through [Buffer](https://buffer.com).
 The program keeps the next seven days in the Buffer queue. Buffer publishes by itself, no phone reminder.
 
-## First setup (Windows)
+## Where it runs
+
+Every day at 05:33 German time a Claude scheduled task starts a fresh cloud machine and runs `deploy/cloud/daily.sh`. No laptop is needed.
+The machine has no memory of its own. It reads from Buffer what is already there, and from `approvals.json` what is allowed.
+
+**To stop everything:** pause the queue of the channels in the Buffer app, or switch off the scheduled task. While a queue is paused, nothing is added to it.
+**Use only one of these places at a time:** the cloud task, the laptop, or a server.
+
+## Setup on a Windows laptop (only if you do not use the cloud task)
 
 1. Install [Node.js 22](https://nodejs.org) and ffmpeg (`winget install Gyan.FFmpeg`), then open the project folder in PowerShell.
 2. `git pull`, then `npm install`

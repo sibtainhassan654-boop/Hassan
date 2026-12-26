@@ -90,8 +90,8 @@ export interface RemotePost {
   channelId: string;
   status: 'scheduled' | 'published' | 'failed' | 'other';
   text: string;
-  /** Made through the API, so by this program and not by hand */
-  viaApi?: boolean;
+  /** Went through Buffer. Buffer marks the posts of this program "buffer", and posts made in the apps "network" */
+  viaBuffer?: boolean;
   dueAt?: string;
   sentAt?: string;
   link?: string;

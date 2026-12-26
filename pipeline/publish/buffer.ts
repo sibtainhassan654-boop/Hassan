@@ -240,7 +240,7 @@ function toRemote(n: RawPost): RemotePost {
   // a reminder that was only sent to a phone is not a published post
   const status = n.status === 'sent' ? (n.notificationStatus === 'notified' ? 'other' : 'published') : n.status === 'scheduled' || n.status === 'sending' ? 'scheduled' : n.status === 'error' ? 'failed' : 'other';
   return {
-    id: n.id, channelId: n.channelId, status, text: n.text, metrics, viaApi: n.via === 'api',
+    id: n.id, channelId: n.channelId, status, text: n.text, metrics, viaBuffer: n.via !== 'network',
     dueAt: n.dueAt ?? undefined, sentAt: n.sentAt ?? undefined, link: n.externalLink?.split('?')[0], error: n.error?.message,
   };
 }

@@ -93,12 +93,12 @@ cli.command('status').description('short overview').action(() => {
 
 cli.command('approve <what>').description('test = allow one public test post per platform; daily = publish every day').action((what: string) => locked(() => {
   const s = store.load();
-  if (what === 'test') s.approvals.test ??= new Date().toISOString();
-  else if (what === 'daily') {
+  if (what !== 'test' && what !== 'daily') throw new Error('Use: approve test, or: approve daily');
+  if (what === 'daily') {
     const open = platforms(cfg).filter((p) => !s.posts.some((x) => x.platform === p && x.status === 'published' && !x.external));
     if (open.length) throw new Error(`Not yet: the test post is not online on ${open.join(', ')}.`);
-    s.approvals.daily ??= new Date().toISOString();
-  } else throw new Error('Use: approve test, or: approve daily');
+  }
+  store.approve(what);
   addEvent(s, {level: 'info', text: `Approved: ${what}`});
   store.save(s);
   log(`Approved: ${what}. It starts with the next run (npm run auto -- run).`);

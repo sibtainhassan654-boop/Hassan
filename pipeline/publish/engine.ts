@@ -190,15 +190,18 @@ async function adoptByHand(remote: RemotePost[], s: State, d: Deps, say: Say) {
   const ours = new Set(s.posts.map((p) => p.bufferId).filter(Boolean));
   const known = d.known();
   for (const r of remote) {
-    if (ours.has(r.id) || (r.status !== 'published' && r.status !== 'scheduled')) continue;
+    // a failed post of this program is remembered too, so a fresh machine does not send it again by itself
+    if (ours.has(r.id) || !(r.status === 'published' || r.status === 'scheduled' || (r.status === 'failed' && r.viaBuffer))) continue;
     const platform = (Object.keys(s.channels) as Platform[]).find((p) => s.channels[p]?.id === r.channelId);
     if (!platform) continue;
     const best = known.filter((k) => k.platform === platform).map((k) => ({k, o: overlap(k.text, r.text)})).sort((a, b) => b.o - a.o)[0];
     const tags: string[] = r.text.toLowerCase().match(/#[\p{L}\p{N}_]+/gu) ?? [];
     const k = best && best.o >= 0.5 ? best.k : known.find((x) => x.platform === platform && x.townTag && tags.includes(x.townTag));
     if (!k) continue;
-    const at = r.sentAt ?? r.dueAt ?? d.now().toISOString();
+    // our own posts count for the planned time, not for the minute the platform took
+    const at = (r.viaBuffer ? r.dueAt : undefined) ?? r.sentAt ?? r.dueAt ?? d.now().toISOString();
     const mine = s.posts.find((p) => p.episode === k.episode && p.platform === platform && p.status !== 'cancelled');
+    if (mine && r.status === 'failed') continue;
     if (mine) {
       // our own post is online or being checked: a second one by hand changes nothing any more
       if (mine.status === 'published' || mine.status === 'submitting') continue;
@@ -211,10 +214,10 @@ async function adoptByHand(remote: RemotePost[], s: State, d: Deps, say: Say) {
       s.posts = s.posts.filter((p) => p !== mine);
     }
     s.posts.push({
-      key: `${k.episode}:${platform}`, episode: k.episode, platform, ...local(new Date(at), d.cfg.timezone), dueAt: at, attempts: 0, external: !r.viaApi,
-      status: r.status, publishedAt: r.status === 'published' ? at : undefined, title: k.title, text: r.text, bufferId: r.id, link: r.link, metrics: r.metrics,
+      key: `${k.episode}:${platform}`, episode: k.episode, platform, ...local(new Date(at), d.cfg.timezone), dueAt: at, attempts: 0, external: !r.viaBuffer,
+      status: r.status, publishedAt: r.status === 'published' ? r.sentAt ?? at : undefined, error: r.error, title: k.title, text: r.text, bufferId: r.id, link: r.link, metrics: r.metrics,
     });
-    await say('info', r.viaApi ? `${k.episode} on ${platform} was found in Buffer again.` : `${k.episode} on ${platform} was posted by hand. It is not posted again.`);
+    await say('info', r.viaBuffer ? `${k.episode} on ${platform} was found in Buffer again.` : `${k.episode} on ${platform} was posted by hand. It is not posted again.`);
   }
 }
 

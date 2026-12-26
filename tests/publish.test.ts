@@ -160,6 +160,22 @@ test('when the state file is lost, posts that are already in Buffer are found ag
   assert.equal(t.fake.creates.length, 3);
 });
 
+test('a fresh machine with no memory takes over from Buffer: nothing twice, failed posts stay failed', async () => {
+  const known = TOWNS.flatMap((e) => PLATFORMS.map((platform) => ({episode: e, platform, title: e, text: textOf(e, platform)})));
+  const t = setup({approve: 'daily', known});
+  await run(t.deps);
+  for (const r of t.fake.remote) r.viaBuffer = true;
+  Object.assign(t.fake.remote[0], {status: 'failed', error: 'x'});
+  Object.assign(t.fake.remote[1], {status: 'published', sentAt: new Date(Date.parse(t.fake.remote[1].dueAt!) + 9e4).toISOString()});
+  const before = t.state.posts.map((p) => `${p.key} ${p.date} ${p.time}`).sort();
+  t.state = {...emptyState(), approvals: {test: 'x', daily: 'x'}};
+  await run(t.deps);
+  assert.equal(t.fake.creates.length, 21);
+  assert.deepEqual(t.state.posts.map((p) => `${p.key} ${p.date} ${p.time}`).sort(), before);
+  assert.equal(active(t.state, 'failed'), 1);
+  assert.ok(t.state.posts.every((p) => !p.external));
+});
+
 test('temporary failures are tried again later with the same upload, then a person is told', async () => {
   const t = setup({approve: 'test', ready: ['aa']});
   t.deps.publisher.create = async () => { throw new PublishError('temporary', 'HTTP 503'); };

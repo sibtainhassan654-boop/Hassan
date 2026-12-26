@@ -8,17 +8,26 @@ export const emptyState = (): State => ({version: 1, approvals: {}, channels: {}
 
 export class Store {
   readonly dir: string;
+  /** Approvals are kept in the project, so a new computer or a fresh cloud machine knows them */
+  private readonly approvals: string;
   constructor(root = process.cwd()) {
+    this.approvals = join(root, 'social', 'approvals.json');
     this.dir = join(root, '.automation');
     mkdirSync(this.dir, {recursive: true});
   }
   private get file() {
     return join(this.dir, 'state.json');
   }
+  approve(what: 'test' | 'daily') {
+    const a = this.load().approvals;
+    a[what] ??= new Date().toISOString();
+    writeFileSync(this.approvals, JSON.stringify(a, null, 1) + '\n');
+  }
   load(): State {
-    if (!existsSync(this.file)) return emptyState();
+    const approvals = existsSync(this.approvals) ? (JSON.parse(readFileSync(this.approvals, 'utf8')) as State['approvals']) : {};
+    if (!existsSync(this.file)) return {...emptyState(), approvals};
     try {
-      return JSON.parse(readFileSync(this.file, 'utf8')) as State;
+      return {...(JSON.parse(readFileSync(this.file, 'utf8')) as State), approvals};
     } catch {
       // never start from an empty memory: that could publish everything twice
       throw new Error(`${this.file} cannot be read. Restore it from state.backup.json in the same folder.`);
