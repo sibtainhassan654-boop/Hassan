@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stationwalk queue</title>
+<style>
+@font-face{font-family:Display;src:url(/font/display) format("woff2");font-weight:400 900}
+@font-face{font-family:Body;src:url(/font/body) format("woff2");font-weight:100 900}
+:root{--ink:#070B14;--navy:#0B1322;--panel:#101A2C;--line:#24314A;--gold:#F4C15D;--text:#F5F1E8;--dim:#A9B2C6;--good:#7CC79A;--bad:#F08A7B;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font:15px/1.5 Body,system-ui,sans-serif}
+main,header{max-width:1240px;margin:auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-block:28px 20px}
+h1,h2{font-family:Display,Georgia,serif;font-weight:600;margin:0;text-wrap:balance}
+h1{font-size:30px}h2{font-size:21px;margin:44px 0 14px}
+.dim{color:var(--dim)}small{font-size:13px}
+button{font:600 15px Body,sans-serif;border:0;border-radius:6px;padding:10px 18px;background:var(--gold);color:var(--ink);cursor:pointer}
+button.quiet{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1px var(--line)}
+button:hover{filter:brightness(1.1)}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.acts{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#notice{background:var(--panel);border-radius:8px;padding:14px 18px}
+#notice p{margin:0}#notice p+p{margin-top:8px}
+.bad{color:var(--bad)}.good{color:var(--good)}.goldt{color:var(--gold)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-weight:500;color:var(--dim);text-align:left;font-size:13px}
+th,td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#week{min-width:940px;table-layout:fixed}#week th:first-child{width:96px}
+#week td{padding-right:10px}
+.slot{display:block;width:100%;text-align:left;background:none;color:inherit;padding:0;border-radius:4px;font:inherit;line-height:1.35}
+.slot b{display:block;font-weight:600;overflow-wrap:anywhere}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;display:flex;gap:16px;flex-wrap:wrap}
+summary b{min-width:210px}summary b+span{min-width:76px}
+.post{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:14px 0 6px}
+.post img{width:120px;border-radius:6px;display:block}
+.post pre{white-space:pre-wrap;font:inherit;margin:6px 0 0;max-width:72ch;overflow-wrap:anywhere}
+a{color:var(--gold)}
+@media(max-width:600px){main,header{padding-inline:16px}.post{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Stationwalk queue</h1><div id="mode" class="dim"></div></div>
+  <div class="acts"><button id="run" class="quiet">Check Buffer now</button><button id="pause"></button></div>
+</header>
+<main>
+  <div id="notice" role="status" hidden></div>
+  <h2>This week</h2><div class="scroll"><table id="week"></table></div>
+  <h2>Upcoming posts</h2><div id="upcoming"></div>
+  <h2>Published</h2><div class="scroll"><table id="history"></table></div>
+  <h2>Posting times</h2><div class="scroll"><table id="times"></table></div>
+  <h2>Accounts</h2><div class="scroll"><table id="accounts"></table></div>
+  <h2>Log</h2><div class="scroll"><table id="log"></table></div>
+</main>
+<script>
+const $=(i)=>document.getElementById(i),esc=(s)=>String(s??'').replace(/[&<>"']/g,(c)=>'&#'+c.charCodeAt(0)+';')
+const NAME={instagram:'Instagram',tiktok:'TikTok',youtube:'YouTube'}
+const STATUS={planned:['planned','dim'],submitting:['checking','goldt'],scheduled:['in Buffer','goldt'],published:['online','good'],failed:['failed','bad']}
+const day=(d)=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'UTC'})
+const when=(iso)=>new Date(iso).toLocaleString('en-GB',{timeZone:'Europe/Berlin',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})
+const st=(p)=>`<span class="${STATUS[p.status][1]}">${STATUS[p.status][0]}</span>`
+const safe=(u)=>/^https:\/\//.test(u||'')?esc(u):''
+const row=(c)=>`<tr>${c.map((x)=>`<td>${x}</td>`).join('')}</tr>`
+const head=(c)=>`<tr>${c.map((x)=>`<th scope="col">${x}</th>`).join('')}</tr>`
+let D,open=new Set()
+async function load(){
+  try{D=await(await fetch('/api/state')).json()}catch{$('mode').textContent='The dashboard program is not running.';return}
+  const live=D.posts.filter((p)=>p.status!=='cancelled')
+  $('mode').innerHTML=(D.running?'<span class="goldt">A run is active.</span> ':'')+(D.paused?'<span class="bad">Paused.</span> Nothing is published.':D.approvals.daily?'<span class="good">Daily publishing is on.</span>':D.approvals.test?'Test mode: one post per platform.':'Not approved yet: nothing is sent.')+` <span class="dim">${D.stock} finished videos not used yet.${D.lastRun?` Last check ${when(D.lastRun.at)}.`:''}</span>`
+  $('pause').textContent=D.paused?'Resume publishing':'Pause publishing'
+  const bad=live.filter((p)=>p.status==='failed').map((p)=>`<p><span class="bad">${esc(p.place)} on ${NAME[p.platform]} failed.</span> ${esc(p.error)}</p>`)
+  for(const[p,c]of Object.entries(D.channels))if(!c.connected||c.problem)bad.push(`<p><span class="bad">${NAME[p]} needs you.</span> ${esc(c.problem||'The connection expired.')} <a href="https://publish.buffer.com" target="_blank" rel="noopener">Open Buffer</a></p>`)
+  if(D.lastRun&&!D.lastRun.ok&&!bad.length)bad.push(`<p><span class="bad">The last check had a problem.</span> ${esc(D.lastRun.note)}. Details are in the log below.</p>`)
+  $('notice').hidden=!bad.length;$('notice').innerHTML=bad.join('')
+  $('week').innerHTML='<tr><th scope="col"></th>'+D.days.map((d)=>`<th scope="col">${day(d)}</th>`).join('')+'</tr>'+Object.keys(NAME).map((pl)=>`<tr><th scope="row">${NAME[pl]}</th>`+D.days.map((d)=>{const p=live.find((x)=>x.platform===pl&&x.date===d);return `<td>${p?`<button class="slot" data-k="${esc(p.key)}"><b>${esc(p.place)}</b>${p.time} <small>${st(p)}</small></button>`:'<span class="dim">free</span>'}</td>`}).join('')+'</tr>').join('')
+  const up=live.filter((p)=>p.status!=='published').sort((a,b)=>a.dueAt.localeCompare(b.dueAt))
+  $('upcoming').innerHTML=up.map((p)=>`<details id="p-${esc(p.key)}"${open.has(p.key)?' open':''} data-k="${esc(p.key)}"><summary><b>${esc(p.place)}</b><span>${NAME[p.platform]}</span><span class="dim">${day(p.date)}, ${p.time}</span>${st(p)}</summary><div class="post"><img loading="lazy" alt="Cover for ${esc(p.place)}" src="/cover/${esc(p.episode)}/${p.platform}"><div><b>${esc(p.title)}</b><pre>${esc(p.text)}</pre>${p.error?`<p class="bad">${esc(p.error)}</p>`:''}</div></div></details>`).join('')||'<p class="dim">Nothing is planned yet. Run: npm run auto -- run</p>'
+  const done=live.filter((p)=>p.status==='published').sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt)),n=(x)=>x===undefined?'<span class="dim">no data</span>':x.toLocaleString('en-GB')
+  $('history').innerHTML=done.length?head(['Episode','Platform','Online since','Views','Likes','Comments','Shares',''])+done.map((p)=>{const m=p.metrics||{};return row([esc(p.place),NAME[p.platform],when(p.publishedAt),n(m.views),n(m.likes),n(m.comments),n(m.shares),safe(p.link)?`<a href="${safe(p.link)}" target="_blank" rel="noopener">Open</a>`:''])}).join(''):'<tr><td class="dim">No post is online yet.</td></tr>'
+  $('times').innerHTML=head(['Platform','Time','Posts with results','Middle value of views'])+Object.entries(D.times).flatMap(([p,l])=>l.map((t)=>row([NAME[p],t.time,t.posts,t.posts?Math.round(t.medianViews).toLocaleString('en-GB'):'<span class="dim">no data</span>']))).join('')
+  $('accounts').innerHTML=Object.keys(NAME).map((p)=>{const c=D.channels[p];return row([NAME[p],c?esc(c.name):'<span class="dim">not found yet</span>',c?(c.connected&&!c.problem?'<span class="good">connected</span>':'<span class="bad">reconnect in Buffer</span>'):''])}).join('')
+  $('log').innerHTML=D.events.slice(-60).reverse().map((e)=>row([`<span class="dim">${when(e.at)}</span>`,`<span class="${e.level==='error'?'bad':e.level==='warn'?'goldt':''}">${esc(e.text)}</span>`])).join('')||'<tr><td class="dim">Empty.</td></tr>'
+}
+const post=async(u,b)=>{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json','X-Stationwalk':'1'},body:JSON.stringify(b||{})});if(!r.ok)alert(await r.text());await load()}
+$('pause').onclick=()=>{if(D.paused||confirm('Pause publishing? Posts waiting in Buffer are taken back. After resuming they get new times.'))post('/api/pause',{paused:!D.paused})}
+$('run').onclick=()=>post('/api/run')
+$('week').onclick=(e)=>{const k=e.target.closest('[data-k]')?.dataset.k,el=k&&document.getElementById('p-'+k);if(el){el.open=true;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}}
+$('upcoming').addEventListener('toggle',(e)=>{const k=e.target.dataset.k;e.target.open?open.add(k):open.delete(k)},true)
+load();setInterval(load,20000)
+</script>
+</body>
+</html>

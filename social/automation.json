@@ -1,0 +1,14 @@
+{
+ "timezone": "Europe/Berlin",
+ "queueDays": 7,
+ "minLeadMinutes": 20,
+ "lowStockDays": 7,
+ "platforms": {
+  "instagram": {"enabled": true, "times": ["18:00", "12:00", "09:00"]},
+  "tiktok": {"enabled": true, "times": ["19:00", "18:00", "21:00"]},
+  "youtube": {"enabled": true, "times": ["16:00", "18:00", "19:00"]}
+ },
+ "learning": {"minSamplesPerTime": 4, "metricAgeHours": 72, "exploreEvery": 5},
+ "producer": {"enabled": false, "writer": "manual", "targetStockDays": 10},
+ "dashboardPort": 4848
+}

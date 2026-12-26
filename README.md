@@ -41,6 +41,8 @@ npm run studio                                                    # open Remotio
 | `--voice <name>` | voice for this run only: `qwen-ryan`, `chatterbox`, a cloned voice, or a Kokoro voice (`bm_daniel`, `bm_george`, …). Default: `voices/active.json` |
 | `--concurrency` | browser tabs used for rendering (default 2) |
 
+Automatic daily publishing to Instagram, TikTok and YouTube: [social/AUTOMATION.md](social/AUTOMATION.md) (`npm run auto -- help`).
+
 ## What gets generated
 
 `output/<episode>/`

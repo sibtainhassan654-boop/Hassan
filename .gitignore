@@ -14,3 +14,9 @@ voices/*/
 # render copies of own clips, rebuilt from own/
 public/episodes/*/clips/
 public/episodes/*/photos.new/
+
+# publishing automation: state, log, upload stamps
+.automation/
+social-output/*/*/*.mp4.src
+.env.*
+!.env.example

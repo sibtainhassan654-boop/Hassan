@@ -1,6 +1,6 @@
 // Turns one finished episode into three platform packages:
 //   social-output/<episode>/{instagram,tiktok,youtube}/ + shared files.
-// Nothing here talks to a platform. Posting stays a manual step.
+// Nothing here talks to a platform. Publishing is pipeline/publish.
 import {execFileSync} from 'node:child_process';
 import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';

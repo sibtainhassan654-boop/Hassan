@@ -8,6 +8,7 @@
     "generate": "tsx pipeline/cli.ts",
     "voice": "tsx pipeline/voice.ts",
     "social": "tsx pipeline/social/cli.ts",
+    "auto": "tsx pipeline/publish/cli.ts",
     "fish-samples": "tsx tools/fish-audio/make_samples.ts",
     "studio": "remotion studio src/index.ts",
     "typecheck": "tsc --noEmit",

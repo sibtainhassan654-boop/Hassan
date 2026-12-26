@@ -1,7 +1,7 @@
 # Social packages
 
 One finished episode becomes three posts: Instagram Reels, TikTok and YouTube Shorts.
-Nothing here publishes anything. Posting is a manual step.
+`npm run social` publishes nothing. Automatic publishing through Buffer is a separate program: see [AUTOMATION.md](AUTOMATION.md).
 
 ```bash
 npm run generate -- --city "Görlitz" --hidden-gems --voiceover   # renders, then builds the packages
@@ -12,7 +12,7 @@ npm run social -- --all --no-video                               # texts and cov
 | File | Purpose |
 |---|---|
 | `brand.json` | Name shown on covers and openers. Change it here only. |
-| `calendar.json` | 90-day calendar (German time). Decides the date and time in each package. `"published": true` = already online: never rendered or packaged again. |
+| `calendar.json` | 90-day calendar (German time). Decides the order of the episodes, also for automatic publishing. Its dates and times only matter when you post by hand. `"published": true` = already online: never rendered or packaged again. |
 | `copy/<episode>.json` | Hooks, titles, texts and questions of one episode |
 | `../social-output/<episode>/` | Result: `instagram/`, `tiktok/`, `youtube/`, `CHECKLIST.md`, `ATTRIBUTION.md` |
 

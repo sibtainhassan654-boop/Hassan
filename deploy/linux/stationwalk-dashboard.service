@@ -1,0 +1,13 @@
+[Unit]
+Description=Stationwalk dashboard (this server only, open it through an SSH tunnel)
+
+[Service]
+User=stationwalk
+WorkingDirectory=/opt/stationwalk
+ExecStart=/usr/bin/env node node_modules/tsx/dist/cli.mjs pipeline/publish/cli.ts dashboard
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
