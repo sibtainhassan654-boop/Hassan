@@ -17,7 +17,7 @@ import {PublishError, type NewPost, type Post, type RemotePost, type State} from
 import {overlap} from '../pipeline/social/checks';
 import {PLATFORMS, type Platform} from '../pipeline/social/types';
 
-const cfg = loadConfig();
+const cfg = {...loadConfig(), queueDays: 7};
 const TOWNS = ['aa', 'bb', 'cc', 'dd', 'ee', 'ff', 'gg', 'hh', 'ii', 'jj'];
 const LETTERS = 'abcdefghij';
 const textOf = (e: string, p: string) => Array.from({length: 12}, (_, i) => `${e}${p}${LETTERS[i % 10]}${i}`).join(' ');
@@ -160,6 +160,21 @@ test('when the state file is lost, posts that are already in Buffer are found ag
   assert.equal(t.fake.creates.length, 3);
 });
 
+test('ten posts are waiting on every platform, never more than the free plan of Buffer holds', () => {
+  const towns = Array.from({length: 14}, (_, i) => `town${i}`);
+  const ten = {...cfg, queueDays: 10};
+  const s = emptyState();
+  const waiting = () => PLATFORMS.map((p) => s.posts.filter((x) => x.platform === p && x.status === 'planned').length);
+  plan(s, towns, ten, new Date('2027-01-04T04:33:00Z'));
+  assert.deepEqual(waiting(), [10, 10, 10]);
+  plan(s, towns, ten, new Date('2027-01-04T04:40:00Z'));
+  assert.deepEqual(waiting(), [10, 10, 10]);
+  for (const p of s.posts) if (p.date === '2027-01-04') p.status = 'published';
+  plan(s, towns, ten, new Date('2027-01-04T21:30:00Z'));
+  assert.deepEqual(waiting(), [10, 10, 10]);
+  assert.equal(new Set(s.posts.map((p) => `${p.platform} ${p.date}`)).size, 33);
+});
+
 test('a fresh machine with no memory takes over from Buffer: nothing twice, failed posts stay failed', async () => {
   const known = TOWNS.flatMap((e) => PLATFORMS.map((platform) => ({episode: e, platform, title: e, text: textOf(e, platform)})));
   const t = setup({approve: 'daily', known});
@@ -170,8 +185,11 @@ test('a fresh machine with no memory takes over from Buffer: nothing twice, fail
   const before = t.state.posts.map((p) => `${p.key} ${p.date} ${p.time}`).sort();
   t.state = {...emptyState(), approvals: {test: 'x', daily: 'x'}};
   await run(t.deps);
-  assert.equal(t.fake.creates.length, 21);
-  assert.deepEqual(t.state.posts.map((p) => `${p.key} ${p.date} ${p.time}`).sort(), before);
+  // today is done on two platforms, so each of them gets one new day at the end
+  assert.equal(t.fake.creates.length, 23);
+  const after = t.state.posts.map((p) => `${p.key} ${p.date} ${p.time}`);
+  assert.deepEqual(before.filter((x) => !after.includes(x)), []);
+  assert.equal(new Set(t.state.posts.map((p) => p.key)).size, 23);
   assert.equal(active(t.state, 'failed'), 1);
   assert.ok(t.state.posts.every((p) => !p.external));
 });

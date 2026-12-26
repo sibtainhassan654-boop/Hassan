@@ -1,6 +1,6 @@
 {
  "timezone": "Europe/Berlin",
- "queueDays": 7,
+ "queueDays": 10,
  "minLeadMinutes": 20,
  "lowStockDays": 7,
  "platforms": {

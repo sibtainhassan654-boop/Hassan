@@ -92,14 +92,14 @@ export async function run(d: Deps): Promise<State> {
     return finish(true, 'Paused');
   }
 
-  // 4. fill the week
+  // 4. fill the queue
   const ready = d.ready();
   const {added, missing} = plan(s, ready, d.cfg, d.now());
   if (added.length) await say('info', `${added.length} posts planned.`);
   if (missing.length) await say('warn', `No finished video left for ${missing[0].platform} from ${missing[0].date}. New episodes are needed.`, 'stock-empty');
   else {
     const left = Math.min(...platforms(d.cfg).map((p) => ready.filter((e) => !s.posts.some((x) => x.episode === e && x.platform === p && x.status !== 'cancelled')).length));
-    if (left < d.cfg.lowStockDays) await say('warn', `Videos for ${left} more days after this week. New episodes are needed soon.`, 'stock-low');
+    if (left < d.cfg.lowStockDays) await say('warn', `Videos for ${left} more days after the days already planned. New episodes are needed soon.`, 'stock-low');
   }
   d.store.save(s);
 

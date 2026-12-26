@@ -1,7 +1,7 @@
 # Automatic publishing
 
 One new episode a day on Instagram, TikTok and YouTube, through [Buffer](https://buffer.com).
-The program keeps the next seven days in the Buffer queue. Buffer publishes by itself, no phone reminder.
+The program keeps the next ten days in the Buffer queue. Buffer publishes by itself, no phone reminder.
 
 ## Where it runs
 
@@ -43,7 +43,7 @@ Without step 6 nothing is ever sent. Without step 7 it stops after the test post
 
 1. Checks the three accounts and reads from Buffer what was published, what failed, and the results.
 2. Recognises episodes you posted by hand, and never posts them again.
-3. Fills every free day of the coming week, in the order of `calendar.json`, separately for each platform.
+3. Fills every free day of the next ten days, in the order of `calendar.json`, separately for each platform.
 4. For each new post: content checks, platform video, technical check (format, size, length, sound, damage), upload, schedule.
 5. Tells you about problems: a Windows message, the dashboard, `.automation/automation.log`, and your phone when `NOTIFY_WEBHOOK_URL` is set.
 

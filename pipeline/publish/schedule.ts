@@ -34,7 +34,7 @@ export function pickTime(posts: Post[], platform: Platform, cfg: Config): string
   return rest.length && (mine.length + 1) % cfg.learning.exploreEvery === 0 ? rarest(rest) : best;
 }
 
-/** Fills every free day of the coming week. `ready` is in publishing order. Changes `state.posts`. */
+/** Fills every free day, so that `queueDays` posts are waiting on each platform. `ready` is in publishing order. Changes `state.posts`. */
 export function plan(state: State, ready: string[], cfg: Config, now: Date): {added: Post[]; missing: {platform: Platform; date: string}[]} {
   const soonest = now.getTime() + cfg.minLeadMinutes * 6e4;
   // a planned post whose time went by while the computer was off was never sent: give the episode a new day
@@ -44,7 +44,12 @@ export function plan(state: State, ready: string[], cfg: Config, now: Date): {ad
   const today = local(now, cfg.timezone).date;
   for (const platform of PLATFORMS) {
     if (!cfg.platforms[platform].enabled) continue;
-    for (let i = 0; i < cfg.queueDays; i++) {
+    // once today's post is out (or it is too late for one), the queue starts tomorrow
+    const waiting = state.posts.some((p) => p.platform === platform && p.date === today && ['planned', 'submitting', 'scheduled'].includes(p.status));
+    const taken = state.posts.some((p) => p.platform === platform && p.date === today && used(p));
+    const late = cfg.platforms[platform].times.every((t) => toUtc(today, t, cfg.timezone).getTime() < soonest);
+    const first = !waiting && (taken || late) ? 1 : 0;
+    for (let i = first; i < first + cfg.queueDays; i++) {
       const date = addDays(today, i);
       if (state.posts.some((p) => p.platform === platform && p.date === date && used(p))) continue;
       const time = pickTime(state.posts, platform, cfg);
