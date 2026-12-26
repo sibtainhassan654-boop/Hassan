@@ -7,6 +7,7 @@ import type {Db, Draft, Visual} from './db.ts';
 import {addDrafts} from './plan.ts';
 import {similarity} from './text.ts';
 import {addDays, berlinDate, berlinTime} from './time.ts';
+import {makeVisual} from './visuals.ts';
 import {askClaude, cleanVisuals, factCheck, jsonFrom, promptFile, verdictOf, type Verdict} from './writer.ts';
 import {LINK, lookupPost} from './xapi.ts';
 
@@ -132,6 +133,8 @@ export async function draftNews(db: Db, s: Settings, id: number, ask: typeof ask
   try {
     const item = JSON.stringify({title: n.title, summary: n.summary, country: n.country, category: n.category, claim: n.claim, verification: n.verification, context: n.commentary, suggestedFormat: n.format, sources: n.sources, media: n.media.map(({url, kind, id: mediaId, title, owner, at, note}) => ({url, kind, id: mediaId, title, owner, at, note}))}, null, 1);
     let draft!: Draft, v: Verdict | undefined;
+    // a graphic whose words do not fit is found out now, not when the owner wants to publish
+    const draw = async (list: Visual[]): Promise<Visual[]> => { const out: Visual[] = []; for (const [i, x] of list.entries()) out.push(x.kind === 'graphic' ? await makeVisual({db, s, handle: db.get('channelName') ?? s.handle, paid: false}, {id: `n${id}`, topic: draft.topic}, x, i) : x); return out; };
     // one correction is allowed: the writer hears what the fact check found, then everything is checked again from the start
     for (let round = 0; round < 2; round++) {
       const correction = round ? `\n\nYour first version was stopped by the fact check:\n${JSON.stringify({texts: draft.texts, visuals: draft.visuals})}\nReason: ${v?.reason}\nCorrect exactly that, or leave the doubtful part out. Fewer details are better than a wrong one.` : '';
@@ -144,6 +147,11 @@ export async function draftNews(db: Db, s: Settings, id: number, ask: typeof ask
       const texts = (a.texts ?? []).slice(0, 1).map((t) => t.replace(/https?:\/\/\S+/g, (u) => (n.media.some((m) => m.url === u.replace(/[).,]+$/, '')) ? u : '')).trim());
       draft = {topic: TOPIC[n.category] ?? 'news', format: visuals.length ? 'image' : a.format === 'image' ? 'short' : a.format, texts, hook: a.hook, visuals, sources: [...(a.sources ?? []), ...n.sources.map((x) => ({url: x.url, claim: x.title ?? n.title}))].filter((x, i, l) => l.findIndex((y) => y.url === x.url) === i).slice(0, 8),
         validUntil: addDays(berlinDate(now), ['film', 'technology', 'viral'].includes(n.category) ? 2 : 1), newsId: id, quoteId, ownerOk: false, personal: false};
+      try { draft.visuals = await draw(draft.visuals ?? []); } catch (e) {
+        v = {index: 0, verdict: 'unclear', reason: `The graphic cannot be used: ${(e as Error).message}. Use fewer or shorter words in it.`};
+        if (!round) continue;
+        draft.visuals = []; draft.format = 'short'; // the text alone is enough
+      }
       v = (await factCheck(s, [draft], ask)).find((x) => x.index === 0);
       if (verdictOf(v) !== 'unverified') break;
     }

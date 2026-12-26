@@ -1,6 +1,8 @@
 import {ctx, drafts, fake} from './helpers.ts';
 import assert from 'node:assert/strict';
-import test from 'node:test';
+import test, {after} from 'node:test';
+const {closeBrowser} = await import('../src/render.ts');
+after(closeBrowser);
 const {actions, weakest} = await import('../src/actions.ts');
 const {postInput} = await import('../src/buffer.ts');
 const {run} = await import('../src/engine.ts');
@@ -64,6 +66,13 @@ test('one correction after a failed check, then it stops', async () => {
   const asked: string[] = []; let k = 0;
   const r = await draftNews(c.db, c.s, news(c.db)[0].id, async (_s, p) => { asked.push(p); return [post(), '[{"index":0,"verdict":"wrong","reason":"it was four rounds"}]', post({texts: ['The budget passed after four rounds. Money for schools changes first. (DW)']}), '[{"index":0,"verdict":"confirmed"}]'][k++]; });
   assert.match(asked[2], /it was four rounds/); assert.equal(c.db.getPost(r.postId!)!.verified, 'confirmed'); assert.match(c.db.getPost(r.postId!)!.texts[0], /four rounds/);
+});
+test('a graphic that does not fit is shortened once, then left out', async () => {
+  const {c} = ctx(fake().api); await monitor(c.db, c.s, () => {}, {ask: async () => answer(), http, list: [F]});
+  const bad = post({format: 'image', visuals: [{kind: 'graphic', template: 'timeline', aspect: '16:9', alt: 'x', data: {title: 'T', events: Array.from({length: 7}, () => ({when: 'a very long date with many words', text: 'far too many words for one line of this small picture '.repeat(6)}))}}]});
+  const asked: string[] = [];
+  const r = await draftNews(c.db, c.s, news(c.db)[0].id, async (_s, p) => { asked.push(p); return asked.length <= 2 ? bad : '[{"index":0,"verdict":"confirmed"}]'; });
+  assert.match(asked[1], /fewer or shorter words/); const p = c.db.getPost(r.postId!)!; assert.equal(p.visuals.length, 0); assert.equal(p.format, 'short'); assert.equal(p.verified, 'confirmed');
 });
 test('no AI pictures for conflicts', async () => {
   const {c} = ctx(fake().api);
