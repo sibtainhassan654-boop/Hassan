@@ -1,0 +1,39 @@
+{
+ "episode": "dortmund",
+ "platform": "tiktok",
+ "video": "dortmund-tiktok.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "More than the yellow wall.",
+ "cta": "Worth a stop or not?",
+ "pinned": "Matchday or quiet Tuesday: when would you go?",
+ "keywords": [
+  "Dortmund walking route",
+  "one day in Dortmund",
+  "things to do in Dortmund",
+  "Dortmund old town",
+  "Dortmund day trip"
+ ],
+ "slot": {
+  "date": "2027-03-01",
+  "time": "13:00"
+ },
+ "title": "Dortmund without a match ticket: is it worth it?",
+ "hashtags": [
+  "#dortmund",
+  "#germanytravel",
+  "#football",
+  "#daytrip"
+ ],
+ "caption": "Dortmund without a match ticket: is it worth it? Yes, there is a football museum. There is also a famous medieval altar.\nWorth a stop or not?\n2.6 km, 6 stops, from the station.\nPhotos: Lucas Kaufmann, H.Helmlechner (CC BY-SA 4.0); Mbdortmund (CC BY-SA 3.0); Mathias Bigge (CC BY-SA 2.5); Lucas Kaufmann (CC BY-SA 2.0 de), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n#dortmund #germanytravel #football #daytrip",
+ "description": "Search phrases to say, show or type: Dortmund walking route | one day in Dortmund | things to do in Dortmund | Dortmund old town",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI-generated content\" in the posting screen. TikTok asks for it on realistic AI audio."
+ },
+ "madeForKids": false
+}

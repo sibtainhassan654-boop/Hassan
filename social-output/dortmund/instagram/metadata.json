@@ -1,0 +1,43 @@
+{
+ "episode": "dortmund",
+ "platform": "instagram",
+ "video": "dortmund-instagram.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "That U is nine metres high.",
+ "cta": "Send this to a football fan who has never seen the city.",
+ "pinned": "Dortmund for the football or for the city?",
+ "keywords": [
+  "Dortmund walking route",
+  "one day in Dortmund",
+  "things to do in Dortmund",
+  "Dortmund old town",
+  "Dortmund day trip"
+ ],
+ "slot": {
+  "date": "2027-02-25",
+  "time": "09:00"
+ },
+ "title": "Dortmund put a nine-metre golden U on an old brewery.",
+ "hashtags": [
+  "#dortmund",
+  "#visitdortmund",
+  "#ruhrarea",
+  "#football",
+  "#germanytravel"
+ ],
+ "caption": "Dortmund put a nine-metre golden U on an old brewery.\n\nIt is stop 2. The rest of the walk is churches, squares and football.\n\nStops: German Football Museum, Dortmunder U, St. Reinold's Church, St. Mary's Church, Old Market, Old City Hall.\n\nSend this to a football fan who has never seen the city.\n\nPhotos: Lucas Kaufmann, H.Helmlechner (CC BY-SA 4.0); Mbdortmund (CC BY-SA 3.0); Mathias Bigge (CC BY-SA 2.5); Lucas Kaufmann (CC BY-SA 2.0 de), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#dortmund #visitdortmund #ruhrarea #football #germanytravel",
+ "description": "Reel. Alt text: walking route through Dortmund on a dark map, starting at the railway station, with real photos of German Football Museum, Dortmunder U, St. Reinold's Church and 3 more stops.",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77,
+ "aiDisclosure": {
+  "required": true,
+  "how": "Turn on \"AI info\" before posting. Meta names reels with a realistic AI voice-over as content that needs it; unlabelled posts lose recommendations.",
+  "apiField": {
+   "is_ai_generated": true
+  }
+ },
+ "madeForKids": false
+}

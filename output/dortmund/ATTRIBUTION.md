@@ -9,6 +9,9 @@ Generated 2026-12-25T04:04:03.536Z. Mode: classic, length: one-day, language: en
 - Walking routes: [openrouteservice](https://openrouteservice.org) © HeiGIT gGmbH, routing data © OpenStreetMap contributors.
 - Geocoding: [Nominatim](https://nominatim.openstreetmap.org) · POI queries: Overpass API.
 
+## Narration
+- Synthetic (AI text-to-speech) voice Qwen3-TTS (ryan) generated offline with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (Apache-2.0).
+
 ## Photographs (Wikimedia Commons)
 
 | Stop | File | Author | Licence | Source |
@@ -35,7 +38,7 @@ Photos are used unmodified except for scaling/cropping and an animated zoom ("Ke
 - Wikidata: https://www.wikidata.org/wiki/Q762922
 
 ### 3. St. Reinold's Church
-- Fact: “The oldest surviving church in the historic centre and a landmark of Dortmund.” — [Wikipedia (de): St. Reinoldi (Dortmund)](https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)) (retrieved 2026-12-24)
+- Fact: “A landmark in the middle of Dortmund. When its tower was finished in 1454, it was known as the Wonder of Westphalia.” — [Wikipedia (de): St. Reinoldi (Dortmund)](https://de.wikipedia.org/wiki/St._Reinoldi_(Dortmund)) (retrieved 2026-12-24)
 - Entry: unknown
 - Wikidata: https://www.wikidata.org/wiki/Q471310
 

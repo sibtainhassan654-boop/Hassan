@@ -1,0 +1,42 @@
+{
+ "episode": "dortmund",
+ "platform": "youtube",
+ "video": "dortmund-youtube.mp4",
+ "covers": [
+  "cover-a.jpg",
+  "cover-b.jpg"
+ ],
+ "hook": "Dortmund in one day, even without a match.",
+ "cta": "Subscribe for more of the Ruhr.",
+ "pinned": "In 1454 the tower of St. Reinold’s was called the Wonder of Westphalia. Did you expect old churches here?",
+ "keywords": [
+  "Dortmund walking route",
+  "one day in Dortmund",
+  "things to do in Dortmund",
+  "Dortmund old town",
+  "Dortmund day trip"
+ ],
+ "slot": {
+  "date": "2027-02-27",
+  "time": "19:00"
+ },
+ "title": "Dortmund, Germany Without a Match Ticket",
+ "titleB": "Dortmund Walking Route Without a Match Ticket",
+ "hashtags": [
+  "#dortmund",
+  "#germany",
+  "#travel"
+ ],
+ "caption": "Dortmund, Germany Without a Match Ticket",
+ "description": "A one-day walk through Dortmund: the German Football Museum, the Dortmunder U, St. Reinold’s Church, St. Mary’s Church, the Old Market and the Old City Hall.\n\nStops: German Football Museum, Dortmunder U, St. Reinold's Church, St. Mary's Church, Old Market, Old City Hall.\n6 stops · 2.6 km on foot · 31 min walking\n\nSubscribe for more of the Ruhr.\n\nPhotos: Lucas Kaufmann, H.Helmlechner (CC BY-SA 4.0); Mbdortmund (CC BY-SA 3.0); Mathias Bigge (CC BY-SA 2.5); Lucas Kaufmann (CC BY-SA 2.0 de), Wikimedia Commons. Map © OpenStreetMap contributors. AI voice.\n\n#dortmund #germany #travel",
+ "timezone": "Europe/Berlin",
+ "durationSeconds": 77,
+ "aiDisclosure": {
+  "required": false,
+  "how": "YouTube's list does not mention a narrator voice that copies nobody. The description says it is an AI voice. Read the \"AI use\" question at upload and answer for the finished video.",
+  "apiField": {
+   "status.containsSyntheticMedia": "your decision"
+  }
+ },
+ "madeForKids": false
+}

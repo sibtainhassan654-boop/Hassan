@@ -1022,7 +1022,104 @@
    "photos": "Photos: Wikimedia Commons"
   },
   "targetSeconds": 63,
-  "generatedAt": "2026-12-25T04:04:03.536Z"
+  "generatedAt": "2026-12-25T04:04:03.536Z",
+  "speech": {
+   "hook": 4.907604,
+   "start": 2.716792,
+   "overview": 4.102188,
+   "stats": 6.429708,
+   "cta": 4.265479,
+   "heads": [
+    4.897604,
+    3.400146,
+    5.649833,
+    3.374938,
+    3.323792,
+    4.575521
+   ],
+   "facts": [
+    2.915146,
+    3.858354,
+    4.300667,
+    2.548208,
+    2.748208,
+    3.895208
+   ]
+  },
+  "narration": {
+   "file": "episodes/dortmund/narration.wav",
+   "engine": "Qwen3-TTS (ryan)",
+   "segments": [
+    {
+     "startFrame": 15,
+     "text": "The golden U on this old brewery in Dortmund, Germany, is nine metres high."
+    },
+    {
+     "startFrame": 173,
+     "text": "We start at Dortmund's main railway station."
+    },
+    {
+     "startFrame": 272,
+     "text": "Stop 1: German Football Museum, 3 minutes on foot."
+    },
+    {
+     "startFrame": 428,
+     "text": "This is Germany's national football museum."
+    },
+    {
+     "startFrame": 533,
+     "text": "Stop 2: Dortmunder U, 7 minutes on foot."
+    },
+    {
+     "startFrame": 644,
+     "text": "It was built in the 1920s for the Union brewery."
+    },
+    {
+     "startFrame": 777,
+     "text": "Stop 3: St. Reinold's Church, 13 minutes on foot."
+    },
+    {
+     "startFrame": 955,
+     "text": "In 1454, its tower was called the Wonder of Westphalia."
+    },
+    {
+     "startFrame": 1102,
+     "text": "Stop 4: St. Mary's Church, 3 minutes on foot."
+    },
+    {
+     "startFrame": 1212,
+     "text": "Inside is a famous medieval altar."
+    },
+    {
+     "startFrame": 1313,
+     "text": "Stop 5: Old Market, 2 minutes on foot."
+    },
+    {
+     "startFrame": 1422,
+     "text": "This is one of the oldest squares in the city."
+    },
+    {
+     "startFrame": 1523,
+     "text": "Stop 6: Old City Hall, 4 minutes on foot."
+    },
+    {
+     "startFrame": 1669,
+     "text": "Look up: the city's eagle sits on top of the gable."
+    },
+    {
+     "startFrame": 1806,
+     "text": "Football, beer and very old churches on one map."
+    },
+    {
+     "startFrame": 1949,
+     "text": "6 stops, 2.6 km on foot, 3 h 41 min in total."
+    },
+    {
+     "startFrame": 2162,
+     "text": "If your city had one giant golden letter, which would it be?"
+    }
+   ]
+  }
  },
  "research": {
   "place": {
