@@ -1,0 +1,13 @@
+[Unit]
+Description=x-brand dashboard, reachable only from this machine
+
+[Service]
+User=xbrand
+WorkingDirectory=/opt/x-brand
+ExecStart=/usr/bin/env node --disable-warning=ExperimentalWarning src/cli.ts dashboard --no-open
+Environment=PATH=/usr/local/bin:/usr/bin:/bin:/home/xbrand/.local/bin
+Restart=on-failure
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

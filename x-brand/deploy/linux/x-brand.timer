@@ -1,0 +1,9 @@
+[Unit]
+Description=x-brand runs
+
+[Timer]
+OnCalendar=*-*-* 06,10,14,18,22:10:00 Europe/Berlin
+Persistent=true
+
+[Install]
+WantedBy=timers.target

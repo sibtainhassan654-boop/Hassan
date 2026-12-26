@@ -1,0 +1,96 @@
+import {spawn} from 'node:child_process';
+import {readFileSync, writeFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {actions} from './actions.ts';
+import {bufferFromEnv, BufferError, type BufferApi} from './buffer.ts';
+import {loadEnv, loadSettings, redact} from './config.ts';
+import {serve, snapshot} from './dashboard.ts';
+import {Db, type Draft} from './db.ts';
+import {connect, mode, run, withLock, type Ctx} from './engine.ts';
+import {engageRun} from './engage.ts';
+import {notifier} from './notify.ts';
+import {addDrafts, fillCalendar, missing} from './plan.ts';
+import {makeReports} from './report.ts';
+import {berlinDate, berlinTime} from './time.ts';
+import {writeMore} from './writer.ts';
+
+const HELP = `npm run xb -- <command>
+
+  status              short overview
+  channels            what is connected in Buffer (sends nothing)
+  run --dry-run       shows what would be sent, sends nothing
+  run                 full daily run        run --light   without writing new posts
+  approve             allows publishing on the connected X account
+  pause | resume      stop and restart sending to Buffer
+  stop                emergency stop: also takes waiting posts back from Buffer
+  dashboard           control page at http://localhost:4850
+  add <file.json>     adds posts from a file        write   lets Claude write what is missing
+  report              makes the weekly and monthly reports that are due
+  snapshot <file>     saves the dashboard as one read-only file
+  export <file> | import <file>   moves everything to another computer
+  notify-test         sends you a test message`;
+
+loadEnv();
+const [cmd, ...rest] = process.argv.slice(2);
+const flag = (f: string) => rest.includes(f);
+const db = new Db();
+const s = loadSettings();
+const say = (l: string) => { const t = redact(l); console.log(t); if (cmd === 'run' && !flag('--dry-run')) db.log('info', t); };
+// the key is only asked for when Buffer is really needed
+let real: BufferApi | undefined;
+const buffer = new Proxy({} as BufferApi, {get: (_, k) => (...a: unknown[]) => ((real ??= bufferFromEnv()) as any)[k](...a)});
+const c: Ctx = {db, s, buffer, notify: notifier(db), say};
+const file = () => { const f = rest.find((x) => !x.startsWith('--')); if (!f) throw new Error('Which file? Write its name behind the command.'); return resolve(process.env.INIT_CWD ?? '.', f); };
+
+async function main() {
+  switch (cmd) {
+    case 'status': {
+      const n = (w: string) => db.posts(w).length;
+      say(`Mode: ${{on: 'running', paused: 'paused', stopped: 'EMERGENCY STOP', waiting: 'waiting for your approval'}[mode(db)]}   Last run: ${db.get('lastRun') ?? 'never'}`);
+      say(`In Buffer: ${n("status = 'scheduled'")}   Planned: ${n("status = 'planned'")}   For review: ${n("status = 'review'")}   Published: ${n("status = 'published'")}   Failed: ${n("status = 'failed'")}   Missing for ${s.queueDays} days: ${missing(db, s)}`);
+      for (const p of db.posts("status IN ('planned','scheduled') AND dueAt IS NOT NULL").slice(0, 12)) say(`  ${berlinDate(new Date(p.dueAt!))} ${berlinTime(new Date(p.dueAt!))}  ${p.status === 'scheduled' ? 'Buffer ' : 'planned'}  [${p.format}] ${p.texts[0].replace(/\s+/g, ' ').slice(0, 80)}`);
+      return;
+    }
+    case 'channels': {
+      const {account, channel} = await connect({...c, notify: async () => {}});
+      say(`Buffer plan: ${account.channelCount} of ${account.channelLimit} channels used, ${account.scheduledLimit} waiting posts and ${account.threadLimit} waiting thread(s) per channel`);
+      say(`X: ${account.x.length ? account.x.map((x) => `@${x.name} (${x.problem ?? 'connected'})`).join(', ') : 'NOT CONNECTED'}${channel ? `   used by x-brand: @${channel.name}` : ''}`);
+      say(`Never touched by x-brand: ${account.others.join(', ') || 'none'}`);
+      return;
+    }
+    case 'run': {
+      const [dry, light] = [flag('--dry-run'), flag('--light')];
+      const done = await withLock(async () => { await run(c, {dry, light}, {write: () => writeMore(db, s, say), engage: (ch) => engageRun(c, ch, light), report: async () => { for (const r of makeReports(db, s)) await c.notify(r, 'It is in the dashboard under Results.'); }}); return true; });
+      if (!done) say('Another run is still working. Nothing done.');
+      return;
+    }
+    case 'approve': case 'pause': case 'resume': case 'stop': return say(await actions[cmd](c, {}));
+    case 'write': { await writeMore(db, s, say); say(`${fillCalendar(db, s)} posts got a time`); return; }
+    case 'add': {
+      const r = addDrafts(db, s, JSON.parse(readFileSync(file(), 'utf8')) as Draft[]);
+      say(`${r.added} good, ${r.review} for review, ${r.refused.length} refused`); r.refused.forEach((x) => say(`  ${x}`));
+      for (const p of db.posts("status = 'review'")) say(`  review ${p.id}: ${p.problems.join(', ')} | ${p.texts[0].slice(0, 60)}`);
+      say(`${fillCalendar(db, s)} posts got a time`);
+      return;
+    }
+    case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }
+    case 'snapshot': { writeFileSync(file(), snapshot(c)); say('saved'); return; }
+    case 'export': { db.export(file()); say('Saved. This file is private, do not put it on GitHub.'); return; }
+    case 'import': { db.import(file()); say(`${db.posts().length} posts taken over`); return; }
+    case 'notify-test': { await c.notify('x-brand test', 'Messages work.'); say('sent'); return; }
+    case 'dashboard': {
+      const server = serve(c, s.dashboardPort);
+      await new Promise<void>((ok, bad) => { server.on('listening', ok); server.on('error', (e: NodeJS.ErrnoException) => bad(e.code === 'EADDRINUSE' ? new Error('The dashboard is already open.') : e)); });
+      const url = `http://localhost:${s.dashboardPort}`;
+      console.log(`Dashboard: ${url}   (Ctrl+C closes it)`);
+      if (process.platform === 'win32' && !flag('--no-open')) spawn('cmd', ['/c', 'start', '', url], {stdio: 'ignore'});
+      return new Promise<void>(() => {});
+    }
+    default: console.log(HELP); if (cmd) process.exitCode = 1;
+  }
+}
+main().catch((e) => {
+  console.error(redact((e as Error).message));
+  db.log('error', `${cmd}: ${(e as Error).message}`);
+  process.exitCode = e instanceof BufferError && e.kind === 'auth' ? 2 : 1;
+}).finally(() => { if (cmd !== 'dashboard') db.close(); });

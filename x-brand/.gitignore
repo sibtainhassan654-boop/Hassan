@@ -1,0 +1,8 @@
+node_modules/
+# secrets
+.env
+.env.*
+!.env.example
+# private: drafts, strategy, database, reports. This GitHub repository is public.
+data/
+*.xbrand.json

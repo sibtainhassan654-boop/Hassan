@@ -1,0 +1,15 @@
+[Unit]
+Description=x-brand: write, check and schedule posts for the personal X account
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=xbrand
+WorkingDirectory=/opt/x-brand
+# The first run of the day is a full one, later runs are light.
+ExecStart=/bin/sh -c 'if [ "$(TZ=Europe/Berlin date +%%H)" -lt 9 ]; then exec node --disable-warning=ExperimentalWarning src/cli.ts run; else exec node --disable-warning=ExperimentalWarning src/cli.ts run --light; fi'
+Environment=PATH=/usr/local/bin:/usr/bin:/bin:/home/xbrand/.local/bin
+TimeoutStartSec=2h
+NoNewPrivileges=true
+PrivateTmp=true

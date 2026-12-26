@@ -1,0 +1,15 @@
+{
+  "name": "x-brand",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal X account manager: plans, checks and schedules posts through Buffer. Separate from Stationwalk.",
+  "engines": {"node": ">=22.18"},
+  "scripts": {
+    "xb": "node --disable-warning=ExperimentalWarning src/cli.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-reporter=spec tests/*.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {"@resvg/resvg-js": "2.6.2"},
+  "devDependencies": {"@types/node": "^22.10.0", "typescript": "^5.8.0"}
+}
