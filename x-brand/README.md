@@ -8,7 +8,7 @@ Plans, writes, checks and schedules posts for one personal X account, through [B
 
 1. Install [Node.js 22](https://nodejs.org) (22.18 or newer) and [Claude Code](https://claude.com/claude-code). Start `claude` once and sign in.
 2. In PowerShell: `cd x-brand`, then `npm ci`
-3. `copy .env.example .env`, open `.env`, put the Buffer key behind `BUFFER_API_KEY=`
+3. `copy .env.example .env`, open `.env`, put the key of the separate Buffer account for X behind `BUFFER_API_KEY=` (not the Stationwalk key)
 4. Take over the prepared week: `npm run xb -- import C:\path\to\start.xbrand.json`
 5. `npm run xb -- channels` must show your X account
 6. `npm run xb -- run --dry-run` shows what would be sent and sends nothing
@@ -28,14 +28,14 @@ Plans, writes, checks and schedules posts for one personal X account, through [B
 5. Collects comments and mentions, and drafts answers for you to decide.
 6. Makes weekly and monthly reports from measured numbers.
 
-A short run (`--light`, four times a day) does the same without writing new posts.
+A short run (`--light`, twice a day) does the same without writing new posts.
 
 ## Limits you should know
 
 | | |
 |---|---|
 | Buffer free plan | 3 channels, 10 waiting posts and 1 waiting thread per channel. With 6 posts a day, that is a bit more than one and a half days. The other days wait in the local calendar and need a run. A paid plan holds the full seven days. |
-| Buffer requests | Stationwalk and x-brand share one allowance (free: 3,000 in 30 days). x-brand needs roughly 40 a day. |
+| Buffer requests | The free plan allows 1,000 in 30 days for one channel, so about 33 a day. One full run and two short checks need roughly 25 a day. |
 | Followers | Buffer does not give this number. Enter it by hand, or set `X_BEARER_TOKEN`. |
 | Finding posts to answer | Needs the paid X API (`X_BEARER_TOKEN`, reading only). Without it you paste posts into the dashboard. |
 | Answering other people | Never automatic. "Approve" opens X with the text filled in, you press Reply. |

@@ -25,7 +25,7 @@ $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatt
 $who = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
 
 Register-ScheduledTask -Force -TaskName $names.Daily -Action (New-Action '') -Trigger (New-ScheduledTaskTrigger -Daily -At $DailyAt) -Settings $settings -Principal $who -Description 'Writes, checks and schedules posts for the personal X account' | Out-Null
-$checks = '10:05', '14:05', '18:05', '22:05' | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ }
+$checks = '14:05', '21:35' | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ }
 Register-ScheduledTask -Force -TaskName $names.Light -Action (New-Action ' --light') -Trigger $checks -Settings $settings -Principal $who -Description 'Refills Buffer, reads results and new comments' | Out-Null
-Write-Host "Done. Full run every day at $DailyAt, short checks at 10:05, 14:05, 18:05 and 22:05."
+Write-Host "Done. Full run every day at $DailyAt, short checks at 14:05 and 21:35."
 Write-Host 'Dashboard: npm run xb -- dashboard'
