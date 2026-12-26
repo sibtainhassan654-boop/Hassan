@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEN = os.path.join(ROOT, 'assets', 'generated')
 Y0, Y1 = 30.0, -420.0
 COLL = 'Road'
+CLEAR = (-12.0, 10.0)   # median kept free of trees here (where the actors stand)
 
 
 # ---------------------------------------------------------------- materials
@@ -87,6 +88,57 @@ def box_uv(ob):
             else:
                 uv = (nz(co.x, rx), nz(co.z, rz))
             uvl.data[li].uv = uv
+
+
+def merge(objs, name, parent=None, coll=COLL):
+    """Merge many static meshes into one object (multi-material). Hugely speeds up EEVEE.
+    With parent: objects must be direct children of it (their local matrices are kept)."""
+    import bmesh
+    bpy.context.view_layer.update()
+    dg = bpy.context.evaluated_depsgraph_get()
+    bm = bmesh.new()
+    mats = []
+    for ob in objs:
+        if ob.type != 'MESH':
+            continue
+        me = bpy.data.meshes.new_from_object(ob.evaluated_get(dg))   # modifiers (bevels) applied
+        mat = parent.matrix_world.inverted() @ ob.matrix_world if parent else ob.matrix_world
+        me.transform(mat)
+        remap = []
+        for m in me.materials:
+            if m not in mats:
+                mats.append(m)
+            remap.append(mats.index(m))
+        n0 = len(bm.faces)
+        bm.from_mesh(me)
+        bm.faces.ensure_lookup_table()
+        for f in bm.faces[n0:]:
+            f.material_index = remap[f.material_index] if remap else 0
+        bpy.data.meshes.remove(me)
+    out = bpy.data.meshes.new(name)
+    bm.to_mesh(out)
+    bm.free()
+    for m in mats:
+        out.materials.append(m)
+    ob = bpy.data.objects.new(name, out)
+    C._collection(coll).objects.link(ob)
+    if parent:
+        ob.parent = parent
+    for o in objs:
+        bpy.data.objects.remove(o, do_unlink=True)
+    return ob
+
+
+def merge_collection(coll=COLL):
+    """Merge every static mesh of a collection into one object per material."""
+    groups = {}
+    for ob in list(C._collection(coll).objects):
+        if ob.type == 'MESH' and ob.parent is None and not ob.animation_data:
+            key = ob.data.materials[0].name if ob.data.materials else ''
+            groups.setdefault(key, []).append(ob)
+    for key, obs in groups.items():
+        if len(obs) > 1:
+            merge(obs, f'static_{key}', coll=coll)
 
 
 def bevel(ob, width=0.03, seg=2):
@@ -203,7 +255,8 @@ def trees(seed=4):
     y, i = Y0 - 4, 0
     while y > -260:
         kind = conifer if rnd.random() < 0.5 else leafy
-        kind(f'mtree{i}', -7.25 + rnd.uniform(-0.6, 0.6), y, rnd.uniform(6, 10), rnd)
+        if not (CLEAR[0] < y < CLEAR[1]):
+            kind(f'mtree{i}', -7.25 + rnd.uniform(-0.6, 0.6), y, rnd.uniform(6, 10), rnd)
         y -= rnd.uniform(9, 16)
         i += 1
     y = Y0
@@ -320,6 +373,9 @@ def hatchback(name, loc, heading=0.0, color='#f2f2ef', plate=True):
             p.use_smooth = True
         C.cyl(f'{name}_rim{i}', 0.17, 0.19, (0, 0, 0), rot=(0, 90, 0), m=pbr('rim', '#b9bec2', rough=0.3, metal=0.8), verts=12, parent=piv, coll='Vehicles')
         wheels.append(piv)
+    for piv in wheels:
+        merge(list(piv.children), piv.name + '_wheel', parent=piv, coll='Vehicles')
+    merge([o for o in root.children if o.type == 'MESH'], name + '_shell', parent=root, coll='Vehicles')
     return {'root': root, 'wheels': wheels, 'radius': 0.29}
 
 
@@ -371,3 +427,4 @@ def build(seed=4):
     railing()
     brt()
     towers()
+    merge_collection(COLL)
