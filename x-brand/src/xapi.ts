@@ -50,4 +50,6 @@ export const likeLink = (id: string) => `https://x.com/intent/like?${new URLSear
 /** X writes the time of posting into every post ID. Works without any API. */
 export const timeOfId = (id: string) => new Date(Number(BigInt(id) >> 22n) + 1288834974657);
 /** X's official reply link: opens X with the text filled in. The person presses "Reply" there. */
+/** Opens X with a quote of the post. The owner presses Post. */
+export const quoteLink = (url: string, text: string) => `https://x.com/intent/post?${new URLSearchParams({text, url})}`;
 export const replyLink = (id: string, text: string) => `https://x.com/intent/post?${new URLSearchParams({in_reply_to: id, text})}`;

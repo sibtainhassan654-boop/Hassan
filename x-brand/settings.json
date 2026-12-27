@@ -79,7 +79,7 @@
   "aiLabel": false,
   "engagement": {
     "discoverPerDay": 28,
-    "suggestPerDay": 12,
+    "suggestPerDay": 24,
     "maxAgeHours": 48,
     "minFollowers": 200,
     "searches": [
@@ -91,8 +91,9 @@
     ],
     "likesPerDay": 8,
     "webSearch": true,
-    "webMaxAgeDays": 10,
-    "sameAuthorDays": 3
+    "webMaxAgeDays": 1,
+    "sameAuthorDays": 3,
+    "perRun": 10
   },
   "dashboardPort": 4850,
   "dailyMix": {

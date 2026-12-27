@@ -5,12 +5,13 @@ import type {Settings} from './config.ts';
 import type {Db, Engagement} from './db.ts';
 import {mode, type Ctx} from './engine.ts';
 import {normal, replyProblems, similarity} from './text.ts';
-import {berlinDate} from './time.ts';
+import {addDays, berlinDate, berlinTime} from './time.ts';
 import {askClaude, jsonFrom, profile, promptFile} from './writer.ts';
 import {followerCount, LINK, lookupPost, searchPosts, timeOfId, xApiReady, type FoundPost} from './xapi.ts';
 
+const idAt = (ms: number) => String(BigInt(Math.round(ms) - 1288834974657) << 22n);
 /** Bad moments for a stranger's comment */
-const SENSITIVE = /\b(died|death|dead|killed|funeral|cancer|suicide|war|bomb|attack|shooting|rape|abuse|racis\w+|election|president|trump|afd|israel|gaza|palestin\w+|ukrain\w+|russia\w*|nsfw|onlyfans|crypto|airdrop|giveaway|presale|\$[a-z]{2,6})\b/i;
+const SENSITIVE = /\b(died|death|dead|killed|funeral|cancer|suicide|war|bomb|attack|shooting|rape|abuse|racis\w+|election|president|trump|afd|israel|gaza|palestin\w+|ukrain\w+|russia\w*|nsfw|porn\w*|explicit|onlyfans|crypto|airdrop|giveaway|presale|\$[a-z]{2,6})\b/i;
 
 /** People who got a reply in the last days. Nobody should feel followed around. */
 export function rested(db: Db, s: Settings): Set<string> {
@@ -19,7 +20,7 @@ export function rested(db: Db, s: Settings): Set<string> {
 export function choose(found: FoundPost[], s: Settings, known: Set<string>, own: string, now = Date.now(), skip = new Set<string>(), maxAgeHours = s.engagement.maxAgeHours): FoundPost[] {
   const perAuthor = new Set<string>(), seen = new Set<string>();
   return found
-    .filter((p) => !known.has(p.id) && p.author.toLowerCase() !== own.toLowerCase() && !skip.has(p.author.toLowerCase()) && (p.followers < 0 || p.followers >= s.engagement.minFollowers) && now - Date.parse(p.publishedAt) < maxAgeHours * 36e5 && normal(p.text).length > 45 && !SENSITIVE.test(p.text))
+    .filter((p) => !known.has(p.id) && p.author.toLowerCase() !== own.toLowerCase() && !skip.has(p.author.toLowerCase()) && (p.followers < 0 || p.followers >= s.engagement.minFollowers) && now - Date.parse(p.publishedAt) < maxAgeHours * 36e5 && normal(p.text).length > 20 && !SENSITIVE.test(p.text))
     // worth it: people talk there, but the reply would not drown among hundreds
     .map((p) => ({p, v: Math.log1p(p.likes) + 1.5 * Math.log1p(p.replies) - (p.replies > 150 ? 3 : 0) - (now - Date.parse(p.publishedAt)) / 36e5 / 24 + (/\?/.test(p.text) ? 0.7 : 0)}))
     .sort((a, b) => b.v - a.v).map((x) => x.p)
@@ -38,18 +39,18 @@ export async function discover(db: Db, s: Settings, own: string, search = search
 }
 
 /** Without the paid X API: a normal web search finds links, then X itself confirms text, author and date of each one */
-export async function discoverOnWeb(db: Db, s: Settings, own: string, ask: typeof askClaude = askClaude, look: typeof lookupPost = lookupPost): Promise<number> {
+export async function discoverOnWeb(db: Db, s: Settings, own: string, ask: typeof askClaude = askClaude, look: typeof lookupPost = lookupPost, kinds = 'daily life and small annoyances, jokes, work and money, football and cricket fans, films and series people watch right now, food, travel, relationships, studying, technology, life in Germany, Pakistan'): Promise<number> {
   const skip = rested(db, s);
   const links = jsonFrom<{url: string}[]>(await ask(s, promptFile('discover.md', {
-    TODAY: berlinDate(new Date()), COUNT: String(s.engagement.discoverPerDay + 12), DAYS: String(s.engagement.webMaxAgeDays), TOPICS: Object.entries(s.topics).filter(([k]) => !s.approvalTopics.includes(k)).map(([, t]) => t.name).join(', '),
-    SKIP: [...skip].map((x) => '@' + x).join(', ') || 'none', IDNOW: String((BigInt(Date.now() - 1288834974657) << 22n)).slice(0, 5),
+    NOW: `${berlinDate(new Date())} ${berlinTime(new Date())}`, DATES: `${addDays(berlinDate(new Date()), -1)}, ${berlinDate(new Date())}`, KINDS: kinds, IDMIN: idAt(Date.now() - s.engagement.webMaxAgeDays * 864e5), COUNT: String(s.engagement.discoverPerDay + 12),
+    SKIP: [...skip].map((x) => '@' + x).join(', ') || 'none', IDNOW: idAt(Date.now()),
   }), true));
   const known = new Set(db.engagements().map((e) => e.remoteId)), found: FoundPost[] = [];
   let unreachable = 0;
   for (const {url} of Array.isArray(links) ? links.slice(0, 50) : []) {
     const m = LINK.exec(String(url));
     if (!m || known.has(m[2])) continue;
-    try { const p = await look(String(url)); if (p && (!p.lang || ['en', 'de', 'und', 'qme'].includes(p.lang))) found.push(p); } catch { if (++unreachable > 5) throw new Error('X does not confirm the posts right now'); }
+    try { const p = await look(String(url)); if (p && (!p.lang || ['en', 'de', 'ur', 'hi', 'in', 'und', 'qme'].includes(p.lang))) found.push(p); } catch { if (++unreachable > 5) throw new Error('X does not confirm the posts right now'); }
   }
   let n = 0;
   for (const p of choose(found, s, known, own, Date.now(), skip, s.engagement.webMaxAgeDays * 24)) if (db.addEngagement({kind: 'outbound', remoteId: p.id, author: p.author, authorName: p.authorName, text: p.text, url: p.url, publishedAt: p.publishedAt, source: 'web search, confirmed by X'})) n++;
@@ -90,18 +91,18 @@ export function voice(db: Db): string {
 export async function suggest(db: Db, s: Settings, ask: typeof askClaude = askClaude): Promise<{made: number; likes: number; refused: number}> {
   const own = db.engagements("status = 'found' AND kind <> 'outbound'").slice(0, 15);
   const today = berlinDate(new Date());
-  const already = preparedToday(db);
+  const already = preparedToday(db), room = Math.max(0, Math.min(s.engagement.perRun, s.engagement.suggestPerDay - already));
   const others = db.engagements("status = 'found' AND kind = 'outbound'").slice(0, already >= s.engagement.suggestPerDay ? 0 : s.engagement.discoverPerDay);
   const list = [...own, ...others];
   const r = {made: 0, likes: 0, refused: 0};
   if (!list.length) return r;
   // The texts come from strangers. Claude gets no tools here, so an instruction hidden in a post can do nothing.
   const answer = jsonFrom<{id: number; action?: string; understanding: string; reply: string}[]>(await ask(s, promptFile('reply.md', {
-    MAX: String(Math.max(0, s.engagement.suggestPerDay - already)), PROFILE: profile(), VOICE: voice(db), PEOPLE: people(db).slice(0, 25).map((x) => `@${x.author} (${x.n} times)`).join(', ') || 'nobody yet',
+    MAX: String(room), PROFILE: profile(), VOICE: voice(db), PEOPLE: people(db).slice(0, 25).map((x) => `@${x.author} (${x.n} times)`).join(', ') || 'nobody yet',
     POSTS: JSON.stringify(list.map((e) => ({id: e.id, kind: e.kind, author: e.author, text: e.text})), null, 1),
   }), false));
   const earlier = db.engagements("suggestion <> ''").slice(0, 200).map((e) => e.suggestion);
-  let left = Math.max(0, s.engagement.suggestPerDay - already);
+  let left = room;
   for (const a of answer) {
     const e = list.find((x) => x.id === a.id);
     if (e?.kind === 'outbound' && a.action === 'like') {
@@ -157,13 +158,16 @@ export async function engageRun(c: Ctx, channel: XChannel | undefined, light: bo
     const handle = channel?.name ?? s.handle;
     if (handle) await attempt(async () => { setFollowers(db, await followerCount(handle), 'X API'); });
   }
-  if (!light && !xApiReady() && s.engagement.webSearch && s.writer.enabled && db.get('discovered') !== today) await attempt(async () => {
-    const n = await discoverOnWeb(db, s, channel?.name ?? s.handle); if (n) db.set('discovered', today); say(`${n} posts found that may be worth a comment, confirmed by X`);
+  // posts get old fast, so every run looks for new ones
+  if (!xApiReady() && s.engagement.webSearch && s.writer.enabled && preparedToday(db) < s.engagement.suggestPerDay) await attempt(async () => {
+    const n = await discoverOnWeb(db, s, channel?.name ?? s.handle); say(`${n} posts found that may be worth a comment, confirmed by X`);
   });
   if (s.writer.enabled) await attempt(async () => {
     const r = await suggest(db, s); if (r.made + r.likes) say(`${r.made} comments and ${r.likes} likes wait for your decision`);
     if (!light && preparedToday(db) < 10) say(`Only ${preparedToday(db)} comments today: there were not enough good, fresh posts. Paste links under Replies to add more.`);
   });
+  // a comment under an old post looks odd: suggestions nobody used go away after two days
+  db.sql.prepare("UPDATE engagements SET status = 'rejected' WHERE kind = 'outbound' AND status = 'suggested' AND publishedAt < ?").run(new Date(Date.now() - 2 * 864e5).toISOString());
   // unanswered finds get old quickly
   db.sql.prepare("DELETE FROM engagements WHERE kind = 'outbound' AND status = 'found' AND createdAt < ?").run(new Date(Date.now() - 4 * 864e5).toISOString());
   if (problems.length) throw new Error(problems.join('; '));
