@@ -35,6 +35,8 @@ RESULT all checks passed
 | Last seconds, water | -33.2 dB with splashes up to -8.5 dB | -40.9 dB, no splashes |
 | Recordings for the steps | one, looped, with a crackling floor (-17 dB) | 39 steps from a bank of 70 clean ones (-27 to -68 dB), none twice |
 
+Search for people in everything except the narrator (AST, 15 windows of 10 s): highest 0.167 at 0:40, all others under 0.04. The limit is 0.15, so 0:40 was looked at alone: only wind and a bell play there, the wind recording itself gives 0.003, and the same place cut 2 to 6 s later gives 0.001 to 0.005. False alarm. Music in five samples: at most 0.026.
+
 ## Picture
 
 Left-over shake in walking shots: lane 10.3 to 2.3 px, couple 3.9 to 1.6 px, all clips median 0.5 px. Reason: uneven frame choice when going from 60 to 30 frames. V2 and V2.1 had it too.
