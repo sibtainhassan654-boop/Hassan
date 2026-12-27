@@ -1,0 +1,352 @@
+{
+ "checked": "2026-12-27",
+ "note": "The town websites cannot be opened from this computer; where it says so they were read through search results.",
+ "facts": [
+  {
+   "claim": "Seven stops, 45 minutes of walking, 3.7 km",
+   "where": "hook1, summary",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "public/episodes/regensburg/episode.json",
+     "says": "openrouteservice foot route, legs 11+10+7+3+4+4+5 min = 44 min, 3.7 km"
+    }
+   ],
+   "numbers": [
+    "7",
+    "45",
+    "3.7"
+   ]
+  },
+  {
+   "claim": "11 minutes from the platform to St. Emmeram, 10 to St. James, 7 to the Neupfarrkirche, 3 to the cathedral, 4 to the town hall; 953, 810, 286 and 330 m, rounded to 10 m on the map",
+   "where": "titles, emmeram, jakob",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "public/episodes/regensburg/episode.json",
+     "says": "leg times"
+    }
+   ],
+   "numbers": [
+    "11",
+    "10",
+    "3",
+    "4",
+    "950",
+    "810",
+    "290",
+    "330"
+   ]
+  },
+  {
+   "claim": "About 3 hours with visits",
+   "where": "sum",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/regensburg/episode.json",
+     "says": "44 min walking plus the visiting times set in V1, 2 h 55 min"
+    }
+   ],
+   "numbers": [
+    "3"
+   ]
+  },
+  {
+   "claim": "Food 20 to 35 euros",
+   "where": "summary",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/regensburg/episode.json",
+     "says": "V1 estimate, not a price list"
+    }
+   ],
+   "numbers": [
+    "20",
+    "35"
+   ]
+  },
+  {
+   "claim": "St. Emmeram: abbey that became a palace, more than 500 rooms, family still lives there",
+   "where": "emmeram",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/princely-palace-of-thurn-and-taxis",
+     "says": "well over 500 rooms, the largest privately inhabited castle; Prince Albert II lives here (read through search results)"
+    },
+    {
+     "url": "https://www.thurnundtaxis.de/index.php?id=11&L=1",
+     "says": "the family's own page, read for V2"
+    }
+   ],
+   "numbers": [
+    "500"
+   ]
+  },
+  {
+   "claim": "St. James: Irish monks, doorway more than 800 years old, meaning not certain",
+   "where": "jakob",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/St._Jakob_(Regensburg)",
+     "says": "rebuilt about 1150 to 1180; many readings of the portal, none can be called certain"
+    },
+    {
+     "url": "https://tourismus.regensburg.de/regensburg-r-leben/willkommen/sehenswertes/16-highlights.html",
+     "says": "town list of sights"
+    }
+   ],
+   "numbers": [
+    "800"
+   ]
+  },
+  {
+   "claim": "Jewish quarter destroyed by the town in 1519",
+   "where": "neupfarr",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/neupfarrplatz",
+     "says": "town website"
+    },
+    {
+     "url": "https://www.regensburg.de/sixcms/media.php/464/FK_Rediscover_engl_2020.pdf",
+     "says": "council decision of 21 February 1519, read through search results"
+    }
+   ],
+   "numbers": [
+    "1519"
+   ]
+  },
+  {
+   "claim": "White stone relief traces the plan of the synagogue (Misrach, Dani Karavan)",
+   "where": "title",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.regensburg.de/welterbe/en/projects/current-projects/eu-project-rediscover/digital-city-map-the-jewish-heritage-of-regensburg/1-2-the-gothic-synagogue-and-memorial-misrach",
+     "says": "town of Regensburg"
+    },
+    {
+     "url": "https://www.bavarikon.de/object/bav:BSB-CMS-0000000000007854?lang=en",
+     "says": "bavarikon"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Cathedral took almost 600 years",
+   "where": "dom",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+     "says": "begun 1275, complete 1872 \"nach knapp 600 Jahren\""
+    }
+   ],
+   "numbers": [
+    "600"
+   ]
+  },
+  {
+   "claim": "Spires 105 m high",
+   "where": "title",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+     "says": "towers 105 m"
+    }
+   ],
+   "numbers": [
+    "105"
+   ]
+  },
+  {
+   "claim": "Smiling angel since about 1280",
+   "where": "angel",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Regensburger_Dom",
+     "says": "laughing angel Gabriel, about 1280, Erminold master"
+    },
+    {
+     "url": "https://domplatz-5.de/wp-content/uploads/2023/09/2023_10-Dom-Kirchenfuehrungen.pdf",
+     "says": "the diocese's information centre shows the laughing angel on its tours"
+    }
+   ],
+   "numbers": [
+    "1280"
+   ]
+  },
+  {
+   "claim": "Porta Praetoria: north gate of the Roman legion fortress finished in 179; hidden in brewery walls built after 1650, found in 1885 (more than 200 years)",
+   "where": "porta",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Porta_praetoria_(Regensburg)",
+     "says": "remains found when the brewery buildings were pulled down in 1885; built into the brewery walls after 1650"
+    }
+   ],
+   "numbers": [
+    "1885",
+    "179",
+    "200"
+   ]
+  },
+  {
+   "claim": "Imperial Diet in the Old Town Hall for almost 150 years",
+   "where": "rathaus",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Regensburg)",
+     "says": "1663 to 1806: 143 years"
+    }
+   ],
+   "numbers": [
+    "150"
+   ]
+  },
+  {
+   "claim": "Dry summer of 1135, Danube crossable on foot, building began",
+   "where": "bridge2",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Steinerne_Br%C3%BCcke",
+     "says": "\"im ausserordentlich trockenen Sommer des Jahres 1135 ... dass sie zu Fuss durchquert werden konnte\"; building 1135 to 1146"
+    },
+    {
+     "url": "https://www.regensburg.de/fm/121/steinerne-bruecke-ausstellungstafeln.pdf",
+     "says": "town panels confirm 1135 to 1146, not the dry summer"
+    }
+   ],
+   "numbers": [
+    "1135"
+   ]
+  },
+  {
+   "claim": "For nearly 800 years the only bridge of the town over the whole river",
+   "where": "bridge3",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Steinerne_Br%C3%BCcke",
+     "says": "only bridge over both arms until the Nibelungenbruecke of 1938: 1146 to 1938 = 792 years"
+    },
+    {
+     "url": "https://structurae.net/en/structures/steinerne-brucke",
+     "says": "only bridge until the 1930s"
+    }
+   ],
+   "numbers": [
+    "800"
+   ]
+  },
+  {
+   "claim": "Free: bridge and Roman gate (open street), cathedral, St. James",
+   "where": "summary",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Porta_praetoria_(Regensburg)",
+     "says": "stands in the street"
+    },
+    {
+     "url": "https://www.tourispo.de/sehenswuerdigkeit/regensburger-dom_preise-und-oeffnungszeiten.html",
+     "says": "entry to the cathedral is free"
+    },
+    {
+     "url": "https://www.schottenkirche.de/",
+     "says": "St. James open daily 8.00 to 18.00, no ticket mentioned"
+    },
+    {
+     "url": "https://www.regensburg-news.de/locations/schottenkirche-st-jakob-ChIJPWtsYanBn0cReRWG_dAZoFk",
+     "says": "free entry"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Palace tour 16 euros, Old Town Hall (Imperial Diet) tour 7.50 euros, 2026",
+   "where": "summary",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://tourismus.regensburg.de/fileadmin/user_upload/00_Service_TouristInfo/Fruehstueckspost.pdf",
+     "says": "tourist office sheet: 16 euros, reduced 13; a travel blog says 17"
+    },
+    {
+     "url": "https://www.regensburg.de/kultur/museen/alle-museen/document-reichstag",
+     "says": "town of Regensburg: adults 7.50 euros, reduced 4"
+    }
+   ],
+   "numbers": [
+    "16",
+    "7.50",
+    "2026"
+   ]
+  },
+  {
+   "claim": "A stone man (Bruckmandl) sits at the top of the bridge, shades his eyes and looks to the cathedral",
+   "where": "man1, man2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Steinerne_Br%C3%BCcke",
+     "says": "sits on the western parapet, looks to the cathedral"
+    },
+    {
+     "url": "https://www.regensburg.de/fm/121/steinerne-bruecke-ausstellungstafeln.pdf",
+     "says": "town panels; today's figure is a later version, back on the bridge since 2018"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Legend: the two master builders made a bet",
+   "where": "man2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Steinerne_Br%C3%BCcke",
+     "says": "\"stadtbekannte Sage\"; told as a legend in the film: the bridge is older than the cathedral, so it cannot be history"
+    },
+    {
+     "url": "https://www.regensburg.de/fm/121/steinerne-bruecke-ausstellungstafeln.pdf",
+     "says": "same legend"
+    }
+   ],
+   "numbers": []
+  }
+ ],
+ "entry": {
+  "V2": "counted only what costs nothing without doubt: bridge and gate = 2 of 7",
+  "V2.1": "added the cathedral = 3 of 7",
+  "V2.2": {
+   "free, open street": [
+    "Stone Bridge",
+    "Porta Praetoria"
+   ],
+   "free to enter": [
+    "Cathedral",
+    "St. James"
+   ],
+   "open, no fee named by the parish": [
+    "Neupfarrkirche"
+   ],
+   "outside free, inside with paid tour": [
+    "St. Emmeram palace (16 euros)",
+    "Old Town Hall (7.50 euros)"
+   ],
+   "note": "The basilica of St. Emmeram next to the palace is described as free by two travel sites, one names a fee: not counted."
+  }
+ }
+}

@@ -1,0 +1,1106 @@
+{
+ "start": 0.3,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 4.6,
+ "gaps": {
+  "hook2": 0.02,
+  "tag": 0.3,
+  "emmeram": 1.5,
+  "jakob": 0.45,
+  "lanes": 0.4,
+  "neupfarr": 2.0,
+  "dom": 2.9,
+  "angel": 0.75,
+  "porta": 1.15,
+  "rathaus": 1.9,
+  "slow": 0.35,
+  "bridge1": 4.3,
+  "bridge2": 0.3,
+  "bridge3": 0.2,
+  "sum": 2.1,
+  "cta": 0.5,
+  "man1": 1.7,
+  "man2": 0.35
+ },
+ "tempo": {
+  "hook1": 1.07,
+  "emmeram": 1.12,
+  "jakob": 1.1,
+  "neupfarr": 1.13,
+  "dom": 1.09,
+  "angel": 1.12,
+  "porta": 1.17,
+  "rathaus": 1.06,
+  "slow": 1,
+  "bridge1": 1.03,
+  "bridge2": 1.1,
+  "bridge3": 1.08,
+  "sum": 1.03,
+  "man1": 1.16,
+  "man2": 1.04
+ },
+ "shots": [
+  {
+   "id": "s01_bridge",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_bridge_gold.jpg",
+   "from": [
+    0.56,
+    0.5,
+    0.99
+   ],
+   "to": [
+    0.6,
+    0.49,
+    0.84
+   ],
+   "parallax": 0.014,
+   "ease": "linear",
+   "why": "The prize first: the bridge in golden light. Bright enough to stop a thumb."
+  },
+  {
+   "id": "s02_street",
+   "at": "hook1:just-0.1",
+   "kind": "clip",
+   "sec": 1795.2,
+   "x": [
+    0.5,
+    0.52
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "why": "The promise in one picture: two people simply walking."
+  },
+  {
+   "id": "s02_dom",
+   "at": "hook1:walking-0.35",
+   "kind": "clip",
+   "sec": 3161.5,
+   "x": [
+    0.3,
+    0.3
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "y": 0.45,
+   "exposure": 0.5,
+   "why": "Cathedral stone from below, one more reason to come."
+  },
+  {
+   "id": "s03_board",
+   "at": "hook2-0.12",
+   "kind": "rack",
+   "src": "ph_train.jpg",
+   "board": "ph_board.jpg",
+   "quad": [
+    [
+     50,
+     139
+    ],
+    [
+     1896,
+     99
+    ],
+    [
+     1916,
+     384
+    ],
+    [
+     74,
+     469
+    ]
+   ],
+   "boardRatio": 0.178,
+   "boardWidth": 930,
+   "boardY": 640,
+   "from": [
+    0.66,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.62,
+    0.47,
+    0.8
+   ],
+   "rack": 0.5,
+   "exposure": 0.42,
+   "lift": 0.3,
+   "why": "One look through a lens: the nameboard, complete and sharp, then the focus moves to the train behind it. Both are real photos of this station."
+  },
+  {
+   "id": "s04_house",
+   "at": "tag-0.2",
+   "kind": "photo",
+   "src": "ph_front.jpg",
+   "from": [
+    0.44,
+    0.5,
+    0.98
+   ],
+   "to": [
+    0.51,
+    0.5,
+    0.9
+   ],
+   "parallax": 0.012,
+   "exposure": 0.5,
+   "ease": "linear",
+   "why": "Out of the hall, turn round once: this is where the walk begins.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s05_leave",
+   "at": "tag:foot-0.15",
+   "kind": "photo",
+   "src": "ph_street.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.98
+   ],
+   "ease": "linear",
+   "exposure": 0.48,
+   "enter": "fade",
+   "len": 10,
+   "why": "Leaving: the station gets smaller behind you."
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.25",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "From the avenue into the 3D town: station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "s06_crown",
+   "at": "emmeram:st-0.15",
+   "kind": "photo",
+   "src": "ph_crown.jpg",
+   "from": [
+    0.5,
+    0.44,
+    0.8
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.66
+   ],
+   "parallax": 0.014,
+   "exposure": 0.44,
+   "enter": "ring",
+   "len": 13,
+   "why": "Detail before the whole: a golden crown on a roof asks who lives here."
+  },
+  {
+   "id": "s07_court",
+   "at": "emmeram:an-0.1",
+   "kind": "photo",
+   "src": "ph_court.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1.0
+   ],
+   "why": "A long calm pan across the courtyard: the size of 500 rooms."
+  },
+  {
+   "id": "s08_park",
+   "at": "emmeram:and-0.12",
+   "kind": "photo",
+   "src": "ph_park.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.44,
+    0.47,
+    0.82
+   ],
+   "parallax": 0.016,
+   "why": "Seen through trees, like a passer-by would: people still live here."
+  },
+  {
+   "id": "m_leg2",
+   "at": "emmeram.end+0.2",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "West, along the edge of the old town."
+  },
+  {
+   "id": "s09_portal",
+   "at": "jakob:irish-0.1",
+   "kind": "photo",
+   "src": "ph_portal.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.86
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.66
+   ],
+   "exposure": 0.46,
+   "enter": "ring",
+   "len": 13,
+   "why": "Straight into the dark doorway."
+  },
+  {
+   "id": "s10_beasts",
+   "at": "jakob:this-0.1",
+   "kind": "photo",
+   "src": "ph_beasts.jpg",
+   "from": [
+    0.5,
+    0.42,
+    0.88
+   ],
+   "to": [
+    0.62,
+    0.52,
+    0.88
+   ],
+   "exposure": 0.46,
+   "why": "Close enough to touch."
+  },
+  {
+   "id": "s11_king",
+   "at": "jakob:and-0.1",
+   "kind": "photo",
+   "src": "ph_king.jpg",
+   "from": [
+    0.52,
+    0.55,
+    0.96
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.46,
+   "why": "A face that looks back."
+  },
+  {
+   "id": "s11_beasts",
+   "at": "jakob:certain-0.1",
+   "kind": "photo",
+   "src": "ph_beasts2.jpg",
+   "from": [
+    0.22,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.74,
+    0.5,
+    1.0
+   ],
+   "exposure": 0.46,
+   "why": "Three more of them, and no answer."
+  },
+  {
+   "id": "s12_lane",
+   "at": "jakob.end+0.3",
+   "kind": "clip",
+   "sec": 1149.0,
+   "x": [
+    0.5,
+    0.52
+   ],
+   "zoom": [
+    1.04,
+    1.04
+   ],
+   "exposure": 0.5,
+   "enter": "fade",
+   "len": 10,
+   "why": "Your own feet on the cobbles, at real walking speed."
+  },
+  {
+   "id": "s12_pink",
+   "at": "lanes.end+0.75",
+   "kind": "clip",
+   "sec": 1737.0,
+   "x": [
+    0.34,
+    0.36
+   ],
+   "zoom": [
+    1.04,
+    1.04
+   ],
+   "exposure": 0.5,
+   "why": "The lane opens a little: a breath without words."
+  },
+  {
+   "id": "s13_square",
+   "at": "neupfarr-0.25",
+   "kind": "clip",
+   "sec": 326.2,
+   "x": [
+    0.55,
+    0.52
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.54,
+   "sat": 0.92,
+   "why": "The church rises over the square. Brighter than in V2.",
+   "lift": 1.0
+  },
+  {
+   "id": "s13_tower",
+   "at": "neupfarr:whole-0.3",
+   "kind": "clip",
+   "sec": 329.4,
+   "x": [
+    0.55,
+    0.52
+   ],
+   "zoom": [
+    1.1,
+    1.13
+   ],
+   "y": 0.42,
+   "exposure": 0.54,
+   "sat": 0.92,
+   "why": "Almost still while the hard sentence is spoken.",
+   "speed": 0.55,
+   "lift": 1.0
+  },
+  {
+   "id": "s13_stones",
+   "at": "neupfarr:until-0.25",
+   "kind": "photo",
+   "src": "ph_misrach.jpg",
+   "from": [
+    0.36,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.66,
+    0.6,
+    0.5
+   ],
+   "exposure": 0.5,
+   "ease": "inout",
+   "enter": "fade",
+   "len": 10,
+   "why": "Slowly along the white stones, while the sentence is spoken. Then the whole place."
+  },
+  {
+   "id": "s14_misrach",
+   "at": "neupfarr.end-0.9",
+   "kind": "photo",
+   "src": "ph_misrach.jpg",
+   "from": [
+    0.44,
+    0.56,
+    0.86
+   ],
+   "to": [
+    0.44,
+    0.52,
+    0.98
+   ],
+   "exposure": 0.5,
+   "enter": "cut",
+   "len": 10,
+   "why": "White stone draws the lost synagogue on the ground, and today people sit in it."
+  },
+  {
+   "id": "m_leg4",
+   "at": "neupfarr.end+2.2",
+   "kind": "map",
+   "enter": "fade",
+   "len": 10,
+   "why": "A line of light from a hard fact to wonder. The golden cathedral on the map becomes the real one."
+  },
+  {
+   "id": "s15_spire",
+   "at": "dom:look-0.12",
+   "kind": "photo",
+   "src": "ph_spire.jpg",
+   "from": [
+    0.5,
+    0.78,
+    0.56
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.72
+   ],
+   "exposure": 0.46,
+   "sat": 0.92,
+   "enter": "ring",
+   "len": 13,
+   "why": "The camera obeys: it looks up, stone by stone."
+  },
+  {
+   "id": "s16_wall",
+   "at": "dom:took-0.1",
+   "kind": "clip",
+   "sec": 3232.0,
+   "x": [
+    0.68,
+    0.74
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "y": 0.46,
+   "exposure": 0.46,
+   "sat": 0.85,
+   "why": "Buttresses against the evening sky.",
+   "lift": 0.3
+  },
+  {
+   "id": "s17_door",
+   "at": "angel-0.95",
+   "kind": "clip",
+   "sec": 130.9,
+   "x": [
+    0.5,
+    0.54
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.46,
+   "why": "A hand opens the cathedral door: the viewer goes in.",
+   "stab": 0.6
+  },
+  {
+   "id": "s17_nave",
+   "at": "angel:find-0.35",
+   "kind": "clip",
+   "sec": 166.8,
+   "x": 0.44,
+   "zoom": [
+    1.04,
+    1.08
+   ],
+   "exposure": 0.36,
+   "match": 0.7,
+   "why": "And the light falls in from the choir."
+  },
+  {
+   "id": "s18_angel",
+   "at": "angel:he-0.35",
+   "kind": "photo",
+   "src": "ph_angel2.jpg",
+   "from": [
+    0.6,
+    0.44,
+    0.7
+   ],
+   "to": [
+    0.6,
+    0.3,
+    0.36
+   ],
+   "exposure": 0.42,
+   "ease": "inout",
+   "why": "A 40 megapixel photo: close enough to see that he really smiles, and still sharp.",
+   "sat": 0.9,
+   "match": 0.8
+  },
+  {
+   "id": "s19_porta",
+   "at": "porta-0.9",
+   "kind": "clip",
+   "sec": 3027.6,
+   "x": [
+    0.4,
+    0.3
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.52,
+   "enter": "fade",
+   "len": 10,
+   "why": "Down the evening lane, past the glowing bakery window, and the Roman wall already stands on the left.",
+   "lift": 0.5
+  },
+  {
+   "id": "s20_tower",
+   "at": "porta:porta-0.15",
+   "kind": "photo",
+   "src": "ph_gate.jpg",
+   "from": [
+    0.62,
+    0.66,
+    0.66
+   ],
+   "to": [
+    0.6,
+    0.46,
+    0.92
+   ],
+   "exposure": 0.48,
+   "ease": "inout",
+   "why": "The complete Roman tower from the ground up, long enough to understand it."
+  },
+  {
+   "id": "s20_stones",
+   "at": "porta:year-0.2",
+   "kind": "clip",
+   "sec": 3042.2,
+   "x": [
+    0.6,
+    0.56
+   ],
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "exposure": 0.5,
+   "why": "The arch and the stones in the white wall of the later building."
+  },
+  {
+   "id": "s21_court",
+   "at": "porta:brewery-0.6",
+   "kind": "clip",
+   "sec": 3108.6,
+   "x": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.42,
+   "why": "The former brewery courtyard next door, tables set for the evening.",
+   "lift": 0.4
+  },
+  {
+   "id": "s22_lamps",
+   "at": "porta.end-0.9",
+   "kind": "clip",
+   "sec": 3066.4,
+   "x": [
+    0.62,
+    0.62
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.42,
+   "why": "Lamps come on under the spires. No words.",
+   "lift": 0.5
+  },
+  {
+   "id": "m_leg6",
+   "at": "rathaus-1.25",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Four minutes further."
+  },
+  {
+   "id": "s23_tower",
+   "at": "rathaus:old-0.08",
+   "kind": "clip",
+   "sec": 735.0,
+   "x": [
+    0.44,
+    0.45
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "enter": "ring",
+   "len": 13,
+   "why": "The town hall tower against the clouds.",
+   "lift": 0.5
+  },
+  {
+   "id": "s24_door",
+   "at": "rathaus:envoys-0.1",
+   "kind": "clip",
+   "sec": 841.0,
+   "x": [
+    0.5,
+    0.57
+   ],
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "exposure": 0.5,
+   "why": "The door those envoys went through."
+  },
+  {
+   "id": "s24_flowers",
+   "at": "rathaus:for-0.1",
+   "kind": "clip",
+   "sec": 746.4,
+   "x": [
+    0.62,
+    0.66
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.5,
+   "why": "Red flowers under the old windows: the hall is alive."
+  },
+  {
+   "id": "s25_cafe",
+   "at": "slow-0.3",
+   "kind": "clip",
+   "sec": 1642.4,
+   "x": [
+    0.3,
+    0.36
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.5,
+   "enter": "fade",
+   "len": 10,
+   "why": "Autumn leaves, tables, cups: ordinary life in an old town."
+  },
+  {
+   "id": "s26_couple",
+   "at": "slow.end+0.9",
+   "kind": "clip",
+   "sec": 1928.4,
+   "x": [
+    0.6,
+    0.6
+   ],
+   "zoom": [
+    1.04,
+    1.04
+   ],
+   "exposure": 0.48,
+   "why": "Walking behind two people, past lit windows."
+  },
+  {
+   "id": "s27_rider",
+   "at": "slow.end+2.45",
+   "kind": "clip",
+   "sec": 1289.2,
+   "x": [
+    0.46,
+    0.46
+   ],
+   "zoom": [
+    1.04,
+    1.04
+   ],
+   "exposure": 0.48,
+   "why": "A bicycle passes. Only footsteps and street."
+  },
+  {
+   "id": "s28_gate",
+   "at": "bridge1-0.9",
+   "kind": "clip",
+   "sec": 2074.4,
+   "x": [
+    0.44,
+    0.42
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.46,
+   "enter": "fade",
+   "len": 10,
+   "why": "The street narrows towards the gate, past lit shop windows."
+  },
+  {
+   "id": "s29_open",
+   "at": "bridge1:there-0.75",
+   "kind": "clip",
+   "sec": 2246.0,
+   "x": [
+    0.38,
+    0.36
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Through the arch, and the sky opens.",
+   "lift": 0.5
+  },
+  {
+   "id": "s30_mirror",
+   "at": "bridge1:steinerne-0.15",
+   "kind": "photo",
+   "src": "ph_bridge_mirror.jpg",
+   "from": [
+    0.56,
+    0.52,
+    0.94
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1.0
+   ],
+   "parallax": 0.01,
+   "exposure": 0.46,
+   "enter": "fade",
+   "len": 10,
+   "why": "The name, and the whole view with it."
+  },
+  {
+   "id": "s31_arches",
+   "at": "bridge2-0.2",
+   "kind": "clip",
+   "sec": 945.0,
+   "x": [
+    0.6,
+    0.68
+   ],
+   "zoom": [
+    1.1,
+    1.12
+   ],
+   "exposure": 0.5,
+   "enter": "fade",
+   "len": 10,
+   "why": "The arches that began in a dry summer.",
+   "lift": 0.6
+  },
+  {
+   "id": "s32_towpath",
+   "at": "bridge2:ran-0.2",
+   "kind": "clip",
+   "sec": 987.0,
+   "x": [
+    0.42,
+    0.46
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.48,
+   "why": "Down at the water, walking along it.",
+   "lift": 0.7
+  },
+  {
+   "id": "s33_kid",
+   "at": "bridge2:when-0.35",
+   "kind": "clip",
+   "sec": 2323.2,
+   "x": [
+    0.52,
+    0.56
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "A child on shoulders, crossing it today.",
+   "lift": 0.7
+  },
+  {
+   "id": "s34_skyline",
+   "at": "bridge3-0.2",
+   "kind": "clip",
+   "sec": 2262.0,
+   "x": [
+    0.42,
+    0.46
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.46,
+   "enter": "fade",
+   "len": 10,
+   "why": "On the bridge, looking back at the town that depended on it.",
+   "lift": 0.6
+  },
+  {
+   "id": "s34_blue",
+   "at": "bridge3:only-0.2",
+   "kind": "photo",
+   "src": "ph_bridge_blue.jpg",
+   "from": [
+    0.74,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.64,
+    0.5,
+    1.0
+   ],
+   "exposure": 0.38,
+   "match": 0.45,
+   "sat": 0.82,
+   "enter": "fade",
+   "len": 10,
+   "why": "Night falls on the last fact. The emotional peak, held."
+  },
+  {
+   "id": "s37_family",
+   "at": "man1-1.5",
+   "kind": "clip",
+   "sec": 2298.4,
+   "x": [
+    0.44,
+    0.46
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.48,
+   "lift": 0.6,
+   "why": "Up the bridge behind a family. Nobody speaks for a moment.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s38_pillar",
+   "at": "man1:top-0.4",
+   "kind": "clip",
+   "sec": 2273.0,
+   "x": [
+    0.62,
+    0.56
+   ],
+   "y": 0.42,
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "exposure": 0.44,
+   "lift": 0.5,
+   "why": "The pillar against the evening sky: what is up there?"
+  },
+  {
+   "id": "s39_man",
+   "at": "man1:small-0.3",
+   "kind": "photo",
+   "src": "ph_man.jpg",
+   "from": [
+    0.5,
+    0.3,
+    0.58
+   ],
+   "to": [
+    0.5,
+    0.235,
+    0.4
+   ],
+   "exposure": 0.48,
+   "ease": "inout",
+   "why": "The last discovery: he shades his eyes with his hand.",
+   "parallax": 0.01
+  },
+  {
+   "id": "s40_bridge",
+   "at": "man2-0.15",
+   "kind": "clip",
+   "sec": 2250.6,
+   "x": [
+    0.5,
+    0.46
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.48,
+   "lift": 0.6,
+   "why": "The bridge of the one builder ..."
+  },
+  {
+   "id": "s40_spires",
+   "at": "man2:cathedral-0.8",
+   "kind": "clip",
+   "sec": 2818.4,
+   "x": [
+    0.44,
+    0.4
+   ],
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "exposure": 0.46,
+   "lift": 0.6,
+   "why": "... and the cathedral of the other."
+  },
+  {
+   "id": "s41_man",
+   "at": "man2:he-0.2",
+   "kind": "photo",
+   "src": "ph_man.jpg",
+   "from": [
+    0.52,
+    0.17,
+    0.34
+   ],
+   "to": [
+    0.53,
+    0.15,
+    0.27
+   ],
+   "exposure": 0.48,
+   "ease": "linear",
+   "why": "Back to him, closer: the punchline."
+  },
+  {
+   "id": "s35_sunset",
+   "at": "man2.end+0.3",
+   "kind": "clip",
+   "sec": 1011.0,
+   "x": [
+    0.62,
+    0.6
+   ],
+   "zoom": [
+    1.02,
+    1.05
+   ],
+   "exposure": 0.46,
+   "enter": "fade",
+   "len": 10,
+   "why": "Only water and birds for a moment."
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.5",
+   "kind": "map",
+   "enter": "push",
+   "len": 10,
+   "why": "The payoff worth saving: the whole walk and the numbers on one screen."
+  },
+  {
+   "id": "s36_end",
+   "at": "cta.end+0.55",
+   "kind": "photo",
+   "src": "ph_bridge_gold.jpg",
+   "from": [
+    0.52,
+    0.5,
+    0.99
+   ],
+   "to": [
+    0.56,
+    0.5,
+    0.99
+   ],
+   "parallax": 0.01,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 14,
+   "why": "Back where it began: the end runs into the first picture."
+  }
+ ],
+ "titles": [
+  {
+   "at": "emmeram:st+0.3",
+   "until": "emmeram.end-0.1",
+   "name": "St. Emmeram’s",
+   "note": "11 min from the platform"
+  },
+  {
+   "at": "jakob:irish+0.35",
+   "until": "jakob.end",
+   "name": "St. James’s",
+   "note": "10 min on, north portal"
+  },
+  {
+   "at": "neupfarr:neupfarrkirche+0.1",
+   "until": "neupfarr.end-1.0",
+   "name": "Neupfarrkirche",
+   "note": "7 min through the lanes"
+  },
+  {
+   "at": "neupfarr.end-0.95",
+   "until": "neupfarr.end+2.3",
+   "name": "",
+   "note": "White stone traces the lost synagogue"
+  },
+  {
+   "at": "dom:regensburg+0.05",
+   "until": "angel:he-0.4",
+   "name": "Regensburger Dom",
+   "note": "3 min, spires 105 m high"
+  },
+  {
+   "at": "porta:porta",
+   "until": "porta.end-0.1",
+   "name": "Porta Praetoria",
+   "note": "Roman gate, open day and night"
+  },
+  {
+   "at": "rathaus:old+0.3",
+   "until": "rathaus.end+0.05",
+   "name": "Altes Rathaus",
+   "note": "4 min further on"
+  },
+  {
+   "at": "bridge1:steinerne+0.15",
+   "until": "bridge2:the-0.1",
+   "name": "Steinerne Brücke",
+   "note": "Free to cross"
+  }
+ ],
+ "marks": {
+  "place_end": "hook2-0.05",
+  "tag": "tag:one-0.1",
+  "tag_end": "tag.end+0.3",
+  "walk1": "emmeram-1.5",
+  "sum": "sum-0.1",
+  "sum_end": "cta.end+0.5",
+  "end": "cta.end+1.0",
+  "credits": "cta.end+1.9"
+ },
+ "sfx": [],
+ "beds": []
+}

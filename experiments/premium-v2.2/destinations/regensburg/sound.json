@@ -1,0 +1,472 @@
+{
+ "music": {
+  "file": "music/g.wav",
+  "start": 2.6,
+  "level": -21,
+  "duck": 12,
+  "in": 0.4,
+  "out": 2.6,
+  "arc": [
+   [
+    0,
+    2
+   ],
+   [
+    "tag",
+    0
+   ],
+   [
+    "neupfarr-0.3",
+    -1
+   ],
+   [
+    "neupfarr+0.6",
+    -5
+   ],
+   [
+    "neupfarr.end+0.4",
+    -3
+   ],
+   [
+    "dom-0.2",
+    0
+   ],
+   [
+    "s22_lamps",
+    1
+   ],
+   [
+    "rathaus",
+    0
+   ],
+   [
+    "slow",
+    1
+   ],
+   [
+    "s27_rider",
+    2
+   ],
+   [
+    "bridge1",
+    0
+   ],
+   [
+    "s30_mirror",
+    2
+   ],
+   [
+    "bridge2",
+    0
+   ],
+   [
+    "bridge3",
+    1
+   ],
+   [
+    "s37_family",
+    3
+   ],
+   [
+    "man1",
+    0
+   ],
+   [
+    "man2",
+    0
+   ],
+   [
+    "s35_sunset",
+    2
+   ],
+   [
+    "sum",
+    0
+   ],
+   [
+    "s36_end",
+    2
+   ],
+   [
+    "total",
+    1
+   ]
+  ]
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "beds": [
+  {
+   "file": "fsd/431751.wav",
+   "from": 0,
+   "to": "s03_board",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.1,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/323055.wav",
+   "from": "s03_board-0.9",
+   "to": "s05_leave+0.6",
+   "level": -31,
+   "eq": "highpass=f=70,lowpass=f=4200",
+   "start": 0.6,
+   "in": 0.9,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s04_house",
+   "to": "m_leg1+0.8",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s07_court-0.5",
+   "to": "m_leg2+0.4",
+   "level": -40,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s06_crown",
+   "to": "s12_lane+1",
+   "level": -43,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s12_lane-0.3",
+   "to": "m_leg4+0.5",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s12_lane",
+   "to": "s13_square+1.5",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 1,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/426216.wav",
+   "from": "s15_spire-0.4",
+   "to": "s17_nave+0.6",
+   "level": -37,
+   "eq": "highpass=f=140,lowpass=f=2600,aecho=0.8:0.7:110|210|330:0.35|0.25|0.18",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.6
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s17_nave-0.1",
+   "to": "s19_porta+0.5",
+   "level": -44,
+   "eq": "highpass=f=90,lowpass=f=700",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s19_porta",
+   "to": "m_leg6+0.5",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s21_court",
+   "to": "m_leg6+0.3",
+   "level": -43,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s23_tower",
+   "to": "s25_cafe+1",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s23_tower",
+   "to": "s29_open",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s25_cafe",
+   "to": "s28_gate",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 2,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "s29_open-0.2",
+   "to": "m_all+0.8",
+   "level": -41,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 1.6,
+   "out": 1.6
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s31_arches",
+   "to": "m_all+0.4",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 1.2,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s37_family",
+   "to": "s35_sunset",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "s36_end-0.5",
+   "to": "total",
+   "level": -43,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 6,
+   "in": 0.8,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s36_end",
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.4
+  }
+ ],
+ "steps": [
+  {
+   "shot": "s02_street",
+   "level": -19
+  },
+  {
+   "shot": "s12_lane",
+   "level": -15
+  },
+  {
+   "shot": "s12_pink",
+   "level": -16
+  },
+  {
+   "shot": "s17_nave",
+   "level": -18,
+   "room": 1.6,
+   "low": 3000
+  },
+  {
+   "shot": "s19_porta",
+   "level": -18
+  },
+  {
+   "shot": "s26_couple",
+   "level": -16
+  },
+  {
+   "shot": "s28_gate",
+   "level": -19
+  },
+  {
+   "shot": "s29_open",
+   "level": -20
+  },
+  {
+   "shot": "s32_towpath",
+   "level": -20,
+   "low": 2600
+  },
+  {
+   "shot": "s37_family",
+   "level": -16
+  }
+ ],
+ "sfx": [
+  {
+   "file": "fsd/140036.wav",
+   "at": "s03_board+1.7",
+   "level": -28,
+   "sync": 0.1,
+   "dur": 2.4,
+   "eq": "highpass=f=220,lowpass=f=5200",
+   "out": 1.2,
+   "in": 0.08
+  },
+  {
+   "file": "fsd/337153.wav",
+   "at": "s17_door+0.15",
+   "level": -24,
+   "sync": 0,
+   "dur": 2.0,
+   "eq": "highpass=f=80,lowpass=f=4200,aecho=0.8:0.6:120|260|430:0.3|0.22|0.15",
+   "out": 0.8,
+   "in": 0.05
+  },
+  {
+   "file": "fsd/78457.wav",
+   "at": "s17_nave+0.55",
+   "level": -29,
+   "sync": 0,
+   "dur": 2.6,
+   "eq": "highpass=f=60,lowpass=f=1400",
+   "out": 1.6
+  },
+  {
+   "file": "fsd/376862.wav",
+   "at": "s25_cafe+0.6",
+   "level": -31,
+   "sync": 0,
+   "dur": 2.4,
+   "eq": "highpass=f=500,lowpass=f=6500,aecho=0.8:0.5:60|130:0.25|0.15",
+   "out": 0.9,
+   "pan": [
+    -0.5,
+    -0.35
+   ],
+   "start": 0.75
+  },
+  {
+   "file": "fsd/11592.wav",
+   "at": "s25_cafe+2.6",
+   "level": -33,
+   "sync": 0,
+   "eq": "highpass=f=500,lowpass=f=6000",
+   "pan": [
+    0.4,
+    0.4
+   ]
+  },
+  {
+   "file": "fsd/267906.wav",
+   "at": "s27_rider-0.25",
+   "level": -29,
+   "sync": 0,
+   "dur": 2.4,
+   "eq": "highpass=f=300,lowpass=f=5200",
+   "out": 1.0,
+   "pan": [
+    0.75,
+    -0.05
+   ],
+   "in": 0.5
+  },
+  {
+   "file": "fsd/323128.wav",
+   "at": "s26_couple+0.9",
+   "level": -33,
+   "sync": 0,
+   "dur": 2.0,
+   "eq": "highpass=f=600,lowpass=f=5200,aecho=0.8:0.6:90|190:0.3|0.2",
+   "out": 0.9,
+   "pan": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_leg1+0.7",
+   "level": -22,
+   "sync": 0.438
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s06_crown",
+   "level": -21,
+   "sync": 0
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg2+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s18_angel+1.6",
+   "level": -27,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg6+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "s30_mirror+0.05",
+   "level": -22,
+   "sync": 0.031
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s41_man+0.3",
+   "level": -26,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_all+0.6",
+   "level": -25,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s36_end+0.6",
+   "level": -21,
+   "sync": 0
+  }
+ ]
+}

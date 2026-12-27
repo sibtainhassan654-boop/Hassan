@@ -1,0 +1,7 @@
+.work/
+node_modules/
+
+out/*-v2.1.mp4
+__pycache__/
+
+out/*-v2.2.mp4

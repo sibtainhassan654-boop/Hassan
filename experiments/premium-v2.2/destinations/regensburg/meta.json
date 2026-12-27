@@ -1,0 +1,105 @@
+{
+ "town": "Regensburg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s06_crown",
+   1
+  ],
+  [
+   "s09_portal",
+   2
+  ],
+  [
+   "s13_square",
+   3
+  ],
+  [
+   "s15_spire",
+   4
+  ],
+  [
+   "s20_tower",
+   5
+  ],
+  [
+   "s23_tower",
+   6
+  ],
+  [
+   "s29_open",
+   7
+  ]
+ ],
+ "summary": {
+  "heading": "Regensburg walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "7"
+   },
+   {
+    "label": "on foot",
+    "value": "3.7 km"
+   },
+   {
+    "label": "walking",
+    "value": "45 min"
+   },
+   {
+    "label": "with visits",
+    "value": "about 3 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "bridge, Roman gate, cathedral, St. James"
+   },
+   {
+    "k": "Paid tour",
+    "v": "palace €16, town hall €7.50 (2026)"
+   }
+  ]
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Video: POPtravel (CC BY 3.0)",
+  "Photos: 14 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": {
+  "m_leg1": [
+   11,
+   950,
+   "St. Emmeram’s"
+  ],
+  "m_leg2": [
+   10,
+   810,
+   "St. James’s"
+  ],
+  "m_leg4": [
+   3,
+   290,
+   "the cathedral"
+  ],
+  "m_leg6": [
+   4,
+   330,
+   "the Old Town Hall"
+  ]
+ }
+}

@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-27",
+ "place": "street view of the sight itself",
+ "walk": {
+  "title": "Walking in REGENSBURG - Germany - 4K 60fps (UHD)",
+  "page": "https://commons.wikimedia.org/wiki/File:Walking_in_REGENSBURG_-_Germany_-_4K_60fps_(UHD).webm",
+  "by": "POPtravel",
+  "lic": "CC BY 3.0",
+  "lurl": "https://creativecommons.org/licenses/by/3.0",
+  "w": 1920,
+  "h": 1080,
+  "place": "title, date 2020-11-07, licence reviewed on Commons; sight recognised in the picture"
+ },
+ "photos": {
+  "ph_bridge_gold": {
+   "title": "Steinerne Brücke und Dom, von Nordwesten Regensburg 20190822 026",
+   "page": "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke_und_Dom,_von_Nordwesten_Regensburg_20190822_026.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5890,
+   "h": 3932,
+   "place": "file description and picture"
+  },
+  "ph_bridge_wide": {
+   "title": "Steinerne Brücke und Dom, von Nordwesten Regensburg 20190822 013",
+   "page": "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke_und_Dom,_von_Nordwesten_Regensburg_20190822_013.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5128,
+   "h": 3423,
+   "place": "file description and picture"
+  },
+  "ph_bridge_mirror": {
+   "title": "Steinerne Brücke und Dom",
+   "page": "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke_und_Dom.jpg",
+   "by": "Johndillinger",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 3888,
+   "h": 2592,
+   "place": "file description and picture"
+  },
+  "ph_bridge_blue": {
+   "title": "Steinerne Brücke und Dom nach Sonnenuntergang (1)",
+   "page": "https://commons.wikimedia.org/wiki/File:Steinerne_Br%C3%BCcke_und_Dom_nach_Sonnenuntergang_(1).jpg",
+   "by": "GZagatta",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4832,
+   "h": 3216,
+   "place": "file description and picture"
+  },
+  "ph_crown": {
+   "title": "Schloss St. Emmeram Regensburg 23",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_23.JPG",
+   "by": "Dr. Bernd Gross",
+   "lic": "CC BY-SA 3.0 de",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "w": 4000,
+   "h": 3000,
+   "place": "file description and picture"
+  },
+  "ph_court": {
+   "title": "Schloss St. Emmeram Regensburg 13",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_13.JPG",
+   "by": "Dr. Bernd Gross",
+   "lic": "CC BY-SA 3.0 de",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "w": 4000,
+   "h": 2248,
+   "place": "file description and picture"
+  },
+  "ph_park": {
+   "title": "Regensburg Apr 2023 17 17 40 458000",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg_Apr_2023_17_17_40_458000.jpeg",
+   "by": "Robot8A",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4032,
+   "h": 3024,
+   "place": "file description and picture"
+  },
+  "ph_belfry": {
+   "title": "Schloss St. Emmeram Regensburg 21",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_St._Emmeram_Regensburg_21.JPG",
+   "by": "Dr. Bernd Gross",
+   "lic": "CC BY-SA 3.0 de",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "w": 3000,
+   "h": 4000,
+   "place": "file description and picture"
+  },
+  "ph_sign": {
+   "title": "RegensburgHbf2016",
+   "page": "https://commons.wikimedia.org/wiki/File:RegensburgHbf2016.jpg",
+   "by": "Vysotsky",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2816,
+   "h": 2112,
+   "place": "file description and picture"
+  },
+  "ph_station": {
+   "title": "Regensburg Apr 2023",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg_Apr_2023.jpeg",
+   "by": "Robot8A",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4032,
+   "h": 3024,
+   "place": "file description and picture"
+  },
+  "ph_train": {
+   "title": "Agilis 440 902 in Regensburg",
+   "page": "https://commons.wikimedia.org/wiki/File:Agilis_440_902_in_Regensburg.jpg",
+   "by": "Gomera-b",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 2048,
+   "h": 1536,
+   "place": "file description and picture"
+  },
+  "ph_portal": {
+   "title": "Schottenportal RB",
+   "page": "https://commons.wikimedia.org/wiki/File:Schottenportal_RB.jpg",
+   "by": "Richard Bartz",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 7000,
+   "h": 4500,
+   "place": "file description and picture"
+  },
+  "ph_beasts": {
+   "title": "St. Jakob Regensburg 13",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Jakob_Regensburg_13.jpg",
+   "by": "Edelmauswaldgeist",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5472,
+   "h": 3648,
+   "place": "file description and picture"
+  },
+  "ph_dragon": {
+   "title": "St. Jakob Regensburg 3",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Jakob_Regensburg_3.jpg",
+   "by": "Edelmauswaldgeist",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5472,
+   "h": 3648,
+   "place": "file description and picture"
+  },
+  "ph_king": {
+   "title": "St. Jakob Regensburg 8",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Jakob_Regensburg_8.jpg",
+   "by": "Edelmauswaldgeist",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5472,
+   "h": 3648,
+   "place": "file description and picture"
+  },
+  "ph_beasts2": {
+   "title": "St. Jakob Regensburg 14",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Jakob_Regensburg_14.jpg",
+   "by": "Edelmauswaldgeist",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5472,
+   "h": 3648,
+   "place": "file description and picture"
+  },
+  "ph_spire": {
+   "title": "Regensburg, Regensburger Dom -- 2026 -- 4519",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_Regensburger_Dom_--_2026_--_4519.jpg",
+   "by": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4091,
+   "h": 7273,
+   "place": "file description and picture"
+  },
+  "ph_domwall": {
+   "title": "Regensburg, Regensburger Dom -- 2026 -- 4382",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_Regensburger_Dom_--_2026_--_4382.jpg",
+   "by": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7306,
+   "h": 4871,
+   "place": "file description and picture"
+  },
+  "ph_domdoor": {
+   "title": "Regensburg, Regensburger Dom -- 2026 -- 4378",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_Regensburger_Dom_--_2026_--_4378.jpg",
+   "by": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4381,
+   "h": 6571,
+   "place": "file description and picture"
+  },
+  "ph_angel": {
+   "title": "Regensburg, Dom, lachender Engel",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_Dom,_lachender_Engel.jpg",
+   "by": "Dguendel",
+   "lic": "CC BY 3.0",
+   "lurl": "https://creativecommons.org/licenses/by/3.0",
+   "w": 2019,
+   "h": 4056,
+   "place": "file description and picture"
+  },
+  "ph_nave": {
+   "title": "Regensburger Dom Innenraum 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburger_Dom_Innenraum_01.jpg",
+   "by": "Helmlechner",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5552,
+   "h": 4164,
+   "place": "file description and picture"
+  },
+  "ph_board": {
+   "title": "Regensburg, May-2014",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_May-2014.jpg",
+   "by": "Mitch Altman",
+   "lic": "CC BY-SA 2.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "w": 2000,
+   "h": 1328,
+   "place": "file description and picture"
+  },
+  "ph_front": {
+   "title": "Regensburg Apr 2023",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg_Apr_2023.jpeg",
+   "by": "Robot8A",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4032,
+   "h": 3024,
+   "place": "file description and picture"
+  },
+  "ph_trainnight": {
+   "title": "Regensburg Bahnhof Zug-20180325-RM-203127",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg_Bahnhof_Zug-20180325-RM-203127.jpg",
+   "by": "Ermell",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3526,
+   "h": 4701,
+   "place": "file description and picture"
+  },
+  "ph_street": {
+   "title": "Regensburg Hauptbahnhof",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg_Hauptbahnhof.jpg",
+   "by": "Sebiwashere",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4032,
+   "h": 3024,
+   "place": "file description and picture"
+  },
+  "ph_clock": {
+   "title": "Regensburg, Hauptbahnhof, Uhr an der Stadtseite, 1",
+   "page": "https://commons.wikimedia.org/wiki/File:Regensburg,_Hauptbahnhof,_Uhr_an_der_Stadtseite,_1.jpeg",
+   "by": "Renardo la vulpo",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3744,
+   "h": 3744,
+   "place": "file description and picture"
+  },
+  "ph_train2": {
+   "title": "Clp 20141014 3606 Bf Regensburg Hbf Überblick",
+   "page": "https://commons.wikimedia.org/wiki/File:Clp_20141014_3606_Bf_Regensburg_Hbf_%C3%9Cberblick.jpg",
+   "by": "Christian Liebscher",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2516,
+   "h": 1588,
+   "place": "file description and picture"
+  },
+  "ph_devil": {
+   "title": "Der Teufel und seine Großmutter, hier der Teufel",
+   "page": "https://commons.wikimedia.org/wiki/File:Der_Teufel_und_seine_Gro%C3%9Fmutter,_hier_der_Teufel.jpg",
+   "by": "Heiko Fischer",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 2250,
+   "h": 3701,
+   "place": "file description and picture"
+  },
+  "ph_misrach": {
+   "title": "Dani Karavan Misrach",
+   "page": "https://commons.wikimedia.org/wiki/File:Dani_Karavan_Misrach.JPG",
+   "by": "HH58",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "w": 1712,
+   "h": 2288,
+   "place": "file description and picture"
+  }
+ },
+ "offsets": {
+  "river": 2208.0,
+  "bridgewalk": 2240.0,
+  "domsouth": 8.0,
+  "dominside": 152.0,
+  "vault": 196.0,
+  "neupfarr": 312.0,
+  "carousel": 336.0,
+  "halltower": 724.0,
+  "hallstreet": 832.0,
+  "bridgewide": 936.0,
+  "riverside": 976.0,
+  "lane": 1124.0,
+  "lane2": 1192.0,
+  "pinklane": 1736.0,
+  "dusklane": 1884.0,
+  "gate": 2072.0,
+  "danube": 2152.0,
+  "oldtown": 2224.0,
+  "skyline": 2808.0,
+  "porta": 3032.0,
+  "lamps": 3052.0,
+  "bischofshof": 3092.0,
+  "domblue": 3216.0,
+  "arch": 1188.0,
+  "square": 672.0
+ },
+ "other": "## Sound\n\n**No sound of any video source is in this film.** The pieces were fetched without a sound track (`-an`), the mix refuses video files, and `qc.py` checks every clip.\n\n- Narrator: Ryan, Qwen3-TTS 1.7B CustomVoice (Apache-2.0, commercial use allowed). An AI voice, no real person.\n- Music: made for this film with ACE-Step 1.5 XL turbo (MIT), take \"d\", seed 21, 80 bpm. Nobody else has this recording.\n- Effects: [SFX Kit](https://github.com/wyzowl/sfx-kit) by Wyzowl, CC0.\n- Ambience: single recordings from Freesound, taken from the FSD50K collection. All CC0: commercial use allowed, no credit needed.\n\n| Recording | By | Licence | Address |\n|---|---|---|---|\n| Depressurization of the brakes of a train.mp3 | Oscar de Ávila | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/140036/ |\n| Soft Wind Blowing.mp3 | Aeonemi | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/180328/ |\n| low winds.wav | sherandu | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/244296/ |\n| bike_pedal_loop.aif | ChemiCatz | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/267917/ |\n| Zagreb Desiel Train Accelerating High pitch.WAV | freesoundjon01 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/323055/ |\n| Bicycle_Bell_from_BikeKitchen_Augsburg_08.wav | geraldfiebig | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/323128/ |\n| water gurgle.wav | noahspidey2 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/324332/ |\n| FOOTSTEPS_005.wav | rollingmill | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/340454/ |\n| Forest Birds & Plane | VKProduktion | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/344968/ |\n| Churchbell 2 | derjuli | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/426216/ |\n| bird_5.wav | 0b111 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/431751/ |\n| Ext-amb_Leaves-Rustle-in-tree.aif | nmscher | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/85570/ |\n\n## Fonts\n\nPlayfair Display and Inter, SIL Open Font License 1.1, commercial use allowed.\n\n## Map\n\n© OpenStreetMap contributors (ODbL), OpenMapTiles, tiles from OpenFreeMap. Route: openrouteservice, unchanged from V1.\n\n## Facts\n\nSee `facts.json`: every claim with source and status.\n\nThe walk was filmed in autumn 2020. The film makes no statement about how a place looks today.\n\n## Commercial use\n\nCC0, CC BY and CC BY-SA all allow commercial use. CC BY and CC BY-SA need the names from `CREDITS.txt` in the post. A creative licence covers the photographer's right only: people in the pictures are small or seen from behind, and that was checked by eye, not by law.\n",
+ "credits_head": "Footage and photos (cropped, animated, colour graded), all via Wikimedia Commons:",
+ "credits_tail": "Map © OpenStreetMap contributors, OpenMapTiles. Ambience: Freesound (CC0). Effects: SFX Kit by Wyzowl (CC0). Music and narrator are AI-made."
+}
