@@ -152,7 +152,7 @@ BA=Act(B,[(0,dict(cR=GRIP,head=(0,0,4),**OPENL),.1),(a['b1']+1.5,dict(cR=GRIP,he
  (CUT['W4'],dict(head=(4,0,0),**RV),.1),(CUT['Bh'],dict(head=(0,-6,0),**RV),.1),(a['b9']+.8,dict(head=(-2,6,0),**RV),.4),(CUT['Cl'],dict(head=(0,0,0)),.1)])
 BE=[(0,'happy'),(E_('b1'),'fake',.3),(CUT['Bs'],'fake'),(CUT['Bc'],'worry'),(a['b3']+1.9,'fake',.3),(CUT['WA'],'huh'),(Q.ARR,'shock',.15),(CUT['Bc2'],'fake'),(CUT['Bc3'],'worry'),(CUT['TK'],'worry'),(CUT['Bd'],'dead'),(CUT['T3'],'dead'),(CUT['Bg'],'sad'),(CUT['GV'],'soft'),(CUT['Bh'],'dead')]
 SA=Act(T,[(0,LV,.1),(CUT['P2'],dict(head=(0,0,0),chest=(-3,0,0),**{**LV,'Lp':(.08,-.52,1.06)}),.1),(CUT['Su'],dict(head=(12,3,0),chest=(4,0,0),cL=GRIP,**{k:v for k,v in LV.items() if k!='cL'}),.1),(E_('a2')+.1,dict(head=(3,-4,0),cL=GRIP,shrug=(3,3)),.4),(CUT['Sv'],dict(head=(8,5,0),chest=(4,0,0),cL=GRIP,shrug=(2,2)),.1),
- (a['s9']+.3,dict(head=(6,-5,8),chest=(5,0,4),cL=GRIP,shrug=(3,3),Rp=(-.05,-.20,1.40),Rd=(.7,.1,.7),Rn=(.3,.9,.2),cR=(.3,.3,.4,.5,.6)),.45),(E_('s9')+.15,dict(head=(9,0,0),neck=(6,0,0),chest=(6,0,0),cL=GRIP),.5),(a['s10']+1.6,dict(head=(14,4,0),neck=(7,0,0),chest=(7,0,0),cL=GRIP),.6),
+ (a['s9']+.3,dict(head=(6,-5,8),chest=(5,0,4),cL=GRIP,shrug=(3,3),Rp=(-.085,-.235,1.545),Rd=(.50,.05,.86),Rn=(.25,.95,.1),Rpole=(-1,-.2,-.6),cR=(.5,.35,.6,.8,.9)),.45),(E_('s9')+.15,dict(head=(9,0,0),neck=(6,0,0),chest=(6,0,0),cL=GRIP),.5),(a['s10']+1.6,dict(head=(14,4,0),neck=(7,0,0),chest=(7,0,0),cL=GRIP),.6),
  (CUT['GV'],dict(head=(6,0,0),chest=(3,0,0),**LV),.1),(Q.GIVE-.5,dict(head=(5,3,0),chest=(6,0,0),Lp=(-.02,-.58,1.18),Ld=(-.45,-.88,.05),Ln=(-.1,.1,1),Lpole=(.8,.6,-.7),cL=FLAT),.42),(Q.GIVE+.25,dict(head=(2,-5,0)),.5),
  (CUT['W3'],dict(head=(0,0,0)),.1),(a['s12']-.1,dict(head=(-3,0,0),Rp=(-.36,.10,1.10),Rd=(-.5,.7,.3),Rn=(.3,.2,.9),Rpole=(-1,.6,-.4),cR=(.9,.08,.9,1,1)),.3),(E_('s12')+.3,dict(head=(0,0,0)),.4),
  (CUT['W4'],dict(head=(0,0,0)),.1),(a['s13']-.05,dict(head=(-3,0,0),shrug=(10,10),Lp=(.22,-.08,1.74),Ld=(-.75,.1,.6),Ln=(-.4,.2,-.9),Lpole=(1,.1,.2),cL=(.2,.3,.35,.4,.45),Rp=(-.22,-.08,1.74),Rd=(.75,.1,.6),Rn=(.4,.2,-.9),Rpole=(-1,.1,.2),cR=(.2,.3,.35,.4,.45)),.28),(a['s13']+2.0,dict(head=(-2,0,0),shrug=(6,6),**OPENL,**OPENR),.3),
@@ -160,7 +160,7 @@ SA=Act(T,[(0,LV,.1),(CUT['P2'],dict(head=(0,0,0),chest=(-3,0,0),**{**LV,'Lp':(.0
 SE=[(0,'angry'),(E_('s1'),'angry'),(CUT['Sm'],'huh'),(CUT['TK'],'smug'),(CUT['Sl'],'smug'),(CUT['Ss'],'shock',.1),(E_('s2')+.15,'dead',.4),(CUT['Sq'],'angry'),(CUT['Sr'],'huh'),(CUT['T3'],'dead'),(CUT['St'],'huh'),(CUT['M3'],'dead'),(CUT['Su'],'huh'),(E_('a2'),'worry',.5),(CUT['Sv'],'sad'),(a['s9']+.2,'fake',.3),(E_('s9')+.1,'sad',.6),(CUT['GV'],'soft'),(CUT['W3'],'happy'),(CUT['W4'],'dead'),(a['s13']-.3,'shock',.12),(a['s13']+.1,'panic',.2),(CUT['Sn'],'fake')]
 SIT=dict(waist=(8,0,0),chest=(7,0,0),neck=(2,0,0),head=(-5,0,0),Rp=(-.17,-.33,.98),Rd=(.55,-.6,.35),Rn=(.45,.75,.25),cR=(.5,.6,.65,.7,.75),Lp=(.19,-.36,.73),Ld=(0,-.9,-.25),Ln=(0,0,-1),cL=(.2,.2,.25,.3,.35))
 CB=lambda **k:{**SIT,**k}
-WRITE=dict(waist=(10,0,0),chest=(12,0,0),neck=(8,0,0),head=(14,0,0),Lp=(.10,-.36,.90),Ld=(-.65,-.70,.05),Ln=(-.05,.1,1),cL=(.35,.05,.05,.08,.1),Rp=(-.03,-.41,1.00),Rd=(.35,-.75,-.45),Rn=(.75,.1,-.5),cR=(.6,.6,.7,.9,1.0))
+WRITE=dict(waist=(10,0,0),chest=(12,0,0),neck=(8,0,0),head=(14,0,0),Lp=(.10,-.36,.90),Ld=(-.65,-.70,.05),Ln=(-.05,.1,1),cL=FLAT,Rp=(-.03,-.41,1.02),Rd=(.35,-.75,-.45),Rn=(.75,.1,-.5),cR=(.6,.6,.7,.9,1.0))
 CA=Act(C,[(0,CB(),.1),(CUT['Cc'],CB(head=(-3,0,0)),.1),(CUT['Cc3'],CB(head=(-16,0,0)),.1),(a['c3']+.8,CB(head=(-3,0,0)),.6),(CUT['WA'],CB(),.1),(CUT['Cd'],CB(head=(-3,0,0)),.1),(a['c4']+2.2,CB(head=(-5,5,0)),.5),
  (CUT['M3'],CB(),.1),(Q.CUP,CB(Lp=(.24,-.58,1.20),Ld=(.35,-.9,.25),Ln=(-.85,-.1,.4),cL=(.5,.6,.65,.7,.75),chest=(12,0,0)),.45),(CUT['Bg']-.1,CB(),.1),(CUT['Ce'],CB(head=(0,0,0)),.1),(CUT['Ce']+.45,CB(head=(13,0,0),neck=(6,0,0)),.6),(CUT['GV'],CB(),.1),
  (CUT['Cl'],CB(head=(-4,0,0)),.1),(CUT['Sn'],CB(),.1),(CUT['Cw'],WRITE,.1),(E_('c10')-2.9,{**WRITE,'head':(2,4,0),'neck':(3,0,0)},.4),(E_('c10')-2.1,WRITE,.35)])
@@ -307,7 +307,7 @@ def update(t):
     phL.data.energy=(.42 if lit==0 else .15)*(.05 if atear or (on_foot and Q.PICK<t<E_('s9')+.3) else 1); 
     old.matrix_world=hold(T,'.R',14,(.004,.024,.025)) if sh=='Sn' else Mx.Translation((0,0,-5))
     show2=Q.CUP-.2<t<LATE; place(cup2,tiltcup(cup2,C,'.L') if show2 else Mx.Translation((0,0,-5)))
-    if sh=='Cw': m=C.palm('.L'); y=m.to_3x3().col[1]; z=(C.root.to_3x3()@Ve((0,-.35,0))).normalized(); z=(z-y*z.dot(y)).normalized(); khata.matrix_world=Mx.Translation(m.translation+y*.028+z*.03)@Mx((z.cross(y)*-1,-z,y)).transposed().to_4x4() if False else Mx.Translation(m.translation+y*.030)@Mx(((-z).cross(y),-z,y)).transposed().to_4x4(); wr=.006*sin(t*17); pen.matrix_world=Mx.Translation(khata.matrix_world@Ve((.03+wr,-.03+.008*sin(t*11),.012)))@(C.root.to_3x3()@Mx.Rotation(R(-32),3,'X')).to_4x4()
+    if sh=='Cw': m=C.palm('.L'); y=m.to_3x3().col[1]; z=(C.root.to_3x3()@Ve((0,-.35,0))).normalized(); z=(z-y*z.dot(y)).normalized(); khata.matrix_world=Mx.Translation(m.translation+y*.028+z*.03)@Mx((z.cross(y)*-1,-z,y)).transposed().to_4x4() if False else Mx.Translation(m.translation+y*.046)@Mx(((-z).cross(y),-z,y)).transposed().to_4x4(); wr=.006*sin(t*17); pen.matrix_world=Mx.Translation(khata.matrix_world@Ve((.03+wr,-.03+.008*sin(t*11),.012)))@(C.root.to_3x3()@Mx.Rotation(R(-32),3,'X')).to_4x4()
     elif sh=='KH': khata.matrix_world=Mx.Translation((-2.6,2.7,.78)); v=min(1,u0/1.5); pen.matrix_world=Mx.Translation((-2.6+.030-.095*v+.004*sin(t*23),2.7-.075+.003*sin(t*19),.792))@Mx.Rotation(R(48),4,'Y')@Mx.Rotation(R(40),4,'X')
     else: khata.matrix_world=pen.matrix_world=Mx.Translation((0,0,-5))
     KH['khata1'].hide_render=sh=='KH'; KH['khata2'].hide_render=sh!='KH'
@@ -340,7 +340,7 @@ def update(t):
     elif sh=='T3': lens(Ve((-1.05,-1.30,1.42))+hh_*.5,(-1.18,3.0,1.62),29,6,(-.8,2.8,1.4)); kE=22; kP=(-1.2,-.4,3.0); kT=(-1.2,3,1.2); rE=10; rP=(1.4,4.6,2.6)
     elif sh=='Cd': cu(ec,.34,1.30,60,.0,-.09,push=.08)
     elif sh=='St': cu(es,-.50,1.42,58,.0,-.09)
-    elif sh=='M3': lens(Ve((-1.30,-.45,1.34))+hh_*.5,(-1.58,3.0,1.20),33,6,CP+Ve((0,0,1.1))); kE=21; kP=(-1.2,0,2.9); kT=(-1.2,3,1.2); rE=10; rP=(1.4,4.6,2.6)
+    elif sh=='M3': lens(Ve((-1.28,-1.00,1.36))+hh_*.5,(-1.27,3.0,1.24),29,6,CP+Ve((0,0,1.1))); kE=21; kP=(-1.2,0,2.9); kT=(-1.2,3,1.2); rE=10; rP=(1.4,4.6,2.6)
     elif sh=='Su': cu(es,-.34,1.32,60,.0,-.08)
     elif sh=='Sv': cu(es,-.30,1.36,60,.0,-.07,push=.30)
     elif sh=='Bg': cu(eb,.44,1.30,60,.0,-.08)
