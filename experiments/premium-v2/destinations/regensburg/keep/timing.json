@@ -1,0 +1,1672 @@
+{
+ "total": 76.121,
+ "frames": 2284,
+ "lines": [
+  {
+   "id": "hook1",
+   "start": 0.45,
+   "end": 4.967333333333333,
+   "words": [
+    {
+     "w": "In",
+     "a": 0.45,
+     "b": 0.5700000000000001
+    },
+    {
+     "w": "the",
+     "a": 0.5700000000000001,
+     "b": 0.71
+    },
+    {
+     "w": "dry",
+     "a": 0.71,
+     "b": 0.9299999999999999
+    },
+    {
+     "w": "summer",
+     "a": 0.9299999999999999,
+     "b": 1.25
+    },
+    {
+     "w": "of",
+     "a": 1.25,
+     "b": 1.5899999999999999
+    },
+    {
+     "w": "1135,",
+     "a": 1.5899999999999999,
+     "b": 2.95
+    },
+    {
+     "w": "people",
+     "a": 2.95,
+     "b": 3.1900000000000004
+    },
+    {
+     "w": "could",
+     "a": 3.1900000000000004,
+     "b": 3.35
+    },
+    {
+     "w": "cross",
+     "a": 3.35,
+     "b": 3.6500000000000004
+    },
+    {
+     "w": "the",
+     "a": 3.6500000000000004,
+     "b": 3.85
+    },
+    {
+     "w": "Danube",
+     "a": 3.85,
+     "b": 4.29
+    },
+    {
+     "w": "on",
+     "a": 4.29,
+     "b": 4.47
+    },
+    {
+     "w": "foot.",
+     "a": 4.47,
+     "b": 4.95
+    }
+   ],
+   "gold": [
+    "1135"
+   ]
+  },
+  {
+   "id": "hook2",
+   "start": 5.247333333333334,
+   "end": 8.164666666666667,
+   "words": [
+    {
+     "w": "That",
+     "a": 5.247333333333334,
+     "b": 5.427333333333333
+    },
+    {
+     "w": "is",
+     "a": 5.427333333333333,
+     "b": 5.607333333333334
+    },
+    {
+     "w": "when",
+     "a": 5.607333333333334,
+     "b": 5.887333333333333
+    },
+    {
+     "w": "Regensburg",
+     "a": 5.887333333333333,
+     "b": 6.5873333333333335
+    },
+    {
+     "w": "began",
+     "a": 6.5873333333333335,
+     "b": 7.007333333333333
+    },
+    {
+     "w": "to",
+     "a": 7.007333333333333,
+     "b": 7.307333333333334
+    },
+    {
+     "w": "build",
+     "a": 7.307333333333334,
+     "b": 7.607333333333333
+    },
+    {
+     "w": "this.",
+     "a": 7.607333333333333,
+     "b": 8.147333333333334
+    }
+   ],
+   "gold": [
+    "Regensburg"
+   ]
+  },
+  {
+   "id": "tag",
+   "start": 8.644666666666666,
+   "end": 12.005333333333333,
+   "words": [
+    {
+     "w": "One",
+     "a": 8.644666666666666,
+     "b": 8.884666666666666
+    },
+    {
+     "w": "town.",
+     "a": 8.884666666666666,
+     "b": 9.604666666666667
+    },
+    {
+     "w": "One",
+     "a": 9.604666666666667,
+     "b": 9.764666666666667
+    },
+    {
+     "w": "day.",
+     "a": 9.764666666666667,
+     "b": 10.444666666666667
+    },
+    {
+     "w": "On",
+     "a": 10.444666666666667,
+     "b": 10.624666666666666
+    },
+    {
+     "w": "foot",
+     "a": 10.624666666666666,
+     "b": 10.924666666666665
+    },
+    {
+     "w": "from",
+     "a": 10.924666666666665,
+     "b": 11.304666666666666
+    },
+    {
+     "w": "the",
+     "a": 11.304666666666666,
+     "b": 11.484666666666666
+    },
+    {
+     "w": "station.",
+     "a": 11.484666666666666,
+     "b": 11.784666666666666
+    }
+   ],
+   "gold": [
+    "from the station"
+   ]
+  },
+  {
+   "id": "emmeram",
+   "start": 12.885333333333332,
+   "end": 20.857541666666666,
+   "words": [
+    {
+     "w": "Eleven",
+     "a": 12.885333333333332,
+     "b": 13.205333333333332
+    },
+    {
+     "w": "minutes",
+     "a": 13.205333333333332,
+     "b": 13.605333333333332
+    },
+    {
+     "w": "in,",
+     "a": 13.605333333333332,
+     "b": 14.225333333333332
+    },
+    {
+     "w": "St.",
+     "a": 14.225333333333332,
+     "b": 14.585333333333331
+    },
+    {
+     "w": "Emmeram's:",
+     "a": 14.585333333333331,
+     "b": 15.525333333333332
+    },
+    {
+     "w": "an",
+     "a": 15.525333333333332,
+     "b": 15.625333333333332
+    },
+    {
+     "w": "abbey",
+     "a": 15.625333333333332,
+     "b": 15.965333333333332
+    },
+    {
+     "w": "that",
+     "a": 15.965333333333332,
+     "b": 16.10533333333333
+    },
+    {
+     "w": "became",
+     "a": 16.10533333333333,
+     "b": 16.38533333333333
+    },
+    {
+     "w": "a",
+     "a": 16.38533333333333,
+     "b": 16.60533333333333
+    },
+    {
+     "w": "palace.",
+     "a": 16.60533333333333,
+     "b": 17.40533333333333
+    },
+    {
+     "w": "The",
+     "a": 17.40533333333333,
+     "b": 17.48533333333333
+    },
+    {
+     "w": "princes",
+     "a": 17.48533333333333,
+     "b": 17.74533333333333
+    },
+    {
+     "w": "still",
+     "a": 17.74533333333333,
+     "b": 18.22533333333333
+    },
+    {
+     "w": "live",
+     "a": 18.22533333333333,
+     "b": 18.525333333333332
+    },
+    {
+     "w": "here,",
+     "a": 18.525333333333332,
+     "b": 18.80533333333333
+    },
+    {
+     "w": "in",
+     "a": 19.10533333333333,
+     "b": 19.165333333333333
+    },
+    {
+     "w": "more",
+     "a": 19.165333333333333,
+     "b": 19.365333333333332
+    },
+    {
+     "w": "than",
+     "a": 19.365333333333332,
+     "b": 19.545333333333332
+    },
+    {
+     "w": "500",
+     "a": 19.545333333333332,
+     "b": 19.88533333333333
+    },
+    {
+     "w": "rooms.",
+     "a": 19.88533333333333,
+     "b": 20.845333333333333
+    }
+   ],
+   "gold": [
+    "St. Emmeram's",
+    "500 rooms"
+   ]
+  },
+  {
+   "id": "jakob",
+   "start": 21.537541666666662,
+   "end": 28.051916666666664,
+   "words": [
+    {
+     "w": "Further",
+     "a": 21.537541666666662,
+     "b": 21.697541666666663
+    },
+    {
+     "w": "west,",
+     "a": 21.697541666666663,
+     "b": 22.73754166666666
+    },
+    {
+     "w": "Irish",
+     "a": 22.73754166666666,
+     "b": 23.037541666666662
+    },
+    {
+     "w": "monks",
+     "a": 23.037541666666662,
+     "b": 23.25754166666666
+    },
+    {
+     "w": "left",
+     "a": 23.25754166666666,
+     "b": 23.73754166666666
+    },
+    {
+     "w": "us",
+     "a": 23.73754166666666,
+     "b": 23.977541666666664
+    },
+    {
+     "w": "a",
+     "a": 23.977541666666664,
+     "b": 24.057541666666662
+    },
+    {
+     "w": "riddle.",
+     "a": 24.057541666666662,
+     "b": 24.657541666666663
+    },
+    {
+     "w": "Nobody",
+     "a": 25.057541666666662,
+     "b": 25.057541666666662
+    },
+    {
+     "w": "can",
+     "a": 25.057541666666662,
+     "b": 25.23754166666666
+    },
+    {
+     "w": "say",
+     "a": 25.23754166666666,
+     "b": 25.477541666666664
+    },
+    {
+     "w": "for",
+     "a": 25.477541666666664,
+     "b": 25.697541666666663
+    },
+    {
+     "w": "certain",
+     "a": 25.697541666666663,
+     "b": 26.137541666666664
+    },
+    {
+     "w": "what",
+     "a": 26.137541666666664,
+     "b": 26.637541666666664
+    },
+    {
+     "w": "these",
+     "a": 26.637541666666664,
+     "b": 26.91754166666666
+    },
+    {
+     "w": "figures",
+     "a": 26.91754166666666,
+     "b": 27.377541666666662
+    },
+    {
+     "w": "mean.",
+     "a": 27.377541666666662,
+     "b": 28.037541666666662
+    }
+   ],
+   "gold": [
+    "a riddle"
+   ]
+  },
+  {
+   "id": "neupfarr",
+   "start": 28.681916666666666,
+   "end": 34.98191666666666,
+   "words": [
+    {
+     "w": "Follow",
+     "a": 28.681916666666666,
+     "b": 28.881916666666665
+    },
+    {
+     "w": "the",
+     "a": 28.881916666666665,
+     "b": 29.121916666666667
+    },
+    {
+     "w": "lanes",
+     "a": 29.121916666666667,
+     "b": 29.341916666666666
+    },
+    {
+     "w": "to",
+     "a": 29.341916666666666,
+     "b": 29.641916666666667
+    },
+    {
+     "w": "the",
+     "a": 29.641916666666667,
+     "b": 29.741916666666665
+    },
+    {
+     "w": "Neupfarrkirche.",
+     "a": 29.741916666666665,
+     "b": 31.101916666666668
+    },
+    {
+     "w": "This",
+     "a": 31.461916666666667,
+     "b": 31.461916666666667
+    },
+    {
+     "w": "was",
+     "a": 31.461916666666667,
+     "b": 31.601916666666668
+    },
+    {
+     "w": "the",
+     "a": 31.601916666666668,
+     "b": 31.761916666666664
+    },
+    {
+     "w": "Jewish",
+     "a": 31.761916666666664,
+     "b": 31.941916666666664
+    },
+    {
+     "w": "quarter,",
+     "a": 31.941916666666664,
+     "b": 32.32191666666667
+    },
+    {
+     "w": "until",
+     "a": 32.32191666666667,
+     "b": 32.78191666666667
+    },
+    {
+     "w": "it",
+     "a": 32.78191666666667,
+     "b": 32.901916666666665
+    },
+    {
+     "w": "was",
+     "a": 32.901916666666665,
+     "b": 33.02191666666667
+    },
+    {
+     "w": "destroyed",
+     "a": 33.02191666666667,
+     "b": 33.401916666666665
+    },
+    {
+     "w": "in",
+     "a": 33.401916666666665,
+     "b": 33.70191666666666
+    },
+    {
+     "w": "1519.",
+     "a": 33.70191666666666,
+     "b": 34.361916666666666
+    }
+   ],
+   "gold": [
+    "Neupfarrkirche",
+    "1519"
+   ]
+  },
+  {
+   "id": "dom",
+   "start": 36.011916666666664,
+   "end": 40.56854166666666,
+   "words": [
+    {
+     "w": "Now,",
+     "a": 36.011916666666664,
+     "b": 36.59191666666666
+    },
+    {
+     "w": "look",
+     "a": 36.59191666666666,
+     "b": 36.73191666666666
+    },
+    {
+     "w": "up.",
+     "a": 36.73191666666666,
+     "b": 37.27191666666666
+    },
+    {
+     "w": "Regensburg",
+     "a": 37.27191666666666,
+     "b": 37.67191666666666
+    },
+    {
+     "w": "Cathedral",
+     "a": 37.67191666666666,
+     "b": 37.971916666666665
+    },
+    {
+     "w": "took",
+     "a": 37.971916666666665,
+     "b": 38.53191666666667
+    },
+    {
+     "w": "almost",
+     "a": 38.53191666666667,
+     "b": 38.85191666666667
+    },
+    {
+     "w": "600",
+     "a": 38.85191666666667,
+     "b": 39.27191666666666
+    },
+    {
+     "w": "years",
+     "a": 39.27191666666666,
+     "b": 39.77191666666666
+    },
+    {
+     "w": "to",
+     "a": 39.77191666666666,
+     "b": 39.99191666666666
+    },
+    {
+     "w": "finish.",
+     "a": 39.99191666666666,
+     "b": 40.55191666666666
+    }
+   ],
+   "gold": [
+    "look up",
+    "600 years"
+   ]
+  },
+  {
+   "id": "porta",
+   "start": 41.14854166666666,
+   "end": 47.98304166666666,
+   "words": [
+    {
+     "w": "Around",
+     "a": 41.14854166666666,
+     "b": 41.38854166666666
+    },
+    {
+     "w": "the",
+     "a": 41.38854166666666,
+     "b": 41.628541666666656
+    },
+    {
+     "w": "corner:",
+     "a": 41.628541666666656,
+     "b": 42.26854166666666
+    },
+    {
+     "w": "the",
+     "a": 42.26854166666666,
+     "b": 42.42854166666666
+    },
+    {
+     "w": "Porta",
+     "a": 42.42854166666666,
+     "b": 42.91604166666666
+    },
+    {
+     "w": "Praetoria,",
+     "a": 42.91604166666666,
+     "b": 43.72854166666666
+    },
+    {
+     "w": "a",
+     "a": 43.72854166666666,
+     "b": 43.808541666666656
+    },
+    {
+     "w": "Roman",
+     "a": 43.808541666666656,
+     "b": 44.00854166666666
+    },
+    {
+     "w": "gate,",
+     "a": 44.00854166666666,
+     "b": 44.40854166666666
+    },
+    {
+     "w": "hidden",
+     "a": 44.40854166666666,
+     "b": 44.90854166666666
+    },
+    {
+     "w": "inside",
+     "a": 44.90854166666666,
+     "b": 45.308541666666656
+    },
+    {
+     "w": "a",
+     "a": 45.308541666666656,
+     "b": 45.50854166666666
+    },
+    {
+     "w": "brewery",
+     "a": 45.50854166666666,
+     "b": 45.84854166666666
+    },
+    {
+     "w": "until",
+     "a": 45.84854166666666,
+     "b": 46.44854166666666
+    },
+    {
+     "w": "1885.",
+     "a": 46.44854166666666,
+     "b": 47.96854166666666
+    }
+   ],
+   "gold": [
+    "Porta Praetoria",
+    "1885"
+   ]
+  },
+  {
+   "id": "rathaus",
+   "start": 50.26304166666666,
+   "end": 55.80904166666666,
+   "words": [
+    {
+     "w": "In",
+     "a": 50.26304166666666,
+     "b": 50.36304166666666
+    },
+    {
+     "w": "the",
+     "a": 50.36304166666666,
+     "b": 50.50304166666666
+    },
+    {
+     "w": "Old",
+     "a": 50.50304166666666,
+     "b": 50.68304166666666
+    },
+    {
+     "w": "Town",
+     "a": 50.68304166666666,
+     "b": 50.94304166666666
+    },
+    {
+     "w": "Hall,",
+     "a": 50.94304166666666,
+     "b": 51.743041666666656
+    },
+    {
+     "w": "envoys",
+     "a": 51.743041666666656,
+     "b": 52.14304166666666
+    },
+    {
+     "w": "of",
+     "a": 52.14304166666666,
+     "b": 52.34304166666666
+    },
+    {
+     "w": "an",
+     "a": 52.34304166666666,
+     "b": 52.44304166666666
+    },
+    {
+     "w": "empire",
+     "a": 52.44304166666666,
+     "b": 52.76304166666666
+    },
+    {
+     "w": "met",
+     "a": 52.76304166666666,
+     "b": 53.243041666666656
+    },
+    {
+     "w": "for",
+     "a": 53.243041666666656,
+     "b": 53.48304166666666
+    },
+    {
+     "w": "almost",
+     "a": 53.48304166666666,
+     "b": 53.82304166666666
+    },
+    {
+     "w": "150",
+     "a": 53.82304166666666,
+     "b": 54.20304166666666
+    },
+    {
+     "w": "years.",
+     "a": 54.20304166666666,
+     "b": 55.78304166666666
+    }
+   ],
+   "gold": [
+    "an empire",
+    "150 years"
+   ]
+  },
+  {
+   "id": "bridge",
+   "start": 56.38904166666666,
+   "end": 65.25812499999999,
+   "words": [
+    {
+     "w": "Then",
+     "a": 56.38904166666666,
+     "b": 57.02904166666666
+    },
+    {
+     "w": "the",
+     "a": 57.02904166666666,
+     "b": 57.429041666666656
+    },
+    {
+     "w": "street",
+     "a": 57.429041666666656,
+     "b": 57.689041666666654
+    },
+    {
+     "w": "opens,",
+     "a": 57.689041666666654,
+     "b": 58.44904166666666
+    },
+    {
+     "w": "and",
+     "a": 58.44904166666666,
+     "b": 58.76904166666666
+    },
+    {
+     "w": "there",
+     "a": 58.76904166666666,
+     "b": 58.94904166666666
+    },
+    {
+     "w": "it",
+     "a": 58.94904166666666,
+     "b": 59.04904166666665
+    },
+    {
+     "w": "is.",
+     "a": 59.04904166666665,
+     "b": 59.66904166666666
+    },
+    {
+     "w": "The",
+     "a": 59.66904166666666,
+     "b": 59.869041666666654
+    },
+    {
+     "w": "Steinerne",
+     "a": 59.869041666666654,
+     "b": 60.369041666666654
+    },
+    {
+     "w": "Brücke.",
+     "a": 60.369041666666654,
+     "b": 60.80904166666666
+    },
+    {
+     "w": "For",
+     "a": 60.80904166666666,
+     "b": 61.20904166666666
+    },
+    {
+     "w": "800",
+     "a": 61.20904166666666,
+     "b": 61.52904166666666
+    },
+    {
+     "w": "years,",
+     "a": 61.52904166666666,
+     "b": 62.72904166666666
+    },
+    {
+     "w": "the",
+     "a": 62.789041666666655,
+     "b": 62.789041666666655
+    },
+    {
+     "w": "city's",
+     "a": 62.789041666666655,
+     "b": 63.189041666666654
+    },
+    {
+     "w": "only",
+     "a": 63.189041666666654,
+     "b": 63.62904166666666
+    },
+    {
+     "w": "bridge",
+     "a": 63.62904166666666,
+     "b": 63.929041666666656
+    },
+    {
+     "w": "across",
+     "a": 63.929041666666656,
+     "b": 64.36904166666666
+    },
+    {
+     "w": "the",
+     "a": 64.36904166666666,
+     "b": 64.74904166666666
+    },
+    {
+     "w": "Danube.",
+     "a": 64.74904166666666,
+     "b": 65.22904166666666
+    }
+   ],
+   "gold": [
+    "Steinerne Brücke",
+    "800 years"
+   ]
+  },
+  {
+   "id": "sum",
+   "start": 66.13812499999999,
+   "end": 69.27985416666665,
+   "words": [
+    {
+     "w": "Seven",
+     "a": 66.13812499999999,
+     "b": 66.51812499999998
+    },
+    {
+     "w": "stops.",
+     "a": 66.51812499999998,
+     "b": 66.79812499999998
+    },
+    {
+     "w": "Under",
+     "a": 66.79812499999998,
+     "b": 67.79812499999998
+    },
+    {
+     "w": "four",
+     "a": 67.79812499999998,
+     "b": 68.25437499999998
+    },
+    {
+     "w": "kilometres.",
+     "a": 68.25437499999998,
+     "b": 69.25812499999999
+    }
+   ],
+   "gold": [
+    "Seven stops"
+   ]
+  },
+  {
+   "id": "cta",
+   "start": 69.75985416666666,
+   "end": 74.52052083333332,
+   "words": [
+    {
+     "w": "Save",
+     "a": 69.75985416666666,
+     "b": 69.99985416666665
+    },
+    {
+     "w": "this",
+     "a": 69.99985416666665,
+     "b": 70.23985416666666
+    },
+    {
+     "w": "walk",
+     "a": 70.23985416666666,
+     "b": 70.49985416666665
+    },
+    {
+     "w": "for",
+     "a": 70.49985416666665,
+     "b": 70.79985416666666
+    },
+    {
+     "w": "your",
+     "a": 70.79985416666666,
+     "b": 70.91985416666665
+    },
+    {
+     "w": "next",
+     "a": 70.91985416666665,
+     "b": 71.11985416666666
+    },
+    {
+     "w": "weekend",
+     "a": 71.11985416666666,
+     "b": 71.45985416666666
+    },
+    {
+     "w": "in",
+     "a": 71.45985416666666,
+     "b": 71.77985416666665
+    },
+    {
+     "w": "Germany.",
+     "a": 71.77985416666665,
+     "b": 72.55985416666665
+    },
+    {
+     "w": "Which",
+     "a": 72.55985416666665,
+     "b": 72.73985416666666
+    },
+    {
+     "w": "town",
+     "a": 72.73985416666666,
+     "b": 73.03985416666666
+    },
+    {
+     "w": "should",
+     "a": 73.03985416666666,
+     "b": 73.27985416666665
+    },
+    {
+     "w": "we",
+     "a": 73.27985416666665,
+     "b": 73.43985416666666
+    },
+    {
+     "w": "explore",
+     "a": 73.43985416666666,
+     "b": 73.77985416666665
+    },
+    {
+     "w": "next?",
+     "a": 73.77985416666665,
+     "b": 74.49985416666665
+    }
+   ],
+   "gold": [
+    "Save this walk"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01_river",
+   "at": 0,
+   "kind": "clip",
+   "src": "river.webm",
+   "t": 5.2,
+   "x": 0.5,
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "why": "Mystery first: a mirror-still Danube. The bridge is held back until the voice says 'this'.",
+   "start": 0,
+   "frames": 92
+  },
+  {
+   "id": "s02_skyline",
+   "at": "hook1:cross-0.3",
+   "kind": "clip",
+   "src": "skyline.webm",
+   "t": 10.0,
+   "x": [
+    0.56,
+    0.47
+   ],
+   "zoom": [
+    1.04,
+    1.07
+   ],
+   "why": "Wide establishing shot: twin spires over the river tell where we are.",
+   "start": 92,
+   "frames": 106
+  },
+  {
+   "id": "s03_gold",
+   "at": "hook2:began",
+   "enter": "fade",
+   "len": 9,
+   "kind": "photo",
+   "src": "ph_bridge_gold.jpg",
+   "from": [
+    0.6,
+    0.5,
+    0.86
+   ],
+   "to": [
+    0.55,
+    0.52,
+    0.99
+   ],
+   "parallax": 0.012,
+   "why": "First reveal. The answer to the first line, in golden light.",
+   "start": 198,
+   "frames": 52
+  },
+  {
+   "id": "m_fly",
+   "at": "tag-0.3",
+   "enter": "push",
+   "len": 9,
+   "kind": "map",
+   "why": "One breath from Germany to the platform: where in the world is this walk?",
+   "start": 250,
+   "frames": 72
+  },
+  {
+   "id": "s04_sign",
+   "at": "tag:foot+0.1",
+   "enter": "cut",
+   "kind": "photo",
+   "src": "ph_sign.jpg",
+   "from": [
+    0.27,
+    0.45,
+    1.0
+   ],
+   "to": [
+    0.66,
+    0.45,
+    1.0
+   ],
+   "why": "Proof: the eye reads the real station sign from left to right. The promise of the brand is literal.",
+   "start": 322,
+   "frames": 49
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.35",
+   "enter": "push",
+   "len": 8,
+   "kind": "map",
+   "why": "The route starts to glow. Eleven minutes, seen instead of listed.",
+   "start": 371,
+   "frames": 51
+  },
+  {
+   "id": "s05_crown",
+   "at": "emmeram:st-0.15",
+   "enter": "ring",
+   "len": 13,
+   "kind": "photo",
+   "src": "ph_crown.jpg",
+   "from": [
+    0.5,
+    0.44,
+    0.8
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.66
+   ],
+   "parallax": 0.014,
+   "why": "Detail before the whole: a golden crown on a roof makes you ask who lives here.",
+   "start": 422,
+   "frames": 58
+  },
+  {
+   "id": "s06_court",
+   "at": "emmeram:became-0.1",
+   "kind": "photo",
+   "src": "ph_court.jpg",
+   "from": [
+    0.44,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.58,
+    0.5,
+    1.0
+   ],
+   "ease": "inout",
+   "why": "Slow pan across the courtyard: scale.",
+   "start": 480,
+   "frames": 42
+  },
+  {
+   "id": "s07_park",
+   "at": "emmeram:princes-0.1",
+   "kind": "photo",
+   "src": "ph_park.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.44,
+    0.47,
+    0.82
+   ],
+   "parallax": 0.016,
+   "why": "Seen through trees, like a passer-by would: people still live here.",
+   "start": 522,
+   "frames": 107
+  },
+  {
+   "id": "m_leg2",
+   "at": "emmeram.end+0.12",
+   "enter": "push",
+   "len": 8,
+   "kind": "map",
+   "why": "West, through the old town.",
+   "start": 629,
+   "frames": 50
+  },
+  {
+   "id": "s08_portal",
+   "at": "jakob:irish-0.1",
+   "enter": "ring",
+   "len": 13,
+   "kind": "photo",
+   "src": "ph_portal.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.86
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.68
+   ],
+   "exposure": 0.4,
+   "why": "Symmetrical push into a dark doorway.",
+   "start": 679,
+   "frames": 40
+  },
+  {
+   "id": "s09_beasts",
+   "at": "jakob:riddle-0.1",
+   "kind": "photo",
+   "src": "ph_beasts.jpg",
+   "from": [
+    0.5,
+    0.42,
+    0.88
+   ],
+   "to": [
+    0.62,
+    0.52,
+    0.88
+   ],
+   "why": "The riddle itself: little beasts, close enough to touch.",
+   "start": 719,
+   "frames": 35
+  },
+  {
+   "id": "s10_king",
+   "at": "jakob:say-0.1",
+   "kind": "photo",
+   "src": "ph_king.jpg",
+   "from": [
+    0.52,
+    0.55,
+    0.96
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.8
+   ],
+   "why": "A face that looks back.",
+   "start": 754,
+   "frames": 46
+  },
+  {
+   "id": "s11_beasts",
+   "at": "jakob:figures-0.25",
+   "kind": "photo",
+   "src": "ph_beasts2.jpg",
+   "from": [
+    0.22,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.74,
+    0.5,
+    1.0
+   ],
+   "why": "A pan along three more of them, the question stays open.",
+   "start": 800,
+   "frames": 50
+  },
+  {
+   "id": "s12_lane",
+   "at": "neupfarr-0.35",
+   "enter": "fade",
+   "len": 10,
+   "kind": "clip",
+   "src": "lane.webm",
+   "t": 12.2,
+   "speed": 0.75,
+   "x": 0.555,
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "why": "Walking point of view: the viewer's own feet on the cobbles.",
+   "start": 850,
+   "frames": 39
+  },
+  {
+   "id": "s13_church",
+   "at": "neupfarr:neupfarrkirche-0.1",
+   "kind": "clip",
+   "src": "neupfarr.webm",
+   "t": 12.2,
+   "x": [
+    0.44,
+    0.47
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.44,
+   "sat": 0.86,
+   "why": "Quiet, almost still. No effect here: the sentence is serious.",
+   "start": 889,
+   "frames": 52
+  },
+  {
+   "id": "s13b_tower",
+   "at": "neupfarr:this-0.1",
+   "kind": "clip",
+   "src": "neupfarr.webm",
+   "t": 16.0,
+   "x": [
+    0.47,
+    0.45
+   ],
+   "y": 0.45,
+   "zoom": [
+    1.1,
+    1.12
+   ],
+   "exposure": 0.44,
+   "sat": 0.86,
+   "why": "Same place, closer to the sky, almost still while the hard sentence is spoken.",
+   "start": 941,
+   "frames": 113
+  },
+  {
+   "id": "m_leg4",
+   "at": "neupfarr.end+0.15",
+   "enter": "fade",
+   "len": 12,
+   "kind": "map",
+   "why": "A bridge of light between a hard fact and wonder.",
+   "start": 1054,
+   "frames": 41
+  },
+  {
+   "id": "s14_spire",
+   "at": "dom:look-0.1",
+   "enter": "ring",
+   "len": 13,
+   "kind": "photo",
+   "src": "ph_spire.jpg",
+   "from": [
+    0.5,
+    0.78,
+    0.56
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.72
+   ],
+   "exposure": 0.42,
+   "sat": 0.9,
+   "why": "The camera obeys the line: it looks up, stone by stone, to the tip.",
+   "start": 1095,
+   "frames": 46
+  },
+  {
+   "id": "s15_wall",
+   "at": "dom:cathedral+0.35",
+   "kind": "clip",
+   "src": "domblue.webm",
+   "t": 9.2,
+   "x": [
+    0.66,
+    0.7
+   ],
+   "zoom": [
+    1.03,
+    1.07
+   ],
+   "why": "Low angle at blue hour, the rose stone against a cold sky.",
+   "start": 1141,
+   "frames": 30
+  },
+  {
+   "id": "s16_nave",
+   "at": "dom:years-0.25",
+   "kind": "clip",
+   "src": "dominside.webm",
+   "t": 12.0,
+   "x": 0.435,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "exposure": 0.24,
+   "match": 0.6,
+   "why": "Inside: from blue to candle light. Six hundred years in one cut.",
+   "start": 1171,
+   "frames": 57
+  },
+  {
+   "id": "s17_porta",
+   "at": "porta-0.2",
+   "enter": "push",
+   "len": 9,
+   "kind": "clip",
+   "src": "porta.webm",
+   "t": 6.6,
+   "x": [
+    0.62,
+    0.58
+   ],
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "why": "We come around the corner with the voice and find the wall.",
+   "exposure": 0.46,
+   "start": 1228,
+   "frames": 83
+  },
+  {
+   "id": "s18_arch",
+   "at": "porta:roman-0.1",
+   "kind": "clip",
+   "src": "porta.webm",
+   "t": 9.4,
+   "x": [
+    0.58,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.28
+   ],
+   "why": "Closer: Roman blocks inside a living house.",
+   "exposure": 0.46,
+   "start": 1311,
+   "frames": 44
+  },
+  {
+   "id": "s19_brewery",
+   "at": "porta:brewery-0.35",
+   "kind": "clip",
+   "src": "bischofshof.webm",
+   "t": 14.0,
+   "x": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "exposure": 0.33,
+   "why": "Evening in the courtyard next door: warm windows, people at the tables far away.",
+   "start": 1355,
+   "frames": 80
+  },
+  {
+   "id": "s20_lamps",
+   "at": "porta.end-0.15",
+   "kind": "clip",
+   "src": "lamps.webm",
+   "t": 10.4,
+   "x": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.07
+   ],
+   "exposure": 0.36,
+   "why": "The most beautiful accident of the walk: lamps in front of the spires. A breath without words.",
+   "start": 1435,
+   "frames": 40
+  },
+  {
+   "id": "m_leg6",
+   "at": "rathaus-1.1",
+   "enter": "push",
+   "len": 8,
+   "kind": "map",
+   "why": "Two stops to go: the line gets close to the river.",
+   "start": 1475,
+   "frames": 39
+  },
+  {
+   "id": "s21_tower",
+   "at": "rathaus:old-0.05",
+   "enter": "ring",
+   "len": 13,
+   "kind": "clip",
+   "src": "halltower.webm",
+   "t": 6.0,
+   "x": [
+    0.44,
+    0.45
+   ],
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "why": "Vertical subject for a vertical frame.",
+   "start": 1514,
+   "frames": 35
+  },
+  {
+   "id": "s22_door",
+   "at": "rathaus:envoys-0.1",
+   "kind": "clip",
+   "src": "hallstreet.webm",
+   "t": 7.4,
+   "x": [
+    0.5,
+    0.57
+   ],
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "why": "The door of the old town hall, still a door on a street with bicycles.",
+   "exposure": 0.5,
+   "start": 1549,
+   "frames": 135
+  },
+  {
+   "id": "s23_gate",
+   "at": "bridge-0.25",
+   "enter": "fade",
+   "len": 8,
+   "kind": "clip",
+   "src": "gate.webm",
+   "t": 7.6,
+   "speed": 0.7,
+   "x": [
+    0.46,
+    0.44
+   ],
+   "zoom": [
+    1.03,
+    1.1
+   ],
+   "why": "Anticipation: light through the last arch.",
+   "exposure": 0.36,
+   "start": 1684,
+   "frames": 51
+  },
+  {
+   "id": "s24_walk",
+   "at": "bridge:opens+0.15",
+   "kind": "clip",
+   "src": "bridgewalk.webm",
+   "t": 2.2,
+   "x": [
+    0.38,
+    0.35
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "why": "On the stones at last, the town turns around to look at us.",
+   "exposure": 0.4,
+   "start": 1735,
+   "frames": 25
+  },
+  {
+   "id": "s25_mirror",
+   "at": "bridge:there-0.1",
+   "enter": "fade",
+   "len": 10,
+   "kind": "photo",
+   "src": "ph_bridge_mirror.jpg",
+   "from": [
+    0.56,
+    0.52,
+    0.94
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1.0
+   ],
+   "parallax": 0.01,
+   "why": "The strongest attraction gets the longest, calmest picture.",
+   "start": 1760,
+   "frames": 73
+  },
+  {
+   "id": "s26_arches",
+   "at": "bridge:800-0.1",
+   "kind": "clip",
+   "src": "bridgewide.webm",
+   "t": 7.6,
+   "x": [
+    0.6,
+    0.7
+   ],
+   "zoom": [
+    1.1,
+    1.14
+   ],
+   "why": "The arches and their reflection, moving water.",
+   "start": 1833,
+   "frames": 61
+  },
+  {
+   "id": "s27_blue",
+   "at": "bridge:only-0.05",
+   "enter": "fade",
+   "len": 12,
+   "kind": "photo",
+   "src": "ph_bridge_blue.jpg",
+   "from": [
+    0.74,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.64,
+    0.5,
+    1.0
+   ],
+   "exposure": 0.33,
+   "match": 0.4,
+   "sat": 0.8,
+   "why": "Night falls on the last word. The emotional peak, held.",
+   "start": 1894,
+   "frames": 77
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.45",
+   "enter": "push",
+   "len": 10,
+   "kind": "map",
+   "why": "Payoff for saving: the whole walk and the numbers on one screen.",
+   "start": 1971,
+   "frames": 198
+  },
+  {
+   "id": "s28_loop",
+   "at": "cta:which-0.25",
+   "enter": "fade",
+   "len": 12,
+   "kind": "clip",
+   "src": "river.webm",
+   "t": 3.0,
+   "x": 0.5,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "why": "Back to the water of the first shot: the end runs into the beginning.",
+   "start": 2169,
+   "frames": 115
+  }
+ ],
+ "titles": [
+  {
+   "at": "emmeram:st+0.25",
+   "until": "emmeram.end-0.1",
+   "kicker": "1 of 7",
+   "name": "St. Emmeram’s",
+   "note": "11 min from the platform",
+   "start": 434,
+   "stop": 623
+  },
+  {
+   "at": "jakob:irish+0.35",
+   "until": "jakob.end-0.05",
+   "kicker": "2 of 7",
+   "name": "St. James’s",
+   "note": "Look for the north portal",
+   "start": 693,
+   "stop": 840
+  },
+  {
+   "at": "neupfarr:neupfarrkirche+0.15",
+   "until": "neupfarr.end+0.1",
+   "kicker": "3 of 7",
+   "name": "Neupfarrkirche",
+   "note": "7 min through the lanes",
+   "start": 897,
+   "stop": 1052
+  },
+  {
+   "at": "dom:regensburg+0.05",
+   "until": "dom.end+0.1",
+   "kicker": "4 of 7",
+   "name": "Regensburger Dom",
+   "note": "Two spires, 105 m high",
+   "start": 1120,
+   "stop": 1220
+  },
+  {
+   "at": "porta+0.5",
+   "until": "porta:brewery-0.4",
+   "kicker": "5 of 7",
+   "name": "Porta Praetoria",
+   "note": "Free, right on the street",
+   "start": 1249,
+   "stop": 1353
+  },
+  {
+   "at": "rathaus:old+0.3",
+   "until": "rathaus.end+0.05",
+   "kicker": "6 of 7",
+   "name": "Altes Rathaus",
+   "note": "4 min further on",
+   "start": 1524,
+   "stop": 1676
+  },
+  {
+   "at": "bridge:steinerne+0.1",
+   "until": "bridge.end+0.1",
+   "kicker": "7 of 7",
+   "name": "Steinerne Brücke",
+   "note": "Free to cross",
+   "start": 1799,
+   "stop": 1961
+  }
+ ],
+ "sfx": [],
+ "beds": [],
+ "marks": {
+  "place_end": 8.244666666666665,
+  "tag": 8.694666666666667,
+  "tag_end": 12.305333333333333,
+  "walk1": 12.385333333333332,
+  "sum": 65.93812499999999,
+  "sum_end": 72.25985416666666,
+  "end": 72.55985416666665
+ }
+}

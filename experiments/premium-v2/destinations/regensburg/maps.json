@@ -1,0 +1,225 @@
+{
+ "place": "Regensburg",
+ "shots": [
+  {
+   "id": "m_fly",
+   "dur": 3.4,
+   "place": "Regensburg",
+   "walk": [
+    0,
+    0
+   ],
+   "pins": [
+    0
+   ],
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop0",
+     "zoom": 5.5,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 1,
+     "at": "stop0",
+     "zoom": 16.4,
+     "pitch": 58,
+     "bearing": -22
+    }
+   ]
+  },
+  {
+   "id": "m_leg1",
+   "dur": 2.6,
+   "walk": [
+    0,
+    1
+   ],
+   "walkT": [
+    0.04,
+    0.84
+   ],
+   "pins": [
+    0,
+    1
+   ],
+   "focus": 1,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop0",
+     "zoom": 15.9,
+     "pitch": 58,
+     "bearing": -40
+    },
+    {
+     "t": 0.5,
+     "at": "walker",
+     "zoom": 15.5,
+     "pitch": 55,
+     "bearing": -52
+    },
+    {
+     "t": 1,
+     "at": "stop1",
+     "zoom": 17.3,
+     "pitch": 62,
+     "bearing": -62
+    }
+   ]
+  },
+  {
+   "id": "m_leg2",
+   "dur": 1.9,
+   "walk": [
+    1,
+    2
+   ],
+   "walkT": [
+    0.02,
+    0.84
+   ],
+   "pins": [
+    1,
+    2
+   ],
+   "focus": 2,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop1",
+     "zoom": 16.2,
+     "pitch": 60,
+     "bearing": -30
+    },
+    {
+     "t": 1,
+     "at": "stop2",
+     "zoom": 17.1,
+     "pitch": 60,
+     "bearing": -14
+    }
+   ]
+  },
+  {
+   "id": "m_leg4",
+   "dur": 1.9,
+   "walk": [
+    2.6,
+    4
+   ],
+   "walkT": [
+    0.02,
+    0.84
+   ],
+   "pins": [
+    2,
+    3,
+    4
+   ],
+   "focus": 4,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop3",
+     "zoom": 16.3,
+     "pitch": 54,
+     "bearing": 60
+    },
+    {
+     "t": 1,
+     "at": "stop4",
+     "zoom": 17.2,
+     "pitch": 66,
+     "bearing": 24
+    }
+   ]
+  },
+  {
+   "id": "m_leg6",
+   "dur": 1.9,
+   "walk": [
+    5,
+    6
+   ],
+   "walkT": [
+    0.02,
+    0.84
+   ],
+   "pins": [
+    4,
+    5,
+    6
+   ],
+   "focus": 6,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop5",
+     "zoom": 16.4,
+     "pitch": 58,
+     "bearing": -60
+    },
+    {
+     "t": 1,
+     "at": "stop6",
+     "zoom": 17.3,
+     "pitch": 62,
+     "bearing": -86
+    }
+   ]
+  },
+  {
+   "id": "m_all",
+   "dur": 6.4,
+   "walk": [
+    6.6,
+    7
+   ],
+   "walkT": [
+    0,
+    0.16
+   ],
+   "pins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop7",
+     "zoom": 15.7,
+     "pitch": 58,
+     "bearing": -34
+    },
+    {
+     "t": 0.34,
+     "at": [
+      12.0957,
+      49.0208
+     ],
+     "zoom": 14.72,
+     "pitch": 46,
+     "bearing": -14
+    },
+    {
+     "t": 1,
+     "at": [
+      12.0957,
+      49.0208
+     ],
+     "zoom": 14.8,
+     "pitch": 44,
+     "bearing": -4
+    }
+   ]
+  }
+ ]
+}

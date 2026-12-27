@@ -1,0 +1,112 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a lively local telling a friend a good story: warm, natural, curious, at a brisk conversational pace, without pauses inside a sentence.",
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "In the dry summer of 1135, people could cross the Danube on foot.",
+   "spoken": "In the dry summer of eleven thirty-five, people could cross the Danube on foot.",
+   "gold": [
+    "1135"
+   ],
+   "style": "Speak intriguing and flowing, like the opening line of a documentary, at a brisk conversational pace."
+  },
+  {
+   "id": "hook2",
+   "text": "That is when Regensburg began to build this.",
+   "gold": [
+    "Regensburg"
+   ],
+   "style": "Speak intriguing and flowing at a brisk conversational pace, leaning on the last word."
+  },
+  {
+   "id": "tag",
+   "text": "One town. One day. On foot from the station.",
+   "gold": [
+    "from the station"
+   ],
+   "style": "Speak warmly and confidently, like a signature line, three short unhurried phrases."
+  },
+  {
+   "id": "emmeram",
+   "text": "Eleven minutes in, St. Emmeram's: an abbey that became a palace. The princes still live here, in more than 500 rooms.",
+   "spoken": "Eleven minutes in, St. Emmeram's, an abbey that became a palace. The princes still live here, in more than five hundred rooms.",
+   "gold": [
+    "St. Emmeram's",
+    "500 rooms"
+   ]
+  },
+  {
+   "id": "jakob",
+   "text": "Further west, Irish monks left us a riddle. Nobody can say for certain what these figures mean.",
+   "gold": [
+    "a riddle"
+   ]
+  },
+  {
+   "id": "neupfarr",
+   "text": "Follow the lanes to the Neupfarrkirche. This was the Jewish quarter, until it was destroyed in 1519.",
+   "spoken": "Follow the lanes to the Neupfarrkirche. This was the Jewish quarter, until it was destroyed in fifteen nineteen.",
+   "gold": [
+    "Neupfarrkirche",
+    "1519"
+   ],
+   "style": "Speak calmly and respectfully, in a serious tone, at a natural conversational pace."
+  },
+  {
+   "id": "dom",
+   "text": "Now, look up. Regensburg Cathedral took almost 600 years to finish.",
+   "spoken": "Now, look up. Regensburg Cathedral took almost six hundred years to finish.",
+   "gold": [
+    "look up",
+    "600 years"
+   ],
+   "style": "Speak with real awe, flowing, at a natural conversational pace."
+  },
+  {
+   "id": "porta",
+   "text": "Around the corner: the Porta Praetoria, a Roman gate, hidden inside a brewery until 1885.",
+   "spoken": "Around the corner, the Porta Praetoria, a Roman gate, hidden inside a brewery until eighteen eighty-five.",
+   "gold": [
+    "Porta Praetoria",
+    "1885"
+   ],
+   "style": "Speak with playful curiosity, as if sharing a secret with a friend, at a brisk conversational pace."
+  },
+  {
+   "id": "rathaus",
+   "text": "In the Old Town Hall, envoys of an empire met for almost 150 years.",
+   "spoken": "In the Old Town Hall, envoys of an empire met for almost a hundred and fifty years.",
+   "gold": [
+    "an empire",
+    "150 years"
+   ]
+  },
+  {
+   "id": "bridge",
+   "text": "Then the street opens, and there it is. The Steinerne Brücke. For 800 years, the city's only bridge across the Danube.",
+   "spoken": "Then the street opens, and there it is. The Steinerne Brücke. For eight hundred years, the city's only bridge across the Danube.",
+   "gold": [
+    "Steinerne Brücke",
+    "800 years"
+   ],
+   "style": "Speak with warm wonder and rising joy, flowing, at a natural conversational pace."
+  },
+  {
+   "id": "sum",
+   "text": "Seven stops. Under four kilometres.",
+   "gold": [
+    "Seven stops"
+   ],
+   "style": "Speak warmly and confidently, three short unhurried phrases."
+  },
+  {
+   "id": "cta",
+   "text": "Save this walk for your next weekend in Germany. Which town should we explore next?",
+   "gold": [
+    "Save this walk"
+   ],
+   "style": "Speak friendly and inviting, with a smile, like talking to a friend."
+  }
+ ]
+}

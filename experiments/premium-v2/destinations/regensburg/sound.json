@@ -1,0 +1,247 @@
+{
+ "music": {
+  "file": "music/a.wav",
+  "start": 1.8,
+  "level": -21,
+  "duck": 13,
+  "in": 0.6,
+  "out": 1.8,
+  "arc": [
+   [
+    0,
+    3
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    "neupfarr-0.5",
+    0
+   ],
+   [
+    "neupfarr+0.6",
+    -4
+   ],
+   [
+    "neupfarr.end+0.2",
+    -3
+   ],
+   [
+    "dom-0.2",
+    1
+   ],
+   [
+    "s20_lamps-0.2",
+    0
+   ],
+   [
+    "s20_lamps+0.4",
+    3
+   ],
+   [
+    "rathaus",
+    0
+   ],
+   [
+    "bridge",
+    0
+   ],
+   [
+    "s25_mirror",
+    3
+   ],
+   [
+    "bridge.end",
+    3
+   ],
+   [
+    "sum",
+    1
+   ],
+   [
+    "total",
+    2
+   ]
+  ]
+ },
+ "bedDuck": 3,
+ "beds": [
+  {
+   "file": "beds/river.wav",
+   "from": 0,
+   "to": "s02_skyline+1.2",
+   "level": -33,
+   "in": 0.2,
+   "out": 1.0
+  },
+  {
+   "file": "beds/riverside.wav",
+   "from": "s02_skyline",
+   "to": "m_fly+0.4",
+   "level": -34
+  },
+  {
+   "file": "beds/lane.wav",
+   "from": "s12_lane-0.5",
+   "to": "m_leg4",
+   "level": -30,
+   "out": 1.2
+  },
+  {
+   "file": "beds/dom.wav",
+   "from": "s14_spire-0.3",
+   "to": "s16_nave+0.3",
+   "level": -33,
+   "in": 0.4,
+   "out": 0.4
+  },
+  {
+   "file": "beds/nave.wav",
+   "from": "s16_nave-0.1",
+   "to": "s16_nave.end+0.2",
+   "level": -29,
+   "in": 0.15,
+   "out": 0.5
+  },
+  {
+   "file": "beds/porta.wav",
+   "from": "s17_porta-0.2",
+   "to": "s19_brewery+0.3",
+   "level": -32
+  },
+  {
+   "file": "beds/court.wav",
+   "from": "s19_brewery-0.3",
+   "to": "m_leg6+0.3",
+   "level": -30,
+   "out": 0.9
+  },
+  {
+   "file": "beds/hall.wav",
+   "from": "s21_tower-0.2",
+   "to": "s23_gate+0.4",
+   "level": -31
+  },
+  {
+   "file": "beds/bridge.wav",
+   "from": "s23_gate-0.2",
+   "to": "s25_mirror+0.6",
+   "level": -30,
+   "out": 1.0
+  },
+  {
+   "file": "beds/water.wav",
+   "from": "s25_mirror-0.2",
+   "to": "m_all+0.4",
+   "level": -32,
+   "in": 0.8,
+   "out": 0.8
+  },
+  {
+   "file": "beds/river.wav",
+   "from": "s28_loop-0.3",
+   "to": "total",
+   "level": -31,
+   "out": 0.4
+  }
+ ],
+ "sfx": [
+  {
+   "file": "riser-2s-soft",
+   "at": "s03_gold",
+   "sync": 1.994,
+   "level": -21
+  },
+  {
+   "file": "boom-drop-soft",
+   "at": "s03_gold",
+   "sync": 0.019,
+   "level": -13
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_fly+0.85",
+   "sync": 0.438,
+   "level": -17
+  },
+  {
+   "file": "impact-light-soft",
+   "at": "m_fly.end-0.25",
+   "sync": 0.01,
+   "level": -24
+  },
+  {
+   "file": "whoosh-medium-soft",
+   "at": "m_leg1+0.25",
+   "sync": 0.229,
+   "level": -22
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s05_crown",
+   "sync": 0.0,
+   "level": -17
+  },
+  {
+   "file": "whoosh-medium-soft",
+   "at": "m_leg2+0.25",
+   "sync": 0.229,
+   "level": -22
+  },
+  {
+   "file": "reverse-whoosh-long-soft",
+   "at": "s08_portal",
+   "sync": 1.192,
+   "level": -25
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "s08_portal+0.05",
+   "sync": 0.031,
+   "level": -19
+  },
+  {
+   "file": "reverse-whoosh-long-soft",
+   "at": "s14_spire",
+   "sync": 1.192,
+   "level": -24
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s20_lamps",
+   "sync": 0.35,
+   "level": -24
+  },
+  {
+   "file": "whoosh-medium-soft",
+   "at": "m_leg6+0.25",
+   "sync": 0.229,
+   "level": -23
+  },
+  {
+   "file": "riser-2s-soft",
+   "at": "s25_mirror",
+   "sync": 1.994,
+   "level": -23
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "s25_mirror+0.05",
+   "sync": 0.031,
+   "level": -16
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_all+0.5",
+   "sync": 0.452,
+   "level": -20
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s28_loop+0.55",
+   "sync": 0.0,
+   "level": -17
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "town": "Regensburg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s05_crown",
+   1
+  ],
+  [
+   "s08_portal",
+   2
+  ],
+  [
+   "s13_church",
+   3
+  ],
+  [
+   "s14_spire",
+   4
+  ],
+  [
+   "s17_porta",
+   5
+  ],
+  [
+   "s21_tower",
+   6
+  ],
+  [
+   "s24_walk",
+   7
+  ]
+ ],
+ "summary": {
+  "heading": "The whole walk",
+  "rows": [
+   {
+    "label": "Stops",
+    "value": "7"
+   },
+   {
+    "label": "Distance",
+    "value": "3.7 km"
+   },
+   {
+    "label": "Walking",
+    "value": "45 min"
+   },
+   {
+    "label": "With visits",
+    "value": "about 3 h"
+   },
+   {
+    "label": "Free entry, confirmed",
+    "value": "2 of 7"
+   },
+   {
+    "label": "Food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "note": "Check times and entry for the other stops."
+ },
+ "ask": "One town. One day. On foot from the station.",
+ "credits": "Footage POPtravel · Photos Wikimedia Commons · © OpenStreetMap, OpenMapTiles · AI voice"
+}

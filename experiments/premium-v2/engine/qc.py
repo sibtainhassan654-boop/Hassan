@@ -1,0 +1,28 @@
+"""Checks a finished film. python qc.py <film.mp4> <timing.json> <edit.json>   Exit code 1 when something is wrong."""
+import json, re, subprocess, sys
+import numpy as np
+film, T, E = sys.argv[1], json.load(open(sys.argv[2])), json.load(open(sys.argv[3])); bad = []
+def ok(name, good, info): print(('OK    ' if good else 'WRONG ') + name.ljust(26), info, flush=True); good or bad.append(name)
+P = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', film], capture_output=True, text=True).stdout)
+v = next(s for s in P['streams'] if s['codec_type'] == 'video'); a = next(s for s in P['streams'] if s['codec_type'] == 'audio'); D = float(P['format']['duration'])
+ok('picture', (v['width'], v['height'], v['r_frame_rate'], v['codec_name'], v['pix_fmt']) == (1080, 1920, '30/1', 'h264', 'yuv420p'), f"{v['width']}x{v['height']} {v['r_frame_rate']} {v['codec_name']} {v['pix_fmt']}, {int(P['format']['bit_rate']) / 1e6:.1f} Mbit/s, {int(P['format']['size']) / 1e6:.0f} MB")
+ok('sound format', a['codec_name'] == 'aac' and a['sample_rate'] == '48000', f"{a['codec_name']} {a['sample_rate']} {a['channels']} channels")
+ok('length', 60 <= D <= 82 and abs(D - T['total']) < .15, f'{D:.2f} s, planned {T["total"]:.2f} s')
+log = subprocess.run(['ffmpeg', '-hide_banner', '-i', film, '-vf', 'blackdetect=d=0.05:pix_th=0.06,freezedetect=n=0.0004:d=0.5', '-af', 'ebur128=peak=true,silencedetect=n=-48dB:d=0.4', '-f', 'null', '-'], capture_output=True, text=True).stderr
+ok('no black pictures', 'black_start' not in log, re.findall(r'black_start:[\d.]+', log) or 'none')
+ok('no frozen pictures', 'freeze_start' not in log, re.findall(r'freeze_start: [\d.]+', log) or 'none')
+sil = [float(x) for x in re.findall(r'silence_start: ([\d.-]+)', log) if float(x) < D - 1.2]; ok('no unintended silence', not sil, sil or 'none')
+S = log[log.rindex('Summary:'):]; I = float(re.search(r'I:\s+(-[\d.]+)', S)[1]); R = float(re.search(r'LRA:\s+([\d.]+)', S)[1]); TP = float(re.search(r'Peak:\s+(-?[\d.]+)', S)[1])
+ok('loudness', -15.5 <= I <= -13.5, f'{I} LUFS, range {R} LU'); ok('no clipping', TP <= -1, f'true peak {TP} dB')
+C = E['cues']; words = ' '.join(w['text'] for c in C for w in c['words']); ok('subtitles complete', words == ' '.join(w['w'] for l in T['lines'] for w in l['words']), f'{len(C)} phrases')
+speed = [(len(' '.join(w['text'] for w in c['words'])) / ((c['to'] - c['from']) / 30), ' '.join(w['text'] for w in c['words'])) for c in C]; m = max(speed); ok('reading speed', m[0] < 24, f'fastest {m[0]:.0f} signs a second: "{m[1]}"')
+ok('subtitles two lines', max(len(s[1]) for s in speed) <= 58, f'longest {max(len(s[1]) for s in speed)} signs')
+ti = E['titles']; ok('titles do not overlap', all(x['from'] + x['dur'] <= y['from'] for x, y in zip(ti, ti[1:])) and all(t['dur'] >= 36 for t in ti), f"{len(ti)} titles, shortest {min(t['dur'] for t in ti) / 30:.1f} s")
+kind = {}
+for s in T['shots']: kind[s['kind']] = kind.get(s['kind'], 0) + s['frames'] / T['frames'] * 100
+ok('map share', kind.get('map', 0) <= 27, {'footage %': round(kind.get('clip', 0)), 'photos %': round(kind.get('photo', 0)), 'map %': round(kind.get('map', 0))})
+from transformers import pipeline
+y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', film, '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); heard = ' '.join(pipeline('automatic-speech-recognition', 'openai/whisper-base.en')(y[int(max(0, l['start'] - .2) * 16000):int((l['end'] + .3) * 16000)].copy(), generate_kwargs={'max_new_tokens': 120})['text'] for l in T['lines'])
+n = lambda t: re.sub(r'[^a-z ]', ' ', t.lower()).split(); want, got = n(words), n(heard); hit = sum(w in got for w in want) / len(want)
+ok('voice clear in the mix', hit > .88, f'{hit * 100:.0f} % of the words recognised over music and ambience')
+print('\nRESULT', 'all checks passed' if not bad else 'look at: ' + ', '.join(bad)); sys.exit(bool(bad))

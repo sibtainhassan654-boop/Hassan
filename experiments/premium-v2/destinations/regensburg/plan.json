@@ -1,0 +1,651 @@
+{
+ "start": 0.45,
+ "gap": 0.28,
+ "pause": 0.24,
+ "tail": 1.6,
+ "gaps": {
+  "tag": 0.2,
+  "emmeram": 0.6,
+  "jakob": 0.4,
+  "neupfarr": 0.35,
+  "dom": 0.75,
+  "porta": 0.3,
+  "rathaus": 2.0,
+  "bridge": 0.3,
+  "sum": 0.6,
+  "cta": 0.2
+ },
+ "tempo": {
+  "emmeram": 1.07,
+  "bridge": 1.08,
+  "dom": 1.06,
+  "porta": 1.05,
+  "jakob": 1.03
+ },
+ "shots": [
+  {
+   "id": "s01_river",
+   "at": 0,
+   "kind": "clip",
+   "src": "river.webm",
+   "t": 5.2,
+   "x": 0.5,
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "why": "Mystery first: a mirror-still Danube. The bridge is held back until the voice says 'this'."
+  },
+  {
+   "id": "s02_skyline",
+   "at": "hook1:cross-0.3",
+   "kind": "clip",
+   "src": "skyline.webm",
+   "t": 10.0,
+   "x": [
+    0.56,
+    0.47
+   ],
+   "zoom": [
+    1.04,
+    1.07
+   ],
+   "why": "Wide establishing shot: twin spires over the river tell where we are."
+  },
+  {
+   "id": "s03_gold",
+   "at": "hook2:began",
+   "enter": "fade",
+   "len": 9,
+   "kind": "photo",
+   "src": "ph_bridge_gold.jpg",
+   "from": [
+    0.6,
+    0.5,
+    0.86
+   ],
+   "to": [
+    0.55,
+    0.52,
+    0.99
+   ],
+   "parallax": 0.012,
+   "why": "First reveal. The answer to the first line, in golden light."
+  },
+  {
+   "id": "m_fly",
+   "at": "tag-0.3",
+   "enter": "push",
+   "len": 9,
+   "kind": "map",
+   "why": "One breath from Germany to the platform: where in the world is this walk?"
+  },
+  {
+   "id": "s04_sign",
+   "at": "tag:foot+0.1",
+   "enter": "cut",
+   "kind": "photo",
+   "src": "ph_sign.jpg",
+   "from": [
+    0.27,
+    0.45,
+    1.0
+   ],
+   "to": [
+    0.66,
+    0.45,
+    1.0
+   ],
+   "why": "Proof: the eye reads the real station sign from left to right. The promise of the brand is literal."
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.35",
+   "enter": "push",
+   "len": 8,
+   "kind": "map",
+   "why": "The route starts to glow. Eleven minutes, seen instead of listed."
+  },
+  {
+   "id": "s05_crown",
+   "at": "emmeram:st-0.15",
+   "enter": "ring",
+   "len": 13,
+   "kind": "photo",
+   "src": "ph_crown.jpg",
+   "from": [
+    0.5,
+    0.44,
+    0.8
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.66
+   ],
+   "parallax": 0.014,
+   "why": "Detail before the whole: a golden crown on a roof makes you ask who lives here."
+  },
+  {
+   "id": "s06_court",
+   "at": "emmeram:became-0.1",
+   "kind": "photo",
+   "src": "ph_court.jpg",
+   "from": [
+    0.44,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.58,
+    0.5,
+    1.0
+   ],
+   "ease": "inout",
+   "why": "Slow pan across the courtyard: scale."
+  },
+  {
+   "id": "s07_park",
+   "at": "emmeram:princes-0.1",
+   "kind": "photo",
+   "src": "ph_park.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.44,
+    0.47,
+    0.82
+   ],
+   "parallax": 0.016,
+   "why": "Seen through trees, like a passer-by would: people still live here."
+  },
+  {
+   "id": "m_leg2",
+   "at": "emmeram.end+0.12",
+   "enter": "push",
+   "len": 8,
+   "kind": "map",
+   "why": "West, through the old town."
+  },
+  {
+   "id": "s08_portal",
+   "at": "jakob:irish-0.1",
+   "enter": "ring",
+   "len": 13,
+   "kind": "photo",
+   "src": "ph_portal.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.86
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.68
+   ],
+   "exposure": 0.4,
+   "why": "Symmetrical push into a dark doorway."
+  },
+  {
+   "id": "s09_beasts",
+   "at": "jakob:riddle-0.1",
+   "kind": "photo",
+   "src": "ph_beasts.jpg",
+   "from": [
+    0.5,
+    0.42,
+    0.88
+   ],
+   "to": [
+    0.62,
+    0.52,
+    0.88
+   ],
+   "why": "The riddle itself: little beasts, close enough to touch."
+  },
+  {
+   "id": "s10_king",
+   "at": "jakob:say-0.1",
+   "kind": "photo",
+   "src": "ph_king.jpg",
+   "from": [
+    0.52,
+    0.55,
+    0.96
+   ],
+   "to": [
+    0.52,
+    0.42,
+    0.8
+   ],
+   "why": "A face that looks back."
+  },
+  {
+   "id": "s11_beasts",
+   "at": "jakob:figures-0.25",
+   "kind": "photo",
+   "src": "ph_beasts2.jpg",
+   "from": [
+    0.22,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.74,
+    0.5,
+    1.0
+   ],
+   "why": "A pan along three more of them, the question stays open."
+  },
+  {
+   "id": "s12_lane",
+   "at": "neupfarr-0.35",
+   "enter": "fade",
+   "len": 10,
+   "kind": "clip",
+   "src": "lane.webm",
+   "t": 12.2,
+   "speed": 0.75,
+   "x": 0.555,
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "why": "Walking point of view: the viewer's own feet on the cobbles."
+  },
+  {
+   "id": "s13_church",
+   "at": "neupfarr:neupfarrkirche-0.1",
+   "kind": "clip",
+   "src": "neupfarr.webm",
+   "t": 12.2,
+   "x": [
+    0.44,
+    0.47
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.44,
+   "sat": 0.86,
+   "why": "Quiet, almost still. No effect here: the sentence is serious."
+  },
+  {
+   "id": "s13b_tower",
+   "at": "neupfarr:this-0.1",
+   "kind": "clip",
+   "src": "neupfarr.webm",
+   "t": 16.0,
+   "x": [
+    0.47,
+    0.45
+   ],
+   "y": 0.45,
+   "zoom": [
+    1.1,
+    1.12
+   ],
+   "exposure": 0.44,
+   "sat": 0.86,
+   "why": "Same place, closer to the sky, almost still while the hard sentence is spoken."
+  },
+  {
+   "id": "m_leg4",
+   "at": "neupfarr.end+0.15",
+   "enter": "fade",
+   "len": 12,
+   "kind": "map",
+   "why": "A bridge of light between a hard fact and wonder."
+  },
+  {
+   "id": "s14_spire",
+   "at": "dom:look-0.1",
+   "enter": "ring",
+   "len": 13,
+   "kind": "photo",
+   "src": "ph_spire.jpg",
+   "from": [
+    0.5,
+    0.78,
+    0.56
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.72
+   ],
+   "exposure": 0.42,
+   "sat": 0.9,
+   "why": "The camera obeys the line: it looks up, stone by stone, to the tip."
+  },
+  {
+   "id": "s15_wall",
+   "at": "dom:cathedral+0.35",
+   "kind": "clip",
+   "src": "domblue.webm",
+   "t": 9.2,
+   "x": [
+    0.66,
+    0.7
+   ],
+   "zoom": [
+    1.03,
+    1.07
+   ],
+   "why": "Low angle at blue hour, the rose stone against a cold sky."
+  },
+  {
+   "id": "s16_nave",
+   "at": "dom:years-0.25",
+   "kind": "clip",
+   "src": "dominside.webm",
+   "t": 12.0,
+   "x": 0.435,
+   "zoom": [
+    1.04,
+    1.12
+   ],
+   "exposure": 0.24,
+   "match": 0.6,
+   "why": "Inside: from blue to candle light. Six hundred years in one cut."
+  },
+  {
+   "id": "s17_porta",
+   "at": "porta-0.2",
+   "enter": "push",
+   "len": 9,
+   "kind": "clip",
+   "src": "porta.webm",
+   "t": 6.6,
+   "x": [
+    0.62,
+    0.58
+   ],
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "why": "We come around the corner with the voice and find the wall.",
+   "exposure": 0.46
+  },
+  {
+   "id": "s18_arch",
+   "at": "porta:roman-0.1",
+   "kind": "clip",
+   "src": "porta.webm",
+   "t": 9.4,
+   "x": [
+    0.58,
+    0.52
+   ],
+   "zoom": [
+    1.18,
+    1.28
+   ],
+   "why": "Closer: Roman blocks inside a living house.",
+   "exposure": 0.46
+  },
+  {
+   "id": "s19_brewery",
+   "at": "porta:brewery-0.35",
+   "kind": "clip",
+   "src": "bischofshof.webm",
+   "t": 14.0,
+   "x": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.05,
+    1.1
+   ],
+   "exposure": 0.33,
+   "why": "Evening in the courtyard next door: warm windows, people at the tables far away."
+  },
+  {
+   "id": "s20_lamps",
+   "at": "porta.end-0.15",
+   "kind": "clip",
+   "src": "lamps.webm",
+   "t": 10.4,
+   "x": [
+    0.55,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.07
+   ],
+   "exposure": 0.36,
+   "why": "The most beautiful accident of the walk: lamps in front of the spires. A breath without words."
+  },
+  {
+   "id": "m_leg6",
+   "at": "rathaus-1.1",
+   "enter": "push",
+   "len": 8,
+   "kind": "map",
+   "why": "Two stops to go: the line gets close to the river."
+  },
+  {
+   "id": "s21_tower",
+   "at": "rathaus:old-0.05",
+   "enter": "ring",
+   "len": 13,
+   "kind": "clip",
+   "src": "halltower.webm",
+   "t": 6.0,
+   "x": [
+    0.44,
+    0.45
+   ],
+   "zoom": [
+    1.03,
+    1.08
+   ],
+   "why": "Vertical subject for a vertical frame."
+  },
+  {
+   "id": "s22_door",
+   "at": "rathaus:envoys-0.1",
+   "kind": "clip",
+   "src": "hallstreet.webm",
+   "t": 7.4,
+   "x": [
+    0.5,
+    0.57
+   ],
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "why": "The door of the old town hall, still a door on a street with bicycles.",
+   "exposure": 0.5
+  },
+  {
+   "id": "s23_gate",
+   "at": "bridge-0.25",
+   "enter": "fade",
+   "len": 8,
+   "kind": "clip",
+   "src": "gate.webm",
+   "t": 7.6,
+   "speed": 0.7,
+   "x": [
+    0.46,
+    0.44
+   ],
+   "zoom": [
+    1.03,
+    1.1
+   ],
+   "why": "Anticipation: light through the last arch.",
+   "exposure": 0.36
+  },
+  {
+   "id": "s24_walk",
+   "at": "bridge:opens+0.15",
+   "kind": "clip",
+   "src": "bridgewalk.webm",
+   "t": 2.2,
+   "x": [
+    0.38,
+    0.35
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "why": "On the stones at last, the town turns around to look at us.",
+   "exposure": 0.4
+  },
+  {
+   "id": "s25_mirror",
+   "at": "bridge:there-0.1",
+   "enter": "fade",
+   "len": 10,
+   "kind": "photo",
+   "src": "ph_bridge_mirror.jpg",
+   "from": [
+    0.56,
+    0.52,
+    0.94
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1.0
+   ],
+   "parallax": 0.01,
+   "why": "The strongest attraction gets the longest, calmest picture."
+  },
+  {
+   "id": "s26_arches",
+   "at": "bridge:800-0.1",
+   "kind": "clip",
+   "src": "bridgewide.webm",
+   "t": 7.6,
+   "x": [
+    0.6,
+    0.7
+   ],
+   "zoom": [
+    1.1,
+    1.14
+   ],
+   "why": "The arches and their reflection, moving water."
+  },
+  {
+   "id": "s27_blue",
+   "at": "bridge:only-0.05",
+   "enter": "fade",
+   "len": 12,
+   "kind": "photo",
+   "src": "ph_bridge_blue.jpg",
+   "from": [
+    0.74,
+    0.5,
+    1.0
+   ],
+   "to": [
+    0.64,
+    0.5,
+    1.0
+   ],
+   "exposure": 0.33,
+   "match": 0.4,
+   "sat": 0.8,
+   "why": "Night falls on the last word. The emotional peak, held."
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.45",
+   "enter": "push",
+   "len": 10,
+   "kind": "map",
+   "why": "Payoff for saving: the whole walk and the numbers on one screen."
+  },
+  {
+   "id": "s28_loop",
+   "at": "cta:which-0.25",
+   "enter": "fade",
+   "len": 12,
+   "kind": "clip",
+   "src": "river.webm",
+   "t": 3.0,
+   "x": 0.5,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "why": "Back to the water of the first shot: the end runs into the beginning."
+  }
+ ],
+ "titles": [
+  {
+   "at": "emmeram:st+0.25",
+   "until": "emmeram.end-0.1",
+   "kicker": "1 of 7",
+   "name": "St. Emmeram’s",
+   "note": "11 min from the platform"
+  },
+  {
+   "at": "jakob:irish+0.35",
+   "until": "jakob.end-0.05",
+   "kicker": "2 of 7",
+   "name": "St. James’s",
+   "note": "Look for the north portal"
+  },
+  {
+   "at": "neupfarr:neupfarrkirche+0.15",
+   "until": "neupfarr.end+0.1",
+   "kicker": "3 of 7",
+   "name": "Neupfarrkirche",
+   "note": "7 min through the lanes"
+  },
+  {
+   "at": "dom:regensburg+0.05",
+   "until": "dom.end+0.1",
+   "kicker": "4 of 7",
+   "name": "Regensburger Dom",
+   "note": "Two spires, 105 m high"
+  },
+  {
+   "at": "porta+0.5",
+   "until": "porta:brewery-0.4",
+   "kicker": "5 of 7",
+   "name": "Porta Praetoria",
+   "note": "Free, right on the street"
+  },
+  {
+   "at": "rathaus:old+0.3",
+   "until": "rathaus.end+0.05",
+   "kicker": "6 of 7",
+   "name": "Altes Rathaus",
+   "note": "4 min further on"
+  },
+  {
+   "at": "bridge:steinerne+0.1",
+   "until": "bridge.end+0.1",
+   "kicker": "7 of 7",
+   "name": "Steinerne Brücke",
+   "note": "Free to cross"
+  }
+ ],
+ "marks": {
+  "place_end": "tag-0.4",
+  "tag": "tag+0.05",
+  "tag_end": "tag.end+0.3",
+  "walk1": "emmeram-0.5",
+  "sum": "sum-0.2",
+  "sum_end": "cta:which-0.3",
+  "end": "cta:which"
+ },
+ "sfx": [],
+ "beds": []
+}
