@@ -223,7 +223,7 @@ class Puppet:
             kb=o.shape_key_add(name=u); kb.data.foreach_set('co',(P+d).ravel()); kb.slider_max=2; kb.slider_min=-1; s.keys[u]=[kb]
         s.bind(o,W); sb=o.modifiers.new('ss','SUBSURF'); sb.levels=0; sb.render_levels=c.get('subdiv',1); s.body=o
     def hairmat(s):
-        h=s.c.get('haircol',(.018,.012,.009)); n='hair_%.3f_%.3f_%.3f'%h; return mat(n,h,.42,spec=.55,sheen=.15)
+        h=s.c.get('haircol',(.018,.012,.009)); n='hair_%.3f_%.3f_%.3f'%h; return mat(n,h,.62,spec=.18)
     def clump(s,p,n,d,L,r,droop=0,curl=0,segs=4,sides=5):
         p=Ve(p);n=Ve(n);d=Ve(d); path=[];
         for i in range(segs+1):
@@ -442,7 +442,7 @@ class Puppet:
         hM=rootM@Mx.Translation(Po['head'])@Rm['head'].to_4x4()@Mx.Translation(-Ve(s.J['head'])); s.headM=hM; hi=hM.inverted()
         for q,(o,ctr) in s.eyes.items():
             if look is not None:
-                v=hi@Ve(look)-ctr; ay=math.atan2(v.x,-v.y); ax_=math.atan2(v.z,math.hypot(v.x,v.y)); ay=max(-.6,min(.6,ay)); ax_=max(-.23,min(.30,ax_))
+                v=hi@Ve(look)-ctr; ay=math.atan2(v.x,-v.y); ax_=math.atan2(v.z,math.hypot(v.x,v.y)); ay=max(-.40,min(.40,ay)); ax_=max(-.23,min(.30,ax_))
             else: ay=R(eye[0]); ax_=R(eye[1])
             o.matrix_world=hM@Mx.Translation(ctr)@(Mx.Rotation(ay,3,'Z')@Mx.Rotation(-ax_,3,'X')).to_4x4()
         s.gaze=(ay,ax_)

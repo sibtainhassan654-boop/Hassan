@@ -14,7 +14,8 @@ CAST={
 'police':('Hawaldar Aslam','Police wala: waqt par kabhi nahi','رپورٹ لکھوانی ہے؟ پین ہے آپ کے پاس؟ کاغذ بھی لے آنا۔','Report likhwani hai? Pen hai aap ke paas? Kaghaz bhi le aana.',[(SA,-4,-18,.91),(AS,-8,-20,.90),(SA,4,-24,.87)]),
 'student':('Hiba','University student: thaki hui, taanay baaz','میری کلاس آٹھ بجے ہے، پوائنٹ نو بجے آتی ہے، اور سر سات بجے سے ناراض ہیں۔','Meri class aath bajay hai, point nau bajay aati hai, aur sir saat bajay se naraaz hain.',[(GU,16,6,1.02),(UZ,10,12,1.04),(EM,8,8,1.03)]),
 'landlord':('Malik Makaan','Landlord: meetha lehja, karwi baat','بیٹا، پانی نہیں آتا، بجلی نہیں آتی، مگر کرایہ ہر مہینے آنا چاہیے۔','Beta, paani nahi aata, bijli nahi aati, magar kiraya har mahine aana chahiye.',[(SA,-4,-14,.93),(AS,-8,-12,.94),(AS,-2,-4,.98)])}
-DEFAULT={k:0 for k in CAST}
+# picked by the owner on 27 Dec 2026 (0 = first voice)
+DEFAULT=dict(bilal=1,shani=1,chacha=0,ammi=0,chaiwala=0,rickshaw=0,shopkeeper=1,police=0,student=1,landlord=1)
 # emotion: (rate, pitch, volume) added to the character's own voice. Emotion comes mostly from the words and pauses.
 EMO={'normal':(0,0,0),'ghussa':(12,10,12),'taana':(-8,-4,0),'confusion':(-6,10,0),'dar':(14,18,-4),'mayoosi':(-16,-12,-10),'josh':(14,20,10),'deadpan':(-14,-10,-4)}
 EMOTIONS={

@@ -1,0 +1,9 @@
+// Joke props: the "no outage today" board and Chacha's credit register. Fonts SIL OFL.
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const F=process.env.FONTS;const u=p=>`url(data:font/woff2;base64,${fs.readFileSync(path.join(F,p)).toString('base64')})`;
+const css=`<style>@font-face{font-family:N;src:${u('noto-nastaliq-urdu/files/noto-nastaliq-urdu-arabic-700-normal.woff2')}}*{margin:0;box-sizing:border-box}body{overflow:hidden;font-family:N;direction:rtl}</style>`;
+const row=(a,b,c='#1c2f7a',x='')=>`<div style="display:flex;justify-content:space-between;align-items:center;height:104px;border-bottom:2px solid #9fb6d6;padding:0 46px 0 40px;color:${c};font-size:46px;line-height:1.9;${x}"><span>${a}</span><span>${b}</span></div>`;
+const reg=r=>`<div style="width:760px;height:1000px;background:#f3ead0;border-right:5px solid #c9493f;padding-top:22px"><div style="font-size:60px;text-align:center;color:#8f1510;line-height:2">ادھار کھاتہ</div>${r}</div>`;
+const old=row('بلال','۲۱۴ چائے')+row('حاجی صاحب','۳۸ چائے')+row('حوالدار اسلم','حساب نہیں');
+const A={board:[900,560,`<div style="width:900px;height:560px;background:#f4f1e6;border:18px solid #0b5a8a;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-size:58px;color:#0b5a8a;line-height:2.1">ضروری اعلان</div><div style="font-size:92px;color:#c0211c;line-height:2.1">آج لائٹ نہیں جائے گی</div></div>`],
+khata1:[760,1000,reg(old)],khata2:[760,1000,reg(old+row('شانی (چور)','۲ چائے','#a5160f')+row('','۱ کال','#a5160f')+row('','بائیک: پتہ نہیں','#a5160f'))]};
+(async()=>{const b=await chromium.launch();for(const k in A){const[w,h,t]=A[k];const p=await b.newPage({viewport:{width:w,height:h}});await p.setContent(css+t);await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);await p.screenshot({path:`${__dirname}/${k}.png`})}await b.close()})();

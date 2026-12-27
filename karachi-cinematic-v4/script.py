@@ -9,7 +9,7 @@ L=[
 ('s1','shani','چل بھائی، موبائل نکال۔','Chal bhai, mobile nikaal.','tough'),
 ('b4','bilal','امی، ایک منٹ۔ بھائی آئے ہیں۔','Ammi, ek minute. Bhai aaye hain.','nervous'),
 ('a1','ammi','کون سے بھائی؟','Kaun se bhai?','worry'),
-('b5','bilal','نئے ہیں۔','Naye hain.','nervous'),
+('b5','bilal','نئے ہیں، امی۔','Naye hain, Ammi.','nervous'),
 ('s2','shani','ابے... دو پرسنٹ؟','Abey... do percent?','shock'),
 ('s3','shani','بھائی، تو موبائل رکھتا کیوں ہے؟','Bhai, tu mobile rakhta kyun hai?','tired'),
 ('b6','bilal','لائٹ آئے تو چارج کروں نا، میرے بھائی۔','Light aaye toh charge karun na, mere bhai.','annoyed'),
