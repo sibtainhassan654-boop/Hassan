@@ -79,7 +79,7 @@
   "aiLabel": false,
   "engagement": {
     "discoverPerDay": 28,
-    "suggestPerDay": 24,
+    "suggestPerDay": 100,
     "maxAgeHours": 48,
     "minFollowers": 200,
     "searches": [
@@ -90,10 +90,10 @@
       "(\"train travel\" OR Bavaria OR \"small town\") (Germany OR Europe)"
     ],
     "likesPerDay": 8,
-    "webSearch": true,
-    "webMaxAgeDays": 1,
+    "webSearch": false,
     "sameAuthorDays": 3,
-    "perRun": 10
+    "perRun": 14,
+    "webMaxAgeHours": 5
   },
   "dashboardPort": 4850,
   "dailyMix": {
@@ -122,7 +122,7 @@
     "enabled": true,
     "maxAgeHours": 18,
     "perRun": 10,
-    "draftsPerRun": 4,
+    "draftsPerRun": 2,
     "draftsPerDay": 12,
     "countries": [
       "Germany",

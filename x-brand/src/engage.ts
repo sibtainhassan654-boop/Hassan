@@ -41,19 +41,20 @@ export async function discover(db: Db, s: Settings, own: string, search = search
 /** Without the paid X API: a normal web search finds links, then X itself confirms text, author and date of each one */
 export async function discoverOnWeb(db: Db, s: Settings, own: string, ask: typeof askClaude = askClaude, look: typeof lookupPost = lookupPost, kinds = 'daily life and small annoyances, jokes, work and money, football and cricket fans, films and series people watch right now, food, travel, relationships, studying, technology, life in Germany, Pakistan'): Promise<number> {
   const skip = rested(db, s);
-  const links = jsonFrom<{url: string}[]>(await ask(s, promptFile('discover.md', {
-    NOW: `${berlinDate(new Date())} ${berlinTime(new Date())}`, DATES: `${addDays(berlinDate(new Date()), -1)}, ${berlinDate(new Date())}`, KINDS: kinds, IDMIN: idAt(Date.now() - s.engagement.webMaxAgeDays * 864e5), COUNT: String(s.engagement.discoverPerDay + 12),
+  const links = jsonFrom<{url: string; likes?: number | null; replies?: number | null; views?: number | null}[]>(await ask(s, promptFile('discover.md', {
+    NOW: `${berlinDate(new Date())} ${berlinTime(new Date())}`, DATES: `${addDays(berlinDate(new Date()), -1)}, ${berlinDate(new Date())}`, KINDS: kinds, IDMIN: idAt(Date.now() - s.engagement.webMaxAgeHours * 36e5), HOURS: String(s.engagement.webMaxAgeHours), COUNT: String(s.engagement.discoverPerDay + 12),
     SKIP: [...skip].map((x) => '@' + x).join(', ') || 'none', IDNOW: idAt(Date.now()),
   }), true));
   const known = new Set(db.engagements().map((e) => e.remoteId)), found: FoundPost[] = [];
+  const seenNumbers = new Map<string, string>();
   let unreachable = 0;
-  for (const {url} of Array.isArray(links) ? links.slice(0, 50) : []) {
+  for (const {url, likes, replies, views} of Array.isArray(links) ? links.slice(0, 50) : []) {
     const m = LINK.exec(String(url));
     if (!m || known.has(m[2])) continue;
-    try { const p = await look(String(url)); if (p && (!p.lang || ['en', 'de', 'ur', 'hi', 'in', 'und', 'qme'].includes(p.lang))) found.push(p); } catch { if (++unreachable > 5) throw new Error('X does not confirm the posts right now'); }
+    try { const p = await look(String(url)); if (p && (!p.lang || ['en', 'de', 'ur', 'hi', 'in', 'und', 'qme'].includes(p.lang))) { found.push({...p, likes: Number(likes) || 0, replies: Number(replies) || 0}); seenNumbers.set(p.id, [[likes, 'likes'], [replies, 'replies'], [views, 'views']].filter(([x]) => Number(x) > 0).map(([x, w]) => `${x} ${w}`).join(', ')); } } catch { if (++unreachable > 5) throw new Error('X does not confirm the posts right now'); }
   }
   let n = 0;
-  for (const p of choose(found, s, known, own, Date.now(), skip, s.engagement.webMaxAgeDays * 24)) if (db.addEngagement({kind: 'outbound', remoteId: p.id, author: p.author, authorName: p.authorName, text: p.text, url: p.url, publishedAt: p.publishedAt, source: 'web search, confirmed by X'})) n++;
+  for (const p of choose(found, s, known, own, Date.now(), skip, s.engagement.webMaxAgeHours)) if (db.addEngagement({kind: 'outbound', remoteId: p.id, author: p.author, authorName: p.authorName, text: p.text, url: p.url, publishedAt: p.publishedAt, source: 'web search, confirmed by X', reason: seenNumbers.get(p.id) ? `${seenNumbers.get(p.id)} when the search saw it` : 'engagement not shown by the search'})) n++;
   return n;
 }
 
@@ -171,6 +172,28 @@ export async function engageRun(c: Ctx, channel: XChannel | undefined, light: bo
   // unanswered finds get old quickly
   db.sql.prepare("DELETE FROM engagements WHERE kind = 'outbound' AND status = 'found' AND createdAt < ?").run(new Date(Date.now() - 4 * 864e5).toISOString());
   if (problems.length) throw new Error(problems.join('; '));
+}
+/** What people talk about besides news. Every batch looks at another part, so that the lists do not repeat. */
+const KINDS = [
+  ['funny everyday observations, family, sleep, food, weather', 'football fans, Premier League, Bundesliga', 'films and series people are watching', 'work, money, office life', 'cricket fans in Pakistan and India'],
+  ['relationships, friendship, dating stories', 'NBA, NFL, boxing, UFC fans', 'music, celebrities, Bollywood', 'phones, apps, AI tools', 'questions people ask their followers'],
+  ['small annoyances, hot takes, unpopular opinions', 'travel, trains, living abroad, Germany', 'cinema, directors, favourite scenes', 'studying, exams, learning languages', 'desi humour, Pakistani daily life, Roman Urdu'],
+  ['jokes and short funny stories', 'football transfers and match reactions', 'nostalgia, childhood, old films and games', 'programming, startups, freelancing', 'cooking, fitness, habits, self improvement'],
+];
+/** Every two hours: fresh posts by all kinds of people, each with an opinion of the owner. Sends nothing. */
+export async function batch(db: Db, s: Settings, own: string, say: (t: string) => void, now = new Date()): Promise<Engagement[]> {
+  // what was found earlier and is too old by now
+  db.sql.prepare("DELETE FROM engagements WHERE kind = 'outbound' AND status = 'found' AND source LIKE 'web search%' AND publishedAt < ?").run(new Date(now.getTime() - s.engagement.webMaxAgeHours * 36e5).toISOString());
+  // a second round only if the first one found too little for ten suggestions
+  for (let round = 0; round < 2; round++) {
+    const kinds = KINDS[(Math.floor(now.getTime() / 72e5) + round) % KINDS.length];
+    const r = await Promise.allSettled(kinds.map((k) => discoverOnWeb(db, s, own, askClaude, lookupPost, k)));
+    say(`${r.reduce((n, x) => n + (x.status === 'fulfilled' ? x.value : 0), 0)} fresh posts found, ${r.filter((x) => x.status === 'rejected').length} of ${r.length} searches failed`);
+    if (db.engagements("status = 'found' AND kind = 'outbound'").length >= 13) break;
+  }
+  const before = new Set(db.engagements("status = 'suggested'").map((e) => e.id));
+  await suggest(db, s);
+  return db.engagements("kind = 'outbound' AND action = 'reply' AND status = 'suggested'").filter((e) => !before.has(e.id)).sort((a, b) => b.publishedAt!.localeCompare(a.publishedAt!));
 }
 export function setFollowers(db: Db, count: number, source: string) {
   if (!Number.isInteger(count) || count < 0) throw new Error('This is not a number of followers.');

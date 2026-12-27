@@ -7,7 +7,8 @@ import {loadEnv, loadSettings, redact} from './config.ts';
 import {serve, snapshot} from './dashboard.ts';
 import {Db, type Draft} from './db.ts';
 import {connect, mode, run, withLock, type Ctx} from './engine.ts';
-import {engageRun} from './engage.ts';
+import {quoteLink, replyLink} from './xapi.ts';
+import {batch, engageRun} from './engage.ts';
 import {notifier} from './notify.ts';
 import {addDrafts, fillCalendar, missing} from './plan.ts';
 import {research} from './news.ts';
@@ -38,6 +39,7 @@ const HELP = `npm run xb -- <command>
   viral               looks for viral posts to quote
   videos              looks for new videos     free commons|nasa <words>   finds free footage
   comment-video <id> | comment-event <id>   writes three versions of a commentary
+  batch               fresh posts of all kinds with an opinion and links (sends nothing)
   engage              finds posts, drafts comments and answers (sends nothing)
   report              makes the weekly and monthly reports that are due
   snapshot <file>     saves the dashboard as one read-only file
@@ -107,6 +109,10 @@ async function main() {
     case 'videos': { say(`${await discoverVideos(db, s, say)} new videos`); return; }
     case 'viral': { say(`${await discoverViral(db, s, {kinds: rest.length ? rest : undefined})} viral posts found`); return; }
     case 'free': { const ids = await addFree(db, rest[0], rest.slice(1).join(' '), {category: rest[0] === 'nasa' ? 'technology' : 'film'}); say(ids.length ? `added: ${ids.join(', ')}` : 'nothing free found'); return; }
+    case 'batch': {
+      for (const e of await batch(db, s, s.handle, say)) say(`\n#${e.id} @${e.author}, ${((Date.now() - Date.parse(e.publishedAt!)) / 36e5).toFixed(1)} hours old, ${e.reason}\nPOST: ${e.text.replace(/\s+/g, ' ').slice(0, 400)}\nTEXT: ${e.suggestion}\nREPLY: ${replyLink(e.remoteId, e.suggestion)}\nQUOTE: ${quoteLink(e.url!, e.suggestion)}`);
+      return;
+    }
     case 'engage': { const {channel} = await connect({...c, notify: async () => {}}); await engageRun(c, channel, flag('--light')); return; }
     case 'report': { const r = makeReports(db, s); say(r.length ? r.join(', ') : 'No report is due.'); return; }
     case 'snapshot': { writeFileSync(file(), await snapshot(c)); say('saved'); return; }
