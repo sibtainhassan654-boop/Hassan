@@ -14,7 +14,7 @@ def card(t,c):
     o=sh.filter(ImageFilter.GaussianBlur(7)); o.alpha_composite(im); return o
 C=[(AT[k]-.03,AT[k]+D[k]+.25,card(r,COL[sp])) for k,sp,_,r,_ in L]+[(CUT['BD']+.08,end('BD')-.04,card('"Aaj light nahi jayegi"',COL['note']))]
 C.sort(key=lambda x:x[0]); C=[(a,min(b,C[i+1][0]-.01) if i+1<len(C) else b,c) for i,(a,b,c) in enumerate(C)]
-ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS),'-i','-','-i',WAV,'-c:v','libx264','-profile:v','high','-crf','20','-preset','fast','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-t',f'{N/FPS:.4f}',OUT],stdin=subprocess.PIPE)
+ff=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS),'-i','-','-i',WAV,'-c:v','libx264','-profile:v','high','-crf','22','-preset','fast','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-t',f'{N/FPS:.4f}',OUT],stdin=subprocess.PIPE)
 miss=0; last=Image.new('RGB',(1080,1920))
 for f in range(N):
     try: last=Image.open(f'{FR}/f_{f:04d}.png').convert('RGB').resize((1080,1920),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,55,2))
