@@ -109,6 +109,14 @@ def gait(dist,step=.60,width=.075,lift=.075,heel=1.):
 def ear(s,side):
     """world hand target that keeps the phone on the ear while the head moves"""
     sg=-1 if side=='.R' else 1; V=s.V; hz=s.eyeJ['.L'][2]-.012; hw=np.abs(V[(np.abs(V[:,2]-hz)<.015)&(np.arange(len(V))<13380),0]).max(); er=Ve((sg*hw,s.J['head'][1]-.004,hz-.012)); M=s.headM; Rm=M.to_3x3(); d=Rm@Ve((-sg*.10,.42,.90)); n=Rm@Ve((-sg,-.22,-.05)); return dict(p=tuple(M@er+Rm@Ve((sg*.034,-.028,-.050))),d=tuple(d),n=tuple(n),pole=tuple(s.root.to_3x3()@Ve((sg*.55,-.25,-1))))
+def writepen(t,ca):
+    """Chacha holds the pen between thumb and index finger; the hand is solved so that the nib touches the page"""
+    R3=C.root.to_3x3(); tg=khata.matrix_world@Ve((PENAT[0]+.012*sin(t*2.1)+.004*sin(t*17),PENAT[1]+.005*sin(t*11),.001)); p=tg+R3@Ve((-.03,.05,.09))
+    for _ in range(3):
+        apply(*ca,hands={'.R':dict(p=tuple(p),d=tuple(R3@Ve(PEND)),n=tuple(R3@Ve(PENN)),pole=tuple(R3@Ve((-.9,.3,-.6))))}); W=lambda b:C.root@C.Po[b+'.R']; tp=lambda i:W(f'finger{i}-3').lerp(W(f'finger{i}-2'),-.55)
+        g=tp(1).lerp(tp(2),.5); m=C.palm('.R').to_3x3(); bk=W('finger2-1')+m.col[0]*(-.016)*PENS-m.col[1]*.012; up=((bk-g).normalized()*.45+Ve((0,0,.9))+R3@Ve((-.25,.1,0))).normalized(); nib=g-up*.036; p=p+(tg-nib)
+    q=up.to_track_quat('Z','Y').to_matrix().to_4x4(); q.translation=tg+up*.012; pen.matrix_world=q
+PENAT=(.03,-.03); PEND=(.50,-.72,-.42); PENN=(.35,-.25,-.85); PENS=-1
 def hold(s,q,ang,off=(.004,.031,.030)):
     """phone lies on the palm; ang = angle between phone's long axis and finger direction"""
     m=s.palm(q); sg=1 if q=='.L' else -1; x,y,z=[m.to_3x3().col[i] for i in range(3)]; lat=x*sg; up=(z*cos(R(ang))+lat*sin(R(ang))).normalized(); r=y.cross(up).normalized(); M=Mx((r,y,up)).transposed().to_4x4(); M.translation=m.translation+y*off[1]+z*off[2]+lat*off[0]; return M
@@ -160,7 +168,7 @@ SA=Act(T,[(0,LV,.1),(CUT['P2'],dict(head=(0,0,0),chest=(-3,0,0),**{**LV,'Lp':(.0
 SE=[(0,'angry'),(E_('s1'),'angry'),(CUT['Sm'],'huh'),(CUT['TK'],'smug'),(CUT['Sl'],'smug'),(CUT['Ss'],'shock',.1),(E_('s2')+.15,'dead',.4),(CUT['Sq'],'angry'),(CUT['Sr'],'huh'),(CUT['T3'],'dead'),(CUT['St'],'huh'),(CUT['M3'],'dead'),(CUT['Su'],'huh'),(E_('a2'),'worry',.5),(CUT['Sv'],'sad'),(a['s9']+.2,'fake',.3),(E_('s9')+.1,'sad',.6),(CUT['GV'],'soft'),(CUT['W3'],'happy'),(CUT['W4'],'dead'),(a['s13']-.3,'shock',.12),(a['s13']+.1,'panic',.2),(CUT['Sn'],'fake')]
 SIT=dict(waist=(8,0,0),chest=(7,0,0),neck=(2,0,0),head=(-5,0,0),Rp=(-.17,-.33,.98),Rd=(.55,-.6,.35),Rn=(.45,.75,.25),cR=(.5,.6,.65,.7,.75),Lp=(.19,-.36,.73),Ld=(0,-.9,-.25),Ln=(0,0,-1),cL=(.2,.2,.25,.3,.35))
 CB=lambda **k:{**SIT,**k}
-WRITE=dict(waist=(10,0,0),chest=(12,0,0),neck=(8,0,0),head=(14,0,0),Lp=(.10,-.36,.90),Ld=(-.65,-.70,.05),Ln=(-.05,.1,1),cL=FLAT,Rp=(-.03,-.41,1.02),Rd=(.35,-.75,-.45),Rn=(.75,.1,-.5),cR=(.6,.6,.7,.9,1.0))
+WRITE=dict(waist=(10,0,0),chest=(12,0,0),neck=(8,0,0),head=(14,0,0),Lp=(.10,-.36,.90),Ld=(-.65,-.70,.05),Ln=(-.05,.1,1),cL=FLAT,Rp=(-.03,-.41,1.02),Rd=(.35,-.75,-.45),Rn=(.75,.1,-.5),cR=(.75,.62,.8,.95,1.0))
 CA=Act(C,[(0,CB(),.1),(CUT['Cc'],CB(head=(-3,0,0)),.1),(CUT['Cc3'],CB(head=(-16,0,0)),.1),(a['c3']+.8,CB(head=(-3,0,0)),.6),(CUT['WA'],CB(),.1),(CUT['Cd'],CB(head=(-3,0,0)),.1),(a['c4']+2.2,CB(head=(-5,5,0)),.5),
  (CUT['M3'],CB(),.1),(Q.CUP,CB(Lp=(.24,-.58,1.20),Ld=(.35,-.9,.25),Ln=(-.85,-.1,.4),cL=(.5,.6,.65,.7,.75),chest=(12,0,0)),.45),(CUT['Bg']-.1,CB(),.1),(CUT['Ce'],CB(head=(0,0,0)),.1),(CUT['Ce']+.45,CB(head=(13,0,0),neck=(6,0,0)),.6),(CUT['GV'],CB(),.1),
  (CUT['Cl'],CB(head=(-4,0,0)),.1),(CUT['Sn'],CB(),.1),(CUT['Cw'],WRITE,.1),(E_('c10')-2.9,{**WRITE,'head':(2,4,0),'neck':(3,0,0)},.4),(E_('c10')-2.1,WRITE,.35)])
@@ -307,7 +315,7 @@ def update(t):
     phL.data.energy=(.42 if lit==0 else .15)*(.05 if atear or (on_foot and Q.PICK<t<E_('s9')+.3) else 1); 
     old.matrix_world=hold(T,'.R',14,(.004,.024,.025)) if sh=='Sn' else Mx.Translation((0,0,-5))
     show2=Q.CUP-.2<t<LATE; place(cup2,tiltcup(cup2,C,'.L') if show2 else Mx.Translation((0,0,-5)))
-    if sh=='Cw': m=C.palm('.L'); y=m.to_3x3().col[1]; z=(C.root.to_3x3()@Ve((0,-.35,0))).normalized(); z=(z-y*z.dot(y)).normalized(); khata.matrix_world=Mx.Translation(m.translation+y*.028+z*.03)@Mx((z.cross(y)*-1,-z,y)).transposed().to_4x4() if False else Mx.Translation(m.translation+y*.046)@Mx(((-z).cross(y),-z,y)).transposed().to_4x4(); wr=.006*sin(t*17); pen.matrix_world=Mx.Translation(khata.matrix_world@Ve((.03+wr,-.03+.008*sin(t*11),.012)))@(C.root.to_3x3()@Mx.Rotation(R(-32),3,'X')).to_4x4()
+    if sh=='Cw': m=C.palm('.L'); y=m.to_3x3().col[1]; z=(C.root.to_3x3()@Ve((0,-.35,0))).normalized(); z=(z-y*z.dot(y)).normalized(); khata.matrix_world=Mx.Translation(m.translation+y*.028+z*.03)@Mx((z.cross(y)*-1,-z,y)).transposed().to_4x4() if False else Mx.Translation(m.translation+y*.046)@Mx(((-z).cross(y),-z,y)).transposed().to_4x4(); writepen(t,ca)
     elif sh=='KH': khata.matrix_world=Mx.Translation((-2.6,2.7,.78)); v=min(1,u0/1.5); pen.matrix_world=Mx.Translation((-2.6+.030-.095*v+.004*sin(t*23),2.7-.075+.003*sin(t*19),.792))@Mx.Rotation(R(48),4,'Y')@Mx.Rotation(R(40),4,'X')
     else: khata.matrix_world=pen.matrix_world=Mx.Translation((0,0,-5))
     KH['khata1'].hide_render=sh=='KH'; KH['khata2'].hide_render=sh!='KH'
