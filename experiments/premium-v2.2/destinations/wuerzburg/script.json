@@ -1,0 +1,156 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "Somebody bet that this ceiling would fall. In 1945, a burning roof came down on it. It is still there.",
+   "spoken": "Somebody bet that this ceiling would fall. In nineteen forty-five, a burning roof came down on it. It is still there.",
+   "gold": [
+    "this ceiling",
+    "1945",
+    "still there"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, quietly fascinated, a clear pause before the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hook2",
+   "text": "And you can walk to it from this railway station.",
+   "gold": [
+    "this railway station"
+   ],
+   "style": "Speak warm and inviting, with quiet excitement, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "tag",
+   "text": "This is Würzburg. One town. One day. On foot from the station.",
+   "gold": [
+    "Würzburg",
+    "from the station"
+   ],
+   "style": "Speak warmly and confidently, like a signature line, short unhurried phrases, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "res1",
+   "text": "Sixteen minutes from the platform, you stand in front of the Residence, a palace built for bishops who ruled like princes.",
+   "gold": [
+    "the Residence"
+   ],
+   "style": "Speak like a local telling a friend a good story, warm and a little impressed, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "res2",
+   "text": "Inside, Balthasar Neumann put a vault over the staircase without a single pillar. A rival bet it would collapse. Neumann, so the story goes, offered to fire cannons under it.",
+   "gold": [
+    "without a single pillar",
+    "cannons"
+   ],
+   "style": "Speak amused and curious, like telling an old rivalry, a smile on the cannons, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "res3",
+   "text": "Two hundred years later, the roof crashed onto that vault in the bombing. And the vault held.",
+   "gold": [
+    "the vault held"
+   ],
+   "style": "Speak calm and moved, slowing down on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "dom",
+   "text": "Straight ahead, the cathedral. It got through the fire as a shell. Less than a year later, part of it came down.",
+   "gold": [
+    "the cathedral"
+   ],
+   "style": "Speak calm and respectful, in a gentle serious tone, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "falken",
+   "text": "At the market, the Falcon House. An innkeeper's widow ordered this front in 1751. After the war, builders put it back together from old photographs.",
+   "spoken": "At the market, the Falcon House. An innkeeper's widow ordered this front in seventeen fifty-one. After the war, builders put it back together from old photographs.",
+   "gold": [
+    "1751",
+    "old photographs"
+   ],
+   "style": "Speak warm and fascinated, like showing a friend a favourite house, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "marien",
+   "text": "Next door, look above the north door of St. Mary's Chapel. God is talking to Mary. Through a tube, straight into her ear.",
+   "gold": [
+    "the north door",
+    "Through a tube"
+   ],
+   "style": "Speak playful and curious, a short pause before the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "kran",
+   "text": "Down at the river stands a crane from 1773. Its engine was people, walking inside two giant wheels.",
+   "spoken": "Down at the river stands a crane from seventeen seventy-three. Its engine was people, walking inside two giant wheels.",
+   "gold": [
+    "1773",
+    "two giant wheels"
+   ],
+   "style": "Speak curious and amused, like explaining a clever old machine, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "bridge1",
+   "text": "And then you step onto the Old Main Bridge.",
+   "gold": [
+    "the Old Main Bridge"
+   ],
+   "style": "Speak with warm wonder and rising joy, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "bridge2",
+   "text": "Twelve stone figures watch over it. And in the evening, half the town stands here with a glass of Franconian wine.",
+   "gold": [
+    "Twelve stone figures",
+    "a glass"
+   ],
+   "style": "Speak relaxed and happy, like someone who is standing there with a glass, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "climb",
+   "text": "One last climb. Fourteen minutes, up to the fortress.",
+   "gold": [
+    "the fortress"
+   ],
+   "style": "Speak relaxed, a little out of breath and amused, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "fest1",
+   "text": "For more than four hundred years, the bishops looked down on their town from here.",
+   "gold": [
+    "four hundred years"
+   ],
+   "style": "Speak calm, with quiet admiration, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "fest2",
+   "text": "In March 1945, ninety percent of the old town was gone in twenty minutes. Most of what you see down there was built again.",
+   "spoken": "In March nineteen forty-five, ninety percent of the old town was gone in twenty minutes. Most of what you see down there was built again.",
+   "gold": [
+    "twenty minutes",
+    "built again"
+   ],
+   "style": "Speak quiet and moved, very calm, a pause before the last sentence, hopeful at the end, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "sum",
+   "text": "Seven stops. 4.3 kilometres. About five hours, with palace and fortress.",
+   "spoken": "Seven stops. Four point three kilometres. About five hours, with palace and fortress.",
+   "gold": [
+    "Seven stops"
+   ],
+   "style": "Speak relaxed and friendly, like handing a friend a useful note, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "cta",
+   "text": "Save this walk. And leave some time for the wine.",
+   "gold": [
+    "Save this walk"
+   ],
+   "style": "Speak friendly, with a smile and a wink in the voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}
