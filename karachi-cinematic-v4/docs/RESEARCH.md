@@ -29,3 +29,5 @@ FLAME, DECA and EMOCA reconstruct a specific person from a photograph; not neede
 | Libra-TTS | Apache-2.0, lists Urdu; installation not permitted here, so not tested |
 The match score measures clarity only, not accent or acting. Voice licence for edge-tts remains unclear for monetised use.
 No voice of a comedian or any other person is cloned without their permission.
+
+Update: later tests with 70 longer samples showed that the multilingual voices sometimes drop Urdu words. Use `karachi-voice-lab/` for final casting instead of `voices/bilal-1` and `bilal-3`.
