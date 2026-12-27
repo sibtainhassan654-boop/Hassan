@@ -1,0 +1,163 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "Seven incredible places. Just 45 minutes of walking.",
+   "spoken": "Seven incredible places. Just forty-five minutes of walking.",
+   "gold": [
+    "45 minutes"
+   ],
+   "style": "Speak warm and intriguing, like the opening line of a travel documentary, conversational, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "hook2",
+   "text": "And it all starts at this railway station.",
+   "gold": [
+    "this railway station"
+   ],
+   "style": "Speak warm and inviting, with quiet excitement, leaning on the last words."
+  },
+  {
+   "id": "tag",
+   "text": "This is Regensburg. One town. One day. On foot from the station.",
+   "gold": [
+    "Regensburg",
+    "from the station"
+   ],
+   "style": "Speak warmly and confidently, like a signature line, short unhurried phrases."
+  },
+  {
+   "id": "emmeram",
+   "text": "Eleven minutes from the platform, you reach St. Emmeram's. An abbey that became a palace. More than 500 rooms, and a princely family still lives here.",
+   "spoken": "Eleven minutes from the platform, you reach St. Emmeram's. An abbey that became a palace. More than five hundred rooms, and a princely family still lives here.",
+   "gold": [
+    "St. Emmeram's",
+    "500 rooms"
+   ],
+   "style": "Speak like a local telling a friend a good story, warm and curious, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "jakob",
+   "text": "Ten minutes further west, Irish monks left us a riddle. This doorway is more than 800 years old. And nobody can say for certain what it means.",
+   "spoken": "Ten minutes further west, Irish monks left us a riddle. This doorway is more than eight hundred years old. And nobody can say for certain what it means.",
+   "gold": [
+    "a riddle",
+    "800 years"
+   ],
+   "style": "Speak curious and a little mysterious, warm, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "lanes",
+   "text": "Now let the narrow lanes pull you in.",
+   "gold": [
+    "narrow lanes"
+   ],
+   "style": "Speak soft, warm and inviting, like a friend leading the way."
+  },
+  {
+   "id": "neupfarr",
+   "text": "They open at the Neupfarrkirche. A whole Jewish quarter stood here, until the city destroyed it in 1519.",
+   "spoken": "They open at the Neupfarrkirche. A whole Jewish quarter stood here, until the city destroyed it in fifteen nineteen.",
+   "gold": [
+    "Neupfarrkirche",
+    "1519"
+   ],
+   "style": "Speak calmly and respectfully, in a serious and gentle tone, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "dom",
+   "text": "Now, look up. Regensburg Cathedral took almost 600 years to finish.",
+   "spoken": "Now, look up. Regensburg Cathedral took almost six hundred years to finish.",
+   "gold": [
+    "look up",
+    "600 years"
+   ],
+   "style": "Speak with real awe and wonder, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "angel",
+   "text": "Step inside, and find the angel. He has been smiling since about 1280.",
+   "spoken": "Step inside, and find the angel. He has been smiling since about twelve eighty.",
+   "gold": [
+    "the angel",
+    "1280"
+   ],
+   "style": "Speak softly with a smile, as if sharing a small secret."
+  },
+  {
+   "id": "porta",
+   "text": "Just around the corner: the Porta Praetoria. A Roman gate, swallowed by a brewery, and forgotten until 1885.",
+   "spoken": "Just around the corner, the Porta Praetoria. A Roman gate, swallowed by a brewery, and forgotten until eighteen eighty-five.",
+   "gold": [
+    "Porta Praetoria",
+    "1885"
+   ],
+   "style": "Speak with playful curiosity, as if sharing a secret with a friend, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "rathaus",
+   "text": "Follow the street to the Old Town Hall. Envoys of a whole empire met here, for almost 150 years.",
+   "spoken": "Follow the street to the Old Town Hall. Envoys of a whole empire met here, for almost a hundred and fifty years.",
+   "gold": [
+    "Old Town Hall",
+    "150 years"
+   ],
+   "style": "Speak like a local telling a friend a good story, warm and curious, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "slow",
+   "text": "Then slow down.",
+   "gold": [
+    "slow down"
+   ],
+   "style": "Speak relaxed and friendly, with a smile, taking your time."
+  },
+  {
+   "id": "bridge1",
+   "text": "Keep walking towards the river, and there it is. The Steinerne Brücke.",
+   "gold": [
+    "Steinerne Brücke"
+   ],
+   "style": "Speak with warm wonder and rising joy, a short pause before the name."
+  },
+  {
+   "id": "bridge2",
+   "text": "In the dry summer of 1135, the Danube ran so low that people could cross it on foot. That is when they began to build.",
+   "spoken": "In the dry summer of eleven thirty-five, the Danube ran so low that people could cross it on foot. That is when they began to build.",
+   "gold": [
+    "1135",
+    "on foot"
+   ],
+   "style": "Speak like a storyteller, warm, calm and fascinated, with natural breath between the sentences, never rushed."
+  },
+  {
+   "id": "bridge3",
+   "text": "For nearly 800 years, it was the city's only bridge across the whole river.",
+   "spoken": "For nearly eight hundred years, it was the city's only bridge across the whole river.",
+   "gold": [
+    "800 years"
+   ],
+   "style": "Speak with quiet admiration, slowly settling at the end."
+  },
+  {
+   "id": "sum",
+   "text": "Seven stops. 3.7 kilometres. About three hours, with time to look around.",
+   "spoken": "Seven stops. Three point seven kilometres. About three hours, with time to look around.",
+   "gold": [
+    "Seven stops",
+    "3.7 kilometres"
+   ],
+   "style": "Speak warmly and confidently, short unhurried phrases."
+  },
+  {
+   "id": "cta",
+   "text": "Save this walk for your next trip to Germany.",
+   "gold": [
+    "Save this walk"
+   ],
+   "style": "Speak friendly and inviting, with a smile, like talking to a friend."
+  }
+ ]
+}

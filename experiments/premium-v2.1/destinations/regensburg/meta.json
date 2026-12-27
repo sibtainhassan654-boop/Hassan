@@ -1,0 +1,77 @@
+{
+ "town": "Regensburg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s06_crown",
+   1
+  ],
+  [
+   "s09_portal",
+   2
+  ],
+  [
+   "s13_square",
+   3
+  ],
+  [
+   "s15_spire",
+   4
+  ],
+  [
+   "s19_porta",
+   5
+  ],
+  [
+   "s23_tower",
+   6
+  ],
+  [
+   "s29_open",
+   7
+  ]
+ ],
+ "summary": {
+  "heading": "Regensburg walk",
+  "rows": [
+   {
+    "label": "Stops",
+    "value": "7"
+   },
+   {
+    "label": "Distance",
+    "value": "3.7 km"
+   },
+   {
+    "label": "Walking",
+    "value": "45 min"
+   },
+   {
+    "label": "With visits",
+    "value": "about 3 h"
+   },
+   {
+    "label": "Food, estimate",
+    "value": "€20–35"
+   },
+   {
+    "label": "Free entry",
+    "value": "3 of 7"
+   }
+  ],
+  "note": "Free: the bridge, the Roman gate and the cathedral. Check times before you go."
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Video: POPtravel (CC BY 3.0)",
+  "Photos: 14 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag"
+ ]
+}
