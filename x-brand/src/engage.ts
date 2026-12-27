@@ -184,13 +184,9 @@ const KINDS = [
 export async function batch(db: Db, s: Settings, own: string, say: (t: string) => void, now = new Date()): Promise<Engagement[]> {
   // what was found earlier and is too old by now
   db.sql.prepare("DELETE FROM engagements WHERE kind = 'outbound' AND status = 'found' AND source LIKE 'web search%' AND publishedAt < ?").run(new Date(now.getTime() - s.engagement.webMaxAgeHours * 36e5).toISOString());
-  // a second round only if the first one found too little for ten suggestions
-  for (let round = 0; round < 2; round++) {
-    const kinds = KINDS[(Math.floor(now.getTime() / 72e5) + round) % KINDS.length];
-    const r = await Promise.allSettled(kinds.map((k) => discoverOnWeb(db, s, own, askClaude, lookupPost, k)));
-    say(`${r.reduce((n, x) => n + (x.status === 'fulfilled' ? x.value : 0), 0)} fresh posts found, ${r.filter((x) => x.status === 'rejected').length} of ${r.length} searches failed`);
-    if (db.engagements("status = 'found' AND kind = 'outbound'").length >= 13) break;
-  }
+  const kinds = KINDS[Math.floor(now.getTime() / 72e5) % KINDS.length];
+  const r = await Promise.allSettled(kinds.map((k) => discoverOnWeb(db, s, own, askClaude, lookupPost, k)));
+  say(`${r.reduce((n, x) => n + (x.status === 'fulfilled' ? x.value : 0), 0)} fresh posts found, ${r.filter((x) => x.status === 'rejected').length} of ${r.length} searches failed`);
   const before = new Set(db.engagements("status = 'suggested'").map((e) => e.id));
   await suggest(db, s);
   return db.engagements("kind = 'outbound' AND action = 'reply' AND status = 'suggested'").filter((e) => !before.has(e.id)).sort((a, b) => b.publishedAt!.localeCompare(a.publishedAt!));
