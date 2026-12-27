@@ -71,7 +71,7 @@ edit = dict(frames=T['frames'], audio='mix.wav', shots=[dict(id=s['id'], file=f"
     titles=[dict(dur=t['stop'] - t['start'], kicker=t.get('kicker'), name=t['name'], note=t.get('note'), **{'from': t['start']}) for t in T['titles']], cues=cues,
     place=[dict(to=F(k['place_end']), town=meta['town'], country=meta['country'], **{'from': 0})], tagline=dict(dur=F(k['tag_end']) - F(k['tag']), **{'from': F(k['tag'])}),
     summary=dict(meta['summary'], dur=F(k['sum_end']) - F(k['sum']), **{'from': F(k['sum'])}), end=dict(dur=T['frames'] - F(k['end']), ask=meta['ask'], credits=meta['credits'], creditsAt=F(k['credits']) - F(k['end']), **{'from': F(k['end'])}),
-    progress=prog[1:], progressTo=F(k['sum']) - 4, mapCredit=meta['mapCredit'], noSubtitles=meta.get('noSubtitles', []), legs=[dict(dur=s['frames'], min=meta['legs'][s['id']][0], m=meta['legs'][s['id']][1], to=meta['legs'][s['id']][2], **{'from': s['start']}) for s in S if s['id'] in meta.get('legs', {})])
+    progress=prog[1:], progressTo=F(k.get('walk_end', k['sum'])) - 4, mapCredit=meta['mapCredit'], noSubtitles=meta.get('noSubtitles', []), legs=[dict(dur=s['frames'], min=meta['legs'][s['id']][0], m=meta['legs'][s['id']][1], to=meta['legs'][s['id']][2], **{'from': s['start']}) for s in S if s['id'] in meta.get('legs', {})])
 clean = lambda x: {a: clean(b) for a, b in x.items() if b is not None} if isinstance(x, dict) else [clean(b) for b in x] if isinstance(x, list) else x
 json.dump(clean(edit), open(work + '/edit.json', 'w'), indent=1, ensure_ascii=False)
 kind = {}

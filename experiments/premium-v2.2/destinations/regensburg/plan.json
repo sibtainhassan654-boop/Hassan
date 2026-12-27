@@ -488,10 +488,10 @@
    "id": "s17_door",
    "at": "angel-0.95",
    "kind": "clip",
-   "sec": 130.9,
+   "sec": 131.3,
    "x": [
-    0.5,
-    0.54
+    0.4,
+    0.46
    ],
    "zoom": [
     1.03,
@@ -932,8 +932,8 @@
    ],
    "to": [
     0.5,
-    0.235,
-    0.4
+    0.215,
+    0.42
    ],
    "exposure": 0.48,
    "ease": "inout",
@@ -961,17 +961,17 @@
    "id": "s40_spires",
    "at": "man2:cathedral-0.8",
    "kind": "clip",
-   "sec": 2818.4,
+   "sec": 2839.0,
    "x": [
-    0.44,
-    0.4
+    0.36,
+    0.33
    ],
    "zoom": [
-    1.05,
-    1.1
+    1.12,
+    1.18
    ],
    "exposure": 0.46,
-   "lift": 0.6,
+   "lift": 0.8,
    "why": "... and the cathedral of the other."
   },
   {
@@ -1099,7 +1099,8 @@
   "sum": "sum-0.1",
   "sum_end": "cta.end+0.5",
   "end": "cta.end+1.0",
-  "credits": "cta.end+1.9"
+  "credits": "cta.end+1.9",
+  "walk_end": "bridge3.end+0.6"
  },
  "sfx": [],
  "beds": []

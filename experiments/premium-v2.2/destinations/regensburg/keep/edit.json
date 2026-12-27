@@ -1,0 +1,2144 @@
+{
+ "frames": 4418,
+ "audio": "mix.wav",
+ "shots": [
+  {
+   "id": "s01_bridge",
+   "file": "shots/s01_bridge.mp4",
+   "dur": 79,
+   "enter": "cut",
+   "len": 10,
+   "from": 0
+  },
+  {
+   "id": "s02_street",
+   "file": "shots/s02_street.mp4",
+   "dur": 43,
+   "enter": "cut",
+   "len": 10,
+   "from": 79
+  },
+  {
+   "id": "s02_dom",
+   "file": "shots/s02_dom.mp4",
+   "dur": 40,
+   "enter": "cut",
+   "len": 10,
+   "from": 122
+  },
+  {
+   "id": "s03_board",
+   "file": "shots/s03_board.mp4",
+   "dur": 91,
+   "enter": "cut",
+   "len": 10,
+   "from": 162
+  },
+  {
+   "id": "s04_house",
+   "file": "shots/s04_house.mp4",
+   "dur": 92,
+   "enter": "fade",
+   "len": 10,
+   "from": 253
+  },
+  {
+   "id": "s05_leave",
+   "file": "shots/s05_leave.mp4",
+   "dur": 46,
+   "enter": "fade",
+   "len": 10,
+   "from": 345
+  },
+  {
+   "id": "m_leg1",
+   "file": "maps/m_leg1.mp4",
+   "dur": 111,
+   "map": true,
+   "enter": "push",
+   "len": 8,
+   "from": 391
+  },
+  {
+   "id": "s06_crown",
+   "file": "shots/s06_crown.mp4",
+   "dur": 43,
+   "enter": "ring",
+   "len": 13,
+   "from": 502
+  },
+  {
+   "id": "s07_court",
+   "file": "shots/s07_court.mp4",
+   "dur": 109,
+   "enter": "cut",
+   "len": 10,
+   "from": 545
+  },
+  {
+   "id": "s08_park",
+   "file": "shots/s08_park.mp4",
+   "dur": 90,
+   "enter": "cut",
+   "len": 10,
+   "from": 654
+  },
+  {
+   "id": "m_leg2",
+   "file": "maps/m_leg2.mp4",
+   "dur": 65,
+   "map": true,
+   "enter": "push",
+   "len": 8,
+   "from": 744
+  },
+  {
+   "id": "s09_portal",
+   "file": "shots/s09_portal.mp4",
+   "dur": 71,
+   "enter": "ring",
+   "len": 13,
+   "from": 809
+  },
+  {
+   "id": "s10_beasts",
+   "file": "shots/s10_beasts.mp4",
+   "dur": 78,
+   "enter": "cut",
+   "len": 10,
+   "from": 880
+  },
+  {
+   "id": "s11_king",
+   "file": "shots/s11_king.mp4",
+   "dur": 34,
+   "enter": "cut",
+   "len": 10,
+   "from": 958
+  },
+  {
+   "id": "s11_beasts",
+   "file": "shots/s11_beasts.mp4",
+   "dur": 64,
+   "enter": "cut",
+   "len": 10,
+   "from": 992
+  },
+  {
+   "id": "s12_lane",
+   "file": "shots/s12_lane.mp4",
+   "dur": 105,
+   "enter": "fade",
+   "len": 10,
+   "from": 1056
+  },
+  {
+   "id": "s12_pink",
+   "file": "shots/s12_pink.mp4",
+   "dur": 39,
+   "enter": "cut",
+   "len": 10,
+   "from": 1161
+  },
+  {
+   "id": "s13_square",
+   "file": "shots/s13_square.mp4",
+   "dur": 66,
+   "enter": "cut",
+   "len": 10,
+   "from": 1200
+  },
+  {
+   "id": "s13_tower",
+   "file": "shots/s13_tower.mp4",
+   "dur": 71,
+   "enter": "cut",
+   "len": 10,
+   "from": 1266
+  },
+  {
+   "id": "s13_stones",
+   "file": "shots/s13_stones.mp4",
+   "dur": 94,
+   "enter": "fade",
+   "len": 10,
+   "from": 1337
+  },
+  {
+   "id": "s14_misrach",
+   "file": "shots/s14_misrach.mp4",
+   "dur": 93,
+   "enter": "cut",
+   "len": 10,
+   "from": 1431
+  },
+  {
+   "id": "m_leg4",
+   "file": "maps/m_leg4.mp4",
+   "dur": 44,
+   "map": true,
+   "enter": "fade",
+   "len": 10,
+   "from": 1524
+  },
+  {
+   "id": "s15_spire",
+   "file": "shots/s15_spire.mp4",
+   "dur": 52,
+   "enter": "ring",
+   "len": 13,
+   "from": 1568
+  },
+  {
+   "id": "s16_wall",
+   "file": "shots/s16_wall.mp4",
+   "dur": 91,
+   "enter": "cut",
+   "len": 10,
+   "from": 1620
+  },
+  {
+   "id": "s17_door",
+   "file": "shots/s17_door.mp4",
+   "dur": 56,
+   "enter": "cut",
+   "len": 10,
+   "from": 1711
+  },
+  {
+   "id": "s17_nave",
+   "file": "shots/s17_nave.mp4",
+   "dur": 53,
+   "enter": "cut",
+   "len": 10,
+   "from": 1767
+  },
+  {
+   "id": "s18_angel",
+   "file": "shots/s18_angel.mp4",
+   "dur": 118,
+   "enter": "cut",
+   "len": 10,
+   "from": 1820
+  },
+  {
+   "id": "s19_porta",
+   "file": "shots/s19_porta.mp4",
+   "dur": 61,
+   "enter": "fade",
+   "len": 10,
+   "from": 1938
+  },
+  {
+   "id": "s20_tower",
+   "file": "shots/s20_tower.mp4",
+   "dur": 99,
+   "enter": "cut",
+   "len": 10,
+   "from": 1999
+  },
+  {
+   "id": "s20_stones",
+   "file": "shots/s20_stones.mp4",
+   "dur": 118,
+   "enter": "cut",
+   "len": 10,
+   "from": 2098
+  },
+  {
+   "id": "s21_court",
+   "file": "shots/s21_court.mp4",
+   "dur": 76,
+   "enter": "cut",
+   "len": 10,
+   "from": 2216
+  },
+  {
+   "id": "s22_lamps",
+   "file": "shots/s22_lamps.mp4",
+   "dur": 54,
+   "enter": "cut",
+   "len": 10,
+   "from": 2292
+  },
+  {
+   "id": "m_leg6",
+   "file": "maps/m_leg6.mp4",
+   "dur": 67,
+   "map": true,
+   "enter": "push",
+   "len": 8,
+   "from": 2346
+  },
+  {
+   "id": "s23_tower",
+   "file": "shots/s23_tower.mp4",
+   "dur": 41,
+   "enter": "ring",
+   "len": 13,
+   "from": 2413
+  },
+  {
+   "id": "s24_door",
+   "file": "shots/s24_door.mp4",
+   "dur": 54,
+   "enter": "cut",
+   "len": 10,
+   "from": 2454
+  },
+  {
+   "id": "s24_flowers",
+   "file": "shots/s24_flowers.mp4",
+   "dur": 90,
+   "enter": "cut",
+   "len": 10,
+   "from": 2508
+  },
+  {
+   "id": "s25_cafe",
+   "file": "shots/s25_cafe.mp4",
+   "dur": 95,
+   "enter": "fade",
+   "len": 10,
+   "from": 2598
+  },
+  {
+   "id": "s26_couple",
+   "file": "shots/s26_couple.mp4",
+   "dur": 46,
+   "enter": "cut",
+   "len": 10,
+   "from": 2693
+  },
+  {
+   "id": "s27_rider",
+   "file": "shots/s27_rider.mp4",
+   "dur": 37,
+   "enter": "cut",
+   "len": 10,
+   "from": 2739
+  },
+  {
+   "id": "s28_gate",
+   "file": "shots/s28_gate.mp4",
+   "dur": 62,
+   "enter": "fade",
+   "len": 10,
+   "from": 2776
+  },
+  {
+   "id": "s29_open",
+   "file": "shots/s29_open.mp4",
+   "dur": 54,
+   "enter": "cut",
+   "len": 10,
+   "from": 2838
+  },
+  {
+   "id": "s30_mirror",
+   "file": "shots/s30_mirror.mp4",
+   "dur": 47,
+   "enter": "fade",
+   "len": 10,
+   "from": 2892
+  },
+  {
+   "id": "s31_arches",
+   "file": "shots/s31_arches.mp4",
+   "dur": 106,
+   "enter": "fade",
+   "len": 10,
+   "from": 2939
+  },
+  {
+   "id": "s32_towpath",
+   "file": "shots/s32_towpath.mp4",
+   "dur": 117,
+   "enter": "cut",
+   "len": 10,
+   "from": 3045
+  },
+  {
+   "id": "s33_kid",
+   "file": "shots/s33_kid.mp4",
+   "dur": 66,
+   "enter": "cut",
+   "len": 10,
+   "from": 3162
+  },
+  {
+   "id": "s34_skyline",
+   "file": "shots/s34_skyline.mp4",
+   "dur": 100,
+   "enter": "fade",
+   "len": 10,
+   "from": 3228
+  },
+  {
+   "id": "s34_blue",
+   "file": "shots/s34_blue.mp4",
+   "dur": 83,
+   "enter": "fade",
+   "len": 10,
+   "from": 3328
+  },
+  {
+   "id": "s37_family",
+   "file": "shots/s37_family.mp4",
+   "dur": 56,
+   "enter": "fade",
+   "len": 10,
+   "from": 3411
+  },
+  {
+   "id": "s38_pillar",
+   "file": "shots/s38_pillar.mp4",
+   "dur": 108,
+   "enter": "cut",
+   "len": 10,
+   "from": 3467
+  },
+  {
+   "id": "s39_man",
+   "file": "shots/s39_man.mp4",
+   "dur": 121,
+   "enter": "cut",
+   "len": 10,
+   "from": 3575
+  },
+  {
+   "id": "s40_bridge",
+   "file": "shots/s40_bridge.mp4",
+   "dur": 76,
+   "enter": "cut",
+   "len": 10,
+   "from": 3696
+  },
+  {
+   "id": "s40_spires",
+   "file": "shots/s40_spires.mp4",
+   "dur": 49,
+   "enter": "cut",
+   "len": 10,
+   "from": 3772
+  },
+  {
+   "id": "s41_man",
+   "file": "shots/s41_man.mp4",
+   "dur": 127,
+   "enter": "cut",
+   "len": 10,
+   "from": 3821
+  },
+  {
+   "id": "s35_sunset",
+   "file": "shots/s35_sunset.mp4",
+   "dur": 47,
+   "enter": "fade",
+   "len": 10,
+   "from": 3948
+  },
+  {
+   "id": "m_all",
+   "file": "maps/m_all.mp4",
+   "dur": 302,
+   "map": true,
+   "enter": "push",
+   "len": 10,
+   "from": 3995
+  },
+  {
+   "id": "s36_end",
+   "file": "shots/s36_end.mp4",
+   "dur": 121,
+   "enter": "fade",
+   "len": 14,
+   "from": 4297
+  }
+ ],
+ "titles": [
+  {
+   "dur": 220,
+   "name": "St. Emmeram’s",
+   "note": "11 min from the platform",
+   "from": 515
+  },
+  {
+   "dur": 224,
+   "name": "St. James’s",
+   "note": "10 min on, north portal",
+   "from": 823
+  },
+  {
+   "dur": 198,
+   "name": "Neupfarrkirche",
+   "note": "7 min through the lanes",
+   "from": 1230
+  },
+  {
+   "dur": 98,
+   "name": "",
+   "note": "White stone traces the lost synagogue",
+   "from": 1429
+  },
+  {
+   "dur": 220,
+   "name": "Regensburger Dom",
+   "note": "3 min, spires 105 m high",
+   "from": 1599
+  },
+  {
+   "dur": 313,
+   "name": "Porta Praetoria",
+   "note": "Roman gate, open day and night",
+   "from": 2003
+  },
+  {
+   "dur": 165,
+   "name": "Altes Rathaus",
+   "note": "4 min further on",
+   "from": 2425
+  },
+  {
+   "dur": 44,
+   "name": "Steinerne Brücke",
+   "note": "Free to cross",
+   "from": 2901
+  }
+ ],
+ "cues": [
+  {
+   "from": 7,
+   "to": 80,
+   "words": [
+    {
+     "text": "Seven",
+     "from": 9
+    },
+    {
+     "text": "incredible",
+     "from": 23
+    },
+    {
+     "text": "places.",
+     "from": 44
+    }
+   ]
+  },
+  {
+   "from": 80,
+   "to": 163,
+   "words": [
+    {
+     "text": "Just",
+     "from": 82
+    },
+    {
+     "text": "45",
+     "gold": true,
+     "from": 91
+    },
+    {
+     "text": "minutes",
+     "gold": true,
+     "from": 106
+    },
+    {
+     "text": "of",
+     "from": 125
+    },
+    {
+     "text": "walking.",
+     "from": 132
+    }
+   ]
+  },
+  {
+   "from": 163,
+   "to": 198,
+   "words": [
+    {
+     "text": "And",
+     "from": 165
+    },
+    {
+     "text": "it",
+     "from": 169
+    },
+    {
+     "text": "all",
+     "from": 172
+    },
+    {
+     "text": "starts",
+     "from": 178
+    },
+    {
+     "text": "at",
+     "from": 190
+    }
+   ]
+  },
+  {
+   "from": 198,
+   "to": 250,
+   "words": [
+    {
+     "text": "this",
+     "gold": true,
+     "from": 199
+    },
+    {
+     "text": "railway",
+     "gold": true,
+     "from": 204
+    },
+    {
+     "text": "station.",
+     "gold": true,
+     "from": 212
+    }
+   ]
+  },
+  {
+   "from": 435,
+   "to": 493,
+   "words": [
+    {
+     "text": "Eleven",
+     "from": 436
+    },
+    {
+     "text": "minutes",
+     "from": 447
+    },
+    {
+     "text": "from",
+     "from": 459
+    },
+    {
+     "text": "the",
+     "from": 466
+    },
+    {
+     "text": "platform,",
+     "from": 469
+    }
+   ]
+  },
+  {
+   "from": 493,
+   "to": 546,
+   "words": [
+    {
+     "text": "you",
+     "from": 495
+    },
+    {
+     "text": "reach",
+     "from": 498
+    },
+    {
+     "text": "St.",
+     "gold": true,
+     "from": 506
+    },
+    {
+     "text": "Emmeram's.",
+     "gold": true,
+     "from": 518
+    }
+   ]
+  },
+  {
+   "from": 546,
+   "to": 616,
+   "words": [
+    {
+     "text": "An",
+     "from": 548
+    },
+    {
+     "text": "abbey",
+     "from": 554
+    },
+    {
+     "text": "that",
+     "from": 566
+    },
+    {
+     "text": "became",
+     "from": 570
+    },
+    {
+     "text": "a",
+     "from": 579
+    },
+    {
+     "text": "palace.",
+     "from": 585
+    }
+   ]
+  },
+  {
+   "from": 616,
+   "to": 656,
+   "words": [
+    {
+     "text": "More",
+     "from": 618
+    },
+    {
+     "text": "than",
+     "from": 618
+    },
+    {
+     "text": "500",
+     "gold": true,
+     "from": 622
+    },
+    {
+     "text": "rooms,",
+     "gold": true,
+     "from": 634
+    }
+   ]
+  },
+  {
+   "from": 656,
+   "to": 746,
+   "words": [
+    {
+     "text": "and",
+     "from": 658
+    },
+    {
+     "text": "a",
+     "from": 677
+    },
+    {
+     "text": "princely",
+     "from": 679
+    },
+    {
+     "text": "family",
+     "from": 692
+    },
+    {
+     "text": "still",
+     "from": 702
+    },
+    {
+     "text": "lives",
+     "from": 714
+    },
+    {
+     "text": "here.",
+     "from": 723
+    }
+   ]
+  },
+  {
+   "from": 758,
+   "to": 811,
+   "words": [
+    {
+     "text": "Ten",
+     "from": 760
+    },
+    {
+     "text": "minutes",
+     "from": 767
+    },
+    {
+     "text": "further",
+     "from": 776
+    },
+    {
+     "text": "west,",
+     "from": 785
+    }
+   ]
+  },
+  {
+   "from": 811,
+   "to": 881,
+   "words": [
+    {
+     "text": "Irish",
+     "from": 812
+    },
+    {
+     "text": "monks",
+     "from": 818
+    },
+    {
+     "text": "left",
+     "from": 826
+    },
+    {
+     "text": "us",
+     "from": 839
+    },
+    {
+     "text": "a",
+     "gold": true,
+     "from": 844
+    },
+    {
+     "text": "riddle.",
+     "gold": true,
+     "from": 848
+    }
+   ]
+  },
+  {
+   "from": 881,
+   "to": 959,
+   "words": [
+    {
+     "text": "This",
+     "from": 883
+    },
+    {
+     "text": "doorway",
+     "from": 883
+    },
+    {
+     "text": "is",
+     "from": 883
+    },
+    {
+     "text": "more",
+     "from": 895
+    },
+    {
+     "text": "than",
+     "from": 901
+    },
+    {
+     "text": "800",
+     "gold": true,
+     "from": 907
+    },
+    {
+     "text": "years",
+     "gold": true,
+     "from": 917
+    },
+    {
+     "text": "old.",
+     "from": 938
+    }
+   ]
+  },
+  {
+   "from": 959,
+   "to": 988,
+   "words": [
+    {
+     "text": "And",
+     "from": 961
+    },
+    {
+     "text": "nobody",
+     "from": 964
+    },
+    {
+     "text": "can",
+     "from": 971
+    },
+    {
+     "text": "say",
+     "from": 982
+    }
+   ]
+  },
+  {
+   "from": 988,
+   "to": 1056,
+   "words": [
+    {
+     "text": "for",
+     "from": 989
+    },
+    {
+     "text": "certain",
+     "from": 995
+    },
+    {
+     "text": "what",
+     "from": 1006
+    },
+    {
+     "text": "it",
+     "from": 1024
+    },
+    {
+     "text": "means.",
+     "from": 1027
+    }
+   ]
+  },
+  {
+   "from": 1066,
+   "to": 1147,
+   "words": [
+    {
+     "text": "Now",
+     "from": 1068
+    },
+    {
+     "text": "let",
+     "from": 1074
+    },
+    {
+     "text": "the",
+     "from": 1081
+    },
+    {
+     "text": "narrow",
+     "gold": true,
+     "from": 1087
+    },
+    {
+     "text": "lanes",
+     "gold": true,
+     "from": 1096
+    },
+    {
+     "text": "pull",
+     "from": 1106
+    },
+    {
+     "text": "you",
+     "from": 1119
+    },
+    {
+     "text": "in.",
+     "from": 1125
+    }
+   ]
+  },
+  {
+   "from": 1205,
+   "to": 1257,
+   "words": [
+    {
+     "text": "They",
+     "from": 1207
+    },
+    {
+     "text": "open",
+     "from": 1209
+    },
+    {
+     "text": "at",
+     "from": 1216
+    },
+    {
+     "text": "the",
+     "from": 1223
+    },
+    {
+     "text": "Neupfarrkirche.",
+     "gold": true,
+     "from": 1227
+    }
+   ]
+  },
+  {
+   "from": 1257,
+   "to": 1343,
+   "words": [
+    {
+     "text": "A",
+     "from": 1259
+    },
+    {
+     "text": "whole",
+     "from": 1275
+    },
+    {
+     "text": "Jewish",
+     "from": 1283
+    },
+    {
+     "text": "quarter",
+     "from": 1298
+    },
+    {
+     "text": "stood",
+     "from": 1313
+    },
+    {
+     "text": "here,",
+     "from": 1325
+    }
+   ]
+  },
+  {
+   "from": 1343,
+   "to": 1466,
+   "words": [
+    {
+     "text": "until",
+     "from": 1344
+    },
+    {
+     "text": "the",
+     "from": 1355
+    },
+    {
+     "text": "city",
+     "from": 1362
+    },
+    {
+     "text": "destroyed",
+     "from": 1370
+    },
+    {
+     "text": "it",
+     "from": 1395
+    },
+    {
+     "text": "in",
+     "from": 1395
+    },
+    {
+     "text": "1519.",
+     "gold": true,
+     "from": 1407
+    }
+   ]
+  },
+  {
+   "from": 1551,
+   "to": 1595,
+   "words": [
+    {
+     "text": "Now,",
+     "from": 1553
+    },
+    {
+     "text": "look",
+     "gold": true,
+     "from": 1571
+    },
+    {
+     "text": "up.",
+     "gold": true,
+     "from": 1577
+    }
+   ]
+  },
+  {
+   "from": 1595,
+   "to": 1637,
+   "words": [
+    {
+     "text": "Regensburg",
+     "from": 1597
+    },
+    {
+     "text": "Cathedral",
+     "from": 1613
+    },
+    {
+     "text": "took",
+     "from": 1623
+    }
+   ]
+  },
+  {
+   "from": 1637,
+   "to": 1717,
+   "words": [
+    {
+     "text": "almost",
+     "from": 1638
+    },
+    {
+     "text": "600",
+     "gold": true,
+     "from": 1650
+    },
+    {
+     "text": "years",
+     "gold": true,
+     "from": 1663
+    },
+    {
+     "text": "to",
+     "from": 1684
+    },
+    {
+     "text": "finish.",
+     "from": 1691
+    }
+   ]
+  },
+  {
+   "from": 1738,
+   "to": 1829,
+   "words": [
+    {
+     "text": "Step",
+     "from": 1740
+    },
+    {
+     "text": "inside,",
+     "from": 1746
+    },
+    {
+     "text": "and",
+     "from": 1752
+    },
+    {
+     "text": "find",
+     "from": 1777
+    },
+    {
+     "text": "the",
+     "gold": true,
+     "from": 1786
+    },
+    {
+     "text": "angel.",
+     "gold": true,
+     "from": 1794
+    }
+   ]
+  },
+  {
+   "from": 1829,
+   "to": 1930,
+   "words": [
+    {
+     "text": "He",
+     "from": 1831
+    },
+    {
+     "text": "has",
+     "from": 1831
+    },
+    {
+     "text": "been",
+     "from": 1834
+    },
+    {
+     "text": "smiling",
+     "from": 1839
+    },
+    {
+     "text": "since",
+     "from": 1849
+    },
+    {
+     "text": "about",
+     "from": 1863
+    },
+    {
+     "text": "1280.",
+     "gold": true,
+     "from": 1875
+    }
+   ]
+  },
+  {
+   "from": 1963,
+   "to": 1998,
+   "words": [
+    {
+     "text": "Just",
+     "from": 1965
+    },
+    {
+     "text": "around",
+     "from": 1968
+    },
+    {
+     "text": "the",
+     "from": 1977
+    },
+    {
+     "text": "corner:",
+     "from": 1982
+    }
+   ]
+  },
+  {
+   "from": 1998,
+   "to": 2044,
+   "words": [
+    {
+     "text": "the",
+     "from": 2000
+    },
+    {
+     "text": "Porta",
+     "gold": true,
+     "from": 2003
+    },
+    {
+     "text": "Praetoria.",
+     "gold": true,
+     "from": 2015
+    }
+   ]
+  },
+  {
+   "from": 2044,
+   "to": 2087,
+   "words": [
+    {
+     "text": "Part",
+     "from": 2045
+    },
+    {
+     "text": "of",
+     "from": 2051
+    },
+    {
+     "text": "a",
+     "from": 2055
+    },
+    {
+     "text": "Roman",
+     "from": 2057
+    },
+    {
+     "text": "fortress,",
+     "from": 2063
+    }
+   ]
+  },
+  {
+   "from": 2087,
+   "to": 2155,
+   "words": [
+    {
+     "text": "finished",
+     "from": 2089
+    },
+    {
+     "text": "in",
+     "from": 2096
+    },
+    {
+     "text": "the",
+     "from": 2102
+    },
+    {
+     "text": "year",
+     "from": 2104
+    },
+    {
+     "text": "179.",
+     "gold": true,
+     "from": 2144
+    }
+   ]
+  },
+  {
+   "from": 2155,
+   "to": 2203,
+   "words": [
+    {
+     "text": "For",
+     "from": 2156
+    },
+    {
+     "text": "more",
+     "from": 2156
+    },
+    {
+     "text": "than",
+     "from": 2161
+    },
+    {
+     "text": "200",
+     "from": 2166
+    },
+    {
+     "text": "years",
+     "from": 2174
+    },
+    {
+     "text": "it",
+     "from": 2199
+    },
+    {
+     "text": "was",
+     "from": 2201
+    }
+   ]
+  },
+  {
+   "from": 2203,
+   "to": 2327,
+   "words": [
+    {
+     "text": "hidden",
+     "from": 2205
+    },
+    {
+     "text": "inside",
+     "gold": true,
+     "from": 2212
+    },
+    {
+     "text": "a",
+     "gold": true,
+     "from": 2228
+    },
+    {
+     "text": "brewery,",
+     "gold": true,
+     "from": 2234
+    },
+    {
+     "text": "until",
+     "from": 2243
+    },
+    {
+     "text": "1885.",
+     "from": 2269
+    }
+   ]
+  },
+  {
+   "from": 2382,
+   "to": 2455,
+   "words": [
+    {
+     "text": "Follow",
+     "from": 2384
+    },
+    {
+     "text": "the",
+     "from": 2389
+    },
+    {
+     "text": "street",
+     "from": 2395
+    },
+    {
+     "text": "to",
+     "from": 2404
+    },
+    {
+     "text": "the",
+     "from": 2413
+    },
+    {
+     "text": "Old",
+     "gold": true,
+     "from": 2416
+    },
+    {
+     "text": "Town",
+     "gold": true,
+     "from": 2421
+    },
+    {
+     "text": "Hall.",
+     "gold": true,
+     "from": 2429
+    }
+   ]
+  },
+  {
+   "from": 2455,
+   "to": 2509,
+   "words": [
+    {
+     "text": "Envoys",
+     "from": 2457
+    },
+    {
+     "text": "of",
+     "from": 2462
+    },
+    {
+     "text": "a",
+     "from": 2467
+    },
+    {
+     "text": "whole",
+     "from": 2470
+    },
+    {
+     "text": "empire",
+     "from": 2476
+    },
+    {
+     "text": "met",
+     "from": 2488
+    },
+    {
+     "text": "here,",
+     "from": 2502
+    }
+   ]
+  },
+  {
+   "from": 2509,
+   "to": 2597,
+   "words": [
+    {
+     "text": "for",
+     "from": 2511
+    },
+    {
+     "text": "almost",
+     "from": 2520
+    },
+    {
+     "text": "150",
+     "gold": true,
+     "from": 2530
+    },
+    {
+     "text": "years.",
+     "gold": true,
+     "from": 2547
+    }
+   ]
+  },
+  {
+   "from": 2605,
+   "to": 2674,
+   "words": [
+    {
+     "text": "Then",
+     "from": 2607
+    },
+    {
+     "text": "slow",
+     "gold": true,
+     "from": 2626
+    },
+    {
+     "text": "down.",
+     "gold": true,
+     "from": 2637
+    }
+   ]
+  },
+  {
+   "from": 2801,
+   "to": 2853,
+   "words": [
+    {
+     "text": "Keep",
+     "from": 2803
+    },
+    {
+     "text": "walking",
+     "from": 2808
+    },
+    {
+     "text": "towards",
+     "from": 2816
+    },
+    {
+     "text": "the",
+     "from": 2830
+    },
+    {
+     "text": "river,",
+     "from": 2838
+    }
+   ]
+  },
+  {
+   "from": 2853,
+   "to": 2889,
+   "words": [
+    {
+     "text": "and",
+     "from": 2855
+    },
+    {
+     "text": "there",
+     "from": 2861
+    },
+    {
+     "text": "it",
+     "from": 2867
+    },
+    {
+     "text": "is.",
+     "from": 2872
+    }
+   ]
+  },
+  {
+   "from": 2889,
+   "to": 2936,
+   "words": [
+    {
+     "text": "The",
+     "from": 2891
+    },
+    {
+     "text": "Steinerne",
+     "gold": true,
+     "from": 2896
+    },
+    {
+     "text": "Brücke.",
+     "gold": true,
+     "from": 2916
+    }
+   ]
+  },
+  {
+   "from": 2944,
+   "to": 3029,
+   "words": [
+    {
+     "text": "In",
+     "from": 2945
+    },
+    {
+     "text": "the",
+     "from": 2948
+    },
+    {
+     "text": "dry",
+     "from": 2953
+    },
+    {
+     "text": "summer",
+     "from": 2960
+    },
+    {
+     "text": "of",
+     "from": 2972
+    },
+    {
+     "text": "1135,",
+     "gold": true,
+     "from": 2985
+    }
+   ]
+  },
+  {
+   "from": 3029,
+   "to": 3056,
+   "words": [
+    {
+     "text": "the",
+     "from": 3031
+    },
+    {
+     "text": "Danube",
+     "from": 3035
+    },
+    {
+     "text": "ran",
+     "from": 3051
+    }
+   ]
+  },
+  {
+   "from": 3056,
+   "to": 3109,
+   "words": [
+    {
+     "text": "so",
+     "from": 3058
+    },
+    {
+     "text": "low",
+     "from": 3071
+    },
+    {
+     "text": "that",
+     "from": 3086
+    },
+    {
+     "text": "people",
+     "from": 3103
+    }
+   ]
+  },
+  {
+   "from": 3109,
+   "to": 3150,
+   "words": [
+    {
+     "text": "could",
+     "from": 3110
+    },
+    {
+     "text": "cross",
+     "from": 3120
+    },
+    {
+     "text": "it",
+     "from": 3130
+    },
+    {
+     "text": "on",
+     "gold": true,
+     "from": 3137
+    },
+    {
+     "text": "foot.",
+     "gold": true,
+     "from": 3142
+    }
+   ]
+  },
+  {
+   "from": 3150,
+   "to": 3228,
+   "words": [
+    {
+     "text": "That",
+     "from": 3152
+    },
+    {
+     "text": "is",
+     "from": 3172
+    },
+    {
+     "text": "when",
+     "from": 3172
+    },
+    {
+     "text": "they",
+     "from": 3177
+    },
+    {
+     "text": "began",
+     "from": 3182
+    },
+    {
+     "text": "to",
+     "from": 3192
+    },
+    {
+     "text": "build.",
+     "from": 3202
+    }
+   ]
+  },
+  {
+   "from": 3232,
+   "to": 3332,
+   "words": [
+    {
+     "text": "For",
+     "from": 3234
+    },
+    {
+     "text": "nearly",
+     "from": 3236
+    },
+    {
+     "text": "800",
+     "gold": true,
+     "from": 3245
+    },
+    {
+     "text": "years,",
+     "gold": true,
+     "from": 3263
+    },
+    {
+     "text": "it",
+     "from": 3306
+    },
+    {
+     "text": "was",
+     "from": 3312
+    },
+    {
+     "text": "the",
+     "from": 3316
+    },
+    {
+     "text": "city's",
+     "from": 3321
+    }
+   ]
+  },
+  {
+   "from": 3332,
+   "to": 3405,
+   "words": [
+    {
+     "text": "only",
+     "from": 3334
+    },
+    {
+     "text": "bridge",
+     "from": 3342
+    },
+    {
+     "text": "across",
+     "from": 3353
+    },
+    {
+     "text": "the",
+     "from": 3365
+    },
+    {
+     "text": "whole",
+     "from": 3374
+    },
+    {
+     "text": "river.",
+     "from": 3379
+    }
+   ]
+  },
+  {
+   "from": 3454,
+   "to": 3517,
+   "words": [
+    {
+     "text": "And",
+     "from": 3456
+    },
+    {
+     "text": "at",
+     "from": 3464
+    },
+    {
+     "text": "the",
+     "from": 3475
+    },
+    {
+     "text": "top",
+     "from": 3479
+    },
+    {
+     "text": "of",
+     "from": 3487
+    },
+    {
+     "text": "the",
+     "from": 3493
+    },
+    {
+     "text": "bridge,",
+     "from": 3496
+    }
+   ]
+  },
+  {
+   "from": 3517,
+   "to": 3580,
+   "words": [
+    {
+     "text": "look",
+     "from": 3519
+    },
+    {
+     "text": "for",
+     "from": 3526
+    },
+    {
+     "text": "one",
+     "from": 3532
+    },
+    {
+     "text": "last",
+     "from": 3543
+    },
+    {
+     "text": "thing.",
+     "from": 3555
+    }
+   ]
+  },
+  {
+   "from": 3580,
+   "to": 3690,
+   "words": [
+    {
+     "text": "A",
+     "from": 3582
+    },
+    {
+     "text": "small",
+     "from": 3584
+    },
+    {
+     "text": "stone",
+     "gold": true,
+     "from": 3593
+    },
+    {
+     "text": "man,",
+     "gold": true,
+     "from": 3605
+    },
+    {
+     "text": "shading",
+     "from": 3618
+    },
+    {
+     "text": "his",
+     "from": 3638
+    },
+    {
+     "text": "eyes.",
+     "from": 3657
+    }
+   ]
+  },
+  {
+   "from": 3699,
+   "to": 3735,
+   "words": [
+    {
+     "text": "Legend",
+     "from": 3700
+    },
+    {
+     "text": "says",
+     "from": 3708
+    },
+    {
+     "text": "the",
+     "from": 3720
+    },
+    {
+     "text": "builder",
+     "from": 3730
+    }
+   ]
+  },
+  {
+   "from": 3735,
+   "to": 3760,
+   "words": [
+    {
+     "text": "of",
+     "from": 3736
+    },
+    {
+     "text": "the",
+     "from": 3744
+    },
+    {
+     "text": "bridge",
+     "from": 3746
+    },
+    {
+     "text": "made",
+     "from": 3751
+    }
+   ]
+  },
+  {
+   "from": 3760,
+   "to": 3814,
+   "words": [
+    {
+     "text": "a",
+     "gold": true,
+     "from": 3762
+    },
+    {
+     "text": "bet",
+     "gold": true,
+     "from": 3766
+    },
+    {
+     "text": "with",
+     "from": 3772
+    },
+    {
+     "text": "the",
+     "from": 3777
+    },
+    {
+     "text": "builder",
+     "from": 3780
+    },
+    {
+     "text": "of",
+     "from": 3787
+    },
+    {
+     "text": "the",
+     "from": 3793
+    },
+    {
+     "text": "cathedral.",
+     "from": 3796
+    }
+   ]
+  },
+  {
+   "from": 3814,
+   "to": 3895,
+   "words": [
+    {
+     "text": "And",
+     "from": 3804
+    },
+    {
+     "text": "he",
+     "from": 3827
+    },
+    {
+     "text": "is",
+     "from": 3841
+    },
+    {
+     "text": "still",
+     "from": 3845
+    },
+    {
+     "text": "up",
+     "from": 3855
+    },
+    {
+     "text": "here,",
+     "from": 3864
+    }
+   ]
+  },
+  {
+   "from": 3895,
+   "to": 3947,
+   "words": [
+    {
+     "text": "checking",
+     "gold": true,
+     "from": 3897
+    },
+    {
+     "text": "who",
+     "gold": true,
+     "from": 3913
+    },
+    {
+     "text": "wins.",
+     "gold": true,
+     "from": 3919
+    }
+   ]
+  },
+  {
+   "from": 4200,
+   "to": 4235,
+   "words": [
+    {
+     "text": "Save",
+     "gold": true,
+     "from": 4202
+    },
+    {
+     "text": "this",
+     "gold": true,
+     "from": 4209
+    },
+    {
+     "text": "walk",
+     "gold": true,
+     "from": 4216
+    },
+    {
+     "text": "for",
+     "from": 4224
+    },
+    {
+     "text": "your",
+     "from": 4233
+    }
+   ]
+  },
+  {
+   "from": 4235,
+   "to": 4289,
+   "words": [
+    {
+     "text": "next",
+     "from": 4237
+    },
+    {
+     "text": "trip",
+     "from": 4244
+    },
+    {
+     "text": "to",
+     "from": 4253
+    },
+    {
+     "text": "Germany.",
+     "from": 4259
+    }
+   ]
+  }
+ ],
+ "place": [
+  {
+   "to": 164,
+   "town": "Regensburg",
+   "country": "Germany",
+   "from": 0
+  }
+ ],
+ "tagline": {
+  "dur": 101,
+  "from": 291
+ },
+ "summary": {
+  "heading": "Regensburg walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "7"
+   },
+   {
+    "label": "on foot",
+    "value": "3.7 km"
+   },
+   {
+    "label": "walking",
+    "value": "45 min"
+   },
+   {
+    "label": "with visits",
+    "value": "about 3 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "bridge, Roman gate, cathedral, St. James"
+   },
+   {
+    "k": "Paid tour",
+    "v": "palace €16, town hall €7.50 (2026)"
+   }
+  ],
+  "dur": 288,
+  "from": 4007
+ },
+ "end": {
+  "dur": 108,
+  "ask": "One town. One day.|On foot from the station.",
+  "credits": [
+   "Thank you for the pictures",
+   "Video: POPtravel (CC BY 3.0)",
+   "Photos: 15 photographers, Wikimedia Commons",
+   "Map: OpenStreetMap, OpenMapTiles",
+   "Full list of names and licences in the description",
+   "Narrator and music are AI-made"
+  ],
+  "creditsAt": 27,
+  "from": 4310
+ },
+ "progress": [
+  {
+   "frame": 392,
+   "stop": 0
+  },
+  {
+   "frame": 466,
+   "stop": 0
+  },
+  {
+   "frame": 504,
+   "stop": 1
+  },
+  {
+   "frame": 773,
+   "stop": 1
+  },
+  {
+   "frame": 811,
+   "stop": 2
+  },
+  {
+   "frame": 1164,
+   "stop": 2
+  },
+  {
+   "frame": 1202,
+   "stop": 3
+  },
+  {
+   "frame": 1532,
+   "stop": 3
+  },
+  {
+   "frame": 1570,
+   "stop": 4
+  },
+  {
+   "frame": 1963,
+   "stop": 4
+  },
+  {
+   "frame": 2001,
+   "stop": 5
+  },
+  {
+   "frame": 2377,
+   "stop": 5
+  },
+  {
+   "frame": 2415,
+   "stop": 6
+  },
+  {
+   "frame": 2802,
+   "stop": 6
+  },
+  {
+   "frame": 2840,
+   "stop": 7
+  }
+ ],
+ "progressTo": 3411,
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": [
+  {
+   "dur": 111,
+   "min": 11,
+   "m": 950,
+   "to": "St. Emmeram’s",
+   "from": 391
+  },
+  {
+   "dur": 65,
+   "min": 10,
+   "m": 810,
+   "to": "St. James’s",
+   "from": 744
+  },
+  {
+   "dur": 44,
+   "min": 3,
+   "m": 290,
+   "to": "the cathedral",
+   "from": 1524
+  },
+  {
+   "dur": 67,
+   "min": 4,
+   "m": 330,
+   "to": "the Old Town Hall",
+   "from": 2346
+  }
+ ]
+}

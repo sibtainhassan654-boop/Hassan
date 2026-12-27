@@ -1,0 +1,830 @@
+[
+ {
+  "id": "s01_bridge",
+  "kind": "photo",
+  "pixels": 1.12,
+  "detail": 16.0,
+  "shake": 0.13,
+  "light": 0.56,
+  "crushed": 0.032,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s36_end",
+   0.96
+  ],
+  "weak": [
+   "twin"
+  ]
+ },
+ {
+  "id": "s02_street",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 10.5,
+  "shake": 0.94,
+  "light": 0.58,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 0.98,
+  "twin": [
+   "s26_couple",
+   0.84
+  ],
+  "weak": []
+ },
+ {
+  "id": "s02_dom",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 12.1,
+  "shake": 0.24,
+  "light": 0.63,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s16_wall",
+   0.89
+  ],
+  "weak": []
+ },
+ {
+  "id": "s03_board",
+  "kind": "rack",
+  "pixels": 0.6,
+  "detail": 6.8,
+  "shake": 0.09,
+  "light": 0.39,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 1.05,
+  "twin": [
+   "s27_rider",
+   0.47
+  ],
+  "weak": []
+ },
+ {
+  "id": "s04_house",
+  "kind": "photo",
+  "pixels": 1.35,
+  "detail": 16.1,
+  "shake": 0.09,
+  "light": 0.5,
+  "crushed": 0.02,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s08_park",
+   0.76
+  ],
+  "weak": []
+ },
+ {
+  "id": "s05_leave",
+  "kind": "photo",
+  "pixels": 0.9,
+  "detail": 20.3,
+  "shake": 0.27,
+  "light": 0.63,
+  "crushed": 0.005,
+  "burnt": 0.001,
+  "blocks": 1.0,
+  "twin": [
+   "s04_house",
+   0.73
+  ],
+  "weak": []
+ },
+ {
+  "id": "s06_crown",
+  "kind": "photo",
+  "pixels": 0.99,
+  "detail": 12.0,
+  "shake": 0.15,
+  "light": 0.25,
+  "crushed": 0.019,
+  "burnt": 0.002,
+  "blocks": 1.0,
+  "twin": [
+   "s13_tower",
+   0.76
+  ],
+  "weak": []
+ },
+ {
+  "id": "s07_court",
+  "kind": "photo",
+  "pixels": 1.12,
+  "detail": 12.8,
+  "shake": 0.13,
+  "light": 0.58,
+  "crushed": 0.011,
+  "burnt": 0.0,
+  "blocks": 1.02,
+  "twin": [
+   "s24_door",
+   0.73
+  ],
+  "weak": []
+ },
+ {
+  "id": "s08_park",
+  "kind": "photo",
+  "pixels": 1.23,
+  "detail": 26.7,
+  "shake": 0.06,
+  "light": 0.45,
+  "crushed": 0.031,
+  "burnt": 0.001,
+  "blocks": 1.0,
+  "twin": [
+   "s04_house",
+   0.76
+  ],
+  "weak": []
+ },
+ {
+  "id": "s09_portal",
+  "kind": "photo",
+  "pixels": 0.85,
+  "detail": 18.5,
+  "shake": 0.21,
+  "light": 0.34,
+  "crushed": 0.042,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s15_spire",
+   0.72
+  ],
+  "weak": []
+ },
+ {
+  "id": "s10_beasts",
+  "kind": "photo",
+  "pixels": 1.17,
+  "detail": 17.0,
+  "shake": 0.15,
+  "light": 0.49,
+  "crushed": 0.005,
+  "burnt": 0.001,
+  "blocks": 1.0,
+  "twin": [
+   "s11_king",
+   0.9
+  ],
+  "weak": []
+ },
+ {
+  "id": "s11_king",
+  "kind": "photo",
+  "pixels": 1.07,
+  "detail": 20.9,
+  "shake": 0.5,
+  "light": 0.42,
+  "crushed": 0.004,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s10_beasts",
+   0.9
+  ],
+  "weak": []
+ },
+ {
+  "id": "s11_beasts",
+  "kind": "photo",
+  "pixels": 1.33,
+  "detail": 17.3,
+  "shake": 0.39,
+  "light": 0.47,
+  "crushed": 0.003,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s10_beasts",
+   0.84
+  ],
+  "weak": []
+ },
+ {
+  "id": "s12_lane",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 13.4,
+  "shake": 2.11,
+  "light": 0.52,
+  "crushed": 0.002,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s26_couple",
+   0.89
+  ],
+  "weak": []
+ },
+ {
+  "id": "s12_pink",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 9.5,
+  "shake": 1.05,
+  "light": 0.57,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 1.02,
+  "twin": [
+   "s26_couple",
+   0.88
+  ],
+  "weak": []
+ },
+ {
+  "id": "s13_square",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 7.8,
+  "shake": 0.35,
+  "light": 0.47,
+  "crushed": 0.014,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s13_tower",
+   0.92
+  ],
+  "weak": []
+ },
+ {
+  "id": "s13_tower",
+  "kind": "clip",
+  "pixels": 0.5,
+  "detail": 8.1,
+  "shake": 0.25,
+  "light": 0.48,
+  "crushed": 0.009,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s13_square",
+   0.92
+  ],
+  "weak": []
+ },
+ {
+  "id": "s13_stones",
+  "kind": "photo",
+  "pixels": 0.45,
+  "detail": 21.4,
+  "shake": 0.18,
+  "light": 0.52,
+  "crushed": 0.029,
+  "burnt": 0.0,
+  "blocks": 0.98,
+  "twin": [
+   "s14_misrach",
+   0.88
+  ],
+  "weak": [
+   "pixels"
+  ]
+ },
+ {
+  "id": "s14_misrach",
+  "kind": "photo",
+  "pixels": 0.77,
+  "detail": 22.3,
+  "shake": 0.06,
+  "light": 0.5,
+  "crushed": 0.025,
+  "burnt": 0.001,
+  "blocks": 1.0,
+  "twin": [
+   "s13_stones",
+   0.88
+  ],
+  "weak": []
+ },
+ {
+  "id": "s15_spire",
+  "kind": "photo",
+  "pixels": 1.99,
+  "detail": 21.2,
+  "shake": 0.7,
+  "light": 0.69,
+  "crushed": 0.011,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s02_dom",
+   0.86
+  ],
+  "weak": []
+ },
+ {
+  "id": "s16_wall",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 7.2,
+  "shake": 0.38,
+  "light": 0.63,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s02_dom",
+   0.89
+  ],
+  "weak": []
+ },
+ {
+  "id": "s17_door",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 6.0,
+  "shake": 4.54,
+  "light": 0.2,
+  "crushed": 0.033,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s02_dom",
+   0.73
+  ],
+  "weak": [
+   "shake"
+  ]
+ },
+ {
+  "id": "s17_nave",
+  "kind": "clip",
+  "pixels": 0.52,
+  "detail": 15.2,
+  "shake": 0.95,
+  "light": 0.28,
+  "crushed": 0.0,
+  "burnt": 0.009,
+  "blocks": 1.02,
+  "twin": [
+   "s02_dom",
+   0.77
+  ],
+  "weak": []
+ },
+ {
+  "id": "s18_angel",
+  "kind": "photo",
+  "pixels": 1.08,
+  "detail": 9.3,
+  "shake": 0.06,
+  "light": 0.41,
+  "crushed": 0.036,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s39_man",
+   0.74
+  ],
+  "weak": []
+ },
+ {
+  "id": "s19_porta",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 8.8,
+  "shake": 0.48,
+  "light": 0.52,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s12_lane",
+   0.83
+  ],
+  "weak": []
+ },
+ {
+  "id": "s20_tower",
+  "kind": "photo",
+  "pixels": 1.06,
+  "detail": 24.9,
+  "shake": 0.13,
+  "light": 0.5,
+  "crushed": 0.038,
+  "burnt": 0.001,
+  "blocks": 1.0,
+  "twin": [
+   "s20_stones",
+   0.78
+  ],
+  "weak": []
+ },
+ {
+  "id": "s20_stones",
+  "kind": "clip",
+  "pixels": 0.51,
+  "detail": 6.8,
+  "shake": 0.4,
+  "light": 0.5,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s20_tower",
+   0.78
+  ],
+  "weak": []
+ },
+ {
+  "id": "s21_court",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 6.5,
+  "shake": 0.8,
+  "light": 0.36,
+  "crushed": 0.001,
+  "burnt": 0.001,
+  "blocks": 0.98,
+  "twin": [
+   "s25_cafe",
+   0.81
+  ],
+  "weak": []
+ },
+ {
+  "id": "s22_lamps",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 8.3,
+  "shake": 0.38,
+  "light": 0.4,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s16_wall",
+   0.87
+  ],
+  "weak": []
+ },
+ {
+  "id": "s23_tower",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 8.3,
+  "shake": 0.23,
+  "light": 0.45,
+  "crushed": 0.029,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s13_square",
+   0.87
+  ],
+  "weak": []
+ },
+ {
+  "id": "s24_door",
+  "kind": "clip",
+  "pixels": 0.5,
+  "detail": 10.2,
+  "shake": 1.18,
+  "light": 0.48,
+  "crushed": 0.025,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s24_flowers",
+   0.77
+  ],
+  "weak": []
+ },
+ {
+  "id": "s24_flowers",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 9.6,
+  "shake": 0.36,
+  "light": 0.62,
+  "crushed": 0.002,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s21_court",
+   0.78
+  ],
+  "weak": []
+ },
+ {
+  "id": "s25_cafe",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 12.0,
+  "shake": 0.58,
+  "light": 0.53,
+  "crushed": 0.003,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s21_court",
+   0.81
+  ],
+  "weak": []
+ },
+ {
+  "id": "s26_couple",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 11.4,
+  "shake": 1.45,
+  "light": 0.64,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 0.94,
+  "twin": [
+   "s12_lane",
+   0.89
+  ],
+  "weak": []
+ },
+ {
+  "id": "s27_rider",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 13.0,
+  "shake": 0.46,
+  "light": 0.6,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 1.03,
+  "twin": [
+   "s26_couple",
+   0.87
+  ],
+  "weak": []
+ },
+ {
+  "id": "s28_gate",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 10.8,
+  "shake": 0.89,
+  "light": 0.66,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 0.98,
+  "twin": [
+   "s29_open",
+   0.84
+  ],
+  "weak": []
+ },
+ {
+  "id": "s29_open",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 8.1,
+  "shake": 0.35,
+  "light": 0.54,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 1.03,
+  "twin": [
+   "s40_bridge",
+   0.92
+  ],
+  "weak": []
+ },
+ {
+  "id": "s30_mirror",
+  "kind": "photo",
+  "pixels": 1.25,
+  "detail": 9.0,
+  "shake": 0.12,
+  "light": 0.34,
+  "crushed": 0.011,
+  "burnt": 0.0,
+  "blocks": 1.02,
+  "twin": [
+   "s36_end",
+   0.85
+  ],
+  "weak": []
+ },
+ {
+  "id": "s31_arches",
+  "kind": "clip",
+  "pixels": 0.5,
+  "detail": 5.6,
+  "shake": 0.72,
+  "light": 0.71,
+  "crushed": 0.005,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s35_sunset",
+   0.9
+  ],
+  "weak": []
+ },
+ {
+  "id": "s32_towpath",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 6.9,
+  "shake": 0.57,
+  "light": 0.46,
+  "crushed": 0.009,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s35_sunset",
+   0.84
+  ],
+  "weak": []
+ },
+ {
+  "id": "s33_kid",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 7.5,
+  "shake": 0.56,
+  "light": 0.64,
+  "crushed": 0.002,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s37_family",
+   0.89
+  ],
+  "weak": []
+ },
+ {
+  "id": "s34_skyline",
+  "kind": "clip",
+  "pixels": 0.53,
+  "detail": 7.4,
+  "shake": 0.3,
+  "light": 0.51,
+  "crushed": 0.005,
+  "burnt": 0.0,
+  "blocks": 1.02,
+  "twin": [
+   "s40_spires",
+   0.85
+  ],
+  "weak": []
+ },
+ {
+  "id": "s34_blue",
+  "kind": "photo",
+  "pixels": 1.33,
+  "detail": 8.2,
+  "shake": 0.12,
+  "light": 0.4,
+  "crushed": 0.014,
+  "burnt": 0.001,
+  "blocks": 1.01,
+  "twin": [
+   "s30_mirror",
+   0.79
+  ],
+  "weak": []
+ },
+ {
+  "id": "s37_family",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 7.5,
+  "shake": 1.12,
+  "light": 0.57,
+  "crushed": 0.004,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s33_kid",
+   0.89
+  ],
+  "weak": []
+ },
+ {
+  "id": "s38_pillar",
+  "kind": "clip",
+  "pixels": 0.52,
+  "detail": 3.0,
+  "shake": 0.91,
+  "light": 0.48,
+  "crushed": 0.009,
+  "burnt": 0.0,
+  "blocks": 1.02,
+  "twin": [
+   "s41_man",
+   0.73
+  ],
+  "weak": [
+   "detail"
+  ]
+ },
+ {
+  "id": "s39_man",
+  "kind": "photo",
+  "pixels": 2.58,
+  "detail": 13.3,
+  "shake": 0.08,
+  "light": 0.64,
+  "crushed": 0.027,
+  "burnt": 0.0,
+  "blocks": 1.01,
+  "twin": [
+   "s41_man",
+   0.9
+  ],
+  "weak": []
+ },
+ {
+  "id": "s40_bridge",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 9.5,
+  "shake": 0.27,
+  "light": 0.56,
+  "crushed": 0.001,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s29_open",
+   0.92
+  ],
+  "weak": []
+ },
+ {
+  "id": "s40_spires",
+  "kind": "clip",
+  "pixels": 0.48,
+  "detail": 4.8,
+  "shake": 0.21,
+  "light": 0.2,
+  "crushed": 0.014,
+  "burnt": 0.0,
+  "blocks": 1.0,
+  "twin": [
+   "s34_skyline",
+   0.85
+  ],
+  "weak": [
+   "detail"
+  ]
+ },
+ {
+  "id": "s41_man",
+  "kind": "photo",
+  "pixels": 1.66,
+  "detail": 13.5,
+  "shake": 0.08,
+  "light": 0.67,
+  "crushed": 0.026,
+  "burnt": 0.0,
+  "blocks": 1.02,
+  "twin": [
+   "s39_man",
+   0.9
+  ],
+  "weak": []
+ },
+ {
+  "id": "s35_sunset",
+  "kind": "clip",
+  "pixels": 0.54,
+  "detail": 5.8,
+  "shake": 0.17,
+  "light": 0.76,
+  "crushed": 0.0,
+  "burnt": 0.0,
+  "blocks": 0.99,
+  "twin": [
+   "s31_arches",
+   0.9
+  ],
+  "weak": []
+ },
+ {
+  "id": "s36_end",
+  "kind": "photo",
+  "pixels": 1.32,
+  "detail": 15.3,
+  "shake": 0.08,
+  "light": 0.56,
+  "crushed": 0.024,
+  "burnt": 0.0,
+  "blocks": 1.03,
+  "twin": [
+   "s01_bridge",
+   0.96
+  ],
+  "weak": [
+   "twin"
+  ]
+ }
+]

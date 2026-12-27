@@ -136,13 +136,23 @@ export const MapShot: React.FC<MapShotProps> = ({data, shot}) => {
 
   const px = (l: LngLat) => { const p = map!.project(l); return {x: p.x, y: p.y}; };
   const wide = cam.zoom < 10;
+  // markers of places that stand close together lean apart, so every number can be read
+  const lean: Record<number, number> = {};
+  if (map && shot.fit) {
+    const k = pinSize(cam.zoom), need = 84 * k, q = data.stops.map((s, i) => ({i, ...px(s.coord), d: 0}));
+    for (let n0 = 0; n0 < 30; n0++) for (const a of q) for (const b of q) if (a.i < b.i) {
+      const dx = b.x + b.d - a.x - a.d, dy = b.y - a.y, gap = need - Math.hypot(dx, dy);
+      if (gap > 0) { const m = (dx === 0 ? 1 : Math.sign(dx)) * gap * 0.3; a.d -= m; b.d += m; }
+    }
+    for (const a of q) lean[a.i] = Math.max(-60, Math.min(60, a.d));
+  }
   return (
     <AbsoluteFill style={{backgroundColor: '#101B2E'}}>
       <div ref={ref} style={{position: 'absolute', width: W, height: H}} />
       {/* light falls from the upper left, the lower edge stays calm for the subtitles */}
       <AbsoluteFill style={{background: 'radial-gradient(120% 70% at 30% 30%, rgba(255,214,140,.10), rgba(11,19,34,0) 60%), linear-gradient(180deg, rgba(11,19,34,.55) 0%, rgba(11,19,34,0) 24%, rgba(11,19,34,0) 58%, rgba(11,19,34,.72) 100%)'}} />
       {map && wide && shot.place ? <Town at={px(data.stops[0].coord)} name={shot.place} show={interpolate(t, [0.06, 0.16, 0.5, 0.62], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} frame={frame} /> : null}
-      {map && !wide ? shot.pins.map((i) => <Pin key={i} at={px(data.stops[i].coord)} seen={i === 0 || i < shot.walk[0] + 0.01 || legs >= i - 0.02} n={data.stops[i].number} focus={shot.focus === i} frame={frame} arrive={Math.round((w1 - 0.06) * n)} zoom={cam.zoom} name={shot.allNames ? data.stops[i].name : undefined} />) : null}
+      {map && !wide ? shot.pins.map((i) => <Pin key={i} at={px(data.stops[i].coord)} seen={i === 0 || i < shot.walk[0] + 0.01 || legs >= i - 0.02} lean={lean[i] ?? 0} n={data.stops[i].number} focus={shot.focus === i} frame={frame} arrive={Math.round((w1 - 0.06) * n)} zoom={cam.zoom} name={shot.allNames ? data.stops[i].name : undefined} />) : null}
       {map && !wide && shot.walk[1] > shot.walk[0] && t < w1 ? <Head at={px(turf.along(geo.full, Math.min(geo.fullKm, km)).geometry.coordinates as LngLat)} /> : null}
     </AbsoluteFill>
   );
@@ -161,15 +171,15 @@ const Head: React.FC<{at: {x: number; y: number}}> = ({at}) => (
 );
 
 /** Marker: a gold ring standing on a thin stem. The ring of the next stop opens into the real place. */
-const Pin: React.FC<{at: {x: number; y: number}; n: number; seen: boolean; focus: boolean; frame: number; arrive: number; zoom: number; name?: string}> = ({at, n, seen, focus, frame, arrive, zoom, name}) => {
+const Pin: React.FC<{at: {x: number; y: number}; lean: number; n: number; seen: boolean; focus: boolean; frame: number; arrive: number; zoom: number; name?: string}> = ({at, lean, n, seen, focus, frame, arrive, zoom, name}) => {
   const k = pinSize(zoom), gold = focus ? undefined : seen && n > 0;
   const on = focus ? interpolate(frame, [arrive - 8, arrive + 4], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}) : 1;
   const size = 74 * k * (focus ? 1 + 0.35 * on : 1), stem = 54 * k * (focus ? 1 + 0.5 * on : 1), start = n === 0;
   return (
     <div style={{position: 'absolute', left: at.x, top: at.y, opacity: at.x < -100 || at.x > W + 100 ? 0 : 1}}>
       <div style={{position: 'absolute', left: -14 * k, top: -6 * k, width: 28 * k, height: 12 * k, borderRadius: '50%', background: 'rgba(0,0,0,.5)'}} />
-      <div style={{position: 'absolute', left: -1.5, top: -stem, width: 3, height: stem, background: c.gold}} />
-      <div style={{position: 'absolute', left: -size / 2, top: -stem - size, width: size, height: size, borderRadius: size, boxSizing: 'border-box', border: `${3.5 * k}px solid ${c.gold}`, background: gold || (focus && on > 0.5) ? c.gold : 'rgba(11,19,34,.9)', color: gold || (focus && on > 0.5) ? c.navy : c.gold, opacity: seen || focus ? 1 : 0.72, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: font.body, fontWeight: 700, fontSize: size * (start ? 0.3 : 0.46), boxShadow: focus ? `0 0 ${50 * on}px ${12 * on}px rgba(244,193,93,.5)` : '0 6px 18px rgba(0,0,0,.45)'}}>
+      <div style={{position: 'absolute', left: -1.5, bottom: 0, width: 3, height: Math.hypot(stem, lean), background: c.gold, transformOrigin: '50% 100%', transform: `rotate(${Math.atan2(lean, stem)}rad)`}} />
+      <div style={{position: 'absolute', left: lean - size / 2, top: -stem - size, width: size, height: size, borderRadius: size, boxSizing: 'border-box', border: `${3.5 * k}px solid ${c.gold}`, background: gold || (focus && on > 0.5) ? c.gold : 'rgba(11,19,34,.9)', color: gold || (focus && on > 0.5) ? c.navy : c.gold, opacity: seen || focus ? 1 : 0.72, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: font.body, fontWeight: 700, fontSize: size * (start ? 0.3 : 0.46), boxShadow: focus ? `0 0 ${50 * on}px ${12 * on}px rgba(244,193,93,.5)` : '0 6px 18px rgba(0,0,0,.45)'}}>
         {start ? <svg width={size * 0.5} height={size * 0.5} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="3" width="14" height="13" rx="3" /><path d="M5 10h14M9 20l-2 2M15 20l2 2M9 16v.01M15 16v.01" /></svg> : n}
       </div>
       {name ? <div style={{position: 'absolute', left: size / 2 + 8, top: -stem - size * 0.72, whiteSpace: 'nowrap', color: c.white, fontFamily: font.body, fontWeight: 600, fontSize: 24, textShadow: '0 1px 8px #0B1322, 0 0 3px #0B1322'}}>{name}</div> : null}

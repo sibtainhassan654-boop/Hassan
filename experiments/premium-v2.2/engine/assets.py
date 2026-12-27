@@ -6,7 +6,7 @@ used = {}; sec = {s['id']: s['frames'] / 30 for s in T['shots']}
 for s in P['shots']:
     if s['kind'] == 'map': continue
     if s['kind'] == 'clip': used.setdefault('walk', []).append(s); continue
-    for x in s.get('panels', [s]): used.setdefault(x['src'].rsplit('.', 1)[0], []).append(s)
+    for x in [s] + ([dict(s, src=s['board'])] if 'board' in s else []): used.setdefault(x['src'].rsplit('.', 1)[0], []).append(s)
 rows, cred, sa = [], [], []
 for k, shots in used.items():
     m = S['walk'] if k == 'walk' else S['photos'][k]
