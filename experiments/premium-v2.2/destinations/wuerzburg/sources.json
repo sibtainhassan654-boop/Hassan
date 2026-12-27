@@ -12,7 +12,17 @@
   "place": "title and picture; sights recognised"
  },
  "photos": {
-  "ph_1945": {
+  "ph_1945c": {
+   "title": "Us-luftbild 1945 wuerzburg stadtmitte",
+   "page": "https://commons.wikimedia.org/wiki/File:Us-luftbild_1945_wuerzburg_stadtmitte.jpg",
+   "by": "USAAF",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 1603,
+   "h": 1364,
+   "place": "file description and picture"
+  },
+  "ph_1945s": {
    "title": "Maxstrasse 11041945 US",
    "page": "https://commons.wikimedia.org/wiki/File:Maxstrasse_11041945_US.jpg",
    "by": "USAAF",

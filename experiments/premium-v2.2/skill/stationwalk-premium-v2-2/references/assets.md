@@ -7,3 +7,7 @@
 5. Avoid: faces close to the camera, masks and other marks of a special time, number plates, advertising, graffiti, scaffolding, places being rebuilt.
 6. `sources.json` + `assets.py` write `ASSETS.md` and `CREDITS.txt`.
 No footage of a stop: photos with depth, and say so in the report. Do not fill the gap with another place.
+
+## Photos from Wikimedia Commons
+
+Use `engine/picture/commons.py`. It asks the API once for many files and downloads only from the address the API gives (`thumb.wikimedia.org`). Never build addresses on `upload.wikimedia.org` by hand: the server answers 429 "does not comply with our robot policy". Look at every door, tower and bridge closely: in Würzburg a photo of the west door nearly stood in for the north door.

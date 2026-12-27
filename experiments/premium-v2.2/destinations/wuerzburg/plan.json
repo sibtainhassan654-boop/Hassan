@@ -161,10 +161,10 @@
    "id": "s04_screen",
    "at": "hook2-1.5",
    "kind": "clip",
-   "sec": 0.5,
+   "sec": 0.3,
    "x": [
-    0.6,
-    0.62
+    0.5,
+    0.5
    ],
    "zoom": [
     1.0,
@@ -173,23 +173,25 @@
    "exposure": 0.48,
    "why": "Inside the ICE: next stop Würzburg Hbf, platform 6.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s04_window",
    "at": "hook2-0.1",
    "kind": "clip",
-   "sec": 9.6,
+   "sec": 11.2,
    "x": [
-    0.46,
-    0.5
+    0.44,
+    0.46
    ],
    "zoom": [
     1.0,
     1.03
    ],
    "exposure": 0.48,
-   "why": "Franconia runs past the train window."
+   "why": "Franconia runs past the train window.",
+   "stab": 0
   },
   {
    "id": "s05_board",
@@ -720,13 +722,13 @@
    "src": "ph_kilian.jpg",
    "from": [
     0.5,
-    0.6,
-    0.6
+    0.5,
+    0.96
    ],
    "to": [
-    0.48,
-    0.3,
-    0.44
+    0.5,
+    0.32,
+    0.6
    ],
    "exposure": 0.5,
    "why": "Saint Kilian, sword in his arm.",
@@ -738,12 +740,12 @@
    "kind": "photo",
    "src": "ph_river.jpg",
    "from": [
-    0.66,
+    0.5,
     0.5,
     1
    ],
    "to": [
-    0.46,
+    0.76,
     0.5,
     1
    ],
@@ -887,19 +889,42 @@
    "id": "s38_1945",
    "at": "fest2-0.2",
    "kind": "photo",
-   "src": "ph_1945.jpg",
+   "src": "ph_1945c.jpg",
    "from": [
-    0.2,
+    0.3,
     0.5,
     1
    ],
    "to": [
-    0.5,
+    0.52,
     0.5,
     1
    ],
    "exposure": 0.4,
    "why": "A real aerial photograph from 1945: walls without roofs. Slow and silent.",
+   "sat": 0,
+   "match": 0.3,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s38_house",
+   "at": "fest2:gone-0.2",
+   "kind": "photo",
+   "src": "ph_1945s.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.38,
+   "why": "One burnt-out house, close.",
    "sat": 0,
    "match": 0.3,
    "ease": "linear",

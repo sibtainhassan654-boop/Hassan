@@ -16,3 +16,7 @@ Tried and thrown out: joining five neighbouring video frames for more detail. Me
 
 **Type.** Titles Playfair Display, text Inter, navy, gold, warm white. Two subtitle lines at most, 22 signs a second at most. Everything inside `safe` in `theme.ts`.
 **Summary** 7 s or more, in the upper 40 %: stops, distance, walking; with visits, food (estimate); what is free, what a tour costs with the year. The map below is placed by `fit`, nothing may cover a marker.
+
+## Stabiliser: measure first
+
+Walks filmed with a gimbal are already calm. The stabiliser then adds shake: in Heidelberg every one of 26 clips was two to six times calmer without it (median 0.6 instead of 1.3 px per frame). Draw a 1.5 s draft with `"stab": 0` and one without, compare `shake` from `quality.py`, keep the calmer one.

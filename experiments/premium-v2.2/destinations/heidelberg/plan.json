@@ -249,7 +249,8 @@
    "exposure": 0.48,
    "why": "Into the old town with everybody else, towers ahead.",
    "enter": "push",
-   "len": 8
+   "len": 8,
+   "stab": 0
   },
   {
    "id": "s08_peter",
@@ -306,7 +307,8 @@
    "exposure": 0.48,
    "why": "Round the corner, at real walking speed.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s11_uni",
@@ -322,7 +324,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "The Old University on its square."
+   "why": "The Old University on its square.",
+   "stab": 0
   },
   {
    "id": "s12_door",
@@ -338,7 +341,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "This white door is the real entrance to the student prison."
+   "why": "This white door is the real entrance to the student prison.",
+   "stab": 0
   },
   {
    "id": "s13_bed",
@@ -432,7 +436,8 @@
    "exposure": 0.48,
    "why": "Back into daylight. Nobody speaks.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "m_leg3",
@@ -446,10 +451,10 @@
    "id": "s18_market",
    "at": "ritter-0.1",
    "kind": "clip",
-   "sec": 2946.4,
+   "sec": 2943.0,
    "x": [
-    0.8,
-    0.86
+    0.72,
+    0.74
    ],
    "zoom": [
     1.03,
@@ -458,7 +463,8 @@
    "exposure": 0.48,
    "why": "Down the main street, and the red house comes up on the right.",
    "enter": "ring",
-   "len": 13
+   "len": 13,
+   "stab": 0
   },
   {
    "id": "s19_ritter",
@@ -534,7 +540,8 @@
    "exposure": 0.48,
    "why": "Turn round: the church stands right opposite.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s23_wall",
@@ -550,7 +557,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "Looking up its side, before going in."
+   "why": "Looking up its side, before going in.",
+   "stab": 0
   },
   {
    "id": "s24_candles",
@@ -566,7 +574,8 @@
     1.06
    ],
    "exposure": 0.44,
-   "why": "Inside: candles first."
+   "why": "Inside: candles first.",
+   "stab": 0
   },
   {
    "id": "s25_nave",
@@ -583,7 +592,8 @@
    ],
    "exposure": 0.42,
    "why": "And the middle, where the wall once stood.",
-   "y": 0.3
+   "y": 0.3,
+   "stab": 0
   },
   {
    "id": "s26_vault",
@@ -621,7 +631,8 @@
    "why": "Out into the square. A bicycle, a fountain, no words.",
    "lift": 0.3,
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s27_cyclist",
@@ -638,7 +649,8 @@
    ],
    "exposure": 0.48,
    "why": "Behind a cyclist, past the tables.",
-   "lift": 0.3
+   "lift": 0.3,
+   "stab": 0
   },
   {
    "id": "s28_lane",
@@ -656,7 +668,8 @@
    "exposure": 0.48,
    "why": "The two white towers already wait at the end of the lane.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s29_gate",
@@ -674,7 +687,8 @@
    "exposure": 0.46,
    "why": "Under the portcullis.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s30_bridge",
@@ -714,7 +728,8 @@
    "why": "Only river, hills and a white boat.",
    "lift": 0.3,
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s32_reveal",
@@ -730,7 +745,8 @@
     1.05
    ],
    "exposure": 0.48,
-   "why": "The camera finds him by itself."
+   "why": "The camera finds him by itself.",
+   "stab": 0
   },
   {
    "id": "s33_mirror",
@@ -784,7 +800,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "Once more, with the bridge behind him."
+   "why": "Once more, with the bridge behind him.",
+   "stab": 0
   },
   {
    "id": "m_leg6",
@@ -810,7 +827,8 @@
    "exposure": 0.48,
    "why": "There it is, high above the square.",
    "enter": "ring",
-   "len": 13
+   "len": 13,
+   "stab": 0
   },
   {
    "id": "s37_path",
@@ -827,7 +845,8 @@
    ],
    "exposure": 0.48,
    "why": "Up along the wall.",
-   "lift": 0.4
+   "lift": 0.4,
+   "stab": 0
   },
   {
    "id": "s38_couple",
@@ -844,7 +863,8 @@
    ],
    "exposure": 0.48,
    "why": "Behind two people who help each other up.",
-   "lift": 0.4
+   "lift": 0.4,
+   "stab": 0
   },
   {
    "id": "s39_backpack",
@@ -860,7 +880,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "Through the outer wall, in the footsteps of a traveller."
+   "why": "Through the outer wall, in the footsteps of a traveller.",
+   "stab": 0
   },
   {
    "id": "s39_stairs",
@@ -876,7 +897,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "Out of the dark stairs into the light, and the castle stands there."
+   "why": "Out of the dark stairs into the light, and the castle stands there.",
+   "stab": 0
   },
   {
    "id": "s40_tower",
@@ -931,7 +953,8 @@
     1.06
    ],
    "exposure": 0.4,
-   "why": "Looking straight up."
+   "why": "Looking straight up.",
+   "stab": 0
   },
   {
    "id": "s43_ruin",
@@ -947,7 +970,8 @@
     1.06
    ],
    "exposure": 0.48,
-   "why": "And this is what stayed."
+   "why": "And this is what stayed.",
+   "stab": 0
   },
   {
    "id": "s44_vault",
@@ -965,7 +989,8 @@
    "exposure": 0.44,
    "why": "Through the cool passage.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s45_court",
@@ -990,10 +1015,10 @@
    "id": "s46_view",
    "at": "castle2.end+0.3",
    "kind": "clip",
-   "sec": 3384.4,
+   "sec": 3384.2,
    "x": [
-    0.26,
-    0.22
+    0.24,
+    0.4
    ],
    "zoom": [
     1.06,
@@ -1002,7 +1027,8 @@
    "exposure": 0.42,
    "why": "The whole walk lies down there. Nobody speaks.",
    "enter": "fade",
-   "len": 10
+   "len": 10,
+   "stab": 0
   },
   {
    "id": "s47_ask",
