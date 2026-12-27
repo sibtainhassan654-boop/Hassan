@@ -135,13 +135,13 @@ BA=Act(B,[(0,dict(cR=(.45,.55,.62,.7,.8),cL=(.25,.2,.25,.3,.35)),.1),
  (a['b2']+1.75,dict(cR=(.45,.55,.62,.7,.8),head=(3,-4,3),**OPENL),.3),(CUT['A5']-.35,dict(cR=(.45,.55,.62,.7,.8),head=(0,4,-28),chest=(0,0,-14)),.35),
  (CUT['A5'],dict(shrug=(8,8),chest=(-5,0,4),head=(-2,0,8),cR=(.45,.55,.62,.7,.8),Lp=(.20,-.28,1.13),Ld=(.2,-.6,.75),Ln=(0,-1,.1),cL=(.1,.1,.12,.15,.2)),.3),
  (a['s1']+.7,dict(shrug=(11,11),chest=(-7,0,2),head=(-3,0,6),Lp=(.25,-.27,1.28),Ld=(.15,-.25,1),Ln=(0,-1,.1),cL=(.1,.06,.08,.1,.14),**{**RV,'Rp':(-.16,-.30,1.16)}),.4),
- (a['b3']-.05,dict(shrug=(6,6),chest=(2,0,2),head=(0,-7,6),Lp=(.33,-.28,1.22),Ld=(.5,-.5,.6),Ln=(-.1,-.7,.7),cL=(.05,.08,.1,.14,.2),Rp=(-.05,-.56,1.17),Rd=(.35,-.9,.1),Rn=(.15,.1,1),Rpole=(-.7,.6,-.8),cR=(.4,.35,.4,.5,.6)),.35),
- (a['b3']+1.0,dict(shrug=(10,7),chest=(1,0,4),head=(-2,8,8),Lp=(.37,-.24,1.30),Ld=(.6,-.35,.7),Ln=(0,-.7,.7),cL=(.05,.05,.07,.1,.15),Rp=(-.03,-.60,1.17),Rd=(.35,-.9,.1),Rn=(.15,.1,1),Rpole=(-.7,.6,-.8),cR=(.4,.35,.4,.5,.6)),.3),
+ (a['b3']-.05,dict(shrug=(6,6),chest=(2,0,2),head=(0,-7,6),Lp=(.33,-.28,1.22),Ld=(.5,-.5,.6),Ln=(-.1,-.7,.7),cL=(.05,.08,.1,.14,.2),Rp=(-.05,-.56,1.17),Rd=(.35,-.9,.1),Rn=(.15,.1,1),Rpole=(-.7,.6,-.8),cR=(.42,-.16,-.13,-.10,-.05)),.35),
+ (a['b3']+1.0,dict(shrug=(10,7),chest=(1,0,4),head=(-2,8,8),Lp=(.37,-.24,1.30),Ld=(.6,-.35,.7),Ln=(0,-.7,.7),cL=(.05,.05,.07,.1,.15),Rp=(-.03,-.60,1.17),Rd=(.35,-.9,.1),Rn=(.15,.1,1),Rpole=(-.7,.6,-.8),cR=(.42,-.16,-.13,-.10,-.05)),.3),
  (Q.TAKE+.15,dict(shrug=(5,5),chest=(-3,0,0),head=(2,0,6),Lp=(.17,-.22,1.10),Ld=(-.5,-.6,.35),Ln=(-.2,.6,.6),Rp=(-.15,-.24,1.06),Rd=(.5,-.6,.35),Rn=(.2,.6,.6)),.4),
  (a['b4']-.12,dict(shrug=(13,13),chest=(-2,0,0),head=(-3,9,4),**OPENL,**OPENR),.32),(a['b4']+1.0,dict(shrug=(2,2),chest=(3,0,0),head=(5,-3,0),**{**OPENL,'Lp':(.34,-.30,1.04)},**{**OPENR,'Rp':(-.34,-.30,1.04)}),.35),
  (CUT['A9']+.32,dict(head=(-30,0,26),neck=(-10,0,6),chest=(-6,0,4)),.55),(a['s3']+.35,dict(head=(3,3,4)),.45),
  (Q.RING+1.35,dict(head=(6,4,4),chest=(3,0,0)),.4),(CUT['A12'],dict(head=(7,7,2),chest=(4,0,0)),.5),(a['s6']+.45,dict(head=(-2,-8,4),chest=(-3,0,0)),.4),
- (Q.GIVE-.45,dict(head=(8,0,2),chest=(4,0,0),Rp=(-.03,-.52,1.16),Rd=(.35,-.9,.05),Rn=(.15,.1,1),Rpole=(-.7,.6,-.8),cR=(.2,.2,.25,.3,.35)),.4),
+ (Q.GIVE-.45,dict(head=(8,0,2),chest=(4,0,0),Rp=(-.03,-.52,1.16),Rd=(.35,-.9,.05),Rn=(.15,.1,1),Rpole=(-.7,.6,-.8),cR=(.42,-.16,-.13,-.10,-.05)),.4),
  (Q.GIVE+.35,dict(head=(4,6,4),chest=(2,0,0),Lp=(.28,-.66,1.34),Ld=(.25,-.9,.28),Ln=(.15,-.2,-1),Lpole=(.9,.3,-.5),cL=(.2,.2,.24,.28,.32),**RV),.5),
  (ON+.10,dict(chest=(-8,0,0),head=(-16,0,0),shrug=(14,14),Lp=(.34,-.12,1.96),Ld=(.12,-.05,1),Ln=(-.3,-1,0),Lpole=(1,.2,0),cL=(.9,1.1,1.1,1.1,1.1),Rp=(-.34,-.12,1.96),Rd=(-.12,-.05,1),Rn=(.3,-1,0),Rpole=(-1,.2,0),cR=(.5,.55,.62,.7,.8)),.28),
  (OFF2+.10,dict(chest=(10,0,0),head=(16,0,0),shrug=(-3,-3),waist=(6,0,0),cR=(.5,.6,.65,.7,.8),Rp=(-.24,-.2,.92),Rd=(-.1,-.5,-.85),Rn=(.9,-.1,.2)),.5),
@@ -152,7 +152,7 @@ def REACH(p): return dict(Rp=p)
 TA=Act(T,[(0,{},.1),(Q.GIVE-9,{},.1)])
 STAND=[(CUT['A11']-.02,dict(head=(16,3,-4),chest=(6,0,0),**LV),.1),(a['s4']-.1,dict(head=(4,-4,-6),chest=(2,0,0),**LV),.4),(a['s4']+1.2,dict(head=(20,2,0),neck=(8,0,0),chest=(8,0,0),shrug=(-3,-3),**LV),.6),(a['s5']+1.2,dict(head=(10,-8,6),chest=(6,0,0),shrug=(2,2),Rp=(-.07,-.21,1.24),Rd=(.75,-.1,.62),Rn=(.1,.98,.1),cR=(.2,.22,.26,.3,.35),**LV),.6),(a['s5']+2.5,dict(head=(20,5,2),neck=(8,0,0),chest=(10,0,0),shrug=(3,3),Rp=(-.07,-.21,1.24),Rd=(.75,-.1,.62),Rn=(.1,.98,.1),cR=(.2,.22,.26,.3,.35),**LV),.6),
  (CUT['A13'],dict(head=(12,0,-3),chest=(4,0,0),**{**LV,'Lp':(-.02,-.36,1.27)}),.3),(Q.PICK-.12,dict(head=(12,0,-3),chest=(4,0,0),Rp=(-.10,-.40,1.24),Rd=(.6,-.1,.75),Rn=(.5,-.6,-.3),cR=(.5,.12,.9,1,1),**{**LV,'Lp':(-.02,-.36,1.27)}),.22),(Q.PICK+.18,dict(head=(9,3,-3),chest=(3,0,0),**{**LV,'Lp':(-.02,-.36,1.27)}),.3),(a['s6']-.05,dict(head=(-3,6,0),chest=(-3,0,0),shrug=(5,5),**{**LV,'Lp':(-.02,-.36,1.27)}),.3),(a['s6']+.95,dict(head=(3,-6,-22),chest=(0,0,-6),shrug=(8,8),**{**LV,'Lp':(-.02,-.36,1.25)}),.3),
- (CUT['A14'],dict(head=(8,4,0),chest=(3,0,0),Rp=(-.08,-.16,1.40),Rd=(.7,.1,.7),Rn=(.3,.9,.2),cR=(.3,.3,.4,.5,.6),**LV),.1),(a['s7']+.55,dict(head=(0,-5,0),chest=(3,0,0),**{**LV,'Lp':(.0,-.42,1.24)}),.4),(Q.GIVE-.55,dict(head=(5,3,0),chest=(7,0,0),Lp=(-.02,-.58,1.20),Ld=(-.45,-.88,.05),Ln=(-.1,.1,1),Lpole=(.8,.6,-.7),cL=(.4,.35,.4,.5,.6)),.45),(Q.GIVE+.2,dict(head=(2,-7,0),chest=(-1,0,0)),.5),(Q.GIVE+1.0,dict(head=(4,4,0),Rp=(-.07,-.21,1.24),Rd=(.75,-.1,.62),Rn=(.1,.98,.1),cR=(.2,.22,.26,.3,.35)),.4),
+ (CUT['A14'],dict(head=(8,4,0),chest=(3,0,0),Rp=(-.08,-.16,1.40),Rd=(.7,.1,.7),Rn=(.3,.9,.2),cR=(.3,.3,.4,.5,.6),**LV),.1),(a['s7']+.55,dict(head=(0,-5,0),chest=(3,0,0),**{**LV,'Lp':(.0,-.42,1.24)}),.4),(Q.GIVE-.55,dict(head=(5,3,0),chest=(7,0,0),Lp=(-.02,-.58,1.20),Ld=(-.45,-.88,.05),Ln=(-.1,.1,1),Lpole=(.8,.6,-.7),cL=(.42,-.16,-.13,-.10,-.05)),.45),(Q.GIVE+.2,dict(head=(2,-7,0),chest=(-1,0,0)),.5),(Q.GIVE+1.0,dict(head=(4,4,0),Rp=(-.07,-.21,1.24),Rd=(.75,-.1,.62),Rn=(.1,.98,.1),cR=(.2,.22,.26,.3,.35)),.4),
  (ON+.12,dict(chest=(-8,0,0),head=(-14,0,0),shrug=(14,14),Lp=(.36,-.12,2.02),Ld=(.12,-.05,1),Ln=(-.3,-1,0),Lpole=(1,.2,0),cL=(.1,.1,.12,.15,.2),Rp=(-.36,-.12,2.02),Rd=(-.12,-.05,1),Rn=(.3,-1,0),Rpole=(-1,.2,0),cR=(.1,.1,.12,.15,.2)),.28),(OFF2+.12,dict(chest=(11,0,0),head=(18,0,0),waist=(6,0,0),shrug=(-3,-3)),.5),
  (CUT['A17']+.28,dict(head=(0,0,34),chest=(0,0,14)),.3),(CUT['A17']+.62,dict(head=(8,0,-6),chest=(4,0,0),shrug=(6,6),Lp=(.30,-.34,1.05),Ld=(.3,-.9,-.1),Ln=(-.3,-.1,1),cL=(.05,.1,.12,.15,.2)),.22),(a['s8']+.25,dict(head=(-4,0,-14),chest=(-4,0,-6),shrug=(12,12),Lp=(.24,-.10,1.72),Ld=(-.75,.1,.6),Ln=(-.4,.2,-.9),Lpole=(1,.1,.2),cL=(.2,.3,.35,.4,.45),Rp=(-.24,-.10,1.72),Rd=(.75,.1,.6),Rn=(.4,.2,-.9),Rpole=(-1,.1,.2),cR=(.2,.3,.35,.4,.45)),.3),(a['s8']+1.1,dict(head=(-2,6,-26),chest=(2,0,-10),shrug=(9,9),**OPENL,**OPENR),.3)]
 TA=Act(T,STAND)
@@ -164,7 +164,7 @@ def crowd(t,sh):
     if sh in('A1','A2','A5','A9','A13','A14','A15','A17','A19'): vis|={'k0','k1','k2','w0','w1'}
     if sh in('A1','A2','A3','A4','A15'): vis|={'chacha','chotu'}
     if sh in('A2','A15','A6','A17'): vis|={'shop'}
-    if t>OFF2+.4: vis|={'chotu'}
+    if t>=ON-.02: vis|={'chotu'}
     cheer=ON+.15<t<OFF2+.05; groan=OFF1+.1<t<OFF1+1.6 or OFF2+.1<t<OFF2+1.5
     UPH=lambda s,k: dict(Lp=(.30,-.08,s.H*1.12+.05*sin(t*13+k)),Ld=(.1,0,1),Ln=(-.2,-1,0),Lpole=(1,.2,0),Rp=(-.30,-.08,s.H*1.12+.05*sin(t*13+k+1)),Rd=(-.1,0,1),Rn=(.2,-1,0),Rpole=(-1,.2,0),head=(-14,0,0))
     if t>CUT['A17']-.1: vis-={'k0'}
@@ -199,7 +199,7 @@ def crowd(t,sh):
                 m0=s.palm('.R').translation; mo=s.headM@Ve(s.mouth); R3=s.root.to_3x3(); tg=mo+R3@Ve((-.055,-.085,-.045)); w=ez(sip); apply(*ca,feet=cf,hands={'.R':dict(p=tuple(m0.lerp(tg,w)),d=tuple(R3@Ve((.55,-.6,.35)).lerp(Ve((.75,-.35,.35)),w)),n=tuple(R3@Ve((.45,.75,.25))),pole=tuple(R3@Ve((-.8,.1,-.9))))})
             m=s.palm('.R'); tp=m.translation+m.to_3x3().col[1]*.036+m.to_3x3().col[2]*.015; cup.matrix_world=Mx.Translation(tp)@Mx.Rotation(R(-28*sip),4,'X')
         elif n=='chotu':
-            if t>OFF2+.4: continue
+            if t>=ON-.02: continue  # already on Shani's bike
             pour=.5+.5*sin(t*1.7); o=dict(chest=(10,0,0),head=(8,0,-10),Rp=(-.20,-.40,1.18+.16*pour),Rd=(.3,-.9,.1),Rn=(.8,0,-.3),Lp=(.14,-.42,1.12-.04*pour),Ld=(-.3,-.9,.1),Ln=(-.6,0,.8),cL=(.5,.6,.7,.8,.9),cR=(.5,.6,.7,.8,.9)); 
             if groan: o=dict(head=(-16,0,10),chest=(-4,0,0),shrug=(8,8),**OPENL,**OPENR)
             if cheer: o=UPH(s,2)
@@ -225,16 +225,16 @@ def update(t):
         v=max(power(t,y),genset(t,y) if O[o].location.x>0 and O[o].location.z<3 else 0); O[o].data.energy=e*v; O[o].hide_render=v<=0
     for m,e,y in KIT['emit']: sete(m,e*max(power(t,y),genset(t,y) if m.startswith('tube_1') else 0))
     # ----- vehicles
-    A5=CUT['A5']; arr=Q.ARR; stolen=t>OFF2+.35; parked=t>=CUT['A11']-.02 and not stolen; b=bike; br=b['root']; lean=0; steer=0
+    A5=CUT['A5']; arr=Q.ARR; stolen=t>=ON-.02; away=t>OFF2+.35; parked=t>=CUT['A11']-.02 and not stolen; b=bike; br=b['root']; lean=0; steer=0
     if t<A5-1.2: pos=Ve((1.15,60,0)); br.hide_render=True
     elif t<arr:
         u=(t-(A5-1.2))/(arr-A5+1.2); s_=1-(1-u)**2.0; pos=Ve((mix(1.35,STOP.x,ez(u)),mix(27,STOP.y,s_),0)); lean=6*sin(pi*u)*(u>.4); steer=10*sin(pi*u)*(u>.6)
     elif not parked and not stolen: pos=STOP.copy(); lean=mix(0,5,sm(t,arr-.1,arr+.25)); steer=-14*sm(t,arr,arr+.4)
     elif parked: pos=PARK.copy(); lean=7; steer=-24
-    else: k=t-OFF2-.35; pos=Ve((mix(1.35,-.02,sm(k,.1,1.3)),.9+.55*k+.50*k*k,0)); lean=2.5*sin(k*3)
-    yaw=180 if stolen else 0; br.location=pos+Ve((0,0,.0022*sin(t*83) if not parked else 0)); br.rotation_euler=(R(1.2*max(0,1-abs(t-arr)/.22)) if not stolen else 0,R(lean),R(yaw)); b['steer'].rotation_euler=(0,0,R(steer))
+    else: k=max(0,t-OFF2-.35); pos=Ve((mix(1.35,-.02,sm(k,.1,1.3)),.9+.55*k+.50*k*k,0)); lean=2.5*sin(k*3)
+    yaw=180 if stolen else 0; br.location=pos+Ve((0,0,.0022*sin(t*83) if not parked and (away or not stolen) else 0)); br.rotation_euler=(R(1.2*max(0,1-abs(t-arr)/.22)) if not stolen else 0,R(lean),R(yaw)); b['steer'].rotation_euler=(0,0,R(steer))
     for w in(b['fw'],b['rw']): w.rotation_euler=(-pos.y/.29 if not stolen else pos.y/.29,0,0)
-    lit=not parked and t>A5-1.2; b['light'].data.energy=900 if lit and not(arr+.2<t<CUT['A11']) else 260 if lit else 0; b['light'].hide_render=not lit; sete(KIT['bike']['head'],(26 if t<arr+.2 or stolen else 9) if lit else 0); sete(KIT['bike']['tail'],14 if stolen else 3 if lit else .15)
+    lit=not parked and t>A5-1.2 and (away or not stolen); b['light'].data.energy=900 if lit and not(arr+.2<t<CUT['A11']) else 260 if lit else 0; b['light'].hide_render=not lit; sete(KIT['bike']['head'],(26 if t<arr+.2 or stolen else 9) if lit else 0); sete(KIT['bike']['tail'],14 if stolen else 3 if lit else .15)
     rick['root'].location=(2.55,15.5-1.9*min(t,3.2),0) if sh in('A1','A2') else (2.65,10.6,0); rick['root'].rotation_euler=(0,0,0); rick2['root'].location=(-2.75,18.5,0); rick2['root'].rotation_euler=(0,0,0)
     for r_ in(rick,): 
         for w in r_['wheels']: w.rotation_euler=(-r_['root'].location.y/.23,0,0)
@@ -298,7 +298,7 @@ def update(t):
         hh=None
         if Q.GIVE-.55<t<Q.GIVE+.05: hh=None
         apply(T,p,t,tuple(root),yaw,fc,j,2,lk,foot,hands=hh)
-    if stolen: Ch=X['chotu']; ride(Ch,b,t,None,dict(head=(-6,0,0)),EMO['joy'],None,0,6)
+    if stolen: Ch=X['chotu']; ride(Ch,b,t,None,dict(head=(-6,0,0) if away else (0,0,-38)),EMO['joy'],None,0,6)
     # ----- phone hand-offs: the phone is always held by a real palm
     if t<a['s1']+.6 or sh=='A19': phone.matrix_world=hold(B,'.R',14,(.004,.019,.030)); sc='talk'
     elif t<Q.TAKE: phone.matrix_world=hold(B,'.R',62); sc='low'
