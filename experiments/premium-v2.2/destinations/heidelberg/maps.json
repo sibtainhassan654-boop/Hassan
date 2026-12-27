@@ -1,0 +1,178 @@
+{
+ "place": "Heidelberg",
+ "shots": [
+  {
+   "id": "m_leg1",
+   "dur": 2.9,
+   "walk": [
+    0,
+    1
+   ],
+   "walkT": [
+    0.34,
+    0.9
+   ],
+   "pins": [
+    0,
+    1
+   ],
+   "focus": 1,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop0",
+     "zoom": 12.2,
+     "pitch": 20,
+     "bearing": 10
+    },
+    {
+     "t": 0.34,
+     "at": "stop0",
+     "zoom": 15.6,
+     "pitch": 54,
+     "bearing": 40
+    },
+    {
+     "t": 0.7,
+     "at": "walker",
+     "zoom": 15.0,
+     "pitch": 54,
+     "bearing": 60
+    },
+    {
+     "t": 1,
+     "at": "stop1",
+     "zoom": 16.8,
+     "pitch": 60,
+     "bearing": 76
+    }
+   ]
+  },
+  {
+   "id": "m_leg3",
+   "dur": 1.8,
+   "walk": [
+    2,
+    3
+   ],
+   "walkT": [
+    0.02,
+    0.84
+   ],
+   "pins": [
+    1,
+    2,
+    3
+   ],
+   "focus": 3,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop2",
+     "zoom": 16.6,
+     "pitch": 58,
+     "bearing": -10
+    },
+    {
+     "t": 1,
+     "at": "stop3",
+     "zoom": 17.4,
+     "pitch": 62,
+     "bearing": 14
+    }
+   ]
+  },
+  {
+   "id": "m_leg6",
+   "dur": 2.3,
+   "walk": [
+    5,
+    6
+   ],
+   "walkT": [
+    0.02,
+    0.88
+   ],
+   "pins": [
+    4,
+    5,
+    6
+   ],
+   "focus": 6,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop5",
+     "zoom": 16.0,
+     "pitch": 56,
+     "bearing": 150
+    },
+    {
+     "t": 1,
+     "at": "stop6",
+     "zoom": 16.5,
+     "pitch": 62,
+     "bearing": 120
+    }
+   ]
+  },
+  {
+   "id": "m_all",
+   "dur": 6.4,
+   "walk": [
+    5.6,
+    6
+   ],
+   "walkT": [
+    0,
+    0.14
+   ],
+   "pins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop6",
+     "zoom": 15.4,
+     "pitch": 56,
+     "bearing": 60
+    },
+    {
+     "t": 0.27,
+     "at": "fit",
+     "zoom": 0,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 1,
+     "at": "fit",
+     "zoom": 0,
+     "pitch": 0,
+     "bearing": 0,
+     "plus": -0.16
+    }
+   ],
+   "fit": {
+    "box": [
+     90,
+     790,
+     900,
+     1290
+    ],
+    "pitch": 34,
+    "bearings": [
+     -45,
+     45
+    ]
+   }
+  }
+ ]
+}

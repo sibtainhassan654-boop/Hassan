@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-27",
+ "place": "street view of the sight itself",
+ "walk": {
+  "title": "ICE 722 rushing to Würzburg 112243",
+  "page": "https://commons.wikimedia.org/wiki/File:ICE_722_rushing_to_W%C3%BCrzburg_112243.webm",
+  "by": "Quahadi",
+  "lic": "CC BY-SA 4.0",
+  "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "w": 3840,
+  "h": 2160,
+  "place": "title and picture; sights recognised"
+ },
+ "photos": {
+  "ph_1945": {
+   "title": "Maxstrasse 11041945 US",
+   "page": "https://commons.wikimedia.org/wiki/File:Maxstrasse_11041945_US.jpg",
+   "by": "USAAF",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 4585,
+   "h": 1647,
+   "place": "file description and picture"
+  },
+  "ph_board": {
+   "title": "Würzburg Hbf - Bahnsteig mit Stationsschild",
+   "page": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_Hbf_-_Bahnsteig_mit_Stationsschild.jpg",
+   "by": "User:Mattes",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 3072,
+   "h": 2304,
+   "place": "file description and picture"
+  },
+  "ph_bridge": {
+   "title": "Alte Mainbrucke in Wurzburg 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Alte_Mainbrucke_in_Wurzburg_01.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4133,
+   "h": 2323,
+   "place": "file description and picture"
+  },
+  "ph_bridge2": {
+   "title": "Alte Mainbrücke and Festung Marienberg, East View 20140604",
+   "page": "https://commons.wikimedia.org/wiki/File:Alte_Mainbr%C3%BCcke_and_Festung_Marienberg,_East_View_20140604.jpg",
+   "by": "Daniel Vorndran",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 18139,
+   "h": 6100,
+   "place": "file description and picture"
+  },
+  "ph_bridge3": {
+   "title": "20230105 Alte Mainbrücke in Würzburg 01",
+   "page": "https://commons.wikimedia.org/wiki/File:20230105_Alte_Mainbr%C3%BCcke_in_W%C3%BCrzburg_01.jpg",
+   "by": "Flocci Nivis",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 6016,
+   "h": 4016,
+   "place": "file description and picture"
+  },
+  "ph_ceil": {
+   "title": "Residencia, Wurzburgo, Alemania, 2025-10-03, DD 88-90 HDR",
+   "page": "https://commons.wikimedia.org/wiki/File:Residencia,_Wurzburgo,_Alemania,_2025-10-03,_DD_88-90_HDR.jpg",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3959,
+   "h": 5939,
+   "place": "file description and picture"
+  },
+  "ph_dom": {
+   "title": "Catedral de San Kilian, Wurzburgo, Alemania, 2025-10-03, DD 16",
+   "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Kilian,_Wurzburgo,_Alemania,_2025-10-03,_DD_16.jpg",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3761,
+   "h": 8345,
+   "place": "file description and picture"
+  },
+  "ph_domstr": {
+   "title": "Domstrasse in Wurzburg 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Domstrasse_in_Wurzburg_01.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2088,
+   "h": 3772,
+   "place": "file description and picture"
+  },
+  "ph_falk": {
+   "title": "Falkenhaus in Wurzburg 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Falkenhaus_in_Wurzburg_01.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4240,
+   "h": 2875,
+   "place": "file description and picture"
+  },
+  "ph_falk2": {
+   "title": "Falkenhaus in Wurzburg 02",
+   "page": "https://commons.wikimedia.org/wiki/File:Falkenhaus_in_Wurzburg_02.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4092,
+   "h": 2748,
+   "place": "file description and picture"
+  },
+  "ph_fest": {
+   "title": "Festung Marienberg 10",
+   "page": "https://commons.wikimedia.org/wiki/File:Festung_Marienberg_10.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2088,
+   "h": 3613,
+   "place": "file description and picture"
+  },
+  "ph_fest2": {
+   "title": "Festung Marienberg 06",
+   "page": "https://commons.wikimedia.org/wiki/File:Festung_Marienberg_06.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3942,
+   "h": 2620,
+   "place": "file description and picture"
+  },
+  "ph_fresco": {
+   "title": "Tiepolo-residenz-wuerzburg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tiepolo-residenz-wuerzburg.jpg",
+   "by": "Myriam Thyes",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4568,
+   "h": 2800,
+   "place": "file description and picture"
+  },
+  "ph_fresco2": {
+   "title": "Würzburg Residenz Treppenhaus Deckenfresko 782",
+   "page": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_Residenz_Treppenhaus_Deckenfresko_782.jpg",
+   "by": "GFreihalter",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7728,
+   "h": 5152,
+   "place": "file description and picture"
+  },
+  "ph_house": {
+   "title": "Würzburg Hauptbahnhof Empfangsgebäude 0516",
+   "page": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_Hauptbahnhof_Empfangsgeb%C3%A4ude_0516.jpg",
+   "by": "Sülzauge",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "w": 3072,
+   "h": 2304,
+   "place": "file description and picture"
+  },
+  "ph_kaiser": {
+   "title": "The view of the Würzburg main railway station and the wineries from the Kaiserstraße",
+   "page": "https://commons.wikimedia.org/wiki/File:The_view_of_the_W%C3%BCrzburg_main_railway_station_and_the_wineries_from_the_Kaiserstra%C3%9Fe.jpg",
+   "by": "Robert von Oliva (naruciakk)",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5443,
+   "h": 3616,
+   "place": "file description and picture"
+  },
+  "ph_keep": {
+   "title": "Bergfried im inneren Burghof in der Festung Marienberg Würzburg 2022-06-25",
+   "page": "https://commons.wikimedia.org/wiki/File:Bergfried_im_inneren_Burghof_in_der_Festung_Marienberg_W%C3%BCrzburg_2022-06-25.jpg",
+   "by": "Strubbl",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3952,
+   "h": 3776,
+   "place": "file description and picture"
+  },
+  "ph_kilian": {
+   "title": "St. Kilian Alte Mainbruecke Wuerzburg-3",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Kilian_Alte_Mainbruecke_Wuerzburg-3.jpg",
+   "by": "Rufus46",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3448,
+   "h": 5392,
+   "place": "file description and picture"
+  },
+  "ph_kilian2": {
+   "title": "St kilian marienberg wuerzb",
+   "page": "https://commons.wikimedia.org/wiki/File:St_kilian_marienberg_wuerzb.jpg",
+   "by": "Christian \" VisualBeo \" Horvat",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "w": 1200,
+   "h": 1800,
+   "place": "file description and picture"
+  },
+  "ph_kran": {
+   "title": "20230105 Alter Kranen Würzburg",
+   "page": "https://commons.wikimedia.org/wiki/File:20230105_Alter_Kranen_W%C3%BCrzburg.jpg",
+   "by": "Flocci Nivis",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 4844,
+   "h": 3229,
+   "place": "file description and picture"
+  },
+  "ph_kran2": {
+   "title": "Alter Kranen, Würzburg, South view 20190716 1",
+   "page": "https://commons.wikimedia.org/wiki/File:Alter_Kranen,_W%C3%BCrzburg,_South_view_20190716_1.jpg",
+   "by": "DXR",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7795,
+   "h": 5197,
+   "place": "file description and picture"
+  },
+  "ph_mar": {
+   "title": "Marienkapelle in Wurzburg 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Marienkapelle_in_Wurzburg_01.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 1642,
+   "h": 2658,
+   "place": "file description and picture"
+  },
+  "ph_nave": {
+   "title": "Catedral de San Kilian, Wurzburgo, 2025-10-03, Alemania, DD 39-41 HDR",
+   "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Kilian,_Wurzburgo,_2025-10-03,_Alemania,_DD_39-41_HDR.jpg",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5414,
+   "h": 5515,
+   "place": "file description and picture"
+  },
+  "ph_north2": {
+   "title": "Marienkapelle Würzburg - IMG 6740",
+   "page": "https://commons.wikimedia.org/wiki/File:Marienkapelle_W%C3%BCrzburg_-_IMG_6740.JPG",
+   "by": "Daderot",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 2448,
+   "h": 3264,
+   "place": "file description and picture"
+  },
+  "ph_relief": {
+   "title": "Marienkapelle Würzburg - IMG 6741",
+   "page": "https://commons.wikimedia.org/wiki/File:Marienkapelle_W%C3%BCrzburg_-_IMG_6741.JPG",
+   "by": "Daderot",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 3264,
+   "h": 2448,
+   "place": "file description and picture"
+  },
+  "ph_res": {
+   "title": "20230105 Würzburg Residence 01",
+   "page": "https://commons.wikimedia.org/wiki/File:20230105_W%C3%BCrzburg_Residence_01.jpg",
+   "by": "Flocci Nivis",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 6016,
+   "h": 4016,
+   "place": "file description and picture"
+  },
+  "ph_res2": {
+   "title": "Wurzburg Residence 03",
+   "page": "https://commons.wikimedia.org/wiki/File:Wurzburg_Residence_03.jpg",
+   "by": "Krzysztof Golik",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4537,
+   "h": 2918,
+   "place": "file description and picture"
+  },
+  "ph_river": {
+   "title": "Blick auf Festung Marienberg von der Alten Mainbrücke Würzburg aus 2022-06-25",
+   "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_Festung_Marienberg_von_der_Alten_Mainbr%C3%BCcke_W%C3%BCrzburg_aus_2022-06-25.jpg",
+   "by": "Strubbl",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4000,
+   "h": 3000,
+   "place": "file description and picture"
+  },
+  "ph_stairs": {
+   "title": "Residencia, Wurzburgo, Alemania, 2025-10-03, DD 85-87 HDR",
+   "page": "https://commons.wikimedia.org/wiki/File:Residencia,_Wurzburgo,_Alemania,_2025-10-03,_DD_85-87_HDR.jpg",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7122,
+   "h": 4802,
+   "place": "file description and picture"
+  },
+  "ph_vaultw": {
+   "title": "Residencia, Wurzburgo, Alemania, 2025-10-03, DD 57-59 HDR",
+   "page": "https://commons.wikimedia.org/wiki/File:Residencia,_Wurzburgo,_Alemania,_2025-10-03,_DD_57-59_HDR.jpg",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5814,
+   "h": 4970,
+   "place": "file description and picture"
+  },
+  "ph_vest": {
+   "title": "Würzburg - Residenz, Vestibül und Treppenaufgang",
+   "page": "https://commons.wikimedia.org/wiki/File:W%C3%BCrzburg_-_Residenz,_Vestib%C3%BCl_und_Treppenaufgang.JPG",
+   "by": "User:Mattes",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 2304,
+   "h": 1728,
+   "place": "file description and picture"
+  },
+  "ph_view": {
+   "title": "Altstadt Würzburg as seen from Festung Marienberg 20140112 4",
+   "page": "https://commons.wikimedia.org/wiki/File:Altstadt_W%C3%BCrzburg_as_seen_from_Festung_Marienberg_20140112_4.jpg",
+   "by": "DXR",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 7360,
+   "h": 4140,
+   "place": "file description and picture"
+  },
+  "ph_view2": {
+   "title": "Blick auf Würzburg vom Fürstengarten der Festung Marienberg (28362010157)",
+   "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_W%C3%BCrzburg_vom_F%C3%BCrstengarten_der_Festung_Marienberg_(28362010157).jpg",
+   "by": "Herbert Frank from Wien (Vienna), AT",
+   "lic": "CC BY 2.0",
+   "lurl": "https://creativecommons.org/licenses/by/2.0",
+   "w": 3840,
+   "h": 2560,
+   "place": "file description and picture"
+  }
+ }
+}

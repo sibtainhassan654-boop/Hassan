@@ -1,0 +1,197 @@
+{
+ "checked": "2026-12-27",
+ "note": "The town websites cannot be opened from this computer; where it says so they were read through search results. Wikipedia articles were opened and the sentences read.",
+ "facts": [
+  {
+   "claim": "Six stops, 4.5 km, 54 min of walking; legs 30, 4, 3, 1, 3 and 13 min",
+   "where": "titles, map, sum",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "public/episodes/heidelberg/episode.json",
+     "says": "openrouteservice foot route: 2533, 320, 216, 98, 250, 1089 m"
+    }
+   ],
+   "numbers": [
+    "6",
+    "4.5",
+    "54",
+    "30",
+    "3",
+    "13",
+    "1",
+    "2530",
+    "220",
+    "1090"
+   ]
+  },
+  {
+   "claim": "About five hours with the visits; food 20 to 35 euros",
+   "where": "sum",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/heidelberg/episode.json",
+     "says": "54 min walking + 180 min visits + arrival; own estimate"
+    }
+   ],
+   "numbers": [
+    "5",
+    "20",
+    "35"
+   ]
+  },
+  {
+   "claim": "St. Peter’s is the oldest church of the old town",
+   "where": "peter",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Peterskirche_(Heidelberg)",
+     "says": "Die Peterskirche ist die älteste Kirche der Heidelberger Altstadt"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "The university had its own prison; students were locked up for days and painted the walls",
+   "where": "karzer1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+     "says": "Haftstrafen; Wandmalereien; Augustinergasse"
+    },
+    {
+     "url": "https://www.uni-heidelberg.de",
+     "says": "read through search: in use until 1914, five cells are shown"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Inscription: 2 to 7 July 1901, \"Natürlich unschuldig\"",
+   "where": "karzer2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Karzer_Heidelberg_09.jpg",
+     "says": "the inscription can be read in the photograph used in the film"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Studentenkarzer_(Heidelberg)",
+     "says": "quotes the same words"
+    }
+   ],
+   "numbers": [
+    "1901"
+   ]
+  },
+  {
+   "claim": "House of the Knight, built 1592, the only town house to survive the fire of 1693",
+   "where": "ritter",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Haus_zum_Ritter_(Heidelberg)",
+     "says": "1592 vom Tuchhändler Belier erbaut; das einzige Bürgerhaus, das den großen Stadtbrand von 1693 überstand"
+    }
+   ],
+   "numbers": [
+    "1592"
+   ]
+  },
+  {
+   "claim": "A wall divided the Church of the Holy Spirit from 1706 to 1936",
+   "where": "church",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Heiliggeistkirche_(Heidelberg)",
+     "says": "Von 1706 bis 1936 durch eine Scheidemauer geteilt; katholischer Chor, evangelisches Langhaus"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "The Old Bridge is the ninth bridge on this spot",
+   "where": "title bridge",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Brücke_(Heidelberg)",
+     "says": "1788 als insgesamt neunte Brücke an dieser Stelle"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Bridge monkey: mirror brings money, fingers bring you back (told as a superstition)",
+   "where": "monkey",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.heidelberg-marketing.de",
+     "says": "read through search: legend of mirror, fingers and mice"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Castle blown up 1693; 1764 the elector planned to move back, lightning struck twice",
+   "where": "castle1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Heidelberger_Schloss",
+     "says": "Sprengung 6. September 1693; Karl Theodor plante seinen Wohnsitz zurückzuverlegen; am 24. Juni 1764 schlug der Blitz zweimal hintereinander ein"
+    }
+   ],
+   "numbers": [
+    "1693",
+    "1764"
+   ]
+  },
+  {
+   "claim": "Castle ticket 12 euros from 1 January 2027 (11 euros in 2026), includes the funicular",
+   "where": "summary",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.heidelberg24.de/heidelberg/schloss-heidelberg-ticket-bergbahn-preise-2027-94649542.html",
+     "says": "read through search: from 1 January 2027 12 instead of 11 euros"
+    }
+   ],
+   "numbers": [
+    "12",
+    "2027"
+   ]
+  },
+  {
+   "claim": "Student prison 7.50 euros together with the university museum",
+   "where": "title, summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://www.uni-heidelberg.de",
+     "says": "read through search: combined ticket 7.50, reduced 5"
+    }
+   ],
+   "numbers": [
+    "7.50"
+   ]
+  },
+  {
+   "claim": "Church of the Holy Spirit: entry free",
+   "where": "summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://www.avygeo.com/de/reisefuehrer/aktivitaeten/64816-heiliggeistkirche-heidelberg",
+     "says": "read through search: Frei"
+    }
+   ],
+   "numbers": []
+  }
+ ]
+}

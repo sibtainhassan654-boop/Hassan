@@ -1,0 +1,96 @@
+{
+ "town": "Heidelberg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s08_peter",
+   1
+  ],
+  [
+   "s12_door",
+   2
+  ],
+  [
+   "s18_market",
+   3
+  ],
+  [
+   "s22_church",
+   4
+  ],
+  [
+   "s30_bridge",
+   5
+  ],
+  [
+   "s40_tower",
+   6
+  ]
+ ],
+ "summary": {
+  "heading": "Heidelberg walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "6"
+   },
+   {
+    "label": "on foot",
+    "value": "4.5 km"
+   },
+   {
+    "label": "walking",
+    "value": "54 min"
+   },
+   {
+    "label": "with visits",
+    "value": "about 5 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "bridge, monkey, Holy Spirit Church"
+   },
+   {
+    "k": "Tickets",
+    "v": "castle €12, student prison €7.50 (2027)"
+   }
+  ]
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Video: POPtravel (CC BY 3.0)",
+  "Photos: 16 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": {
+  "m_leg1": [
+   30,
+   2530,
+   "St. Peter’s"
+  ],
+  "m_leg3": [
+   3,
+   220,
+   "the House of the Knight"
+  ],
+  "m_leg6": [
+   13,
+   1090,
+   "the castle"
+  ]
+ }
+}

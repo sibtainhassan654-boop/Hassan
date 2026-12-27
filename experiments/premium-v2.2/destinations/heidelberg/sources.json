@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-27",
+ "place": "street view of the sight itself",
+ "walk": {
+  "title": "Walking in HEIDELBERG - Germany - 4K 60fps (UHD)",
+  "page": "https://commons.wikimedia.org/wiki/File:Walking_in_HEIDELBERG_-_Germany_-_4K_60fps_(UHD).webm",
+  "by": "POPtravel",
+  "lic": "CC BY 3.0",
+  "lurl": "https://creativecommons.org/licenses/by/3.0",
+  "w": 1920,
+  "h": 1080,
+  "place": "title and picture; sights recognised"
+ },
+ "photos": {
+  "ph_bed": {
+   "title": "Bett im Karzer",
+   "page": "https://commons.wikimedia.org/wiki/File:Bett_im_Karzer.jpg",
+   "by": "Stern919",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2672,
+   "h": 4000,
+   "place": "file description and picture"
+  },
+  "ph_bridge": {
+   "title": "Alte Brücke Heidelberg von Nordwesten",
+   "page": "https://commons.wikimedia.org/wiki/File:Alte_Br%C3%BCcke_Heidelberg_von_Nordwesten.jpg",
+   "by": "Stephan van Helden",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6000,
+   "h": 4000,
+   "place": "file description and picture"
+  },
+  "ph_cell": {
+   "title": "Heidelberg Karzer 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_Karzer_01.JPG",
+   "by": "Llez",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 3077,
+   "h": 4642,
+   "place": "file description and picture"
+  },
+  "ph_court": {
+   "title": "Schloss Heidelberg, Schlosshof",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_Heidelberg,_Schlosshof.jpg",
+   "by": "Stephan van Helden",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5902,
+   "h": 4000,
+   "place": "file description and picture"
+  },
+  "ph_face": {
+   "title": "Karzer (Heidelberg) 39",
+   "page": "https://commons.wikimedia.org/wiki/File:Karzer_(Heidelberg)_39.jpg",
+   "by": "Immanuel Giel",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2304,
+   "h": 3072,
+   "place": "file description and picture"
+  },
+  "ph_fried": {
+   "title": "Schloss Heidelberg, Friedrichsbau",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_Heidelberg,_Friedrichsbau.jpg",
+   "by": "Stephan van Helden",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4104,
+   "h": 3384,
+   "place": "file description and picture"
+  },
+  "ph_front": {
+   "title": "Heidelberg HBF 006c",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_HBF_006c.jpg",
+   "by": "Brucebl",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 3008,
+   "h": 2000,
+   "place": "file description and picture"
+  },
+  "ph_heads": {
+   "title": "Heidelberg-Karzer (2)",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg-Karzer_(2).jpg",
+   "by": "Ji-Elle",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4320,
+   "h": 3240,
+   "place": "file description and picture"
+  },
+  "ph_monkey": {
+   "title": "Brückenaffe in Heidelberg",
+   "page": "https://commons.wikimedia.org/wiki/File:Br%C3%BCckenaffe_in_Heidelberg.jpg",
+   "by": "Holger Uwe Schmitt",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3384,
+   "h": 3960,
+   "place": "file description and picture"
+  },
+  "ph_monkey2": {
+   "title": "Heidelberg old bridge monkey (Sep 2019) - 1",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_old_bridge_monkey_(Sep_2019)_-_1.jpg",
+   "by": "Eugene Alvin Villar ( seav )",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3456,
+   "h": 4608,
+   "place": "file description and picture"
+  },
+  "ph_pano": {
+   "title": "Heidelberg-Altstadt",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg-Altstadt.jpg",
+   "by": "Jörg Braukmann",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5686,
+   "h": 3000,
+   "place": "file description and picture"
+  },
+  "ph_peter": {
+   "title": "Hd Peterskirche NE 225 IMG 20250921 1436",
+   "page": "https://commons.wikimedia.org/wiki/File:Hd_Peterskirche_NE_225_IMG_20250921_1436.jpg",
+   "by": "Karlunun",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 4000,
+   "h": 3000,
+   "place": "file description and picture"
+  },
+  "ph_peter2": {
+   "title": "HD Peterskirche",
+   "page": "https://commons.wikimedia.org/wiki/File:HD_Peterskirche.jpg",
+   "by": "Solaris2006",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "w": 1600,
+   "h": 1200,
+   "place": "file description and picture"
+  },
+  "ph_ritter": {
+   "title": "Haus zum Ritter St. Georg (50190105722)",
+   "page": "https://commons.wikimedia.org/wiki/File:Haus_zum_Ritter_St._Georg_(50190105722).jpg",
+   "by": "Alexandre Prevot from Nancy, France",
+   "lic": "CC BY-SA 2.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "w": 2000,
+   "h": 3000,
+   "place": "file description and picture"
+  },
+  "ph_ritter2": {
+   "title": "Hotel Zum Ritter St Georg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hotel_Zum_Ritter_St_Georg.JPG",
+   "by": "Ghazal.jabbari",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 2340,
+   "h": 2340,
+   "place": "file description and picture"
+  },
+  "ph_sign": {
+   "title": "Heidelberg Hbf (5947159118)",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_Hbf_(5947159118).jpg",
+   "by": "Hugh Llewelyn",
+   "lic": "CC BY-SA 2.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "w": 3872,
+   "h": 2592,
+   "place": "file description and picture"
+  },
+  "ph_square": {
+   "title": "Heidelberg (5946594151)",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_(5946594151).jpg",
+   "by": "Hugh Llewelyn",
+   "lic": "CC BY-SA 2.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "w": 3872,
+   "h": 2592,
+   "place": "file description and picture"
+  },
+  "ph_tower": {
+   "title": "Schloss Heidelberg, Krautturm 2",
+   "page": "https://commons.wikimedia.org/wiki/File:Schloss_Heidelberg,_Krautturm_2.jpg",
+   "by": "Stephan van Helden",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5975,
+   "h": 7489,
+   "place": "file description and picture"
+  },
+  "ph_train": {
+   "title": "Heidelberg Hauptbahnhof - Bombardier Twindexx 446-010 - 2018-07-29 13-39-59",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_Hauptbahnhof_-_Bombardier_Twindexx_446-010_-_2018-07-29_13-39-59.jpg",
+   "by": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2323,
+   "h": 1974,
+   "place": "file description and picture"
+  },
+  "ph_vault": {
+   "title": "Heidelberg - Altstadt - Heiliggeistkirche - Gewölbe mit Himmelsloch und Engelskonzert (1)",
+   "page": "https://commons.wikimedia.org/wiki/File:Heidelberg_-_Altstadt_-_Heiliggeistkirche_-_Gew%C3%B6lbe_mit_Himmelsloch_und_Engelskonzert_(1).jpg",
+   "by": "Roman Eisele",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7613,
+   "h": 5202,
+   "place": "file description and picture"
+  },
+  "ph_words": {
+   "title": "Karzer Heidelberg 09",
+   "page": "https://commons.wikimedia.org/wiki/File:Karzer_Heidelberg_09.jpg",
+   "by": "Immanuel Giel",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 1600,
+   "h": 1200,
+   "place": "file description and picture"
+  }
+ }
+}

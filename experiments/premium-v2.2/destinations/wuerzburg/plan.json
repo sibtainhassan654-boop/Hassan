@@ -1,0 +1,965 @@
+{
+ "sfx": [],
+ "beds": [],
+ "start": 0.3,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 4.4,
+ "gaps": {
+  "hook2": 0.1,
+  "tag": 0.3,
+  "res1": 1.7,
+  "res2": 0.45,
+  "res3": 0.5,
+  "dom": 2.3,
+  "falken": 2.7,
+  "marien": 0.5,
+  "kran": 2.2,
+  "bridge1": 2.9,
+  "bridge2": 0.3,
+  "climb": 3.3,
+  "fest1": 2.6,
+  "fest2": 0.7,
+  "sum": 2.9,
+  "cta": 0.5
+ },
+ "tempo": {
+  "hook1": 1.08,
+  "res1": 1.02,
+  "res2": 1.08,
+  "res3": 1.03,
+  "dom": 1.0,
+  "falken": 1.04,
+  "marien": 1.0,
+  "kran": 1.04,
+  "climb": 1.05,
+  "fest1": 1.0,
+  "fest2": 1.06,
+  "sum": 1.06
+ },
+ "titles": [
+  {
+   "at": "res1:residence",
+   "until": "res1.end+0.1",
+   "name": "Residenz",
+   "note": "16 min from the platform"
+  },
+  {
+   "at": "dom:cathedral",
+   "until": "dom:less-0.3",
+   "name": "Dom St. Kilian",
+   "note": "6 min on foot"
+  },
+  {
+   "at": "falken:falcon",
+   "until": "falken:ordered-0.3",
+   "name": "Falkenhaus",
+   "note": "4 min further on"
+  },
+  {
+   "at": "marien:mary's",
+   "until": "marien:god-0.2",
+   "name": "Marienkapelle",
+   "note": "1 min, north door"
+  },
+  {
+   "at": "kran:crane",
+   "until": "kran:its-0.3",
+   "name": "Alter Kranen",
+   "note": "5 min down to the river"
+  },
+  {
+   "at": "bridge1:old",
+   "until": "bridge2:twelve-0.1",
+   "name": "Alte Mainbrücke",
+   "note": "Free to cross"
+  },
+  {
+   "at": "fest1:more",
+   "until": "fest1.end",
+   "name": "Festung Marienberg",
+   "note": "14 min uphill"
+  },
+  {
+   "at": "fest2:march",
+   "until": "fest2:twenty-0.1",
+   "name": "",
+   "note": "Würzburg, 1945, aerial photo"
+  }
+ ],
+ "marks": {
+  "place_end": "hook2-0.05",
+  "tag": "tag:one-0.1",
+  "tag_end": "tag.end+0.3",
+  "walk1": "res1-1.4",
+  "sum": "sum-0.1",
+  "sum_end": "cta.end+0.5",
+  "end": "cta.end+1.0",
+  "credits": "cta.end+1.9",
+  "walk_end": "fest1.end+0.3"
+ },
+ "shots": [
+  {
+   "id": "s01_ceil",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_ceil.jpg",
+   "from": [
+    0.5,
+    0.66,
+    0.66
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.62
+   ],
+   "exposure": 0.5,
+   "why": "Up the red stairs and up again: the ceiling somebody bet against.",
+   "ease": "inout"
+  },
+  {
+   "id": "s02_fresco",
+   "at": "hook1:in-0.15",
+   "kind": "photo",
+   "src": "ph_fresco2.jpg",
+   "from": [
+    0.5,
+    0.44,
+    0.86
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.78
+   ],
+   "exposure": 0.42,
+   "why": "Only the painted sky, quiet, while the fire is named.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s03_still",
+   "at": "hook1:still-0.45",
+   "kind": "photo",
+   "src": "ph_stairs.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.86
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Step back: people walk up those stairs today."
+  },
+  {
+   "id": "s04_screen",
+   "at": "hook2-0.2",
+   "kind": "clip",
+   "sec": 0.5,
+   "x": [
+    0.6,
+    0.62
+   ],
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "exposure": 0.48,
+   "why": "Inside the ICE: next stop Würzburg Hbf, platform 6.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s05_board",
+   "at": "hook2:this-0.25",
+   "kind": "photo",
+   "src": "ph_board.jpg",
+   "from": [
+    0.36,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.47,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "The complete nameboard over a waiting traveller.",
+   "parallax": 0.014
+  },
+  {
+   "id": "s06_house",
+   "at": "tag-0.2",
+   "kind": "photo",
+   "src": "ph_house.jpg",
+   "from": [
+    0.42,
+    0.5,
+    0.98
+   ],
+   "to": [
+    0.66,
+    0.5,
+    0.98
+   ],
+   "exposure": 0.5,
+   "why": "Out of the hall and turn round once.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s07_kaiser",
+   "at": "tag:foot-0.2",
+   "kind": "photo",
+   "src": "ph_kaiser.jpg",
+   "from": [
+    0.56,
+    0.6,
+    0.5
+   ],
+   "to": [
+    0.56,
+    0.52,
+    0.98
+   ],
+   "exposure": 0.5,
+   "why": "Leaving: down the street, the station gets smaller behind you, vineyards above it.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.25",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "s08_res",
+   "at": "res1:residence-0.2",
+   "kind": "photo",
+   "src": "ph_res2.jpg",
+   "from": [
+    0.36,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the front: it takes a while.",
+   "ease": "linear",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s09_square",
+   "at": "res1:palace-0.3",
+   "kind": "photo",
+   "src": "ph_res.jpg",
+   "from": [
+    0.56,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.56,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The square and its fountain.",
+   "parallax": 0.014
+  },
+  {
+   "id": "s10_vest",
+   "at": "res2-0.2",
+   "kind": "photo",
+   "src": "ph_vest.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.96
+   ],
+   "exposure": 0.44,
+   "why": "Through cool arches to the foot of the stairs.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s11_open",
+   "at": "res2:without-0.6",
+   "kind": "photo",
+   "src": "ph_vaultw.jpg",
+   "from": [
+    0.5,
+    0.72,
+    0.56
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "It opens up, and there is no pillar anywhere.",
+   "ease": "inout"
+  },
+  {
+   "id": "s12_detail",
+   "at": "res2:rival-0.3",
+   "kind": "photo",
+   "src": "ph_fresco.jpg",
+   "from": [
+    0.2,
+    0.5,
+    0.8
+   ],
+   "to": [
+    0.38,
+    0.5,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Painted faces look down, as if they heard the bet.",
+   "ease": "linear"
+  },
+  {
+   "id": "s13_stairs",
+   "at": "res2:neumann,-0.3",
+   "kind": "photo",
+   "src": "ph_stairs.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.56
+   ],
+   "to": [
+    0.5,
+    0.56,
+    0.8
+   ],
+   "exposure": 0.48,
+   "why": "The place where he would have put the cannons."
+  },
+  {
+   "id": "s14_quiet",
+   "at": "res3-0.2",
+   "kind": "photo",
+   "src": "ph_fresco.jpg",
+   "from": [
+    0.62,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.42,
+   "why": "One slow look at the painted sky. No effect, no sound.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s15_held",
+   "at": "res3:and-0.25",
+   "kind": "photo",
+   "src": "ph_ceil.jpg",
+   "from": [
+    0.5,
+    0.3,
+    0.44
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.72
+   ],
+   "exposure": 0.5,
+   "why": "And it is still up there.",
+   "ease": "inout"
+  },
+  {
+   "id": "m_leg2",
+   "at": "dom-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Six and a half minutes, straight into the town."
+  },
+  {
+   "id": "s16_dom",
+   "at": "dom:cathedral-0.35",
+   "kind": "photo",
+   "src": "ph_dom.jpg",
+   "from": [
+    0.5,
+    0.76,
+    0.42
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.44
+   ],
+   "exposure": 0.48,
+   "why": "From the door up to the towers.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s17_nave",
+   "at": "dom:less-0.2",
+   "kind": "photo",
+   "src": "ph_nave.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.98
+   ],
+   "exposure": 0.44,
+   "why": "White walls, rebuilt until 1967.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s18_street",
+   "at": "dom.end+0.35",
+   "kind": "photo",
+   "src": "ph_domstr.jpg",
+   "from": [
+    0.6,
+    0.7,
+    0.55
+   ],
+   "to": [
+    0.56,
+    0.56,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "Down the main street towards the river, cathedral at the back. Nobody speaks.",
+   "parallax": 0.014,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s19_falk",
+   "at": "falken-0.25",
+   "kind": "photo",
+   "src": "ph_falk.jpg",
+   "from": [
+    0.34,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The whole front over the market.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s20_stucco",
+   "at": "falken:ordered-0.2",
+   "kind": "photo",
+   "src": "ph_falk2.jpg",
+   "from": [
+    0.24,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.74,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Stucco around the windows, close enough to touch.",
+   "ease": "linear"
+  },
+  {
+   "id": "s21_again",
+   "at": "falken:after-0.2",
+   "kind": "photo",
+   "src": "ph_falk.jpg",
+   "from": [
+    0.5,
+    0.4,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.42
+   ],
+   "exposure": 0.48,
+   "why": "The same gable again, now that you know.",
+   "ease": "inout"
+  },
+  {
+   "id": "s22_chapel",
+   "at": "marien-0.25",
+   "kind": "photo",
+   "src": "ph_mar.jpg",
+   "from": [
+    0.46,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Red and white, right next door.",
+   "parallax": 0.012,
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s23_door",
+   "at": "marien:north-0.25",
+   "kind": "photo",
+   "src": "ph_north2.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.5
+   ],
+   "exposure": 0.48,
+   "why": "The north door, then up over it.",
+   "ease": "inout"
+  },
+  {
+   "id": "s24_god",
+   "at": "marien:god-0.15",
+   "kind": "photo",
+   "src": "ph_relief.jpg",
+   "from": [
+    0.54,
+    0.42,
+    0.84
+   ],
+   "to": [
+    0.54,
+    0.3,
+    0.54
+   ],
+   "exposure": 0.48,
+   "why": "God the Father at the top.",
+   "ease": "inout"
+  },
+  {
+   "id": "s25_tube",
+   "at": "marien:through-0.35",
+   "kind": "photo",
+   "src": "ph_relief.jpg",
+   "from": [
+    0.55,
+    0.3,
+    0.5
+   ],
+   "to": [
+    0.63,
+    0.5,
+    0.48
+   ],
+   "exposure": 0.48,
+   "why": "Follow the tube down, with the camera.",
+   "ease": "inout"
+  },
+  {
+   "id": "m_leg5",
+   "at": "kran-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Five minutes down to the river."
+  },
+  {
+   "id": "s26_kran",
+   "at": "kran-0.1",
+   "kind": "photo",
+   "src": "ph_kran2.jpg",
+   "from": [
+    0.44,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "Two arms over the water.",
+   "parallax": 0.014,
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s27_wheels",
+   "at": "kran:its-0.2",
+   "kind": "photo",
+   "src": "ph_kran.jpg",
+   "from": [
+    0.44,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.36,
+    0.6
+   ],
+   "exposure": 0.48,
+   "why": "Evening light on the crane house, where the wheels turned.",
+   "ease": "inout"
+  },
+  {
+   "id": "s28_quay",
+   "at": "kran.end+0.3",
+   "kind": "photo",
+   "src": "ph_bridge3.jpg",
+   "from": [
+    0.7,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the river to the bridge. Nobody speaks.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s29_bridge",
+   "at": "bridge1:old-0.5",
+   "kind": "photo",
+   "src": "ph_bridge.jpg",
+   "from": [
+    0.34,
+    0.5,
+    0.98
+   ],
+   "to": [
+    0.42,
+    0.48,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "On the bridge with everybody else, cathedral ahead.",
+   "parallax": 0.014,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s30_kilian",
+   "at": "bridge2-0.15",
+   "kind": "photo",
+   "src": "ph_kilian.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.6
+   ],
+   "to": [
+    0.48,
+    0.3,
+    0.44
+   ],
+   "exposure": 0.5,
+   "why": "Saint Kilian, sword in his arm.",
+   "ease": "inout"
+  },
+  {
+   "id": "s31_river",
+   "at": "bridge2:and-0.2",
+   "kind": "photo",
+   "src": "ph_river.jpg",
+   "from": [
+    0.66,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "His neighbour watches the river and the fortress.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s32_people",
+   "at": "bridge2:half-0.3",
+   "kind": "photo",
+   "src": "ph_bridge.jpg",
+   "from": [
+    0.86,
+    0.62,
+    0.62
+   ],
+   "to": [
+    0.72,
+    0.6,
+    0.62
+   ],
+   "exposure": 0.5,
+   "why": "People leaning on the old wall.",
+   "ease": "linear"
+  },
+  {
+   "id": "s33_kilian2",
+   "at": "bridge2.end+0.3",
+   "kind": "photo",
+   "src": "ph_kilian2.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.54,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "He points up to the last stop.",
+   "parallax": 0.014,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg7",
+   "at": "climb-0.9",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Fourteen minutes, uphill, over the bridge."
+  },
+  {
+   "id": "s34_gate",
+   "at": "climb:up-0.3",
+   "kind": "photo",
+   "src": "ph_fest2.jpg",
+   "from": [
+    0.48,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.56,
+    0.62
+   ],
+   "exposure": 0.48,
+   "why": "Through the gate.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s35_tower",
+   "at": "climb.end+0.3",
+   "kind": "photo",
+   "src": "ph_fest.jpg",
+   "from": [
+    0.5,
+    0.72,
+    0.52
+   ],
+   "to": [
+    0.4,
+    0.4,
+    0.6
+   ],
+   "exposure": 0.48,
+   "why": "And up to the tower. Nobody speaks.",
+   "ease": "inout",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s36_keep",
+   "at": "fest1-0.2",
+   "kind": "photo",
+   "src": "ph_keep.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.46,
+    0.9
+   ],
+   "exposure": 0.48,
+   "why": "The old keep in the courtyard.",
+   "parallax": 0.012
+  },
+  {
+   "id": "s37_view",
+   "at": "fest1:looked-0.3",
+   "kind": "photo",
+   "src": "ph_view.jpg",
+   "from": [
+    0.18,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "And this is what they saw.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s38_1945",
+   "at": "fest2-0.2",
+   "kind": "photo",
+   "src": "ph_1945.jpg",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.4,
+   "why": "A real aerial photograph from 1945: walls without roofs. Slow and silent.",
+   "sat": 0,
+   "match": 0.3,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s39_roofs",
+   "at": "fest2:most-0.3",
+   "kind": "photo",
+   "src": "ph_view.jpg",
+   "from": [
+    0.62,
+    0.52,
+    0.8
+   ],
+   "to": [
+    0.72,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The same town, with its roofs back.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 16
+  },
+  {
+   "id": "s40_wide",
+   "at": "fest2.end+0.3",
+   "kind": "photo",
+   "src": "ph_view2.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "River, bridge, roofs. Nobody speaks.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.5",
+   "kind": "map",
+   "enter": "push",
+   "len": 10,
+   "why": "The whole walk and the numbers on one screen."
+  },
+  {
+   "id": "s41_end",
+   "at": "cta.end+0.55",
+   "kind": "photo",
+   "src": "ph_bridge2.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The empty bridge, waiting for you.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 14
+  }
+ ]
+}

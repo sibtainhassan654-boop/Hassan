@@ -1,0 +1,1058 @@
+{
+ "sfx": [],
+ "beds": [],
+ "start": 0.3,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 4.4,
+ "gaps": {
+  "hook2": 0.05,
+  "tag": 0.3,
+  "peter": 3.1,
+  "karzer1": 1.6,
+  "karzer2": 0.35,
+  "ritter": 4.1,
+  "church": 0.8,
+  "lane": 4.6,
+  "bridge": 0.35,
+  "monkey": 3.4,
+  "climb": 3.7,
+  "castle1": 6.4,
+  "castle2": 0.6,
+  "ask": 2.6,
+  "sum": 1.1,
+  "cta": 0.5
+ },
+ "tempo": {
+  "hook1": 1.1,
+  "tag": 1.0,
+  "karzer1": 1.06,
+  "karzer2": 1.0,
+  "ritter": 1.03,
+  "church": 1.04,
+  "monkey": 1.03,
+  "castle1": 1.0,
+  "castle2": 1.0
+ },
+ "titles": [
+  {
+   "at": "peter:st+0.3",
+   "until": "peter.end",
+   "name": "St. Peter’s",
+   "note": "30 min from the platform"
+  },
+  {
+   "at": "karzer1:prison",
+   "until": "karzer1.end-0.1",
+   "name": "Student prison",
+   "note": "€7.50 with the university museum"
+  },
+  {
+   "at": "ritter:house+0.2",
+   "until": "ritter:century-0.3",
+   "name": "Haus zum Ritter",
+   "note": "3 min further on"
+  },
+  {
+   "at": "church:stands",
+   "until": "church:wall-0.4",
+   "name": "Heiliggeistkirche",
+   "note": "1 min, right across"
+  },
+  {
+   "at": "bridge:old",
+   "until": "bridge.end+2.4",
+   "name": "Alte Brücke",
+   "note": "Free, the ninth bridge on this spot"
+  },
+  {
+   "at": "castle1:castle",
+   "until": "castle1:prince-1.8",
+   "name": "Heidelberg Castle",
+   "note": "13 min uphill"
+  }
+ ],
+ "marks": {
+  "place_end": "hook2-0.05",
+  "tag": "tag:one-0.1",
+  "tag_end": "tag.end+0.3",
+  "walk1": "peter-1.5",
+  "sum": "sum-0.1",
+  "sum_end": "cta.end+0.5",
+  "end": "cta.end+1.0",
+  "credits": "cta.end+1.9",
+  "walk_end": "castle2.end+0.6"
+ },
+ "shots": [
+  {
+   "id": "s01_cell",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_cell.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.46,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "A room full of faces: what is this place?",
+   "parallax": 0.014,
+   "ease": "linear"
+  },
+  {
+   "id": "s02_ritter",
+   "at": "hook1:house-0.2",
+   "kind": "photo",
+   "src": "ph_ritter.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.72
+   ],
+   "exposure": 0.48,
+   "why": "The house the fire could not take, from the door up to the gable."
+  },
+  {
+   "id": "s03_monkey",
+   "at": "hook1:monkey-0.3",
+   "kind": "photo",
+   "src": "ph_monkey.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.48,
+   "why": "He looks straight at you.",
+   "parallax": 0.014
+  },
+  {
+   "id": "s04_board",
+   "at": "hook2-0.12",
+   "kind": "rack",
+   "src": "ph_train.jpg",
+   "board": "ph_sign.jpg",
+   "quad": [
+    [
+     374,
+     1025
+    ],
+    [
+     667,
+     1058
+    ],
+    [
+     666,
+     1118
+    ],
+    [
+     373,
+     1094
+    ]
+   ],
+   "boardRatio": 0.232,
+   "boardWidth": 820,
+   "boardY": 640,
+   "from": [
+    0.36,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.5,
+    0.86
+   ],
+   "rack": 0.5,
+   "exposure": 0.46,
+   "lift": 0.3,
+   "why": "The complete nameboard, then the train behind it."
+  },
+  {
+   "id": "s05_house",
+   "at": "tag-0.2",
+   "kind": "photo",
+   "src": "ph_front.jpg",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the glass hall of the station.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s06_leave",
+   "at": "tag:foot-0.2",
+   "kind": "photo",
+   "src": "ph_square.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "Leaving: the station gets smaller behind you.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.25",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "From the station into the old town: marker, then the gold line starts to walk."
+  },
+  {
+   "id": "s07_haupt",
+   "at": "peter-0.35",
+   "kind": "clip",
+   "sec": 2450.2,
+   "x": [
+    0.46,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Into the old town with everybody else, towers ahead.",
+   "enter": "push",
+   "len": 8
+  },
+  {
+   "id": "s08_peter",
+   "at": "peter:st-0.15",
+   "kind": "photo",
+   "src": "ph_peter.jpg",
+   "from": [
+    0.72,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.92
+   ],
+   "exposure": 0.5,
+   "why": "The first church, seen from the pavement.",
+   "parallax": 0.012,
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s09_petertower",
+   "at": "peter:first-0.45",
+   "kind": "photo",
+   "src": "ph_peter2.jpg",
+   "from": [
+    0.36,
+    0.62,
+    0.86
+   ],
+   "to": [
+    0.36,
+    0.4,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "Head back, up to the clock."
+  },
+  {
+   "id": "s10_corner",
+   "at": "karzer1-1.4",
+   "kind": "clip",
+   "sec": 2606.8,
+   "x": [
+    0.36,
+    0.34
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Round the corner, at real walking speed.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s11_uni",
+   "at": "karzer1:university-0.25",
+   "kind": "clip",
+   "sec": 2535.4,
+   "x": [
+    0.22,
+    0.16
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "The Old University on its square."
+  },
+  {
+   "id": "s12_door",
+   "at": "karzer1:prison-0.35",
+   "kind": "clip",
+   "sec": 2619.7,
+   "x": [
+    0.5,
+    0.42
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "This white door is the real entrance to the student prison."
+  },
+  {
+   "id": "s13_bed",
+   "at": "karzer1:students-0.1",
+   "kind": "photo",
+   "src": "ph_bed.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.98
+   ],
+   "exposure": 0.46,
+   "why": "The iron bed they slept in.",
+   "parallax": 0.014
+  },
+  {
+   "id": "s14_heads",
+   "at": "karzer1:painted-0.35",
+   "kind": "photo",
+   "src": "ph_heads.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Caps, faces, dates: they left their portraits.",
+   "ease": "linear"
+  },
+  {
+   "id": "s15_face",
+   "at": "karzer1:every-0.1",
+   "kind": "photo",
+   "src": "ph_face.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.95
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "One of them, drawn on the door."
+  },
+  {
+   "id": "s16_words",
+   "at": "karzer2:wrote-0.1",
+   "kind": "photo",
+   "src": "ph_words.jpg",
+   "from": [
+    0.45,
+    0.35,
+    0.7
+   ],
+   "to": [
+    0.66,
+    0.35,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "The words he is quoting stand on this wall: 2 to 7 July 1901, natürlich unschuldig.",
+   "ease": "linear",
+   "lift": 0.6
+  },
+  {
+   "id": "s17_out",
+   "at": "karzer2.end+0.3",
+   "kind": "clip",
+   "sec": 2632.4,
+   "x": [
+    0.62,
+    0.66
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Back into daylight. Nobody speaks.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg3",
+   "at": "ritter-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Two and a half minutes further."
+  },
+  {
+   "id": "s18_market",
+   "at": "ritter-0.1",
+   "kind": "clip",
+   "sec": 2946.4,
+   "x": [
+    0.8,
+    0.86
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Down the main street, and the red house comes up on the right.",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s19_ritter",
+   "at": "ritter:from-0.25",
+   "kind": "photo",
+   "src": "ph_ritter.jpg",
+   "from": [
+    0.5,
+    0.8,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.34,
+    0.6
+   ],
+   "exposure": 0.48,
+   "why": "Up the whole front, floor by floor.",
+   "ease": "inout"
+  },
+  {
+   "id": "s20_detail",
+   "at": "ritter:whole-0.5",
+   "kind": "photo",
+   "src": "ph_ritter2.jpg",
+   "from": [
+    0.5,
+    0.75,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "exposure": 0.38,
+   "why": "Dark stone, close, while the fire is spoken of.",
+   "match": 0.45
+  },
+  {
+   "id": "s21_whole",
+   "at": "ritter:only-0.2",
+   "kind": "photo",
+   "src": "ph_ritter.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.86
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.48,
+   "why": "Step back: it is still there.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s22_church",
+   "at": "church-0.55",
+   "kind": "clip",
+   "sec": 2962.4,
+   "x": [
+    0.42,
+    0.46
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Turn round: the church stands right opposite.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s23_wall",
+   "at": "church:secret-0.3",
+   "kind": "clip",
+   "sec": 294.2,
+   "x": [
+    0.62,
+    0.6
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Looking up its side, before going in."
+  },
+  {
+   "id": "s24_candles",
+   "at": "church:more-0.15",
+   "kind": "clip",
+   "sec": 351.6,
+   "x": [
+    0.3,
+    0.4
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.44,
+   "why": "Inside: candles first."
+  },
+  {
+   "id": "s25_nave",
+   "at": "church:wall-0.35",
+   "kind": "clip",
+   "sec": 357.8,
+   "x": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.25,
+    1.3
+   ],
+   "exposure": 0.42,
+   "why": "And the middle, where the wall once stood.",
+   "y": 0.3
+  },
+  {
+   "id": "s26_vault",
+   "at": "church:protestants-0.15",
+   "kind": "photo",
+   "src": "ph_vault.jpg",
+   "from": [
+    0.24,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.5,
+    1
+   ],
+   "exposure": 0.46,
+   "why": "One vault, from one side to the other, exactly as the sentence goes.",
+   "ease": "linear"
+  },
+  {
+   "id": "s27_square",
+   "at": "church.end+0.35",
+   "kind": "clip",
+   "sec": 279.5,
+   "x": [
+    0.4,
+    0.42
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Out into the square. A bicycle, a fountain, no words.",
+   "lift": 0.3,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s27_cyclist",
+   "at": "church.end+2.55",
+   "kind": "clip",
+   "sec": 217.2,
+   "x": [
+    0.42,
+    0.44
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Behind a cyclist, past the tables.",
+   "lift": 0.3
+  },
+  {
+   "id": "s28_lane",
+   "at": "lane-0.25",
+   "kind": "clip",
+   "sec": 195.2,
+   "x": [
+    0.4,
+    0.36
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "The two white towers already wait at the end of the lane.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s29_gate",
+   "at": "bridge-0.15",
+   "kind": "clip",
+   "sec": 97.6,
+   "x": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.46,
+   "why": "Under the portcullis.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s30_bridge",
+   "at": "bridge:there-0.35",
+   "kind": "photo",
+   "src": "ph_bridge.jpg",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.68,
+    0.48,
+    0.92
+   ],
+   "exposure": 0.48,
+   "why": "The arches over the water.",
+   "parallax": 0.012,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s31_river",
+   "at": "bridge.end+0.35",
+   "kind": "clip",
+   "sec": 19.2,
+   "x": [
+    0.5,
+    0.62
+   ],
+   "zoom": [
+    1.04,
+    1.04
+   ],
+   "exposure": 0.48,
+   "why": "Only river, hills and a white boat.",
+   "lift": 0.3,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s32_reveal",
+   "at": "monkey-0.75",
+   "kind": "clip",
+   "sec": 126.3,
+   "x": [
+    0.66,
+    0.72
+   ],
+   "zoom": [
+    1.03,
+    1.05
+   ],
+   "exposure": 0.48,
+   "why": "The camera finds him by itself."
+  },
+  {
+   "id": "s33_mirror",
+   "at": "monkey:mirror-0.5",
+   "kind": "photo",
+   "src": "ph_monkey.jpg",
+   "from": [
+    0.55,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.58,
+    0.8,
+    0.42
+   ],
+   "exposure": 0.48,
+   "why": "His golden mirror, polished by hands.",
+   "ease": "inout"
+  },
+  {
+   "id": "s34_fingers",
+   "at": "monkey:fingers-0.6",
+   "kind": "photo",
+   "src": "ph_monkey2.jpg",
+   "from": [
+    0.36,
+    0.62,
+    0.55
+   ],
+   "to": [
+    0.32,
+    0.68,
+    0.4
+   ],
+   "exposure": 0.48,
+   "why": "And the outstretched fingers.",
+   "ease": "inout"
+  },
+  {
+   "id": "s35_side",
+   "at": "monkey:back-0.6",
+   "kind": "clip",
+   "sec": 129.4,
+   "x": [
+    0.5,
+    0.52
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Once more, with the bridge behind him."
+  },
+  {
+   "id": "m_leg6",
+   "at": "monkey.end+0.3",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "The long leg: thirteen minutes, uphill."
+  },
+  {
+   "id": "s36_korn",
+   "at": "climb-1.3",
+   "kind": "clip",
+   "sec": 3057.0,
+   "x": [
+    0.36,
+    0.4
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "There it is, high above the square.",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s37_path",
+   "at": "climb:along-0.2",
+   "kind": "clip",
+   "sec": 3214.0,
+   "x": [
+    0.42,
+    0.44
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Up along the wall.",
+   "lift": 0.4
+  },
+  {
+   "id": "s38_couple",
+   "at": "climb.end+0.15",
+   "kind": "clip",
+   "sec": 3268.0,
+   "x": [
+    0.42,
+    0.46
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Behind two people who help each other up.",
+   "lift": 0.4
+  },
+  {
+   "id": "s39_backpack",
+   "at": "climb.end+2.2",
+   "kind": "clip",
+   "sec": 3299.0,
+   "x": [
+    0.62,
+    0.6
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Through the outer wall, in the footsteps of a traveller."
+  },
+  {
+   "id": "s39_stairs",
+   "at": "climb.end+4.3",
+   "kind": "clip",
+   "sec": 3322.4,
+   "x": [
+    0.6,
+    0.52
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "Out of the dark stairs into the light, and the castle stands there."
+  },
+  {
+   "id": "s40_tower",
+   "at": "castle1-0.25",
+   "kind": "photo",
+   "src": "ph_tower.jpg",
+   "from": [
+    0.5,
+    0.72,
+    0.5
+   ],
+   "to": [
+    0.52,
+    0.4,
+    0.62
+   ],
+   "exposure": 0.5,
+   "why": "The tower that was blown open and never closed again.",
+   "parallax": 0.012,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s41_prince",
+   "at": "castle1:prince-1.7",
+   "kind": "photo",
+   "src": "ph_fried.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "The rooms a prince wanted back."
+  },
+  {
+   "id": "s42_sky",
+   "at": "castle1:lightning-0.45",
+   "kind": "clip",
+   "sec": 3350.4,
+   "x": [
+    0.7,
+    0.7
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.4,
+   "why": "Looking straight up."
+  },
+  {
+   "id": "s43_ruin",
+   "at": "castle1:twice-0.15",
+   "kind": "clip",
+   "sec": 3289.4,
+   "x": [
+    0.42,
+    0.4
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.48,
+   "why": "And this is what stayed."
+  },
+  {
+   "id": "s44_vault",
+   "at": "castle2-0.2",
+   "kind": "clip",
+   "sec": 3366.2,
+   "x": [
+    0.5,
+    0.5
+   ],
+   "zoom": [
+    1.03,
+    1.06
+   ],
+   "exposure": 0.44,
+   "why": "Through the cool passage.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s45_court",
+   "at": "castle2:ruin-0.25",
+   "kind": "photo",
+   "src": "ph_court.jpg",
+   "from": [
+    0.55,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Windows with nothing but sky behind them.",
+   "ease": "linear"
+  },
+  {
+   "id": "s46_view",
+   "at": "castle2.end+0.3",
+   "kind": "clip",
+   "sec": 3384.4,
+   "x": [
+    0.26,
+    0.22
+   ],
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.42,
+   "why": "The whole walk lies down there. Nobody speaks.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s47_ask",
+   "at": "ask-0.2",
+   "kind": "photo",
+   "src": "ph_monkey.jpg",
+   "from": [
+    0.42,
+    0.4,
+    0.5
+   ],
+   "to": [
+    0.42,
+    0.38,
+    0.38
+   ],
+   "exposure": 0.48,
+   "why": "Back to him, very close.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.5",
+   "kind": "map",
+   "enter": "push",
+   "len": 10,
+   "why": "The whole walk and the numbers on one screen."
+  },
+  {
+   "id": "s48_end",
+   "at": "cta.end+0.55",
+   "kind": "photo",
+   "src": "ph_pano.jpg",
+   "from": [
+    0.44,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    1
+   ],
+   "exposure": 0.48,
+   "why": "Bridge, church and castle in one picture.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 14
+  }
+ ]
+}

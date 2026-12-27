@@ -1,0 +1,222 @@
+{
+ "checked": "2026-12-27",
+ "note": "The town websites cannot be opened from this computer; where it says so they were read through search results. Wikipedia articles were opened and the sentences read.",
+ "facts": [
+  {
+   "claim": "Seven stops, 4.3 km, 52 min of walking; legs 16, 6 to 7, 4, 1, 5, 5 and 14 min",
+   "where": "titles, map, sum, res1, climb",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "public/episodes/wuerzburg/episode.json",
+     "says": "openrouteservice foot route: 1333, 546, 338, 100, 401, 439, 1164 m"
+    }
+   ],
+   "numbers": [
+    "7",
+    "4.3",
+    "52",
+    "16",
+    "6",
+    "4",
+    "1",
+    "5",
+    "14",
+    "1330",
+    "550",
+    "400",
+    "1160"
+   ]
+  },
+  {
+   "claim": "About five hours with the visits; food 20 to 35 euros",
+   "where": "sum",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/wuerzburg/episode.json",
+     "says": "52 min walking + 195 min visits + arrival; own estimate"
+    }
+   ],
+   "numbers": [
+    "20",
+    "35"
+   ]
+  },
+  {
+   "claim": "A rival bet the vault would collapse; Neumann is said to have offered to fire cannons (told as a story)",
+   "where": "hook1, res2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Würzburger_Residenz",
+     "says": "wettete darauf, dass das Gewölbe nach Abnahme des Baugerüsts einstürzen würde; die Gegenwette soll ... Kanonen"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Vault without pillars, built by Balthasar Neumann",
+   "where": "res2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.schloss.bayern.de/englisch/palace/objects/wu_res.htm",
+     "says": "read through search: the unsupported vault of the staircase"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "On 16 March 1945 the roof crashed onto the vault and it held",
+   "where": "hook1, res3",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Würzburger_Residenz",
+     "says": "dem Gewicht des darauf einstürzenden Dachstuhls standhielt"
+    },
+    {
+     "url": "https://www.residenz-wuerzburg.de",
+     "says": "read through search: vaults withstood fire and falling roof"
+    }
+   ],
+   "numbers": [
+    "1945"
+   ]
+  },
+  {
+   "claim": "Cathedral burnt out in March 1945, large parts fell in February 1946",
+   "where": "dom",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Würzburger_Dom",
+     "says": "Einsturz großer Teile im Februar 1946 als Folge des Bombenangriffs vom 16. März 1945"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Falcon House: front ordered by the innkeeper’s widow in 1751, rebuilt after the war from old photographs",
+   "where": "falken",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Falkenhaus_(Würzburg)",
+     "says": "Meißners Witwe ließ 1751 die Fassade errichten; nach der Vorlage alter Fotografien"
+    }
+   ],
+   "numbers": [
+    "1751"
+   ]
+  },
+  {
+   "claim": "North door of St. Mary’s Chapel: a tube from God’s mouth to Mary’s ear",
+   "where": "marien",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Marienkapelle_Würzburg_-_IMG_6741.JPG",
+     "says": "visible in the photograph used in the film"
+    },
+    {
+     "url": "https://library.biblicalarchaeology.org/images/bsbr180603500ljpg/",
+     "says": "read through search: a tube carries the Word from God’s mouth to Mary’s ear"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Crane from 1773 with two tread wheels",
+   "where": "kran",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alter_Kranen_(Würzburg)",
+     "says": "Anfang September 1773 in Betrieb; zwei mächtige Treträder von 5,2 m Durchmesser"
+    }
+   ],
+   "numbers": [
+    "1773"
+   ]
+  },
+  {
+   "claim": "Twelve stone figures on the Old Main Bridge",
+   "where": "bridge2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Mainbrücke",
+     "says": "Zwölf Statuen ... ab 1728/29"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Wine on the bridge in the evening (\"half the town\" is a figure of speech)",
+   "where": "bridge2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://phototravellers.de/wuerzburg-sehenswuerdigkeiten/",
+     "says": "read through search: Brückenschoppen, Franconian wine on the Old Main Bridge"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "The prince-bishops lived in the fortress from 1253 to 1719",
+   "where": "fest1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Festung_Marienberg",
+     "says": "Von 1253 bis 1719 Residenz der Würzburger Fürstbischöfe"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "16 March 1945: 20 minutes, 90 percent of the old town destroyed",
+   "where": "fest2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Bombenangriff_auf_Würzburg_am_16._März_1945",
+     "says": "dauerte 20 Minuten; die historische Altstadt wurde zu 90 Prozent zerstört"
+    }
+   ],
+   "numbers": [
+    "90"
+   ]
+  },
+  {
+   "claim": "Residence ticket 10 euros in 2026",
+   "where": "summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://www.schloss.bayern.de/englisch/palace/objects/wu_res.htm",
+     "says": "read through search: 10 euros regular, 9 reduced"
+    }
+   ],
+   "numbers": [
+    "10",
+    "2026"
+   ]
+  },
+  {
+   "claim": "Bridge, crane from outside, chapel and cathedral: no entry fee known",
+   "where": "summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://www.wuerzburg.de/22691",
+     "says": "read through search: churches open to visitors, no ticket named"
+    }
+   ],
+   "numbers": []
+  }
+ ]
+}

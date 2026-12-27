@@ -1,0 +1,105 @@
+{
+ "town": "Würzburg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s08_res",
+   1
+  ],
+  [
+   "s16_dom",
+   2
+  ],
+  [
+   "s19_falk",
+   3
+  ],
+  [
+   "s22_chapel",
+   4
+  ],
+  [
+   "s26_kran",
+   5
+  ],
+  [
+   "s29_bridge",
+   6
+  ],
+  [
+   "s34_gate",
+   7
+  ]
+ ],
+ "summary": {
+  "heading": "Würzburg walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "7"
+   },
+   {
+    "label": "on foot",
+    "value": "4.3 km"
+   },
+   {
+    "label": "walking",
+    "value": "52 min"
+   },
+   {
+    "label": "with visits",
+    "value": "about 5 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "bridge, crane, chapel, cathedral"
+   },
+   {
+    "k": "Tickets",
+    "v": "Residence €10 (2026)"
+   }
+  ]
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Train clip: Quahadi (CC BY-SA 4.0)",
+  "Photos: 16 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": {
+  "m_leg1": [
+   16,
+   1330,
+   "the Residence"
+  ],
+  "m_leg2": [
+   6,
+   550,
+   "the cathedral"
+  ],
+  "m_leg5": [
+   5,
+   400,
+   "the Old Crane"
+  ],
+  "m_leg7": [
+   14,
+   1160,
+   "the fortress"
+  ]
+ }
+}

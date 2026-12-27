@@ -1,0 +1,212 @@
+{
+ "place": "Würzburg",
+ "shots": [
+  {
+   "id": "m_leg1",
+   "dur": 2.8,
+   "walk": [
+    0,
+    1
+   ],
+   "walkT": [
+    0.36,
+    0.9
+   ],
+   "pins": [
+    0,
+    1
+   ],
+   "focus": 1,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop0",
+     "zoom": 12.4,
+     "pitch": 20,
+     "bearing": 10
+    },
+    {
+     "t": 0.36,
+     "at": "stop0",
+     "zoom": 15.8,
+     "pitch": 54,
+     "bearing": 150
+    },
+    {
+     "t": 0.7,
+     "at": "walker",
+     "zoom": 15.5,
+     "pitch": 54,
+     "bearing": 140
+    },
+    {
+     "t": 1,
+     "at": "stop1",
+     "zoom": 16.8,
+     "pitch": 60,
+     "bearing": 118
+    }
+   ]
+  },
+  {
+   "id": "m_leg2",
+   "dur": 1.9,
+   "walk": [
+    1,
+    2
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    1,
+    2
+   ],
+   "focus": 2,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop1",
+     "zoom": 16.2,
+     "pitch": 58,
+     "bearing": -60
+    },
+    {
+     "t": 1,
+     "at": "stop2",
+     "zoom": 17.1,
+     "pitch": 62,
+     "bearing": -84
+    }
+   ]
+  },
+  {
+   "id": "m_leg5",
+   "dur": 1.9,
+   "walk": [
+    4,
+    5
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    3,
+    4,
+    5
+   ],
+   "focus": 5,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop4",
+     "zoom": 16.4,
+     "pitch": 58,
+     "bearing": -60
+    },
+    {
+     "t": 1,
+     "at": "stop5",
+     "zoom": 17.2,
+     "pitch": 62,
+     "bearing": -40
+    }
+   ]
+  },
+  {
+   "id": "m_leg7",
+   "dur": 2.2,
+   "walk": [
+    6,
+    7
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    5,
+    6,
+    7
+   ],
+   "focus": 7,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop6",
+     "zoom": 15.9,
+     "pitch": 58,
+     "bearing": -110
+    },
+    {
+     "t": 1,
+     "at": "stop7",
+     "zoom": 16.4,
+     "pitch": 62,
+     "bearing": -130
+    }
+   ]
+  },
+  {
+   "id": "m_all",
+   "dur": 6.4,
+   "walk": [
+    6.6,
+    7
+   ],
+   "walkT": [
+    0,
+    0.14
+   ],
+   "pins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop7",
+     "zoom": 15.4,
+     "pitch": 56,
+     "bearing": 60
+    },
+    {
+     "t": 0.27,
+     "at": "fit",
+     "zoom": 0,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 1,
+     "at": "fit",
+     "zoom": 0,
+     "pitch": 0,
+     "bearing": 0,
+     "plus": -0.16
+    }
+   ],
+   "fit": {
+    "box": [
+     90,
+     790,
+     900,
+     1290
+    ],
+    "pitch": 34,
+    "bearings": [
+     -45,
+     45
+    ]
+   }
+  }
+ ]
+}
