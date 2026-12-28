@@ -3,72 +3,62 @@
   "handle": "",
   "queueDays": 7,
   "postsPerDay": {
-    "min": 6,
-    "target": 7,
-    "max": 8
+    "min": 2,
+    "target": 3,
+    "max": 3
   },
-  "threadsPerWeek": 3,
+  "threadsPerWeek": 1,
   "slots": [
-    "07:40",
-    "09:50",
     "12:15",
-    "14:30",
-    "16:45",
-    "18:50",
-    "21:10"
+    "17:50",
+    "20:40"
   ],
   "slotPool": [
-    "07:40",
-    "08:40",
     "09:50",
-    "11:00",
     "12:15",
     "13:20",
-    "14:30",
     "15:40",
-    "16:45",
     "17:50",
     "18:50",
-    "20:00",
-    "21:10",
-    "22:10"
+    "20:40",
+    "21:40"
   ],
-  "threadSlot": "18:50",
+  "threadSlot": "17:50",
   "jitterMinutes": 8,
   "minGapMinutes": 62,
   "resultsPerSlotBeforeTuning": 8,
   "topics": {
     "ai": {
       "name": "AI and technology",
-      "share": 0.18
+      "share": 0
     },
     "film": {
       "name": "Film and cinematography",
-      "share": 0.22
+      "share": 0.6
     },
     "politics": {
       "name": "Politics and geopolitics",
-      "share": 0.18
+      "share": 0
     },
     "sport": {
-      "name": "Sport",
-      "share": 0.14
+      "name": "Football",
+      "share": 0.2
     },
     "news": {
       "name": "Society and culture",
-      "share": 0.1
+      "share": 0
     },
     "germany": {
       "name": "Germany, student life, travel",
-      "share": 0.08
+      "share": 0.2
     },
     "growth": {
       "name": "Growth and productivity",
-      "share": 0.05
+      "share": 0
     },
     "facts": {
       "name": "Interesting facts",
-      "share": 0.05
+      "share": 0
     }
   },
   "writer": {
@@ -79,7 +69,7 @@
   "aiLabel": false,
   "engagement": {
     "discoverPerDay": 28,
-    "suggestPerDay": 100,
+    "suggestPerDay": 10,
     "maxAgeHours": 48,
     "minFollowers": 200,
     "searches": [
@@ -92,15 +82,15 @@
     "likesPerDay": 8,
     "webSearch": false,
     "sameAuthorDays": 3,
-    "perRun": 14,
+    "perRun": 5,
     "webMaxAgeHours": 5
   },
   "dashboardPort": 4850,
   "dailyMix": {
-    "text": 3,
+    "text": 1,
     "graphic": 1,
-    "cinematic": 1,
-    "analysis": 2
+    "cinematic": 0,
+    "analysis": 1
   },
   "approvalTopics": [
     "politics",
@@ -119,7 +109,7 @@
     "enabled": true
   },
   "news": {
-    "enabled": true,
+    "enabled": false,
     "maxAgeHours": 18,
     "perRun": 10,
     "draftsPerRun": 2,
@@ -136,7 +126,7 @@
     ]
   },
   "videos": {
-    "enabled": true,
+    "enabled": false,
     "maxAgeDays": 4,
     "perRun": 4,
     "viralPerRun": 14,

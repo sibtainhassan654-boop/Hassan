@@ -3,6 +3,8 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 process.env.XBRAND_DATA = mkdtempSync(join(tmpdir(), 'xbrand-'));
 const {loadSettings} = await import('../src/config.ts');
+/** A full plan with fixed numbers. The tests check the engine, not the plan the owner uses at the moment. */
+const WEEK = {"postsPerDay": {"min": 6, "target": 7, "max": 8}, "threadsPerWeek": 3, "slots": ["07:40", "09:50", "12:15", "14:30", "16:45", "18:50", "21:10"], "slotPool": ["07:40", "08:40", "09:50", "11:00", "12:15", "13:20", "14:30", "15:40", "16:45", "17:50", "18:50", "20:00", "21:10", "22:10"], "threadSlot": "18:50", "topics": {"ai": {"name": "AI and technology", "share": 0.18}, "film": {"name": "Film and cinematography", "share": 0.22}, "politics": {"name": "Politics and geopolitics", "share": 0.18}, "sport": {"name": "Sport", "share": 0.14}, "news": {"name": "Society and culture", "share": 0.1}, "germany": {"name": "Germany, student life, travel", "share": 0.08}, "growth": {"name": "Growth and productivity", "share": 0.05}, "facts": {"name": "Interesting facts", "share": 0.05}}, "dailyMix": {"text": 3, "graphic": 1, "cinematic": 1, "analysis": 2}};
 const {Db} = await import('../src/db.ts');
 import type {BufferApi, Remote, Outgoing} from '../src/buffer.ts';
 import type {Draft} from '../src/db.ts';
@@ -28,7 +30,7 @@ export function fake(o: {posts?: number; threads?: number; connected?: boolean; 
 }
 export function ctx(api: BufferApi) {
   const notes: string[] = [], lines: string[] = [];
-  const c: Ctx = {db: new Db(':memory:'), s: loadSettings(), buffer: api, notify: async (t, b) => { notes.push(`${t}: ${b}`); }, say: (l) => lines.push(l), now: () => NOW};
+  const c: Ctx = {db: new Db(':memory:'), s: {...loadSettings(), ...structuredClone(WEEK)}, buffer: api, notify: async (t, b) => { notes.push(`${t}: ${b}`); }, say: (l) => lines.push(l), now: () => NOW};
   return {c, notes, lines};
 }
 const NOUN = 'river bridge lamp garden violin market ticket mountain bakery signal window harbour candle forest printer kettle ladder compass orchard tunnel blanket lantern station pencil meadow engine carpet library anchor saddle pillow whistle bucket mirror feather basket hammer button cabin statue drawer helmet'.split(' ');

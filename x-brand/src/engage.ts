@@ -173,18 +173,17 @@ export async function engageRun(c: Ctx, channel: XChannel | undefined, light: bo
   db.sql.prepare("DELETE FROM engagements WHERE kind = 'outbound' AND status = 'found' AND createdAt < ?").run(new Date(Date.now() - 4 * 864e5).toISOString());
   if (problems.length) throw new Error(problems.join('; '));
 }
-/** What people talk about besides news. Every batch looks at another part, so that the lists do not repeat. */
+/** The account is about films first, then football and life in Germany. Every batch looks at another part, so that the lists do not repeat. */
 const KINDS = [
-  ['funny everyday observations, family, sleep, food, weather', 'football fans, Premier League, Bundesliga', 'films and series people are watching', 'work, money, office life', 'cricket fans in Pakistan and India'],
-  ['relationships, friendship, dating stories', 'NBA, NFL, boxing, UFC fans', 'music, celebrities, Bollywood', 'phones, apps, AI tools', 'questions people ask their followers'],
-  ['small annoyances, hot takes, unpopular opinions', 'travel, trains, living abroad, Germany', 'cinema, directors, favourite scenes', 'studying, exams, learning languages', 'desi humour, Pakistani daily life, Roman Urdu'],
-  ['jokes and short funny stories', 'football transfers and match reactions', 'nostalgia, childhood, old films and games', 'programming, startups, freelancing', 'cooking, fitness, habits, self improvement'],
+  ['films people watched last night, opinions about famous films, directors and actors', 'football fans, Premier League, match reactions', 'cinema releases, trailers, film rankings and hot takes about films'],
+  ['favourite scenes, endings, characters, underrated films', 'football players, transfers, managers, opinions of fans', 'series people are watching, book and film adaptations'],
+  ['film questions to followers, best film lists, Letterboxd opinions', 'Bundesliga, Champions League, football jokes', 'everyday life in Germany, trains, offices, living abroad'],
 ];
 /** Every two hours: fresh posts by all kinds of people, each with an opinion of the owner. Sends nothing. */
 export async function batch(db: Db, s: Settings, own: string, say: (t: string) => void, now = new Date()): Promise<Engagement[]> {
   // what was found earlier and is too old by now
   db.sql.prepare("DELETE FROM engagements WHERE kind = 'outbound' AND status = 'found' AND source LIKE 'web search%' AND publishedAt < ?").run(new Date(now.getTime() - s.engagement.webMaxAgeHours * 36e5).toISOString());
-  const kinds = KINDS[Math.floor(now.getTime() / 72e5) % KINDS.length];
+  const kinds = KINDS[Math.floor(now.getTime() / 36e6) % KINDS.length];
   const r = await Promise.allSettled(kinds.map((k) => discoverOnWeb(db, s, own, askClaude, lookupPost, k)));
   say(`${r.reduce((n, x) => n + (x.status === 'fulfilled' ? x.value : 0), 0)} fresh posts found, ${r.filter((x) => x.status === 'rejected').length} of ${r.length} searches failed`);
   const before = new Set(db.engagements("status = 'suggested'").map((e) => e.id));

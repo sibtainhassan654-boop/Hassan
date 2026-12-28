@@ -81,7 +81,8 @@ export function fillCalendar(db: Db, s: Settings, now = new Date()): number {
       if (p.dueAt && Date.parse(p.dueAt) < now.getTime() + 5 * 60000) db.setPost(p.id, {dueAt: null, day: p.day && p.day > today ? p.day : undefined, slot: null as any});
       if (p.day && p.day < today) db.setPost(p.id, {day: null as any});
     }
-    const taken = db.posts(`dueAt IS NOT NULL AND (${ACTIVE} OR status = 'published')`);
+    // replies and posts the owner writes by hand do not use up the places of the day
+    const taken = db.posts(`dueAt IS NOT NULL AND topic <> 'other' AND (${ACTIVE} OR status = 'published')`);
     const free = db.posts("status = 'planned' AND dueAt IS NULL");
     // posts that only wait for the owner's approval keep a place on their day, until the day before
     const waiting = db.posts("status = 'review' AND day IS NOT NULL").filter((p) => p.problems.length === 1 && p.problems[0] === NEEDS_OK);

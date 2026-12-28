@@ -212,6 +212,7 @@ export async function studioRun(db: Db, s: Settings, say: (l: string) => void, a
   for (const v of viral) { if (left <= 1) break; if (kinds.has(v.category)) continue; kinds.add(v.category); await attempt(v.title, () => commentVideo(db, s, v.id, {ask, say})); }
   const other = vids.find((v) => v.platform !== 'x');
   if (left > 1 && other) await attempt(other.title, () => commentVideo(db, s, other.id, {ask, say}));
+  if (!s.news.enabled) return;
   const events = news(db, "status = 'new' AND note IS NULL AND importance >= 3 AND foundAt > ?", new Date(Date.now() - 20 * 36e5).toISOString()).filter((n) => /^Reported by|^Allegation/.test(n.verification!)).sort((a, b) => b.importance - a.importance);
   for (const e of events.slice(0, 1)) if (left > 0) await attempt(e.title, () => commentNews(db, s, e.id, ask));
 }

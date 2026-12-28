@@ -61,10 +61,10 @@ export function profile(raw = false): string {
 export function writerBrief(db: Db, s: Settings, n: number, now = new Date(), only?: string): string {
   const m = measured(db);
   const list = (g: {name: string; n: number; adjusted: number}[]) => g.length ? g.map((x) => `${x.name}: ${x.adjusted.toFixed(2)} (${x.n} posts)`).join('; ') : 'no results yet';
-  const recent = db.posts("status NOT IN ('expired')").slice(-90);
+  const recent = db.posts("status NOT IN ('expired') AND topic <> 'other'").slice(-90);
   const week = recent.slice(-42);
   const have = (f: (p: Draft) => boolean) => week.filter(f).length;
-  const wanted = Object.entries(s.topics).map(([k, t]) => ({k, t, gap: Math.round(t.share * (week.length + n)) - have((p) => p.topic === k)}));
+  const wanted = Object.entries(s.topics).filter(([, t]) => t.share > 0).map(([k, t]) => ({k, t, gap: Math.round(t.share * (week.length + n)) - have((p) => p.topic === k)}));
   const threads = db.posts("format = 'thread' AND status IN ('planned','sending','scheduled')").length;
   const best = [...m].sort((a, b) => (b.metrics!.reactions ?? 0) - (a.metrics!.reactions ?? 0)).slice(0, 5);
   const running = judgeExperiments(db).filter((e) => !e.result);
