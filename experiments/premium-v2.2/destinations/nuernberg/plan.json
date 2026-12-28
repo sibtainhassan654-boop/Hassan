@@ -25,7 +25,7 @@
  "titles": [
   {
    "at": "lorenz1:lawrence",
-   "until": "lorenz1:tower-0.5",
+   "until": "lorenz1:stone",
    "name": "St. Lorenz",
    "note": "11 min from the platform"
   },
@@ -257,7 +257,7 @@
   },
   {
    "id": "s10_tower",
-   "at": "lorenz1:tower-0.4",
+   "at": "lorenz1:stone-0.15",
    "kind": "photo",
    "src": "ph_tower.jpg",
    "from": [
