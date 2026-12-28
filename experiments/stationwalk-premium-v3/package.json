@@ -1,0 +1,23 @@
+{
+  "name": "stationwalk-premium-v3",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Isolated 3D test phase. Not the production system.",
+  "dependencies": {
+    "@fontsource-variable/inter": "*",
+    "@fontsource-variable/playfair-display": "*",
+    "@mapbox/vector-tile": "2.0.4",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "earcut": "3.0.2",
+    "pbf": "4.0.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "0.188.0"
+  },
+  "devDependencies": { "esbuild": "*", "tsx": "*", "typescript": "*" }
+}
