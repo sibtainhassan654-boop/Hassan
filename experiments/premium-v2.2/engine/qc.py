@@ -21,6 +21,7 @@ ok('loudness', -15.5 <= I <= -13.5, f'{I} LUFS, range {R} LU'); ok('no clipping'
 C = E['cues']; words = ' '.join(w['text'] for c in C for w in c['words']); ok('subtitles complete', words == ' '.join(w['w'] for l in T['lines'] if l['id'] not in E.get('noSubtitles', []) for w in l['words']), f'{len(C)} phrases')
 speed = [(len(' '.join(w['text'] for w in c['words'])) / ((c['to'] - c['from']) / 30), ' '.join(w['text'] for w in c['words'])) for c in C]; m = max(speed); ok('reading speed', m[0] < 24, f'fastest {m[0]:.0f} signs a second: "{m[1]}"')
 ok('subtitles two lines', max(len(s[1]) for s in speed) <= 58, f'longest {max(len(s[1]) for s in speed)} signs')
+ph = [t for t in json.dumps(E, ensure_ascii=False).split('"') if re.search(r'\b[A-Z]{6,}\b|TODO|undefined', t)]; ok('no placeholder left', not ph, ph or 'none')
 ti = E['titles']; ok('titles do not overlap', all(x['from'] + x['dur'] <= y['from'] for x, y in zip(ti, ti[1:])) and all(t['dur'] >= 36 for t in ti), f"{len(ti)} titles, shortest {min(t['dur'] for t in ti) / 30:.1f} s")
 kind = {}
 for s in T['shots']: kind[s['kind']] = kind.get(s['kind'], 0) + s['frames'] / T['frames'] * 100

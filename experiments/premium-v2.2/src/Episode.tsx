@@ -92,7 +92,7 @@ const Header: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), p = e.place.find((x) => f >= x.from && f < x.to);
   const first = e.progress[0]?.frame ?? 0, on = interpolate(f, [first - 12, first, e.progressTo - 8, e.progressTo], [0, 1, 1, 0], clamp);
   const now = interpolate(f, e.progress.map((x) => x.frame), e.progress.map((x) => x.stop), {...clamp, easing: Easing.inOut(Easing.quad)});
-  const w = W - safe.left - safe.right;
+  const w = W - safe.left - safe.right, last = e.progress[e.progress.length - 1]?.stop ?? 7;  // as many dots as the town has stops
   return (
     <>
       {p ? <div style={{position: 'absolute', left: safe.left, top: safe.top - 6, opacity: interpolate(f, [p.from, p.from + (p.from ? 8 : 0.001), p.to - 8, p.to], [p.from ? 0 : 1, 1, 1, 0], clamp)}}>
@@ -101,8 +101,8 @@ const Header: React.FC<{e: Edit}> = ({e}) => {
       </div> : null}
       <div style={{position: 'absolute', left: safe.left, top: safe.top + 12, width: w, height: 20, opacity: on}}>
         <div style={{position: 'absolute', top: 9, width: w, height: 3, background: 'rgba(245,241,232,.75)', boxShadow: '0 0 10px rgba(11,19,34,.65)'}} />
-        <div style={{position: 'absolute', top: 8, width: (w * now) / 7, height: 5, background: c.gold, boxShadow: '0 0 10px rgba(11,19,34,.6)'}} />
-        {Array.from({length: 8}, (_, i) => <div key={i} style={{position: 'absolute', left: (w * i) / 7 - 9, top: 1, width: 19, height: 19, borderRadius: 10, boxSizing: 'border-box', border: `2.5px solid ${now >= i - 0.02 ? c.gold : 'rgba(245,241,232,.6)'}`, background: now >= i - 0.02 ? c.gold : c.navy}} />)}
+        <div style={{position: 'absolute', top: 8, width: (w * now) / last, height: 5, background: c.gold, boxShadow: '0 0 10px rgba(11,19,34,.6)'}} />
+        {Array.from({length: last + 1}, (_, i) => <div key={i} style={{position: 'absolute', left: (w * i) / last - 9, top: 1, width: 19, height: 19, borderRadius: 10, boxSizing: 'border-box', border: `2.5px solid ${now >= i - 0.02 ? c.gold : 'rgba(245,241,232,.6)'}`, background: now >= i - 0.02 ? c.gold : c.navy}} />)}
       </div>
     </>
   );
@@ -139,7 +139,7 @@ const Summary: React.FC<{s: NonNullable<Edit['summary']>}> = ({s}) => {
 };
 
 /** Closing identity: the route becomes the line under the name, then the people whose pictures made the film. */
-const End: React.FC<{e: NonNullable<Edit['end']>}> = ({e}) => {
+const End: React.FC<{e: NonNullable<Edit['end']>; stops: number}> = ({e, stops}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 12], [0, 1], {...clamp, easing: out3}) * interpolate(f, [e.dur - 7, e.dur - 1], [1, 0], clamp);
   const cr = interpolate(f, [e.creditsAt, e.creditsAt + 10], [0, 1], {...clamp, easing: out3});
   return (
@@ -149,7 +149,7 @@ const End: React.FC<{e: NonNullable<Edit['end']>}> = ({e}) => {
         <div style={{fontFamily: font.display, fontWeight: 700, fontSize: 124, lineHeight: 1, color: c.white, letterSpacing: '-0.015em', textShadow: '0 2px 30px rgba(11,19,34,.65)'}}>Stationwalk</div>
         <svg width="660" height="34" viewBox="0 0 660 34" style={{display: 'block', marginTop: 20}}>
           <path d="M8 17 H652" stroke={c.gold} strokeWidth="4" strokeLinecap="round" strokeDasharray="644" strokeDashoffset={644 * (1 - interpolate(f, [6, 34], [0, 1], {...clamp, easing: io}))} />
-          {Array.from({length: 8}, (_, i) => <circle key={i} cx={8 + (644 * i) / 7} cy="17" r={i === 0 || i === 7 ? 9 : 6} fill={c.gold} opacity={interpolate(f, [6 + i * 4, 9 + i * 4], [0, 1], clamp)} />)}
+          {Array.from({length: stops + 1}, (_, i) => <circle key={i} cx={8 + (644 * i) / stops} cy="17" r={i === 0 || i === stops ? 9 : 6} fill={c.gold} opacity={interpolate(f, [6 + i * 4, 9 + i * 4], [0, 1], clamp)} />)}
         </svg>
         <div style={{fontFamily: font.body, fontWeight: 600, fontSize: 46, lineHeight: 1.3, marginTop: 22, color: c.white, textShadow: '0 1px 14px rgba(11,19,34,.85)', opacity: interpolate(f, [22, 34], [0, 1], clamp)}}>{e.ask.split('|').map((x, i) => <div key={i}>{x}</div>)}</div>
       </div>
@@ -184,7 +184,7 @@ export const Episode: React.FC<{edit: Edit}> = ({edit}) => (
     {edit.titles.map((t) => <Sequence key={t.from} from={t.from} durationInFrames={t.dur}><Lower t={t} /></Sequence>)}
     {(edit.legs ?? []).map((l) => <Sequence key={l.from} from={l.from} durationInFrames={l.dur}><Leg l={l} /></Sequence>)}
     {edit.summary ? <Sequence from={edit.summary.from} durationInFrames={edit.summary.dur}><Summary s={edit.summary} /></Sequence> : null}
-    {edit.end ? <Sequence from={edit.end.from} durationInFrames={edit.end.dur}><End e={edit.end} /></Sequence> : null}
+    {edit.end ? <Sequence from={edit.end.from} durationInFrames={edit.end.dur}><End e={edit.end} stops={edit.progress[edit.progress.length - 1]?.stop ?? 7} /></Sequence> : null}
     <Subtitles cues={edit.cues} />
     {/* the map data must be named while the map is on screen; everything else is named at the end */}
     {edit.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: safe.left, right: safe.right, top: H - safe.bottom + 16, textAlign: 'center', fontFamily: font.body, fontWeight: 500, fontSize: 24, color: 'rgba(245,241,232,.82)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{edit.mapCredit}</div></Sequence>)}

@@ -11,7 +11,7 @@
   "peter": 3.1,
   "karzer1": 1.6,
   "karzer2": 0.35,
-  "ritter": 4.1,
+  "ritter": 5.2,
   "church": 0.8,
   "lane": 4.6,
   "bridge": 0.35,
@@ -441,7 +441,7 @@
   },
   {
    "id": "m_leg3",
-   "at": "ritter-1.75",
+   "at": "ritter-2.95",
    "kind": "map",
    "enter": "push",
    "len": 8,
@@ -449,26 +449,26 @@
   },
   {
    "id": "s18_market",
-   "at": "ritter-0.1",
+   "at": "ritter-1.15",
    "kind": "clip",
-   "sec": 2943.0,
+   "sec": 2941.9,
    "x": [
-    0.72,
-    0.74
+    0.42,
+    0.44
    ],
    "zoom": [
     1.03,
     1.06
    ],
    "exposure": 0.48,
-   "why": "Down the main street, and the red house comes up on the right.",
+   "why": "Down the main street with everybody else.",
    "enter": "ring",
    "len": 13,
    "stab": 0
   },
   {
    "id": "s19_ritter",
-   "at": "ritter:from-0.25",
+   "at": "ritter:house-0.3",
    "kind": "photo",
    "src": "ph_ritter.jpg",
    "from": [
@@ -784,7 +784,9 @@
    ],
    "exposure": 0.48,
    "why": "And the outstretched fingers.",
-   "ease": "inout"
+   "ease": "inout",
+   "sat": 0.7,
+   "match": 0.3
   },
   {
    "id": "s35_side",
@@ -861,9 +863,8 @@
     1.03,
     1.06
    ],
-   "exposure": 0.48,
+   "exposure": 0.4,
    "why": "Behind two people who help each other up.",
-   "lift": 0.4,
    "stab": 0
   },
   {
@@ -943,7 +944,7 @@
    "id": "s42_sky",
    "at": "castle1:lightning-0.45",
    "kind": "clip",
-   "sec": 3350.4,
+   "sec": 3351.0,
    "x": [
     0.7,
     0.7
