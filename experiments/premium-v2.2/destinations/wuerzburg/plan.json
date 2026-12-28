@@ -57,8 +57,8 @@
    "note": "4 min further on"
   },
   {
-   "at": "marien:mary's",
-   "until": "marien:god-0.2",
+   "at": "marien:above",
+   "until": "marien:through-0.1",
    "name": "Marienkapelle",
    "note": "1 min, north door"
   },
@@ -88,7 +88,7 @@
   }
  ],
  "marks": {
-  "place_end": "hook2-0.05",
+  "place_end": "hook2-1.55",
   "tag": "tag:one-0.1",
   "tag_end": "tag.end+0.3",
   "walk1": "res1-1.6",
