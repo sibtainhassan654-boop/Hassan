@@ -1,0 +1,361 @@
+{
+ "music": {
+  "file": "music/a.wav",
+  "start": 0,
+  "level": -21,
+  "duck": 12,
+  "out": 2.6,
+  "arc": [
+   [
+    0,
+    2
+   ],
+   [
+    "tag",
+    0
+   ],
+   [
+    "lorenz1",
+    0
+   ],
+   [
+    "s14_river",
+    2
+   ],
+   [
+    "spital",
+    0
+   ],
+   [
+    "frauen1",
+    1
+   ],
+   [
+    "s19_walk",
+    2
+   ],
+   [
+    "frauen2-0.3",
+    -6
+   ],
+   [
+    "brunnen-0.4",
+    0
+   ],
+   [
+    "s26_towers",
+    2
+   ],
+   [
+    "sebald",
+    0
+   ],
+   [
+    "duerer",
+    0
+   ],
+   [
+    "burg1",
+    0
+   ],
+   [
+    "s34_castle",
+    2
+   ],
+   [
+    "burg2",
+    1
+   ],
+   [
+    "s36_view",
+    3
+   ],
+   [
+    "sum",
+    0
+   ],
+   [
+    "s37_end",
+    2
+   ],
+   [
+    "total",
+    1
+   ]
+  ],
+  "in": 0.4
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "beds": [
+  {
+   "file": "fsd/180328.wav",
+   "from": 0,
+   "to": "s04_ice+0.2",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.1,
+   "out": 0.8
+  },
+  {
+   "file": "fsd/323055.wav",
+   "from": "s04_ice-0.1",
+   "to": "s06_front+0.7",
+   "level": -29,
+   "eq": "highpass=f=70,lowpass=f=4200",
+   "start": 0.6,
+   "in": 0.5,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s06_front",
+   "to": "s09_nave+0.3",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s08_lorenz",
+   "to": "s09_nave+0.3",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/426216.wav",
+   "from": "s09_nave-0.3",
+   "to": "s14_river+0.4",
+   "level": -38,
+   "eq": "highpass=f=140,lowpass=f=2600,aecho=0.8:0.7:110|210|330:0.35|0.25|0.18",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.6
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "s14_river-0.2",
+   "to": "m_leg3+0.6",
+   "level": -40,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 1.2,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s14_river",
+   "to": "m_leg3+0.3",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 1,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s17_market",
+   "to": "s20_church+0.3",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s23_fount",
+   "to": "s27_tomb+0.2",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s23_fount",
+   "to": "s26_towers+1.5",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 2,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/426216.wav",
+   "from": "s27_tomb-0.2",
+   "to": "m_leg6+0.4",
+   "level": -38,
+   "eq": "highpass=f=140,lowpass=f=2600,aecho=0.8:0.7:110|210|330:0.35|0.25|0.18",
+   "start": 1,
+   "in": 0.8,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s29_duerer",
+   "to": "s31_same+0.2",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s32_gate",
+   "to": "m_all+0.5",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 3,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s32_gate",
+   "to": "m_all+0.5",
+   "level": -42,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s37_end",
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s37_end",
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.4
+  }
+ ],
+ "steps": [],
+ "sfx": [
+  {
+   "file": "fsd/140036.wav",
+   "at": "s04_ice+1.6",
+   "level": -26,
+   "sync": 0.1,
+   "dur": 2.4,
+   "eq": "highpass=f=220,lowpass=f=5200",
+   "out": 1.2,
+   "in": 0.08
+  },
+  {
+   "file": "fsd/337153.wav",
+   "at": "s09_nave-0.1",
+   "level": -25,
+   "sync": 0,
+   "dur": 2.0,
+   "eq": "highpass=f=80,lowpass=f=4200,aecho=0.8:0.6:120|260|430:0.3|0.22|0.15",
+   "out": 0.8,
+   "in": 0.05
+  },
+  {
+   "file": "fsd/267906.wav",
+   "at": "s26_towers+0.2",
+   "level": -32,
+   "sync": 0,
+   "dur": 2.2,
+   "eq": "highpass=f=300,lowpass=f=5200",
+   "out": 1.0,
+   "pan": [
+    -0.6,
+    0.1
+   ],
+   "in": 0.4
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_leg1+0.7",
+   "level": -22,
+   "sync": 0.438
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s08_lorenz",
+   "level": -21,
+   "sync": 0
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s12_kraft+0.6",
+   "level": -27,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg2+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg3+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "s17_market+0.05",
+   "level": -22,
+   "sync": 0.031
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s25_ring+0.6",
+   "level": -27,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg6+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s31_same",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg7+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_all+0.6",
+   "level": -25,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s37_end+0.6",
+   "level": -21,
+   "sync": 0
+  }
+ ]
+}

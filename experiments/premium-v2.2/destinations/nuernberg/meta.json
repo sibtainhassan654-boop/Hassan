@@ -1,0 +1,110 @@
+{
+ "town": "Nuremberg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s08_lorenz",
+   1
+  ],
+  [
+   "s15_hos",
+   2
+  ],
+  [
+   "s17_market",
+   3
+  ],
+  [
+   "s23_fount",
+   4
+  ],
+  [
+   "s27_tomb",
+   5
+  ],
+  [
+   "s29_duerer",
+   6
+  ],
+  [
+   "s32_gate",
+   7
+  ]
+ ],
+ "summary": {
+  "heading": "Nuremberg walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "7"
+   },
+   {
+    "label": "on foot",
+    "value": "2.8 km"
+   },
+   {
+    "label": "walking",
+    "value": "33 min"
+   },
+   {
+    "label": "with visits",
+    "value": "about 4.5 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "market, clock, Beautiful Fountain"
+   },
+   {
+    "k": "Tickets",
+    "v": "Dürer’s House €7.50, castle about €10"
+   }
+  ]
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Clock: MatthiasKabel (CC0). Train: Quahadi (CC0)",
+  "Photos: 12 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": {
+  "m_leg1": [
+   11,
+   880,
+   "St. Lawrence"
+  ],
+  "m_leg2": [
+   5,
+   410,
+   "the old hospital"
+  ],
+  "m_leg3": [
+   5,
+   390,
+   "the main market"
+  ],
+  "m_leg6": [
+   4,
+   350,
+   "Dürer’s house"
+  ],
+  "m_leg7": [
+   5,
+   420,
+   "the castle"
+  ]
+ }
+}

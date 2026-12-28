@@ -1,0 +1,186 @@
+{
+ "checked": "2026-12-28",
+ "note": "Town websites were read through search results; the Wikipedia articles were opened and the sentences read.",
+ "facts": [
+  {
+   "claim": "Seven stops, 2.8 km, 33 min; legs 11, 5, 5, 1, 3, 4, 5 min",
+   "where": "titles, map, sum, hook2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "public/episodes/nuernberg/episode.json",
+     "says": "openrouteservice: 882, 408, 387, 116, 211, 346, 417 m; 20.1 min from the station to the Frauenkirche"
+    }
+   ],
+   "numbers": [
+    "7",
+    "2.8",
+    "33",
+    "11",
+    "5",
+    "1",
+    "3",
+    "4",
+    "880",
+    "410",
+    "390",
+    "350",
+    "420"
+   ]
+  },
+  {
+   "claim": "About four and a half hours with visits; food 20 to 35 euros",
+   "where": "sum",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/nuernberg/episode.json",
+     "says": "273 min incl. visits; own estimate"
+    }
+   ],
+   "numbers": [
+    "4.5",
+    "20",
+    "35"
+   ]
+  },
+  {
+   "claim": "Clock with seven electors walking around the emperor at noon, finished 1509, still running",
+   "where": "hook1, frauen1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Nürnberg)",
+     "says": "mittags zwölf Uhr ... die sieben Kurfürsten zu einem huldigenden Rundgang dreimal um den Kaiser; Im Jahr 1509 wurde die Kunstuhr fertiggestellt; noch in Betrieb"
+    },
+    {
+     "url": "https://www.nuernberg.de/internet/stadtportal/frauenkirche.html",
+     "says": "read through search: 1509; starts shortly after twelve"
+    }
+   ],
+   "numbers": [
+    "1509"
+   ]
+  },
+  {
+   "claim": "Sacrament house about 20 m high, 1493 to 1496 by Adam Kraft, carried by kneeling figures, one of them taken to be his self-portrait",
+   "where": "lorenz1, lorenz2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Sakramentshaus_St._Lorenz_(Nürnberg)",
+     "says": "rund 20 Meter hoch; drei kniende Figuren; der Mann im mittleren Lebensalter wird als Selbstbildnis des Künstlers gedeutet"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Hospital partly over the river; imperial regalia kept there 1424 to 1796",
+   "where": "spital",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Heilig-Geist-Spital_(Nürnberg)",
+     "says": "zum Teil über dem Bett der Pegnitz errichtet; Reichskleinodien von 1424 bis 1796"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "The church stands where the synagogue was destroyed in 1349; Charles IV had allowed the Jewish quarter to be torn down; 562 people murdered",
+   "where": "frauen2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Frauenkirche_(Nürnberg)",
+     "says": "an dem Ort der beim Pestpogrom im Jahre 1349 zerstörten Synagoge erbaut. Auftraggeber war Kaiser Karl IV."
+    },
+    {
+     "url": "https://hdbg.eu/juedisches_leben/pdf/1645",
+     "says": "read through search: 562 murdered in December 1349; Karl IV had allowed it"
+    }
+   ],
+   "numbers": [
+    "1349"
+   ]
+  },
+  {
+   "claim": "Ring in the fence of the Beautiful Fountain is said to bring luck (told as a saying)",
+   "where": "brunnen",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Schöner_Brunnen_(Nürnberg)",
+     "says": "Einer der Ringe gilt als Glücksbringer"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "The base of the tomb of St. Sebaldus rests on snails and dolphins",
+   "where": "sebald",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Sebaldusgrab",
+     "says": "Die Sockelplatte lagert auf vollplastisch gegossenen Schnecken und Delphinen"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Dürer bought the house in 1509",
+   "where": "duerer",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Albrecht-Dürer-Haus",
+     "says": "Nach dem noch vorhandenen Kaufvertrag verkaufte Familie Walther das Haus 1509 für 275 Gulden an Albrecht Dürer"
+    }
+   ],
+   "numbers": [
+    "1509"
+   ]
+  },
+  {
+   "claim": "Deep well of the castle, 53 m, cut into the rock",
+   "where": "burg1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Kaiserburg_Nürnberg",
+     "says": "Der Schacht wurde in den Felsen gehauen ... eine Tiefe von 53 Metern"
+    }
+   ],
+   "numbers": []
+  },
+  {
+   "claim": "Dürer’s House 7.50 euros",
+   "where": "summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://museen.nuernberg.de/fileadmin/mdsn/pdf/Duerer-Haus/Presseinfos/2025/2025_02_18-pi-neue-dauerpraesentation-duererhaus.pdf",
+     "says": "read through search: 7.50 euros, reduced 2.50 (February 2025)"
+    }
+   ],
+   "numbers": [
+    "7.50"
+   ]
+  },
+  {
+   "claim": "Castle about 10 euros",
+   "where": "summary",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "https://tourispo.de/schloss-burg/kaiserburg-in-nuernberg_preise-und-oeffnungszeiten.html",
+     "says": "read through search: combined ticket 10, reduced 9; another guide says 9"
+    }
+   ],
+   "numbers": [
+    "10"
+   ]
+  }
+ ]
+}

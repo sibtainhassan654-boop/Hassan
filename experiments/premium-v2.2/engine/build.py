@@ -18,7 +18,7 @@ for i, s in enumerate(S):
     if s['kind'] == 'map': continue
     if s['kind'] == 'strip': PIC += [dict(p, id=f"{s['id']}_{n}", kind='photo', frames=s['frames'] + handle(i) - 1, whole=True) for n, p in enumerate(s['panels'])]
     else: PIC.append(dict(s, frames=s['frames'] + handle(i) - 1))
-json.dump(dict(shots=[{**{k: v for k, v in s.items() if k in ('id', 'kind', 'size', 'board', 'quad', 'boardWidth', 'boardRatio', 'boardY', 'rack', 'boardLight', 'src', 't', 'x', 'y', 'zoom', 'from', 'to', 'parallax', 'axis', 'speed', 'stab', 'exposure', 'match', 'lift', 'sat', 'sharp', 'ease', 'soft', 'rotate')}, 'dur': (s['frames'] + 1) / FPS} for i, s in enumerate(PIC)]), open(work + '/shots.json', 'w'), indent=1)
+json.dump(dict(shots=[{**{k: v for k, v in s.items() if k in ('id', 'kind', 'size', 'board', 'quad', 'boardWidth', 'boardRatio', 'boardY', 'rack', 'boardLight', 'src', 't', 'x', 'y', 'zoom', 'from', 'to', 'parallax', 'axis', 'speed', 'stab', 'turn', 'exposure', 'match', 'lift', 'sat', 'sharp', 'ease', 'soft', 'rotate')}, 'dur': (s['frames'] + 1) / FPS} for i, s in enumerate(PIC)]), open(work + '/shots.json', 'w'), indent=1)
 M = {m['id']: m for m in maps['shots']}; mm = []
 for i, s in enumerate(S):
     if s['kind'] != 'map': continue

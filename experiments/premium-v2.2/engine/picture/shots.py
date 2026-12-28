@@ -61,21 +61,22 @@ def stabilise(fr, smooth):
     return sm - path
 
 def do_clip(s, f, out):
-    fr = read_clip(f, s['t'], s['dur'], s.get('speed', 1)); n = len(fr)
+    fr = read_clip(f, s['t'], s['dur'], s.get('speed', 1)); n = len(fr); SW, SH = 1920, 1080
+    if s.get('turn'): fr = np.ascontiguousarray(np.rot90(fr, s['turn'], axes=(1, 2))); SW, SH = 1080, 1920; assert not s.get('stab', .8), 'a turned clip is drawn without the stabiliser'  # phone filmed on its side; -1 = clockwise
     cor = stabilise(fr, s.get('stab', 1.0)) if s.get('stab', .8) else np.zeros((n, 4))
     x0, x1 = s.get('x', [.5, .5]) if isinstance(s.get('x', .5), list) else (s['x'],) * 2 if 'x' in s else (.5, .5)
     y0, y1 = s.get('y', [.5, .5]) if isinstance(s.get('y', .5), list) else (s.get('y', .5),) * 2
     z0, z1 = s.get('zoom', [1.06, 1.10])
-    ref = np.stack([cv2.resize(fr[i], (480, 270)) for i in (0, n // 2, n - 1)]).astype(np.float32) / 255
+    ref = np.stack([cv2.resize(fr[i], (SW // 4, SH // 4)) for i in (0, n // 2, n - 1)]).astype(np.float32) / 255
     p = match_params(ref, s.get('exposure', .47), s.get('match', .8), s.get('sat', 1)); p['lift'] = s.get('lift', 0); wr = writer(out, table(p, out + '.cube'))
     for i in range(n):
-        t = ease(i / max(1, n - 1), s.get('ease', 'linear')); z = mix(z0, z1, t) * H / 1080
-        cx, cy = mix(x0, x1, t) * 1920, mix(y0, y1, t) * 1080
+        t = ease(i / max(1, n - 1), s.get('ease', 'linear')); z = mix(z0, z1, t) * H / SH
+        cx, cy = mix(x0, x1, t) * SW, mix(y0, y1, t) * SH
         dx, dy, da, ds = cor[i]; q = np.exp(ds); ca, sa = np.cos(da) * q, np.sin(da) * q
         # stabilise around the picture centre, then frame
         A = np.array([[ca, -sa, 960 + dx - ca * 960 + sa * 540], [sa, ca, 540 + dy - sa * 960 - ca * 540], [0, 0, 1]])
         hw, hh = W / 2 / z, H / 2 / z
-        cx, cy = np.clip(cx, hw, 1920 - hw), np.clip(cy, hh, 1080 - hh)
+        cx, cy = np.clip(cx, hw, SW - hw), np.clip(cy, hh, SH - hh)
         F = np.array([[z, 0, W / 2 - z * cx], [0, z, H / 2 - z * cy], [0, 0, 1]])
         m = (F @ A)[:2]
         im = cv2.warpAffine(fr[i], m, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT_101)

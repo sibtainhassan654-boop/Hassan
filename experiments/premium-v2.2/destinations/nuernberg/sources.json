@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-27",
+ "place": "street view of the sight itself",
+ "walk": {
+  "title": "Frauenkirche Nuremberg mechanical clock",
+  "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Nuremberg_mechanical_clock.ogv",
+  "by": "MatthiasKabel",
+  "lic": "CC0",
+  "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "w": 1920,
+  "h": 1088,
+  "place": "title and picture; sights recognised"
+ },
+ "photos": {
+  "ph_board": {
+   "title": "Nightjet NJ40490 DSCF1832 (51204988529)",
+   "page": "https://commons.wikimedia.org/wiki/File:Nightjet_NJ40490_DSCF1832_(51204988529).jpg",
+   "by": "Dining Car from Wien, Austria",
+   "lic": "CC BY-SA 2.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "w": 6240,
+   "h": 4160,
+   "place": "file description and picture"
+  },
+  "ph_castle": {
+   "title": "Nürnberg, Burg, Brunnenhaus und Sinwellturm-20160304-001",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg,_Burg,_Brunnenhaus_und_Sinwellturm-20160304-001.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3793,
+   "h": 5682,
+   "place": "file description and picture"
+  },
+  "ph_church": {
+   "title": "20230107 Frauenkirche Nürnberg 04",
+   "page": "https://commons.wikimedia.org/wiki/File:20230107_Frauenkirche_N%C3%BCrnberg_04.jpg",
+   "by": "Flocci Nivis",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 3923,
+   "h": 5877,
+   "place": "file description and picture"
+  },
+  "ph_duerer": {
+   "title": "Albrecht-Dürer-Straße 39 Nürnberg 20220809 0158",
+   "page": "https://commons.wikimedia.org/wiki/File:Albrecht-D%C3%BCrer-Stra%C3%9Fe_39_N%C3%BCrnberg_20220809_0158.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3843,
+   "h": 5776,
+   "place": "file description and picture"
+  },
+  "ph_duerer2": {
+   "title": "Albrecht-Dürer-Haus - Tiergärtnerplatz - Nuremberg, Germany - DSC02033",
+   "page": "https://commons.wikimedia.org/wiki/File:Albrecht-D%C3%BCrer-Haus_-_Tierg%C3%A4rtnerplatz_-_Nuremberg,_Germany_-_DSC02033.jpg",
+   "by": "Daderot",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 3541,
+   "h": 4786,
+   "place": "file description and picture"
+  },
+  "ph_fount": {
+   "title": "2012 07 13 Нюрнберг колодец",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_07_13_%D0%9D%D1%8E%D1%80%D0%BD%D0%B1%D0%B5%D1%80%D0%B3_%D0%BA%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%86.jpg",
+   "by": "Slav Yakounin",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3744,
+   "h": 5616,
+   "place": "file description and picture"
+  },
+  "ph_fount2": {
+   "title": "D-5-64-000-730 Hauptmarkt, Schöner Brunnen Nürnberg 20250119 0005",
+   "page": "https://commons.wikimedia.org/wiki/File:D-5-64-000-730_Hauptmarkt,_Sch%C3%B6ner_Brunnen_N%C3%BCrnberg_20250119_0005.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 8256,
+   "h": 5504,
+   "place": "file description and picture"
+  },
+  "ph_fount3": {
+   "title": "D-5-64-000-730 Hauptmarkt, Schöner Brunnen Nürnberg 20250119 0001",
+   "page": "https://commons.wikimedia.org/wiki/File:D-5-64-000-730_Hauptmarkt,_Sch%C3%B6ner_Brunnen_N%C3%BCrnberg_20250119_0001.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5504,
+   "h": 8257,
+   "place": "file description and picture"
+  },
+  "ph_front": {
+   "title": "Hauptbahnhof Nürnberg 2025-02-09 03",
+   "page": "https://commons.wikimedia.org/wiki/File:Hauptbahnhof_N%C3%BCrnberg_2025-02-09_03.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 7409,
+   "h": 4944,
+   "place": "file description and picture"
+  },
+  "ph_gate": {
+   "title": "20230107 Frauentor Nürnberg",
+   "page": "https://commons.wikimedia.org/wiki/File:20230107_Frauentor_N%C3%BCrnberg.jpg",
+   "by": "Flocci Nivis",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 6016,
+   "h": 4016,
+   "place": "file description and picture"
+  },
+  "ph_hos": {
+   "title": "Heilig-Geist-Spital Nürnberg 2025-02-09 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_2025-02-09_01.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 8368,
+   "h": 5584,
+   "place": "file description and picture"
+  },
+  "ph_hos2": {
+   "title": "Heilig-Geist-Spital an der Pegnitz 2",
+   "page": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_an_der_Pegnitz_2.jpg",
+   "by": "TeKappa",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6048,
+   "h": 4024,
+   "place": "file description and picture"
+  },
+  "ph_kraft": {
+   "title": "Selbstbildnis Adam Krafts am Sakramentshäuschen, St Lorenz Nürnberg",
+   "page": "https://commons.wikimedia.org/wiki/File:Selbstbildnis_Adam_Krafts_am_Sakramentsh%C3%A4uschen,_St_Lorenz_N%C3%BCrnberg.jpg",
+   "by": "Lober Lukas",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5184,
+   "h": 3888,
+   "place": "file description and picture"
+  },
+  "ph_kraft2": {
+   "title": "Selbstbildnis Adam Krafts am Sakramentshäuschen, St Lorenz Nürnberg (Detail)",
+   "page": "https://commons.wikimedia.org/wiki/File:Selbstbildnis_Adam_Krafts_am_Sakramentsh%C3%A4uschen,_St_Lorenz_N%C3%BCrnberg_(Detail).jpg",
+   "by": "Lober Lukas",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5184,
+   "h": 3888,
+   "place": "file description and picture"
+  },
+  "ph_lorenz": {
+   "title": "St Lorenz - Nürnberg 0051",
+   "page": "https://commons.wikimedia.org/wiki/File:St_Lorenz_-_N%C3%BCrnberg_0051.jpg",
+   "by": "DALIBRI",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4000,
+   "h": 6000,
+   "place": "file description and picture"
+  },
+  "ph_market": {
+   "title": "D-5-64-000-728 Hauptmarkt 14, Unsere Liebe Frau Nürnberg 20250119 0003",
+   "page": "https://commons.wikimedia.org/wiki/File:D-5-64-000-728_Hauptmarkt_14,_Unsere_Liebe_Frau_N%C3%BCrnberg_20250119_0003.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7284,
+   "h": 4856,
+   "place": "file description and picture"
+  },
+  "ph_nave": {
+   "title": "D-5-64-000-1217 St. Lorenz Nürnberg 20250119 0015",
+   "page": "https://commons.wikimedia.org/wiki/File:D-5-64-000-1217_St._Lorenz_N%C3%BCrnberg_20250119_0015.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5383,
+   "h": 8074,
+   "place": "file description and picture"
+  },
+  "ph_ring": {
+   "title": "Nürnberg, Wunschring am Schönen Brunnen (1988 Sp)",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg,_Wunschring_am_Sch%C3%B6nen_Brunnen_(1988_Sp).JPG",
+   "by": "Lothar Spurzem",
+   "lic": "CC BY-SA 2.0 de",
+   "lurl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "w": 4182,
+   "h": 2788,
+   "place": "file description and picture"
+  },
+  "ph_river": {
+   "title": "Heilig-Geist-Spital Nürnberg 20180723 003",
+   "page": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Spital_N%C3%BCrnberg_20180723_003.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6016,
+   "h": 4016,
+   "place": "file description and picture"
+  },
+  "ph_roofs": {
+   "title": "Nürnberg, Sankt Sebald, Ansicht vom Sinwellturm-20160304-001",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg,_Sankt_Sebald,_Ansicht_vom_Sinwellturm-20160304-001.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6016,
+   "h": 4016,
+   "place": "file description and picture"
+  },
+  "ph_snail": {
+   "title": "Nürnberg St. Sebald -Sebaldusgrab 3 Sockel Schnecke",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_St._Sebald_-Sebaldusgrab_3_Sockel_Schnecke.jpg",
+   "by": "Wolfgang Sauber",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3648,
+   "h": 1904,
+   "place": "file description and picture"
+  },
+  "ph_square": {
+   "title": "Hauptbahnhof Nürnberg 2025-02-09 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Hauptbahnhof_N%C3%BCrnberg_2025-02-09_01.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 8368,
+   "h": 5584,
+   "place": "file description and picture"
+  },
+  "ph_tomb": {
+   "title": "Nürnberg St. Sebald Sebaldusgrab 01",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_St._Sebald_Sebaldusgrab_01.jpg",
+   "by": "Uoaei1",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4000,
+   "h": 6000,
+   "place": "file description and picture"
+  },
+  "ph_tower": {
+   "title": "D-5-64-000-1217 St. Lorenz, Sakramentshaus Nürnberg 20250119 0053",
+   "page": "https://commons.wikimedia.org/wiki/File:D-5-64-000-1217_St._Lorenz,_Sakramentshaus_N%C3%BCrnberg_20250119_0053.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5383,
+   "h": 8074,
+   "place": "file description and picture"
+  },
+  "ph_tower2": {
+   "title": "D-5-64-000-1217 St. Lorenz, Sakramentshaus Nürnberg 20250209 0004",
+   "page": "https://commons.wikimedia.org/wiki/File:D-5-64-000-1217_St._Lorenz,_Sakramentshaus_N%C3%BCrnberg_20250209_0004.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5383,
+   "h": 8074,
+   "place": "file description and picture"
+  },
+  "ph_view": {
+   "title": "Nürnberg, Blick von der Burg auf St. Sebald, 002",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg,_Blick_von_der_Burg_auf_St._Sebald,_002.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 4928,
+   "h": 3264,
+   "place": "file description and picture"
+  },
+  "ph_well": {
+   "title": "Nürnberg, Burg, Tiefer Brunnen Haus-20160304-003",
+   "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg,_Burg,_Tiefer_Brunnen_Haus-20160304-003.jpg",
+   "by": "Tilman2007",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4016,
+   "h": 6016,
+   "place": "file description and picture"
+  }
+ },
+ "clips": {
+  "clock": {
+   "title": "Frauenkirche Nuremberg mechanical clock",
+   "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Nuremberg_mechanical_clock.ogv",
+   "by": "MatthiasKabel",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 1920,
+   "h": 1088,
+   "place": "file description and picture"
+  },
+  "ice": {
+   "title": "ICE arrival at Nürnberg Hauptbahnhof 105125",
+   "page": "https://commons.wikimedia.org/wiki/File:ICE_arrival_at_N%C3%BCrnberg_Hauptbahnhof_105125.webm",
+   "by": "Quahadi",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 3840,
+   "h": 2160,
+   "place": "file description and picture"
+  }
+ },
+ "other": "## Sound\n\n**No sound of any video source is in this film.** The pieces were fetched without a sound track (`-an`), the mix refuses video files, and `qc.py` checks every clip.\n\n- Narrator: Ryan, Qwen3-TTS 1.7B CustomVoice (Apache-2.0, commercial use allowed). An AI voice, no real person.\n- Music: made for this film with ACE-Step 1.5 XL turbo (MIT), take \"a\", seed 47, 92 bpm. Nobody else has this recording.\n- Effects: [SFX Kit](https://github.com/wyzowl/sfx-kit) by Wyzowl, CC0.\n- Ambience and sounds of the place: single recordings from Freesound, taken from the FSD50K collection on 2026-12-27. All CC0: commercial use allowed, no credit needed. Changes: cut, filtered, placed.\n\n| Recording | By | Licence | Address | Used for |\n|---|---|---|---|---|\n| Depressurization of the brakes of a train.mp3 | Oscar de Ávila | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/140036/ | place, ambience |\n| Soft Wind Blowing.mp3 | Aeonemi | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/180328/ | place, ambience |\n| bike_cvrk2.aif | ChemiCatz | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/267906/ | place, ambience |\n| Zagreb Desiel Train Accelerating High pitch.WAV | freesoundjon01 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/323055/ | place, ambience |\n| Door opening and closing with creaking - Tascam DR1 Stereo.wav | evsecrets | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/337153/ | place, ambience |\n| Forest Birds & Plane | VKProduktion | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/344968/ | place, ambience |\n| RIVER | SamuelGremaud | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/411844/ | place, ambience |\n| Churchbell 2 | derjuli | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/426216/ | place, ambience |\n| bird_5.wav | 0b111 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/431751/ | place, ambience |\n\n## Fonts\n\nPlayfair Display and Inter, SIL Open Font License 1.1, commercial use allowed.\n\n## Map\n\n© OpenStreetMap contributors (ODbL), OpenMapTiles, tiles from OpenFreeMap. Route: openrouteservice, unchanged from V1.\n\n## Facts\n\nSee `facts.json`: every claim with source and status.\n\nThe nameboard is one unchanged photo of Nürnberg Hbf.\n\nNo free video of a walk through the old town was found: the film is made of the real clock, a real train arrival, photos with moves and maps.\n\n## Commercial use\n\nCC0, CC BY and CC BY-SA all allow commercial use. CC BY and CC BY-SA need the names from `CREDITS.txt` in the post. A creative licence covers the photographer's right only: people in the pictures are small or seen from behind, and that was checked by eye, not by law.\n",
+ "credits_head": "Footage and photos (cropped, animated, colour graded), all via Wikimedia Commons:",
+ "credits_tail": "Map © OpenStreetMap contributors, OpenMapTiles. Ambience: Freesound (CC0). Effects: SFX Kit by Wyzowl (CC0). Music and narrator are AI-made."
+}

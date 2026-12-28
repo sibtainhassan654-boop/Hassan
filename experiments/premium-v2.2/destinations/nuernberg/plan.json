@@ -1,0 +1,854 @@
+{
+ "sfx": [],
+ "beds": [],
+ "start": 0.3,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 4.4,
+ "gaps": {
+  "hook2": 2.0,
+  "tag": 0.35,
+  "lorenz1": 2.9,
+  "lorenz2": 0.4,
+  "spital": 4.1,
+  "frauen1": 2.0,
+  "frauen2": 3.0,
+  "brunnen": 1.1,
+  "sebald": 2.6,
+  "duerer": 2.5,
+  "burg1": 2.1,
+  "burg2": 2.7,
+  "sum": 3.0,
+  "cta": 0.5
+ },
+ "tempo": {},
+ "titles": [
+  {
+   "at": "lorenz1:lawrence",
+   "until": "lorenz1:tower-0.5",
+   "name": "St. Lorenz",
+   "note": "11 min from the platform"
+  },
+  {
+   "at": "spital:hospital",
+   "until": "spital:almost-0.4",
+   "name": "Heilig-Geist-Spital",
+   "note": "5 min further on"
+  },
+  {
+   "at": "frauen1:market",
+   "until": "frauen1.end+0.2",
+   "name": "Frauenkirche",
+   "note": "5 min, main market"
+  },
+  {
+   "at": "brunnen:beautiful",
+   "until": "brunnen:ring-0.7",
+   "name": "Schöner Brunnen",
+   "note": "1 min across the square"
+  },
+  {
+   "at": "sebald:sebaldus",
+   "until": "sebald.end+0.1",
+   "name": "St. Sebald",
+   "note": "3 min"
+  },
+  {
+   "at": "duerer:albrecht",
+   "until": "duerer:same-0.3",
+   "name": "Albrecht-Dürer-Haus",
+   "note": "4 min uphill"
+  },
+  {
+   "at": "burg1:castle",
+   "until": "burg1.end",
+   "name": "Kaiserburg",
+   "note": "5 min, the last climb"
+  }
+ ],
+ "marks": {
+  "place_end": "hook2-2.1",
+  "tag": "tag:one-0.1",
+  "tag_end": "tag.end+0.3",
+  "walk1": "lorenz1-1.6",
+  "sum": "sum-0.1",
+  "sum_end": "cta.end+0.5",
+  "end": "cta.end+1.0",
+  "credits": "cta.end+1.9",
+  "walk_end": "burg2.end+0.3"
+ },
+ "shots": [
+  {
+   "id": "s01_noon",
+   "at": 0,
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 96,
+   "x": 0.5,
+   "y": 0.55,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "The clock at noon, really running: movement from the first second."
+  },
+  {
+   "id": "s02_princes",
+   "at": "hook1:seven-0.2",
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 124,
+   "x": 0.5,
+   "y": 0.76,
+   "zoom": [
+    1.75,
+    1.9
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "Close: the princes come out of the little door."
+  },
+  {
+   "id": "s03_face",
+   "at": "hook1:clock-0.3",
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 60,
+   "x": 0.505,
+   "y": 0.2,
+   "zoom": [
+    1.6,
+    1.7
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "Up to the blue dial."
+  },
+  {
+   "id": "s04_ice",
+   "at": "hook2-2.0",
+   "kind": "clip",
+   "clip": "ice",
+   "sec": 1007.6,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "An ICE rolls into Nuremberg main station.",
+   "turn": -1,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s05_board",
+   "at": "hook2:twenty-0.35",
+   "kind": "photo",
+   "src": "ph_board.jpg",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.45,
+    0.44,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The complete nameboard on the platform.",
+   "parallax": 0.012
+  },
+  {
+   "id": "s06_front",
+   "at": "tag-0.2",
+   "kind": "photo",
+   "src": "ph_front.jpg",
+   "from": [
+    0.47,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.46,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "Out of the great arch and turn round once.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s07_leave",
+   "at": "tag:foot-0.2",
+   "kind": "photo",
+   "src": "ph_square.jpg",
+   "from": [
+    0.585,
+    0.5,
+    0.56
+   ],
+   "to": [
+    0.58,
+    0.5,
+    0.98
+   ],
+   "exposure": 0.5,
+   "why": "Leaving: the dome gets smaller behind you.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.25",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "s08_lorenz",
+   "at": "lorenz1-0.2",
+   "kind": "photo",
+   "src": "ph_lorenz.jpg",
+   "from": [
+    0.62,
+    0.6,
+    0.66
+   ],
+   "to": [
+    0.58,
+    0.42,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "The church above the shopping street.",
+   "parallax": 0.012,
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s09_nave",
+   "at": "lorenz1:inside-0.2",
+   "kind": "photo",
+   "src": "ph_nave.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.76
+   ],
+   "exposure": 0.44,
+   "why": "Into the cool, high room.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s10_tower",
+   "at": "lorenz1:tower-0.4",
+   "kind": "photo",
+   "src": "ph_tower.jpg",
+   "from": [
+    0.5,
+    0.78,
+    0.5
+   ],
+   "to": [
+    0.5,
+    0.26,
+    0.5
+   ],
+   "exposure": 0.46,
+   "why": "Up the stone tower, all the way.",
+   "ease": "inout",
+   "lift": 0.4
+  },
+  {
+   "id": "s11_foot",
+   "at": "lorenz1:now-0.2",
+   "kind": "photo",
+   "src": "ph_tower2.jpg",
+   "from": [
+    0.5,
+    0.36,
+    0.66
+   ],
+   "to": [
+    0.6,
+    0.74,
+    0.42
+   ],
+   "exposure": 0.46,
+   "why": "And down again, to its foot.",
+   "ease": "inout"
+  },
+  {
+   "id": "s12_kraft",
+   "at": "lorenz2-0.3",
+   "kind": "photo",
+   "src": "ph_kraft.jpg",
+   "from": [
+    0.47,
+    0.5,
+    1
+   ],
+   "to": [
+    0.47,
+    0.75,
+    0.5
+   ],
+   "exposure": 0.5,
+   "why": "Somebody kneels under it.",
+   "ease": "inout"
+  },
+  {
+   "id": "s13_face",
+   "at": "lorenz2:he-0.25",
+   "kind": "photo",
+   "src": "ph_kraft2.jpg",
+   "from": [
+    0.45,
+    0.27,
+    0.5
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1
+   ],
+   "exposure": 0.48,
+   "why": "His face, then the whole man under the weight.",
+   "ease": "inout"
+  },
+  {
+   "id": "s14_river",
+   "at": "lorenz2.end+0.45",
+   "kind": "photo",
+   "src": "ph_river.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Willows and water. Nobody speaks.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg2",
+   "at": "spital-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Five minutes to the river."
+  },
+  {
+   "id": "s15_hos",
+   "at": "spital-0.15",
+   "kind": "photo",
+   "src": "ph_hos.jpg",
+   "from": [
+    0.24,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the hospital, down to the arch over the water.",
+   "ease": "linear",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s16_hos2",
+   "at": "spital:almost-0.3",
+   "kind": "photo",
+   "src": "ph_hos2.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.46,
+    0.86
+   ],
+   "exposure": 0.48,
+   "why": "The same house, mirrored in the river.",
+   "parallax": 0.012,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg3",
+   "at": "frauen1-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Five more minutes to the main market."
+  },
+  {
+   "id": "s17_market",
+   "at": "frauen1-0.15",
+   "kind": "photo",
+   "src": "ph_market.jpg",
+   "from": [
+    0.41,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.46,
+    0.78
+   ],
+   "exposure": 0.46,
+   "why": "Across the empty market to the church.",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s18_clock",
+   "at": "frauen1:church-0.3",
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 146,
+   "x": 0.5,
+   "y": 0.58,
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "There it is, and it is moving."
+  },
+  {
+   "id": "s19_walk",
+   "at": "frauen1.end+0.35",
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 156,
+   "x": 0.5,
+   "y": 0.76,
+   "zoom": [
+    1.8,
+    1.8
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "The princes walk. Nobody speaks."
+  },
+  {
+   "id": "s20_church",
+   "at": "frauen2-0.25",
+   "kind": "photo",
+   "src": "ph_church.jpg",
+   "from": [
+    0.45,
+    0.34,
+    0.66
+   ],
+   "to": [
+    0.48,
+    0.64,
+    0.66
+   ],
+   "exposure": 0.42,
+   "why": "Slowly down the front to the ground it stands on.",
+   "sat": 0.7,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s21_emperor",
+   "at": "frauen2:emperor-0.5",
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 6,
+   "x": 0.5,
+   "y": 0.76,
+   "zoom": [
+    2.1,
+    2.1
+   ],
+   "exposure": 0.42,
+   "stab": 0,
+   "why": "The emperor alone. He does not move.",
+   "sat": 0.7,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s22_ground",
+   "at": "frauen2:more-0.25",
+   "kind": "photo",
+   "src": "ph_market.jpg",
+   "from": [
+    0.3,
+    0.62,
+    0.7
+   ],
+   "to": [
+    0.36,
+    0.62,
+    0.7
+   ],
+   "exposure": 0.36,
+   "why": "The market, empty. No effect, no sound.",
+   "sat": 0.45,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s23_fount",
+   "at": "brunnen-0.6",
+   "kind": "photo",
+   "src": "ph_fount.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.36,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Gold against the clouds.",
+   "parallax": 0.012,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s24_fence",
+   "at": "brunnen:somewhere-0.2",
+   "kind": "photo",
+   "src": "ph_fount2.jpg",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.76,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the figures and the iron fence.",
+   "ease": "linear"
+  },
+  {
+   "id": "s25_ring",
+   "at": "brunnen:ring-0.6",
+   "kind": "photo",
+   "src": "ph_ring.jpg",
+   "from": [
+    0.58,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.42,
+    0.58
+   ],
+   "exposure": 0.5,
+   "why": "There it hides.",
+   "ease": "inout"
+  },
+  {
+   "id": "s26_towers",
+   "at": "brunnen.end+0.35",
+   "kind": "photo",
+   "src": "ph_fount3.jpg",
+   "from": [
+    0.5,
+    0.52,
+    0.9
+   ],
+   "to": [
+    0.42,
+    0.42,
+    0.72
+   ],
+   "exposure": 0.5,
+   "why": "Behind it the green towers of the next church. Nobody speaks.",
+   "parallax": 0.012,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s27_tomb",
+   "at": "sebald-0.15",
+   "kind": "photo",
+   "src": "ph_tomb.jpg",
+   "from": [
+    0.48,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.44,
+    0.74,
+    0.5
+   ],
+   "exposure": 0.46,
+   "why": "The dark bronze tomb, and down.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s28_snail",
+   "at": "sebald:rests-0.1",
+   "kind": "photo",
+   "src": "ph_snail.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.78,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "A real bronze snail, carrying a saint.",
+   "ease": "linear"
+  },
+  {
+   "id": "m_leg6",
+   "at": "duerer-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Four minutes, now uphill."
+  },
+  {
+   "id": "s29_duerer",
+   "at": "duerer-0.15",
+   "kind": "photo",
+   "src": "ph_duerer.jpg",
+   "from": [
+    0.5,
+    0.56,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "Red beams and a steep roof.",
+   "parallax": 0.012,
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s30_duerer2",
+   "at": "duerer:in-0.2",
+   "kind": "photo",
+   "src": "ph_duerer2.jpg",
+   "from": [
+    0.5,
+    0.7,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "From the door up.",
+   "ease": "inout"
+  },
+  {
+   "id": "s31_same",
+   "at": "duerer:same-0.2",
+   "kind": "clip",
+   "clip": "clock",
+   "sec": 30,
+   "x": 0.505,
+   "y": 0.2,
+   "zoom": [
+    1.5,
+    1.6
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "Back to the dial for a moment: the same year."
+  },
+  {
+   "id": "m_leg7",
+   "at": "burg1-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "The last five minutes."
+  },
+  {
+   "id": "s32_gate",
+   "at": "burg1-0.15",
+   "kind": "photo",
+   "src": "ph_gate.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.49,
+    0.66,
+    0.6
+   ],
+   "exposure": 0.48,
+   "why": "Through the castle gate.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s33_well",
+   "at": "burg1:its-0.2",
+   "kind": "photo",
+   "src": "ph_well.jpg",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "The little house over the deep well.",
+   "ease": "inout"
+  },
+  {
+   "id": "s34_castle",
+   "at": "burg1.end+0.3",
+   "kind": "photo",
+   "src": "ph_castle.jpg",
+   "from": [
+    0.55,
+    0.44,
+    0.74
+   ],
+   "to": [
+    0.62,
+    0.3,
+    0.54
+   ],
+   "exposure": 0.5,
+   "why": "Up the round tower. Nobody speaks.",
+   "ease": "inout",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s35_roofs",
+   "at": "burg2-0.2",
+   "kind": "photo",
+   "src": "ph_roofs.jpg",
+   "from": [
+    0.24,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Roof after roof.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s36_view",
+   "at": "burg2.end+0.35",
+   "kind": "photo",
+   "src": "ph_view.jpg",
+   "from": [
+    0.8,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The towers of St. Sebaldus, the whole walk below. Nobody speaks.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.5",
+   "kind": "map",
+   "enter": "push",
+   "len": 10,
+   "why": "The whole walk and the numbers on one screen."
+  },
+  {
+   "id": "s37_end",
+   "at": "cta.end+0.55",
+   "kind": "photo",
+   "src": "ph_market.jpg",
+   "from": [
+    0.38,
+    0.5,
+    0.96
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "exposure": 0.46,
+   "why": "The market, waiting for noon.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 14
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "Every day at noon, this church wakes up. Seven princes come out and walk around their emperor. The clock is from 1509.",
+   "spoken": "Every day at noon, this church wakes up. Seven princes come out and walk around their emperor. The clock is from fifteen oh nine.",
+   "gold": [
+    "at noon",
+    "Seven princes",
+    "1509"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intrigued and warm, with quiet wonder, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hook2",
+   "text": "You can be there twenty minutes after your train.",
+   "gold": [
+    "twenty minutes"
+   ],
+   "style": "Speak warm and inviting, with quiet excitement, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "tag",
+   "text": "This is Nuremberg. One town. One day. On foot from the station.",
+   "gold": [
+    "Nuremberg",
+    "from the station"
+   ],
+   "style": "Speak warmly and confidently, like a signature line, short unhurried phrases, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "lorenz1",
+   "text": "First stop, St. Lawrence. Inside stands a tower of stone, twenty metres high. Now look who is carrying it.",
+   "gold": [
+    "St. Lawrence",
+    "who is carrying it"
+   ],
+   "style": "Speak like a local telling a friend a secret, warm and curious, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "lorenz2",
+   "text": "That is most likely Adam Kraft, the man who carved it. He put himself on his knees, under his own work.",
+   "gold": [
+    "Adam Kraft",
+    "on his knees"
+   ],
+   "style": "Speak fascinated and gentle, slowing down on the last words, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "spital",
+   "text": "Then the river, and a hospital built right over the water. For almost four hundred years, the crown of the emperors was kept here.",
+   "gold": [
+    "over the water",
+    "the crown"
+   ],
+   "style": "Speak calm and amazed, like discovering something in passing, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "frauen1",
+   "text": "On the main market, there it is: the church with the clock.",
+   "gold": [
+    "the clock"
+   ],
+   "style": "Speak happy and warm, like recognising an old friend, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "frauen2",
+   "text": "But look at the ground too. Until 1349, the synagogue stood here. The emperor on that clock allowed the Jewish quarter to be torn down. More than five hundred people were murdered.",
+   "spoken": "But look at the ground too. Until thirteen forty-nine, the synagogue stood here. The emperor on that clock allowed the Jewish quarter to be torn down. More than five hundred people were murdered.",
+   "gold": [
+    "1349",
+    "the synagogue"
+   ],
+   "style": "Speak quiet and serious, very calm, with respect, never dramatic, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "brunnen",
+   "text": "Across the square is the Beautiful Fountain. Somewhere in its iron fence hides a ring. Turn it, people say, and it brings you luck.",
+   "gold": [
+    "a ring",
+    "luck"
+   ],
+   "style": "Speak light and playful again, but gently, like passing on a superstition, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "sebald",
+   "text": "In St. Sebaldus, look down for once. The saint's tomb rests on snails.",
+   "gold": [
+    "St. Sebaldus",
+    "snails"
+   ],
+   "style": "Speak amused and curious, a short pause before the last word, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "duerer",
+   "text": "Up the hill is the house Albrecht Dürer bought. In 1509. The same year as the clock.",
+   "spoken": "Up the hill is the house Albrecht Dürer bought. In fifteen oh nine. The same year as the clock.",
+   "gold": [
+    "Albrecht Dürer",
+    "1509"
+   ],
+   "style": "Speak warm and fascinated, like connecting two things for the first time, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "burg1",
+   "text": "And at the top, the castle. Its well goes fifty-three metres down, straight through the rock.",
+   "gold": [
+    "the castle",
+    "fifty-three metres"
+   ],
+   "style": "Speak impressed and a little out of breath, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "burg2",
+   "text": "From up here, you see every roof you just walked under.",
+   "gold": [
+    "every roof"
+   ],
+   "style": "Speak quiet and happy, like enjoying a view with a friend, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "sum",
+   "text": "Seven stops. 2.8 kilometres. Four and a half hours, with the castle and Dürer's house.",
+   "spoken": "Seven stops. Two point eight kilometres. Four and a half hours, with the castle and Dürer's house.",
+   "gold": [
+    "Seven stops"
+   ],
+   "style": "Speak relaxed and friendly, like handing a friend a useful note, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "cta",
+   "text": "Save this walk. And be at the market at noon.",
+   "gold": [
+    "Save this walk",
+    "at noon"
+   ],
+   "style": "Speak friendly, with a smile and a wink in the voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}

@@ -5,13 +5,13 @@ P, S, T, out = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])), json.
 used = {}; sec = {s['id']: s['frames'] / 30 for s in T['shots']}
 for s in P['shots']:
     if s['kind'] == 'map': continue
-    if s['kind'] == 'clip': used.setdefault('walk', []).append(s); continue
+    if s['kind'] == 'clip': used.setdefault('clip:' + s['clip'] if 'clip' in s else 'walk', []).append(s); continue
     for x in [s] + ([dict(s, src=s['board'])] if 'board' in s else []): used.setdefault(x['src'].rsplit('.', 1)[0], []).append(s)
 rows, cred, sa = [], [], []
 for k, shots in used.items():
-    m = S['walk'] if k == 'walk' else S['photos'][k]
+    m = S['walk'] if k == 'walk' else S['clips'][k[5:]] if k.startswith('clip:') else S['photos'][k]
     for s in shots:
-        at = f"{s['sec']:.0f} s" if k == 'walk' else ''
+        at = f"{s['sec']:.0f} s" if k == 'walk' or k.startswith('clip:') else ''
         rows.append(f"| `{s['id']}` | [{m['title']}]({m['page']}) | {m['by']} | [{m['lic']}]({m.get('lurl') or m['page']}) | {m['w']}x{m['h']} | {at} | {m.get('place', S['place'])} |")
     line = f"\"{m['title']}\", {m['by']}, {m['lic']}"; cred.append(line); 'SA' in m['lic'] and sa.append(line)
 open(out + '/ASSETS.md', 'w').write(f"""# Media used in this film
