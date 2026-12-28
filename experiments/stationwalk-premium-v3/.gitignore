@@ -4,3 +4,7 @@ frames/
 cache/
 __pycache__/
 *.log
+public/seq/
+public/sound/
+public/well-track.json
+public/gate-blocks.json

@@ -16,7 +16,7 @@ def scene(w=720, h=1280, samples=32, exposure=0.0, bounces=3, blur=0.0):
     s.render.engine = 'CYCLES'; c = s.cycles
     c.device = 'CPU'; c.samples = samples; c.use_adaptive_sampling = True; c.adaptive_threshold = 0.03
     c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.denoising_prefilter = 'FAST'
-    c.max_bounces = bounces; c.diffuse_bounces = bounces - 1; c.glossy_bounces = 2; c.transparent_max_bounces = 12
+    c.max_bounces = bounces; c.diffuse_bounces = bounces - 1; c.glossy_bounces = 2; c.transparent_max_bounces = 40
     c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 4
     s.render.use_persistent_data = True; s.render.fps = 30
     s.render.resolution_x, s.render.resolution_y, s.render.resolution_percentage = w, h, 100
@@ -220,3 +220,58 @@ def args():
     a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('--only'); a.add_argument('--size', default='720x1280'); a.add_argument('--samples', type=int, default=32)
     a.add_argument('--track'); a.add_argument('--glb'); a.add_argument('--blur', type=float, default=.35); x = a.parse_args(sys.argv[1:])
     x.w, x.h = map(int, x.size.split('x')); x.only = [int(q) for q in x.only.split(',')] if x.only else None; return x
+
+# ---------- building up block by block ----------
+def wipe(m, edge=.5, strength=4, rough=1.2):
+    """Shows a material only below a height (metres). Returns the value to animate."""
+    out = next(x for x in m.n if x.type == 'OUTPUT_MATERIAL'); src = out.inputs[0].links[0].from_socket
+    sp = m.node('SeparateXYZ'); m.link(m.pos(), sp.inputs[0]); d = m.math('ADD', sp.outputs[2], m.math('MULTIPLY', m.noise(1.1, 2), rough))
+    v = m.node('Value'); v.outputs[0].default_value = 99; k = m.math('SUBTRACT', d, v.outputs[0])
+    em = m.node('Emission'); em.inputs[0].default_value = GOLD; em.inputs[1].default_value = strength
+    a, b, t = m.node('MixShader'), m.node('MixShader'), m.node('BsdfTransparent')
+    m.link(m.math('GREATER_THAN', k, -edge), a.inputs[0]); m.link(src, a.inputs[1]); m.link(em.outputs[0], a.inputs[2])
+    m.link(m.math('GREATER_THAN', k, 0.0), b.inputs[0]); m.link(a.outputs[0], b.inputs[1]); m.link(t.outputs[0], b.inputs[2]); m.link(b.outputs[0], out.inputs[0])
+    return v.outputs[0]
+
+class Blocks:
+    """Masonry of single stones. Each stone knows when it arrives, so a wall can build itself."""
+    def __init__(s): s.p, s.col = [], []
+    def add(s, corners, col, ch=.035):
+        """corners: 4 of the seen face (counter-clockwise from outside), 4 behind."""
+        f, b = np.array(corners[:4], float), np.array(corners[4:], float); c = f.mean(0); n = (c - b.mean(0)); n /= np.linalg.norm(n) or 1
+        s.p.append(np.concatenate([b, f - n * ch, f + (c - f) * np.minimum(.45, ch / np.maximum(.01, np.abs(f - c).max(0).max()))])); s.col.append(col)
+    def surface(s, at, u0, u1, z0, z1, depth=.8, course=.55, length=1.15, holes=(), arches=(), keep=None, color=None, rnd=None):
+        """at(u, z, d): point on the wall, d metres inwards. holes: (u0, u1, z0, z1). arches: (centre, radius, spring height, z0)."""
+        rnd = rnd or np.random; n = max(1, round((z1 - z0) / course)); h = (z1 - z0) / n
+        for k in range(n):
+            a, b = z0 + k * h, z0 + (k + 1) * h; free = [(u0, u1)]; cut = [(p, q) for p, q, r, t in holes if a < t - .01 and b > r + .01]
+            for c, R, sp, zb in arches:
+                if b <= zb + .01 or a >= sp + R - .08: continue
+                w = R if b <= sp + .01 else math.sqrt(max(0, (R + .3) ** 2 - max(0, a - sp) ** 2)); cut.append((c - w, c + w))
+            for p, q in cut: free = [x for f0, f1 in free for x in ((f0, min(f1, p)), (max(f0, q), f1)) if x[1] - x[0] > .06]
+            for f0, f1 in free:
+                m = max(1, round((f1 - f0) / length)); e = [f0 + (f1 - f0) * (i + (.0 if i in (0, m) else (.22 if k % 2 else -.22) + rnd.uniform(-.1, .1))) / m for i in range(m + 1)]
+                for i in range(m):
+                    x, y = e[i], e[i + 1]; o = rnd.uniform(-.035, .02); q = [at(x, a, o), at(y, a, o), at(y, b, o), at(x, b, o), at(x, a, depth), at(y, a, depth), at(y, b, depth), at(x, b, depth)]
+                    c = np.mean(q[:4], 0)
+                    if keep is None or keep((x + y) / 2, (a + b) / 2, c): s.add(q, color(c) if color else (.5, .4, .3, 1))
+    def ring(s, at, c, R, spring, thick=.55, depth=.9, n=11, keep=None, color=None, proud=.07):
+        for i in range(n):
+            a, b = math.pi * i / n, math.pi * (i + 1) / n; P = lambda r, t, d: at(c + r * math.cos(t), spring + r * math.sin(t), d)
+            q = [P(R, b, -proud), P(R, a, -proud), P(R + thick, a, -proud), P(R + thick, b, -proud), P(R, b, depth), P(R, a, depth), P(R + thick, a, depth), P(R + thick, b, depth)]
+            q = [q[i] for i in (0, 3, 2, 1, 4, 7, 6, 5)]; m = np.mean(q[:4], 0)
+            if keep is None or keep(c, spring, m): s.add(q, color(m) if color else (.5, .4, .3, 1), .03)
+    def object(s, name, mat, worn=0):
+        s.p = np.array(s.p); n = len(s.p); F = []
+        if worn: g = np.random.RandomState(5); s.p = s.p + g.uniform(-worn, worn, s.p.shape) * .5; s.p[:, 4:] += (s.p[:, 4:].mean(1, keepdims=True) - s.p[:, :4].mean(1, keepdims=True)) * g.uniform(-worn, worn, (n, 1, 1))
+        for i in range(n):
+            o = i * 12; F += [(o + 3, o + 2, o + 1, o)] + [(o + 8, o + 9, o + 10, o + 11)]
+            for l in (0, 4): F += [(o + l + k, o + l + (k + 1) % 4, o + l + 4 + (k + 1) % 4, o + l + 4 + k) for k in range(4)]
+        me = bpy.data.meshes.new(name); me.from_pydata(s.p.reshape(-1, 3), [], F); cols = np.repeat(np.array(s.col, 'f'), 12, 0)
+        me.color_attributes.new('Col', 'FLOAT_COLOR', 'POINT').data.foreach_set('color', cols.ravel()); me.attributes.new('glow', 'FLOAT', 'POINT'); me.materials.append(mat.m); me.update()
+        import bmesh; bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
+        s.me = me; s.c = s.p.mean(1, keepdims=True); o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o); return o
+    def pose(s, e, shift):
+        """e: 0 (not there) to 1 (in place) for every stone; shift: where it comes from."""
+        k = e[:, None, None]; g = np.clip(k * 1.6, 0, 1); p = s.c + (s.p - s.c) * g + shift[:, None, :] * (1 - k) ** 2
+        s.me.vertices.foreach_set('co', p.astype('f').ravel()); s.me.attributes['glow'].data.foreach_set('value', np.repeat(np.where(e < .999, (1 - e) ** .7, 0), 12).astype('f')); s.me.update()
