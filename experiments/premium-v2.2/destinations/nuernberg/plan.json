@@ -21,7 +21,9 @@
   "sum": 3.0,
   "cta": 0.5
  },
- "tempo": {},
+ "tempo": {
+  "sum": 1.12
+ },
  "titles": [
   {
    "at": "lorenz1:lawrence",
@@ -83,7 +85,7 @@
    "at": 0,
    "kind": "clip",
    "clip": "clock",
-   "sec": 96,
+   "sec": 80,
    "x": 0.5,
    "y": 0.55,
    "zoom": [
@@ -99,7 +101,7 @@
    "at": "hook1:seven-0.2",
    "kind": "clip",
    "clip": "clock",
-   "sec": 124,
+   "sec": 88.5,
    "x": 0.5,
    "y": 0.76,
    "zoom": [
@@ -436,7 +438,7 @@
    "at": "frauen1:church-0.3",
    "kind": "clip",
    "clip": "clock",
-   "sec": 146,
+   "sec": 97,
    "x": 0.5,
    "y": 0.58,
    "zoom": [
@@ -452,12 +454,12 @@
    "at": "frauen1.end+0.35",
    "kind": "clip",
    "clip": "clock",
-   "sec": 156,
+   "sec": 103,
    "x": 0.5,
-   "y": 0.76,
+   "y": 0.75,
    "zoom": [
-    1.8,
-    1.8
+    1.7,
+    1.82
    ],
    "exposure": 0.48,
    "stab": 0,
@@ -494,7 +496,7 @@
    "x": 0.5,
    "y": 0.76,
    "zoom": [
-    2.1,
+    1.9,
     2.1
    ],
    "exposure": 0.42,
