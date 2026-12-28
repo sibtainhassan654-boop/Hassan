@@ -60,7 +60,7 @@
 | 0:24.5 | Residenz | 16 min from the platform |
 | 0:53.0 | Dom St. Kilian | 6 min on foot |
 | 1:03.1 | Falkenhaus | 4 min further on |
-| 1:15.2 | Marienkapelle | 1 min, north door |
+| 1:13.7 | Marienkapelle | 1 min, north door |
 | 1:24.6 | Alter Kranen | 5 min down to the river |
 | 1:36.0 | Alte Mainbrücke | Free to cross |
 | 1:55.2 | Festung Marienberg | 14 min uphill |
