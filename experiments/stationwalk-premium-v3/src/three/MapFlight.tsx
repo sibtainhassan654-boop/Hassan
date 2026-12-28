@@ -92,7 +92,7 @@ const Pin: React.FC<{x: number; y: number; name: string; o: number; big?: boolea
 export const MapFlight: React.FC<{city: City; flight: Flight; overlay?: boolean}> = ({city, flight, overlay = true}) => {
   const frame = useCurrentFrame(), {width, height, fps} = useVideoConfig(), t = frame / fps, f = flight;
   return <AbsoluteFill style={{background: c.navy}}>
-    <ThreeCanvas width={width} height={height} gl={{antialias: true, powerPreference: 'high-performance'}} dpr={1} camera={{fov: 45, near: 1, far: 9000}}><Scene city={city} f={f} t={t} /></ThreeCanvas>
+    <ThreeCanvas width={width} height={height} gl={{antialias: true, powerPreference: 'high-performance'}} dpr={window.devicePixelRatio} camera={{fov: 45, near: 1, far: 9000}}><Scene city={city} f={f} t={t} /></ThreeCanvas>
     {overlay && f.labels.map(l => { const p = project(f, t, l.at[0], l.at[1], l.height, width, height), o = ease(t, l.from, l.from + 0.4) * (1 - ease(t, l.to - 0.35, l.to)) * (p ? ease(p.x / width, 0.1, 0.2) * (1 - ease(p.x / width, 0.8, 0.9)) : 0); return p && o > 0.01 ? <Pin key={l.name} {...p} name={l.name} o={o} big={l.name === f.destination.name} /> : null; })}
   </AbsoluteFill>;
 };
