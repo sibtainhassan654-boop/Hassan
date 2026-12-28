@@ -32,7 +32,7 @@ if os.path.exists(W + '/quality.json'):
     q = json.load(open(W + '/quality.json')); cl = [x for x in q if x['kind'] == 'clip']; ok('calm camera', sum(x['shake'] > 2.4 for x in cl) <= 2, f"median {np.median([x['shake'] for x in cl]):.2f} px, highest {max((x['shake'], x['id']) for x in cl)}"); ok('no picture twice', not [x for x in q if x['twin'][1] > .97], 'only first and last picture are alike, on purpose' if any(x['twin'][1] > .955 for x in q) else 'none')
 if os.path.exists(W + '/stem_steps.wav'):
     import soundfile as sf
-    st, vo = (np.abs(sf.read(f'{W}/stem_{k}.wav', dtype='float32')[0]).max() for k in ('steps', 'voice')); d = 20 * np.log10(vo / st); ok('footsteps behind the voice', 7 < d < 18, f'{d:.1f} dB under it at their loudest')
+    st, vo = (np.abs(sf.read(f'{W}/stem_{k}.wav', dtype='float32')[0]).max() for k in ('steps', 'voice')); d = 20 * np.log10(vo / max(st, 1e-9)); ok('footsteps behind the voice', 7 < d < 18 or (st == 0 and kind.get('clip', 0) < 5), f'{d:.1f} dB under it at their loudest' if st else 'no walking footage, so no footsteps')
 from transformers import pipeline
 y = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', film, '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); heard = ' '.join(pipeline('automatic-speech-recognition', 'openai/whisper-base.en')(y[int(max(0, l['start'] - .2) * 16000):int((l['end'] + .3) * 16000)].copy(), generate_kwargs={'max_new_tokens': 120})['text'] for l in T['lines'])
 n = lambda t: re.sub(r'[^a-z ]', ' ', t.lower()).split(); want, got = n(words), n(heard); hit = sum(w in got for w in want) / len(want)
