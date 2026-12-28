@@ -191,6 +191,7 @@ export async function addFree(db: Db, source: string, query: string, o: {why?: s
 
 /** One round of the studio: find videos once a day, comment on the best event and the best video */
 export async function studioRun(db: Db, s: Settings, say: (l: string) => void, ask: Ask = askClaude): Promise<void> {
+  if (!s.videos.enabled && !s.news.enabled) return;
   // a computer that was switched off in the middle of a job must not block that subject for ever
   const hourAgo = `since ${new Date(Date.now() - 36e5).toISOString()}`;
   db.sql.prepare("UPDATE videos SET status = 'new', note = NULL WHERE status = 'working' AND note < ?").run(hourAgo);
