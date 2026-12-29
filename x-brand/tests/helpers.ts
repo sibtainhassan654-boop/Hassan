@@ -30,7 +30,7 @@ export function fake(o: {posts?: number; threads?: number; connected?: boolean; 
 }
 export function ctx(api: BufferApi) {
   const notes: string[] = [], lines: string[] = [];
-  const c: Ctx = {db: new Db(':memory:'), s: {...loadSettings(), ...structuredClone(WEEK)}, buffer: api, notify: async (t, b) => { notes.push(`${t}: ${b}`); }, say: (l) => lines.push(l), now: () => NOW};
+  const c: Ctx = {db: new Db(':memory:'), s: {...loadSettings(), ...structuredClone(WEEK), engagement: {...loadSettings().engagement, suggestPerDay: 24, likesPerDay: 8, perRun: 14}}, buffer: api, notify: async (t, b) => { notes.push(`${t}: ${b}`); }, say: (l) => lines.push(l), now: () => NOW};
   return {c, notes, lines};
 }
 const NOUN = 'river bridge lamp garden violin market ticket mountain bakery signal window harbour candle forest printer kettle ladder compass orchard tunnel blanket lantern station pencil meadow engine carpet library anchor saddle pillow whistle bucket mirror feather basket hammer button cabin statue drawer helmet'.split(' ');

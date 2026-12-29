@@ -163,7 +163,8 @@ export async function engageRun(c: Ctx, channel: XChannel | undefined, light: bo
   if (!xApiReady() && s.engagement.webSearch && s.writer.enabled && preparedToday(db) < s.engagement.suggestPerDay) await attempt(async () => {
     const n = await discoverOnWeb(db, s, channel?.name ?? s.handle); say(`${n} posts found that may be worth a comment, confirmed by X`);
   });
-  if (s.writer.enabled) await attempt(async () => {
+  // 0 = the owner wants no suggestions at all
+  if (s.writer.enabled && s.engagement.suggestPerDay > 0) await attempt(async () => {
     const r = await suggest(db, s); if (r.made + r.likes) say(`${r.made} comments and ${r.likes} likes wait for your decision`);
     if (!light && preparedToday(db) < 10) say(`Only ${preparedToday(db)} comments today: there were not enough good, fresh posts. Paste links under Replies to add more.`);
   });

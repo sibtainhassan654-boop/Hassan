@@ -69,7 +69,7 @@
   "aiLabel": false,
   "engagement": {
     "discoverPerDay": 28,
-    "suggestPerDay": 10,
+    "suggestPerDay": 0,
     "maxAgeHours": 48,
     "minFollowers": 200,
     "searches": [
@@ -79,7 +79,7 @@
       "(\"AI tools\" OR ChatGPT OR Claude OR Gemini) (students OR learning OR writing)",
       "(\"train travel\" OR Bavaria OR \"small town\") (Germany OR Europe)"
     ],
-    "likesPerDay": 8,
+    "likesPerDay": 0,
     "webSearch": false,
     "sameAuthorDays": 3,
     "perRun": 5,
