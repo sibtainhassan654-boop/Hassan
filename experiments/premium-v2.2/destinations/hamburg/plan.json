@@ -145,8 +145,8 @@
    "id": "s04_river",
    "at": "hook2-0.2",
    "kind": "clip",
-   "sec": 1934,
-   "x": 0.4,
+   "sec": 1951,
+   "x": 0.36,
    "y": 0.5,
    "zoom": [
     1.02,
@@ -227,6 +227,7 @@
    "exposure": 0.5,
    "stab": 0,
    "why": "Outside: the station and its clock tower.",
+   "lift": 0.7,
    "enter": "fade",
    "len": 10
   },
@@ -274,8 +275,9 @@
     0.3,
     0.62
    ],
-   "exposure": 0.5,
+   "exposure": 0.52,
    "why": "Up the brick edge.",
+   "lift": 0.6,
    "ease": "inout"
   },
   {
