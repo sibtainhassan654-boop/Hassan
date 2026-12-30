@@ -1,0 +1,152 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "This square looks centuries old. It opened in 2018.",
+   "spoken": "This square looks centuries old. It opened in twenty eighteen.",
+   "gold": [
+    "centuries old",
+    "2018"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intrigued and warm, a small pause before the second sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hook2",
+   "text": "Bombs wiped out Frankfurt's old town in 1944. Decades later, the city built a piece of it again.",
+   "gold": [
+    "1944",
+    "a piece of it again"
+   ],
+   "style": "Speak calm and serious first, then curious and warm, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "Bombs wiped out Frankfurt's old town in nineteen forty-four. Decades later, the city built a piece of it again."
+  },
+  {
+   "id": "tag",
+   "text": "This is Frankfurt. One town. One day. On foot from the station.",
+   "gold": [
+    "Frankfurt",
+    "from the station"
+   ],
+   "style": "Speak warmly and confidently, like a signature line, short unhurried phrases, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "oper1",
+   "text": "First, the Old Opera. For decades, it was a burnt-out ruin. In 1965, a politician was quoted: blow it up, and I'll pay a million for the dynamite.",
+   "gold": [
+    "the Old Opera",
+    "a million"
+   ],
+   "style": "Speak like telling a friend an unbelievable story, amused and lively, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "First, the Old Opera. For decades, it was a burnt-out ruin. In nineteen sixty-five, a politician was quoted: blow it up, and I'll pay a million for the dynamite."
+  },
+  {
+   "id": "oper2",
+   "text": "Six years later, he was mayor. And he helped bring it back.",
+   "gold": [
+    "he was mayor"
+   ],
+   "style": "Speak with a smile, enjoying the twist, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "turm1",
+   "text": "Now look all the way up, to the weather vane on the Eschenheim Tower.",
+   "gold": [
+    "the weather vane"
+   ],
+   "style": "Speak curious and inviting, like pointing at something, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "turm2",
+   "text": "Legend says a poacher sat in here, waiting to die. He shot nine holes into it, in the shape of a nine. And they let him go.",
+   "gold": [
+    "nine holes",
+    "let him go"
+   ],
+   "style": "Speak like a storyteller, quiet suspense, then relief, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "goethe",
+   "text": "Goethe, Germany's great poet, was born at this address. Bombs destroyed the house on the 22nd of March, 1944. The anniversary of his death.",
+   "gold": [
+    "Goethe",
+    "22nd of March"
+   ],
+   "style": "Speak quiet and serious, very calm, with respect, never dramatic, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "Gerta, Germany's great poet, was born at this address. Bombs destroyed the house on the twenty-second of March, nineteen forty-four. The anniversary of his death."
+  },
+  {
+   "id": "paul",
+   "text": "In St. Paul's Church, Germany's first freely elected parliament met in 1848. In winter, they had to move out. The church was getting heating.",
+   "gold": [
+    "first freely elected parliament",
+    "heating"
+   ],
+   "style": "Speak impressed first, then dry and amused on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "In Saint Paul's Church, Germany's first freely elected parliament met in eighteen forty-eight. In winter, they had to move out. The church was getting heating."
+  },
+  {
+   "id": "roemer",
+   "text": "And this is the Römer. The town hall, for more than six hundred years.",
+   "gold": [
+    "the Römer",
+    "six hundred years"
+   ],
+   "style": "Speak warm and proud, like arriving on a grand square, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "gasse",
+   "text": "Right behind it is the square from the beginning. Thirty-five new houses. Fifteen of them bring back houses that were lost.",
+   "gold": [
+    "the square from the beginning",
+    "Fifteen"
+   ],
+   "style": "Speak fascinated and gentle, like solving a riddle, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "dom",
+   "text": "At its end stands the cathedral. It never had a bishop. But for 230 years, emperors were crowned here.",
+   "spoken": "At its end stands the cathedral. It never had a bishop. But for two hundred and thirty years, emperors were crowned here.",
+   "gold": [
+    "never had a bishop",
+    "emperors"
+   ],
+   "style": "Speak surprised and warm, slowing down on the last words, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "steg1",
+   "text": "Then the river, and an iron footbridge with a line from Homer.",
+   "gold": [
+    "Homer"
+   ],
+   "style": "Speak relaxed and happy, like stepping into open air, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "steg2",
+   "text": "Sailing across the wine-dark sea, to people of another tongue.",
+   "gold": [
+    "people of another tongue"
+   ],
+   "style": "Speak slowly and softly, like reading a line of poetry, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "sum",
+   "text": "Seven stops. 4.4 kilometres. About four hours, with visits.",
+   "spoken": "Seven stops. Four point four kilometres. About four hours, with visits.",
+   "gold": [
+    "Seven stops"
+   ],
+   "style": "Speak relaxed and friendly, like handing a friend a useful note, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "cta",
+   "text": "Save this walk. And look twice at the old houses.",
+   "gold": [
+    "Save this walk",
+    "look twice"
+   ],
+   "style": "Speak friendly, with a smile and a wink in the voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}

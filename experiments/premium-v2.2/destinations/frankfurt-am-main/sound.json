@@ -1,0 +1,339 @@
+{
+ "music": {
+  "file": "music/a.wav",
+  "start": 0,
+  "level": -21,
+  "duck": 12,
+  "out": 2.6,
+  "arc": [
+   [
+    0,
+    2
+   ],
+   [
+    "tag",
+    0
+   ],
+   [
+    "oper1",
+    0
+   ],
+   [
+    "s12_night",
+    2
+   ],
+   [
+    "turm1",
+    0
+   ],
+   [
+    "goethe",
+    0
+   ],
+   [
+    "goethe:bombs-0.4",
+    -6
+   ],
+   [
+    "paul-0.4",
+    0
+   ],
+   [
+    "roemer",
+    1
+   ],
+   [
+    "gasse",
+    0
+   ],
+   [
+    "s26_wanew",
+    2
+   ],
+   [
+    "s27_detail",
+    3
+   ],
+   [
+    "dom",
+    0
+   ],
+   [
+    "steg1",
+    1
+   ],
+   [
+    "steg2",
+    0
+   ],
+   [
+    "s34_river",
+    3
+   ],
+   [
+    "sum",
+    0
+   ],
+   [
+    "s35_end",
+    2
+   ],
+   [
+    "total",
+    1
+   ]
+  ],
+  "in": 0.4
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "beds": [
+  {
+   "file": "fsd/180328.wav",
+   "from": 0,
+   "to": "s05_train+0.2",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.1,
+   "out": 0.8
+  },
+  {
+   "file": "fsd/323055.wav",
+   "from": "s05_train-0.1",
+   "to": "s07_front+0.7",
+   "level": -29,
+   "eq": "highpass=f=70,lowpass=f=4200",
+   "start": 0.6,
+   "in": 0.5,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s07_front",
+   "to": "s18_goethe+0.4",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s09_opera",
+   "to": "s12_night+0.3",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s13_tower",
+   "to": "s18_goethe",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 1,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s20_paul",
+   "to": "s28_dom+0.6",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s22_roemer",
+   "to": "s28_dom",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 2,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/426216.wav",
+   "from": "s29_nave-0.2",
+   "to": "m_leg7+0.4",
+   "level": -37,
+   "eq": "highpass=f=140,lowpass=f=2600,aecho=0.8:0.7:110|210|330:0.35|0.25|0.18",
+   "start": 1,
+   "in": 0.8,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "s31_bridge-0.2",
+   "to": "m_all+0.6",
+   "level": -39,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 1.2,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "s31_bridge",
+   "to": "m_all+0.3",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 3,
+   "in": 0.8,
+   "out": 1.0
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "s35_end",
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "s35_end",
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.8,
+   "out": 1.4
+  }
+ ],
+ "steps": [],
+ "sfx": [
+  {
+   "file": "fsd/140036.wav",
+   "at": "s05_train+0.9",
+   "level": -26,
+   "sync": 0.1,
+   "dur": 2.4,
+   "eq": "highpass=f=220,lowpass=f=5200",
+   "out": 1.2,
+   "in": 0.08
+  },
+  {
+   "file": "fsd/337153.wav",
+   "at": "s29_nave-0.1",
+   "level": -25,
+   "sync": 0,
+   "dur": 2.0,
+   "eq": "highpass=f=80,lowpass=f=4200,aecho=0.8:0.6:120|260|430:0.3|0.22|0.15",
+   "out": 0.8,
+   "in": 0.05
+  },
+  {
+   "file": "fsd/267906.wav",
+   "at": "s27_detail+0.2",
+   "level": -32,
+   "sync": 0,
+   "dur": 2.2,
+   "eq": "highpass=f=300,lowpass=f=5200",
+   "out": 1.0,
+   "pan": [
+    -0.6,
+    0.1
+   ],
+   "in": 0.4
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "s02_hole+0.05",
+   "level": -23,
+   "sync": 0.031
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "s04_new+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_leg1+0.7",
+   "level": -22,
+   "sync": 0.438
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s09_opera",
+   "level": -21,
+   "sync": 0
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg2+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s16_nine+0.5",
+   "level": -26,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg3+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg4+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "s22_roemer+0.05",
+   "level": -23,
+   "sync": 0.031
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "s26_wanew+0.6",
+   "level": -25,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s28_dom",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg7+0.45",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "s32_homer+0.6",
+   "level": -27,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_all+0.6",
+   "level": -25,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "s35_end+0.6",
+   "level": -21,
+   "sync": 0
+  }
+ ]
+}

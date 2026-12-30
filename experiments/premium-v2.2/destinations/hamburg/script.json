@@ -1,0 +1,157 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook1",
+   "text": "To build these warehouses, Hamburg moved twenty thousand people out of their homes. For coffee and cocoa.",
+   "gold": [
+    "twenty thousand people",
+    "coffee and cocoa"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intrigued and warm, with quiet disbelief, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hook2",
+   "text": "Today, you walk right through it. And at the end waits the harbour.",
+   "gold": [
+    "walk right through it"
+   ],
+   "style": "Speak warm and inviting, with quiet excitement, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "tag",
+   "text": "This is Hamburg. One town. One day. On foot from the station.",
+   "gold": [
+    "Hamburg",
+    "from the station"
+   ],
+   "style": "Speak warmly and confidently, like a signature line, short unhurried phrases, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "chile",
+   "text": "First, a ship that never sails: the Chile House. Its architect boasted that he picked reject bricks. Good enough for pigsties, he said.",
+   "gold": [
+    "the Chile House",
+    "pigsties"
+   ],
+   "style": "Speak amused and lively, like telling a friend an unbelievable story, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "rathaus",
+   "text": "The city hall has 647 rooms. And it stands on more than four thousand oak trunks.",
+   "spoken": "The city hall has six hundred and forty-seven rooms. And it stands on more than four thousand oak trunks.",
+   "gold": [
+    "647 rooms",
+    "oak trunks"
+   ],
+   "style": "Speak impressed and warm, like arriving on a grand square, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "deich1",
+   "text": "In May 1842, a fire broke out in this street.",
+   "spoken": "In May eighteen forty-two, a fire broke out in this street.",
+   "gold": [
+    "1842"
+   ],
+   "style": "Speak quiet and serious, like the beginning of a story, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "deich2",
+   "text": "It took much of old Hamburg with it. These merchants' houses are the last of their kind.",
+   "gold": [
+    "the last of their kind"
+   ],
+   "style": "Speak calm and thoughtful, slowing down on the last words, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "speich1",
+   "text": "Then a bridge, and there they are: the warehouses from the beginning.",
+   "gold": [
+    "the warehouses"
+   ],
+   "style": "Speak happy and warm, like recognising an old friend, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "speich2",
+   "text": "Brick, water, and oak piles underneath. It is the largest historic warehouse complex in the world.",
+   "gold": [
+    "the largest"
+   ],
+   "style": "Speak fascinated and gentle, with quiet wonder, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "elphi1",
+   "text": "At the tip of the harbour, a glass wave on top of an old warehouse. The concert hall was planned for 77 million euros. It cost 866.",
+   "spoken": "At the tip of the harbour, a glass wave on top of an old warehouse. The concert hall was planned for seventy-seven million euros. It cost eight hundred and sixty-six.",
+   "gold": [
+    "77 million",
+    "866"
+   ],
+   "style": "Speak amazed first, then dry and amused on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "elphi2",
+   "text": "The view from its plaza costs you five.",
+   "gold": [
+    "five"
+   ],
+   "style": "Speak dry and charming, with a wink, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "kramer",
+   "text": "Through a small gate, you step into the 17th century. Widows of shopkeepers lived in this lane.",
+   "spoken": "Through a small gate, you step into the seventeenth century. Widows of shopkeepers lived in this lane.",
+   "gold": [
+    "the 17th century",
+    "Widows"
+   ],
+   "style": "Speak softly, like entering a quiet courtyard, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "michel1",
+   "text": "In 1906, St. Michael's Church caught fire. The watchman in the tower sent the alarm. He did not make it out.",
+   "spoken": "In nineteen oh six, Saint Michael's Church caught fire. The watchman in the tower sent the alarm. He did not make it out.",
+   "gold": [
+    "1906",
+    "The watchman"
+   ],
+   "style": "Speak quiet and serious, very calm, with respect, never dramatic, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "michel2",
+   "text": "Today, a trumpeter plays from up there. In all four directions.",
+   "gold": [
+    "a trumpeter"
+   ],
+   "style": "Speak warm and gentle, with a little hope, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hafen",
+   "text": "And then, the harbour. These piers float. They rise and fall with the tide.",
+   "gold": [
+    "the harbour",
+    "with the tide"
+   ],
+   "style": "Speak relaxed and happy, like stepping into open air, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "sum",
+   "text": "Eight stops. 6.3 kilometres. About four hours.",
+   "spoken": "Eight stops. Six point three kilometres. About four hours.",
+   "gold": [
+    "Eight stops"
+   ],
+   "style": "Speak relaxed and friendly, like handing a friend a useful note, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "cta",
+   "text": "Save this walk. And bring a raincoat.",
+   "gold": [
+    "Save this walk",
+    "a raincoat"
+   ],
+   "style": "Speak friendly, with a smile and a wink in the voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+station 138 20
+gate 1316 48
+street 1610 42
+river 1920 36
+rathaus 2503 60
+platz 2574 30
+alster 2618 40

@@ -1,0 +1,228 @@
+{
+ "checked": "2026-12-30",
+ "note": "Wikipedia articles were opened and the sentences read; town and museum pages only through search results.",
+ "facts": [
+  {
+   "claim": "Seven stops, 4.4 km, 52 min; legs 17, 9, 9, 4, 4, 4, 6 min; about four hours with visits",
+   "where": "titles, map, sum",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/frankfurt-am-main/episode.json",
+     "says": "openrouteservice: 1445, 717, 739, 302, 339, 300, 517 m; 257 min with 60 min in the Goethe House and short stops"
+    }
+   ],
+   "numbers": [
+    "7",
+    "4.4",
+    "52",
+    "17",
+    "9",
+    "4",
+    "6",
+    "1400",
+    "1450",
+    "720",
+    "740",
+    "300",
+    "340",
+    "520",
+    "2"
+   ]
+  },
+  {
+   "claim": "The street between Roemer and cathedral opened in 2018; 35 new houses, 15 of them rebuilt after lost ones",
+   "where": "hook1, hook2, gasse",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Neue_Frankfurter_Altstadt",
+     "says": "2012 to 2018; 35 new buildings, 15 'creative' rebuilds of historic houses"
+    },
+    {
+     "url": "https://www.domroemer.de/",
+     "says": "press release: 35 houses, 15 reconstructions, 20 new; street opened May 2018, festival September 2018"
+    }
+   ],
+   "numbers": [
+    "2018",
+    "35",
+    "15"
+   ]
+  },
+  {
+   "claim": "The medieval old town was almost completely destroyed by bombs",
+   "where": "hook2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Neue_Frankfurter_Altstadt",
+     "says": "'nahezu komplett zerstoert'; the great raids were in March 1944"
+    }
+   ],
+   "numbers": [
+    "1944"
+   ]
+  },
+  {
+   "claim": "Old Opera: ruin from 1944, rebuilding 1976 to 1981",
+   "where": "oper1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "says": "burnt out 22 March 1944, long a ruin, rebuilt 1976 to 1981"
+    }
+   ],
+   "numbers": [
+    "1981"
+   ]
+  },
+  {
+   "claim": "Rudi Arndt, then minister in Hesse, was quoted in 1965: blow it up, I give a million for the dynamite. He later said he never seriously proposed it",
+   "where": "oper1",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "says": "quoted in the Frankfurter Rundschau; nickname 'Dynamit-Rudi'"
+    }
+   ],
+   "numbers": [
+    "1965"
+   ]
+  },
+  {
+   "claim": "Arndt became mayor in 1971 and put the rebuilding on its way",
+   "where": "oper2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "says": "'wurde Arndt sein Nachfolger. Er brachte den Wiederaufbau endgueltig auf den Weg'"
+    }
+   ],
+   "numbers": [
+    "1971"
+   ]
+  },
+  {
+   "claim": "Legend of the nine in the weather vane",
+   "where": "turm1, turm2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Eschenheimer_Turm",
+     "says": "legend: poacher Hans Winkelsee, nine shots, a 9, pardoned; since 1976 a vane with nine holes again, visible from the street"
+    }
+   ],
+   "numbers": [
+    "1428"
+   ]
+  },
+  {
+   "claim": "Goethe was born here in 1749; house destroyed 22 March 1944, 112 years to the day after his death; rebuilt until 1951",
+   "where": "goethe",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Goethe-Haus",
+     "says": "'22. Maerz 1944, dem 112. Todestag Goethes'"
+    }
+   ],
+   "numbers": [
+    "22",
+    "1944",
+    "1951",
+    "1749"
+   ]
+  },
+  {
+   "claim": "St. Paul's: first freely elected parliament for all Germany, 18 May 1848; from November 1848 to January 1849 it met elsewhere because heating was installed",
+   "where": "paul",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Paulskirche_(Frankfurt_am_Main)",
+     "says": "40 sessions in another church while one of the first central heatings of Germany was built in"
+    }
+   ],
+   "numbers": [
+    "1848"
+   ]
+  },
+  {
+   "claim": "Town hall since 1405",
+   "where": "roemer",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/R%C3%B6mer_(Frankfurt_am_Main)",
+     "says": "bought by the council on 11 March 1405"
+    }
+   ],
+   "numbers": [
+    "1405"
+   ]
+  },
+  {
+   "claim": "The cathedral never was a bishop's church; coronations from 1562 to 1792 (230 years)",
+   "where": "dom",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Kaiserdom_St._Bartholom%C3%A4us",
+     "says": "'aber nie Kathedrale'; 1562 Maximilian II, last one 14 July 1792"
+    }
+   ],
+   "numbers": [
+    "230",
+    "1562"
+   ]
+  },
+  {
+   "claim": "Iron footbridge, begun 1868, opened 1869; Greek line from Homer's Odyssey since 1999",
+   "where": "steg1, steg2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Eiserner_Steg_(Frankfurt_am_Main)",
+     "says": "Odyssey I, 183: 'Segelnd auf weindunklem Meer hin zu Menschen anderer Sprache'"
+    }
+   ],
+   "numbers": [
+    "1868",
+    "1869"
+   ]
+  },
+  {
+   "claim": "Goethe House 10 euros",
+   "where": "summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://www.hotel-bb.com/de/deutschland/guide/goethehaus-frankfurt",
+     "says": "regular price 10 euros; the museum's own page could not be read"
+    }
+   ],
+   "numbers": [
+    "10"
+   ]
+  },
+  {
+   "claim": "Food 20 to 35 euros",
+   "where": "summary",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/frankfurt-am-main/episode.json",
+     "says": "estimate of the project"
+    }
+   ],
+   "numbers": [
+    "20",
+    "35"
+   ]
+  }
+ ]
+}

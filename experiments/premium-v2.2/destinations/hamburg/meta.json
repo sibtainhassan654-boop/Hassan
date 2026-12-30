@@ -1,0 +1,124 @@
+{
+ "town": "Hamburg",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s09_tip",
+   1
+  ],
+  [
+   "s13_rathaus",
+   2
+  ],
+  [
+   "s16_deich",
+   3
+  ],
+  [
+   "s20_frame",
+   4
+  ],
+  [
+   "s24_elphi",
+   5
+  ],
+  [
+   "s28_gate",
+   6
+  ],
+  [
+   "s31_fire",
+   7
+  ],
+  [
+   "s35_pier",
+   8
+  ]
+ ],
+ "summary": {
+  "heading": "Hamburg walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "8"
+   },
+   {
+    "label": "on foot",
+    "value": "6.3 km"
+   },
+   {
+    "label": "walking",
+    "value": "75 min"
+   },
+   {
+    "label": "with short stops",
+    "value": "about 4 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "streets, warehouses, piers"
+   },
+   {
+    "k": "Tickets",
+    "v": "Elbphilharmonie plaza €5, Michel tower €8"
+   }
+  ]
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Walk: POPtravel (CC BY 3.0). Train: NutzerAusBerlin (CC0)",
+  "Photos: 19 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": {
+  "m_leg1": [
+   11,
+   880,
+   "the Chile House"
+  ],
+  "m_leg2": [
+   10,
+   820,
+   "the city hall"
+  ],
+  "m_leg3": [
+   8,
+   690,
+   "an old street"
+  ],
+  "m_leg4": [
+   8,
+   640,
+   "the warehouses"
+  ],
+  "m_leg5": [
+   10,
+   800,
+   "the concert hall"
+  ],
+  "m_leg6": [
+   15,
+   1200,
+   "a hidden lane"
+  ],
+  "m_leg8": [
+   13,
+   1050,
+   "the harbour"
+  ]
+ }
+}

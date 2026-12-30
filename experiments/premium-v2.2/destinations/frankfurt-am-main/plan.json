@@ -1,0 +1,837 @@
+{
+ "sfx": [],
+ "beds": [],
+ "start": 0.3,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 4.4,
+ "gaps": {
+  "hook2": 0.45,
+  "tag": 3.3,
+  "oper1": 2.8,
+  "oper2": 0.5,
+  "turm1": 3.6,
+  "turm2": 0.6,
+  "goethe": 3.2,
+  "paul": 3.2,
+  "roemer": 1.0,
+  "gasse": 1.2,
+  "dom": 2.6,
+  "steg1": 2.5,
+  "steg2": 0.6,
+  "sum": 3.6,
+  "cta": 0.5
+ },
+ "tempo": {
+  "sum": 1.08
+ },
+ "titles": [
+  {
+   "at": "oper1:old",
+   "until": "oper1:ruin+0.2",
+   "name": "Alte Oper",
+   "note": "17 min from the station"
+  },
+  {
+   "at": "turm1:look",
+   "until": "turm1:weather-0.2",
+   "name": "Eschenheimer Turm",
+   "note": "9 min further on"
+  },
+  {
+   "at": "goethe:germany",
+   "until": "goethe:bombs-0.5",
+   "name": "Goethe-Haus",
+   "note": "9 min"
+  },
+  {
+   "at": "paul:paul",
+   "until": "paul:parliament-0.2",
+   "name": "Paulskirche",
+   "note": "4 min"
+  },
+  {
+   "at": "roemer:römer",
+   "until": "roemer.end+0.2",
+   "name": "Römer",
+   "note": "4 min"
+  },
+  {
+   "at": "dom:cathedral",
+   "until": "dom:never-0.3",
+   "name": "Kaiserdom",
+   "note": "4 min"
+  },
+  {
+   "at": "steg1:river",
+   "until": "steg1:line-0.3",
+   "name": "Eiserner Steg",
+   "note": "6 min"
+  }
+ ],
+ "marks": {
+  "place_end": "hook2-0.1",
+  "tag": "tag:one-0.1",
+  "tag_end": "tag.end+0.3",
+  "walk1": "oper1-1.6",
+  "sum": "sum-0.1",
+  "sum_end": "cta.end+0.5",
+  "end": "cta.end+1.0",
+  "credits": "cta.end+1.9",
+  "walk_end": "steg2.end+0.3"
+ },
+ "shots": [
+  {
+   "id": "s01_square",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_new2.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "Slowly across the square with its gables and fountain: everybody believes it is old.",
+   "ease": "linear"
+  },
+  {
+   "id": "s02_hole",
+   "at": "hook1:opened-0.25",
+   "kind": "photo",
+   "src": "ph_hole.jpg",
+   "from": [
+    0.45,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.48,
+   "why": "Five years earlier: a hole in the ground, at the same place."
+  },
+  {
+   "id": "s03_old",
+   "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_old.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.93
+   ],
+   "exposure": 0.46,
+   "why": "The same square around 1900.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s04_new",
+   "at": "hook2:decades-0.25",
+   "kind": "photo",
+   "src": "ph_new.jpg",
+   "from": [
+    0.36,
+    0.5,
+    0.93
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The same square today, from the same side.",
+   "enter": "fade",
+   "len": 16
+  },
+  {
+   "id": "s05_train",
+   "at": "hook2.end+0.15",
+   "kind": "clip",
+   "clip": "hbf",
+   "sec": 0.4,
+   "x": 0.68,
+   "y": 0.5,
+   "zoom": [
+    1.0,
+    1.03
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "A red regional train under the iron roof of Frankfurt station.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s06_board",
+   "at": "hook2.end+1.75",
+   "kind": "photo",
+   "src": "ph_board.jpg",
+   "from": [
+    0.5,
+    0.42,
+    0.84
+   ],
+   "to": [
+    0.5,
+    0.38,
+    0.74
+   ],
+   "exposure": 0.5,
+   "why": "The complete nameboard on the platform.",
+   "parallax": 0.012
+  },
+  {
+   "id": "s07_front",
+   "at": "tag-0.2",
+   "kind": "photo",
+   "src": "ph_front.jpg",
+   "from": [
+    0.5,
+    0.55,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "Out of the great arch and turn round once.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s08_leave",
+   "at": "tag:foot-0.2",
+   "kind": "photo",
+   "src": "ph_street.jpg",
+   "from": [
+    0.3,
+    0.5,
+    0.7
+   ],
+   "to": [
+    0.36,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Leaving: the arch gets smaller at the end of the street.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg1",
+   "at": "tag.end+0.25",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "s09_opera",
+   "at": "oper1-0.2",
+   "kind": "photo",
+   "src": "ph_opera.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.72
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.92
+   ],
+   "exposure": 0.5,
+   "why": "The wide square and the opera.",
+   "parallax": 0.012,
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s10_ruin",
+   "at": "oper1:decades-0.2",
+   "kind": "photo",
+   "src": "ph_opera2.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.78
+   ],
+   "exposure": 0.4,
+   "why": "Closer, without colour, while the voice tells of the ruin. It is a picture of today.",
+   "sat": 0.25,
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s11_pedi",
+   "at": "oper1:politician-0.3",
+   "kind": "photo",
+   "src": "ph_pedi.jpg",
+   "from": [
+    0.24,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.72,
+    0.6,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "Along the words in the gable: to the true, the beautiful, the good.",
+   "ease": "linear"
+  },
+  {
+   "id": "s12_night",
+   "at": "oper2-0.2",
+   "kind": "photo",
+   "src": "ph_opnight.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.46,
+   "why": "And there it stands, golden, behind its fountain.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg2",
+   "at": "turm1-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Nine minutes along the old town wall."
+  },
+  {
+   "id": "s13_tower",
+   "at": "turm1-0.15",
+   "kind": "photo",
+   "src": "ph_tower.jpg",
+   "from": [
+    0.5,
+    0.8,
+    0.62
+   ],
+   "to": [
+    0.5,
+    0.17,
+    0.62
+   ],
+   "exposure": 0.48,
+   "why": "From the gate all the way up.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s14_vane",
+   "at": "turm1:weather-0.2",
+   "kind": "photo",
+   "src": "ph_vane.jpg",
+   "from": [
+    0.5,
+    0.36,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.56
+   ],
+   "exposure": 0.5,
+   "why": "The golden vane. The holes are really there."
+  },
+  {
+   "id": "s15_in",
+   "at": "turm2-0.15",
+   "kind": "photo",
+   "src": "ph_tower2.jpg",
+   "from": [
+    0.6,
+    0.62,
+    0.56
+   ],
+   "to": [
+    0.6,
+    0.44,
+    0.8
+   ],
+   "exposure": 0.46,
+   "why": "The tower in which he sat.",
+   "ease": "inout",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s16_nine",
+   "at": "turm2:nine-0.3",
+   "kind": "photo",
+   "src": "ph_vane.jpg",
+   "from": [
+    0.47,
+    0.2,
+    0.46
+   ],
+   "to": [
+    0.46,
+    0.17,
+    0.34
+   ],
+   "exposure": 0.5,
+   "why": "Close: nine holes in the shape of a nine."
+  },
+  {
+   "id": "s17_free",
+   "at": "turm2:let-0.4",
+   "kind": "photo",
+   "src": "ph_tower3.jpg",
+   "from": [
+    0.36,
+    0.5,
+    0.92
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Out again: old tower, new city.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg3",
+   "at": "goethe-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Nine minutes to the house of a poet."
+  },
+  {
+   "id": "s18_goethe",
+   "at": "goethe-0.15",
+   "kind": "photo",
+   "src": "ph_goethe.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "Up the yellow house with its many windows.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s19_house",
+   "at": "goethe:bombs-0.3",
+   "kind": "photo",
+   "src": "ph_goethe2.jpg",
+   "from": [
+    0.46,
+    0.44,
+    0.86
+   ],
+   "to": [
+    0.46,
+    0.46,
+    0.94
+   ],
+   "exposure": 0.38,
+   "why": "The house again, quiet, almost without colour. No effect.",
+   "sat": 0.3,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 14
+  },
+  {
+   "id": "m_leg4",
+   "at": "paul-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Four minutes."
+  },
+  {
+   "id": "s20_paul",
+   "at": "paul-0.15",
+   "kind": "photo",
+   "src": "ph_paul.jpg",
+   "from": [
+    0.56,
+    0.62,
+    0.86
+   ],
+   "to": [
+    0.58,
+    0.42,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "The round church and its tower.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s21_door",
+   "at": "paul:winter-0.3",
+   "kind": "photo",
+   "src": "ph_paul2.jpg",
+   "from": [
+    0.5,
+    0.44,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.7
+   ],
+   "exposure": 0.48,
+   "why": "Down to the door, where two people look up.",
+   "ease": "inout"
+  },
+  {
+   "id": "s22_roemer",
+   "at": "roemer-0.3",
+   "kind": "photo",
+   "src": "ph_roemer.jpg",
+   "from": [
+    0.22,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The square opens: three stepped gables.",
+   "ease": "linear",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s23_gable",
+   "at": "roemer:more-0.3",
+   "kind": "photo",
+   "src": "ph_roemer2.jpg",
+   "from": [
+    0.5,
+    0.7,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.34,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "From the balcony up to the clock.",
+   "ease": "inout"
+  },
+  {
+   "id": "s24_square",
+   "at": "gasse-0.2",
+   "kind": "photo",
+   "src": "ph_new.jpg",
+   "from": [
+    0.32,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The square from the beginning, now on foot.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s25_waold",
+   "at": "gasse:fifteen-0.45",
+   "kind": "photo",
+   "src": "ph_waold.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.86
+   ],
+   "exposure": 0.46,
+   "why": "The Golden Scales house before the war.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s26_wanew",
+   "at": "gasse:back-0.35",
+   "kind": "photo",
+   "src": "ph_wanew.jpg",
+   "from": [
+    0.5,
+    0.52,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The same house today.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 22
+  },
+  {
+   "id": "s27_detail",
+   "at": "gasse.end+0.4",
+   "kind": "photo",
+   "src": "ph_wadet.jpg",
+   "from": [
+    0.5,
+    0.3,
+    0.62
+   ],
+   "to": [
+    0.6,
+    0.6,
+    0.62
+   ],
+   "exposure": 0.5,
+   "why": "Carved stone and gold, all of it new. Nobody speaks.",
+   "ease": "inout"
+  },
+  {
+   "id": "s28_dom",
+   "at": "dom-0.2",
+   "kind": "photo",
+   "src": "ph_dom.jpg",
+   "from": [
+    0.5,
+    0.72,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "At the end of the street: up the red tower.",
+   "ease": "inout",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s29_nave",
+   "at": "dom:never-0.25",
+   "kind": "photo",
+   "src": "ph_nave.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.76
+   ],
+   "exposure": 0.44,
+   "why": "Red vaults.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s30_elect",
+   "at": "dom:emperors-0.5",
+   "kind": "photo",
+   "src": "ph_elect.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.46,
+    0.7
+   ],
+   "exposure": 0.46,
+   "why": "The small chapel in the cathedral where they were elected.",
+   "ease": "inout",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_leg7",
+   "at": "steg1-1.75",
+   "kind": "map",
+   "enter": "push",
+   "len": 8,
+   "why": "Six more minutes, down to the river."
+  },
+  {
+   "id": "s31_bridge",
+   "at": "steg1-0.15",
+   "kind": "photo",
+   "src": "ph_bridge.jpg",
+   "from": [
+    0.3,
+    0.45,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the iron bridge.",
+   "ease": "linear",
+   "enter": "ring",
+   "len": 13
+  },
+  {
+   "id": "s32_homer",
+   "at": "steg1:line-0.2",
+   "kind": "photo",
+   "src": "ph_homer.jpg",
+   "from": [
+    0.5,
+    0.56,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.56,
+    0.72
+   ],
+   "exposure": 0.5,
+   "why": "Greek letters above the walkers."
+  },
+  {
+   "id": "s33_walk",
+   "at": "steg2-0.2",
+   "kind": "photo",
+   "src": "ph_walkb.jpg",
+   "from": [
+    0.56,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.48,
+   "why": "Over the wet boards.",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "s34_river",
+   "at": "steg2:people-0.4",
+   "kind": "photo",
+   "src": "ph_steg.jpg",
+   "from": [
+    0.16,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The river, the bridge, the towers of today. Nobody speaks.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "m_all",
+   "at": "sum-0.5",
+   "kind": "map",
+   "enter": "push",
+   "len": 10,
+   "why": "The whole walk and the numbers on one screen."
+  },
+  {
+   "id": "s35_end",
+   "at": "cta.end+0.55",
+   "kind": "photo",
+   "src": "ph_new2.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.94
+   ],
+   "to": [
+    0.36,
+    0.5,
+    1
+   ],
+   "exposure": 0.46,
+   "why": "Back to the square. Now you know.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 14
+  }
+ ]
+}

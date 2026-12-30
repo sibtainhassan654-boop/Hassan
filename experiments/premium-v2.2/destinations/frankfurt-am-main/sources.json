@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-30",
+ "place": "street view of the sight itself",
+ "walk": {
+  "title": "Frankfurt am Main hbf 2014 12 28",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_hbf_2014_12_28.webm",
+  "by": "Nesnad",
+  "lic": "CC BY 4.0",
+  "lurl": "https://creativecommons.org/licenses/by/4.0",
+  "w": 1920,
+  "h": 1080,
+  "place": "title and picture; sights recognised"
+ },
+ "photos": {
+  "ph_board": {
+   "title": "Panneau Gare Centrale Francfort Main - Francfort-sur-le-Main (DE71) - 2025-11-29 - 3",
+   "page": "https://commons.wikimedia.org/wiki/File:Panneau_Gare_Centrale_Francfort_Main_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_3.jpg",
+   "by": "Chabe01",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4284,
+   "h": 5391,
+   "place": "file description and picture"
+  },
+  "ph_bridge": {
+   "title": "Eiserner Steg, Frankfurt, South view 20211016 1",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg,_Frankfurt,_South_view_20211016_1.jpg",
+   "by": "DXR",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6647,
+   "h": 4591,
+   "place": "file description and picture"
+  },
+  "ph_dom": {
+   "title": "Frankfurt am Main, Kaiserdom -- 2015 -- 6676",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Kaiserdom_--_2015_--_6676.jpg",
+   "by": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3624,
+   "h": 5472,
+   "place": "file description and picture"
+  },
+  "ph_elect": {
+   "title": "Intérieur Cathédrale Saint Barthélemy - Francfort-sur-le-Main (DE71) - 2025-11-29 - 23",
+   "page": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rieur_Cath%C3%A9drale_Saint_Barth%C3%A9lemy_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_23.jpg",
+   "by": "Chabe01",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5712,
+   "h": 4284,
+   "place": "file description and picture"
+  },
+  "ph_front": {
+   "title": "Façade of Frankfurt (Main) Hauptbahnhof",
+   "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_of_Frankfurt_(Main)_Hauptbahnhof.jpg",
+   "by": "Geographer",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 5472,
+   "h": 3648,
+   "place": "file description and picture"
+  },
+  "ph_goethe": {
+   "title": "Goethehaus Frankfurt",
+   "page": "https://commons.wikimedia.org/wiki/File:Goethehaus_Frankfurt.jpg",
+   "by": "Grimes2",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 3072,
+   "h": 4096,
+   "place": "file description and picture"
+  },
+  "ph_goethe2": {
+   "title": "Frontansicht des Goethe-Hauses in Frankfurt am Main",
+   "page": "https://commons.wikimedia.org/wiki/File:Frontansicht_des_Goethe-Hauses_in_Frankfurt_am_Main.JPG",
+   "by": "Munin2005",
+   "lic": "CC BY 3.0",
+   "lurl": "https://creativecommons.org/licenses/by/3.0",
+   "w": 3000,
+   "h": 4000,
+   "place": "file description and picture"
+  },
+  "ph_hole": {
+   "title": "Dom-Roemer-Projekt-Baustelle-Frankfurt-2013-Ffm-337",
+   "page": "https://commons.wikimedia.org/wiki/File:Dom-Roemer-Projekt-Baustelle-Frankfurt-2013-Ffm-337.jpg",
+   "by": "Simsalabimbam",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 3891,
+   "h": 3435,
+   "place": "file description and picture"
+  },
+  "ph_homer": {
+   "title": "Eiserner Steg-Frankfurt Inschrift",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg-Frankfurt_Inschrift.JPG",
+   "by": "Wachauer",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 2560,
+   "h": 1920,
+   "place": "file description and picture"
+  },
+  "ph_nave": {
+   "title": "Frankfurt Cathedral Vaults",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Cathedral_Vaults.JPG",
+   "by": "Eli Beckman",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6016,
+   "h": 4000,
+   "place": "file description and picture"
+  },
+  "ph_new": {
+   "title": "Frankfurt am Main - Hühnermarkt (Südseite)",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_H%C3%BChnermarkt_(S%C3%BCdseite).jpg",
+   "by": "Dr. Thomas Liptak",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5511,
+   "h": 3674,
+   "place": "file description and picture"
+  },
+  "ph_new2": {
+   "title": "Dom-Roemer-Projekt-Huehnermarkt-06-2018-Ffm-Altstadt-10008-9",
+   "page": "https://commons.wikimedia.org/wiki/File:Dom-Roemer-Projekt-Huehnermarkt-06-2018-Ffm-Altstadt-10008-9.jpg",
+   "by": "Simsalabimbam",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5178,
+   "h": 3405,
+   "place": "file description and picture"
+  },
+  "ph_old": {
+   "title": "Frankfurt Altstadt-Huehnermarkt-1900",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Altstadt-Huehnermarkt-1900.jpg",
+   "by": "Mylius",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 1548,
+   "h": 1200,
+   "place": "file description and picture"
+  },
+  "ph_opera": {
+   "title": "Alte Oper Frankfurt am Main 2024-10-02 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_am_Main_2024-10-02_01.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 8368,
+   "h": 5584,
+   "place": "file description and picture"
+  },
+  "ph_opera2": {
+   "title": "Alte Oper Frankfurt am Main 2019-09-15 01",
+   "page": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_am_Main_2019-09-15_01.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5184,
+   "h": 3888,
+   "place": "file description and picture"
+  },
+  "ph_opnight": {
+   "title": "Alte Oper Frankfurt am Main blue hour 2020-08-19 04",
+   "page": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_am_Main_blue_hour_2020-08-19_04.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 8368,
+   "h": 5584,
+   "place": "file description and picture"
+  },
+  "ph_paul": {
+   "title": "2026-10-11-Frankfurt-am-Main-Paulskirche-1",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-10-11-Frankfurt-am-Main-Paulskirche-1.jpg",
+   "by": "Gunnar Klack",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3500,
+   "h": 4375,
+   "place": "file description and picture"
+  },
+  "ph_paul2": {
+   "title": "2014-11 ffm 11",
+   "page": "https://commons.wikimedia.org/wiki/File:2014-11_ffm_11.JPG",
+   "by": "Ziko van Dijk",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3456,
+   "h": 5184,
+   "place": "file description and picture"
+  },
+  "ph_pedi": {
+   "title": "Pediment of the Alte Oper Frankfurt with inscription 'Dem Wahren Schoenen Guten' (2025)",
+   "page": "https://commons.wikimedia.org/wiki/File:Pediment_of_the_Alte_Oper_Frankfurt_with_inscription_%27Dem_Wahren_Schoenen_Guten%27_(2025).jpg",
+   "by": "Paul Colin Hennig firstdorsal.eu",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 7952,
+   "h": 5304,
+   "place": "file description and picture"
+  },
+  "ph_roemer": {
+   "title": "Frankfurt am Main, Römer -- 2015 -- 6695-9",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_R%C3%B6mer_--_2015_--_6695-9.jpg",
+   "by": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5113,
+   "h": 3413,
+   "place": "file description and picture"
+  },
+  "ph_roemer2": {
+   "title": "Frankfurt am Main, Römer -- 2015 -- 6738",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_R%C3%B6mer_--_2015_--_6738.jpg",
+   "by": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 3648,
+   "h": 5472,
+   "place": "file description and picture"
+  },
+  "ph_steg": {
+   "title": "Blick vom Turm der Dreikönigskirche",
+   "page": "https://commons.wikimedia.org/wiki/File:Blick_vom_Turm_der_Dreik%C3%B6nigskirche.jpg",
+   "by": "Jörg Braukmann",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 8453,
+   "h": 5000,
+   "place": "file description and picture"
+  },
+  "ph_street": {
+   "title": "Frankfurt am Main, Kaiserstraße mit Blick zum Hauptbahnhof",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Kaiserstra%C3%9Fe_mit_Blick_zum_Hauptbahnhof.jpg",
+   "by": "Dguendel",
+   "lic": "CC BY 3.0",
+   "lurl": "https://creativecommons.org/licenses/by/3.0",
+   "w": 2551,
+   "h": 1701,
+   "place": "file description and picture"
+  },
+  "ph_tower": {
+   "title": "Eschenheimer Turm in the evening sun from north west",
+   "page": "https://commons.wikimedia.org/wiki/File:Eschenheimer_Turm_in_the_evening_sun_from_north_west.jpg",
+   "by": "Jürgen Matern",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 5700,
+   "h": 15531,
+   "place": "file description and picture"
+  },
+  "ph_tower2": {
+   "title": "Eschenheimer-turm-ffm001",
+   "page": "https://commons.wikimedia.org/wiki/File:Eschenheimer-turm-ffm001.jpg",
+   "by": "dontworry",
+   "lic": "CC BY-SA 3.0",
+   "lurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "w": 2080,
+   "h": 2766,
+   "place": "file description and picture"
+  },
+  "ph_tower3": {
+   "title": "Eschenheimer Turm und Nextower II",
+   "page": "https://commons.wikimedia.org/wiki/File:Eschenheimer_Turm_und_Nextower_II.jpg",
+   "by": "Jörg Braukmann",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6406,
+   "h": 7238,
+   "place": "file description and picture"
+  },
+  "ph_vane": {
+   "title": "Eschenheimer Turm und Nextower II",
+   "page": "https://commons.wikimedia.org/wiki/File:Eschenheimer_Turm_und_Nextower_II.jpg",
+   "by": "Jörg Braukmann",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 6406,
+   "h": 7238,
+   "place": "file description and picture"
+  },
+  "ph_wadet": {
+   "title": "Haus zur Goldenen Waage Renaissance Fachwerkhaus Frankfurter Altstadt Mohammad Nemat Zadeh 05",
+   "page": "https://commons.wikimedia.org/wiki/File:Haus_zur_Goldenen_Waage_Renaissance_Fachwerkhaus_Frankfurter_Altstadt_Mohammad_Nemat_Zadeh_05.jpg",
+   "by": "M-nemat",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 2288,
+   "h": 4080,
+   "place": "file description and picture"
+  },
+  "ph_walkb": {
+   "title": "Eiserner Steg - Francfort-sur-le-Main (DE71) - 2025-11-29 - 6",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_6.jpg",
+   "by": "Chabe01",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5712,
+   "h": 4284,
+   "place": "file description and picture"
+  },
+  "ph_wanew": {
+   "title": "2019-12-31 01-02 Frankfurt 015 Stadthaus am Markt",
+   "page": "https://commons.wikimedia.org/wiki/File:2019-12-31_01-02_Frankfurt_015_Stadthaus_am_Markt.jpg",
+   "by": "Allie_Caulfield",
+   "lic": "CC BY 2.0",
+   "lurl": "https://creativecommons.org/licenses/by/2.0",
+   "w": 3794,
+   "h": 5742,
+   "place": "file description and picture"
+  },
+  "ph_waold": {
+   "title": "Frankfurt Altstadt-Goldene Waage 2",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Altstadt-Goldene_Waage_2.jpg",
+   "by": "Unknown author Unknown author",
+   "lic": "Public domain",
+   "lurl": "",
+   "w": 2524,
+   "h": 4000,
+   "place": "file description and picture"
+  }
+ },
+ "clips": {
+  "hbf": {
+   "title": "Frankfurt am Main hbf 2014 12 28",
+   "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_hbf_2014_12_28.webm",
+   "by": "Nesnad",
+   "lic": "CC BY 4.0",
+   "lurl": "https://creativecommons.org/licenses/by/4.0",
+   "w": 1920,
+   "h": 1080,
+   "place": "file description and picture"
+  }
+ },
+ "other": "## Sound\n\n**No sound of any video source is in this film.** The pieces were fetched without a sound track (`-an`), the mix refuses video files, and `qc.py` checks every clip.\n\n- Narrator: Ryan, Qwen3-TTS 1.7B CustomVoice (Apache-2.0, commercial use allowed). An AI voice, no real person.\n- Music: made for this film with ACE-Step 1.5 XL turbo (MIT), take \"a\", seed 73, 86 bpm. Nobody else has this recording.\n- Effects: [SFX Kit](https://github.com/wyzowl/sfx-kit) by Wyzowl, CC0.\n- Ambience and sounds of the place: single recordings from Freesound, taken from the FSD50K collection on 2026-12-27. All CC0: commercial use allowed, no credit needed. Changes: cut, filtered, placed.\n\n| Recording | By | Licence | Address | Used for |\n|---|---|---|---|---|\n| Depressurization of the brakes of a train.mp3 | Oscar de Ávila | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/140036/ | place, ambience |\n| Soft Wind Blowing.mp3 | Aeonemi | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/180328/ | place, ambience |\n| bike_cvrk2.aif | ChemiCatz | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/267906/ | place, ambience |\n| Zagreb Desiel Train Accelerating High pitch.WAV | freesoundjon01 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/323055/ | place, ambience |\n| Door opening and closing with creaking - Tascam DR1 Stereo.wav | evsecrets | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/337153/ | place, ambience |\n| Forest Birds & Plane | VKProduktion | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/344968/ | place, ambience |\n| RIVER | SamuelGremaud | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/411844/ | place, ambience |\n| Churchbell 2 | derjuli | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/426216/ | place, ambience |\n| bird_5.wav | 0b111 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/431751/ | place, ambience |\n\n## Fonts\n\nPlayfair Display and Inter, SIL Open Font License 1.1, commercial use allowed.\n\n## Map\n\n© OpenStreetMap contributors (ODbL), OpenMapTiles, tiles from OpenFreeMap. Route: openrouteservice, unchanged from V1.\n\n## Facts\n\nSee `facts.json`: every claim with source and status.\n\nThe nameboard is one unchanged photo of Frankfurt (Main) Hbf.\n\nNo free video of a walk through Frankfurt was found: the film is made of a real clip from the station, photos with moves and maps. No free photo of the burnt-out opera house was found: while the voice tells of the ruin, the film shows the house of today with less colour. The old photos show the same houses before the war.\n\n## Commercial use\n\nCC0, CC BY and CC BY-SA all allow commercial use. CC BY and CC BY-SA need the names from `CREDITS.txt` in the post. A creative licence covers the photographer's right only: people in the pictures are small or seen from behind, and that was checked by eye, not by law.\n",
+ "credits_head": "Footage and photos (cropped, animated, colour graded), all via Wikimedia Commons:",
+ "credits_tail": "Map © OpenStreetMap contributors, OpenMapTiles. Ambience: Freesound (CC0). Effects: SFX Kit by Wyzowl (CC0). Music and narrator are AI-made."
+}

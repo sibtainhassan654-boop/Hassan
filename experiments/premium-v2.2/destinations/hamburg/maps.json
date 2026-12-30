@@ -1,0 +1,315 @@
+{
+ "place": "Hamburg",
+ "shots": [
+  {
+   "id": "m_leg1",
+   "dur": 2.7,
+   "walk": [
+    0,
+    1
+   ],
+   "walkT": [
+    0.4,
+    0.9
+   ],
+   "pins": [
+    0,
+    1
+   ],
+   "focus": 1,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop0",
+     "zoom": 12.4,
+     "pitch": 20,
+     "bearing": -10
+    },
+    {
+     "t": 0.38,
+     "at": "stop0",
+     "zoom": 16.0,
+     "pitch": 54,
+     "bearing": -150
+    },
+    {
+     "t": 0.7,
+     "at": "walker",
+     "zoom": 15.8,
+     "pitch": 56,
+     "bearing": -160
+    },
+    {
+     "t": 1,
+     "at": "stop1",
+     "zoom": 16.9,
+     "pitch": 60,
+     "bearing": -170
+    }
+   ]
+  },
+  {
+   "id": "m_leg2",
+   "dur": 1.8,
+   "walk": [
+    1,
+    2
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    1,
+    2
+   ],
+   "focus": 2,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop1",
+     "zoom": 16.0,
+     "pitch": 58,
+     "bearing": -80
+    },
+    {
+     "t": 1,
+     "at": "stop2",
+     "zoom": 17.0,
+     "pitch": 62,
+     "bearing": -60
+    }
+   ]
+  },
+  {
+   "id": "m_leg3",
+   "dur": 1.8,
+   "walk": [
+    2,
+    3
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    1,
+    2,
+    3
+   ],
+   "focus": 3,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop2",
+     "zoom": 16.0,
+     "pitch": 58,
+     "bearing": -150
+    },
+    {
+     "t": 1,
+     "at": "stop3",
+     "zoom": 17.1,
+     "pitch": 62,
+     "bearing": -160
+    }
+   ]
+  },
+  {
+   "id": "m_leg4",
+   "dur": 1.8,
+   "walk": [
+    3,
+    4
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    2,
+    3,
+    4
+   ],
+   "focus": 4,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop3",
+     "zoom": 16.2,
+     "pitch": 58,
+     "bearing": 130
+    },
+    {
+     "t": 1,
+     "at": "stop4",
+     "zoom": 17.0,
+     "pitch": 62,
+     "bearing": 140
+    }
+   ]
+  },
+  {
+   "id": "m_leg5",
+   "dur": 1.8,
+   "walk": [
+    4,
+    5
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    3,
+    4,
+    5
+   ],
+   "focus": 5,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop4",
+     "zoom": 16.0,
+     "pitch": 58,
+     "bearing": -120
+    },
+    {
+     "t": 1,
+     "at": "stop5",
+     "zoom": 16.8,
+     "pitch": 62,
+     "bearing": -110
+    }
+   ]
+  },
+  {
+   "id": "m_leg6",
+   "dur": 1.8,
+   "walk": [
+    5,
+    6
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    4,
+    5,
+    6
+   ],
+   "focus": 6,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop5",
+     "zoom": 15.6,
+     "pitch": 58,
+     "bearing": -10
+    },
+    {
+     "t": 1,
+     "at": "stop6",
+     "zoom": 17.2,
+     "pitch": 62,
+     "bearing": 10
+    }
+   ]
+  },
+  {
+   "id": "m_leg8",
+   "dur": 1.8,
+   "walk": [
+    7,
+    8
+   ],
+   "walkT": [
+    0.02,
+    0.86
+   ],
+   "pins": [
+    6,
+    7,
+    8
+   ],
+   "focus": 8,
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop7",
+     "zoom": 15.8,
+     "pitch": 58,
+     "bearing": -100
+    },
+    {
+     "t": 1,
+     "at": "stop8",
+     "zoom": 16.8,
+     "pitch": 62,
+     "bearing": -90
+    }
+   ]
+  },
+  {
+   "id": "m_all",
+   "dur": 6.4,
+   "walk": [
+    7.6,
+    8
+   ],
+   "walkT": [
+    0,
+    0.14
+   ],
+   "pins": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "cams": [
+    {
+     "t": 0,
+     "at": "stop8",
+     "zoom": 15.6,
+     "pitch": 56,
+     "bearing": 30
+    },
+    {
+     "t": 0.27,
+     "at": "fit",
+     "zoom": 0,
+     "pitch": 0,
+     "bearing": 0
+    },
+    {
+     "t": 1,
+     "at": "fit",
+     "zoom": 0,
+     "pitch": 0,
+     "bearing": 0,
+     "plus": -0.16
+    }
+   ],
+   "fit": {
+    "box": [
+     90,
+     790,
+     900,
+     1290
+    ],
+    "pitch": 34,
+    "bearings": [
+     -45,
+     45
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "town": "Frankfurt",
+ "country": "Germany",
+ "arrive": [
+  [
+   "s09_opera",
+   1
+  ],
+  [
+   "s13_tower",
+   2
+  ],
+  [
+   "s18_goethe",
+   3
+  ],
+  [
+   "s20_paul",
+   4
+  ],
+  [
+   "s22_roemer",
+   5
+  ],
+  [
+   "s28_dom",
+   6
+  ],
+  [
+   "s31_bridge",
+   7
+  ]
+ ],
+ "summary": {
+  "heading": "Frankfurt walk",
+  "rows": [
+   {
+    "label": "stops",
+    "value": "7"
+   },
+   {
+    "label": "on foot",
+    "value": "4.4 km"
+   },
+   {
+    "label": "walking",
+    "value": "52 min"
+   },
+   {
+    "label": "with visits",
+    "value": "about 4 h"
+   },
+   {
+    "label": "food, estimate",
+    "value": "€20–35"
+   }
+  ],
+  "entry": [
+   {
+    "k": "Free",
+    "v": "old town, squares, bridge"
+   },
+   {
+    "k": "Ticket",
+    "v": "Goethe House about €10 (2026)"
+   }
+  ]
+ },
+ "ask": "One town. One day.|On foot from the station.",
+ "credits": [
+  "Thank you for the pictures",
+  "Station video: Nesnad (CC BY 4.0)",
+  "Photos: 22 photographers, Wikimedia Commons",
+  "Map: OpenStreetMap, OpenMapTiles",
+  "Full list of names and licences in the description",
+  "Narrator and music are AI-made"
+ ],
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "tag",
+  "sum"
+ ],
+ "legs": {
+  "m_leg1": [
+   17,
+   1450,
+   "the Old Opera"
+  ],
+  "m_leg2": [
+   9,
+   720,
+   "the old city gate"
+  ],
+  "m_leg3": [
+   9,
+   740,
+   "Goethe’s house"
+  ],
+  "m_leg4": [
+   4,
+   300,
+   "St. Paul’s"
+  ],
+  "m_leg7": [
+   6,
+   520,
+   "the river"
+  ]
+ }
+}
