@@ -16,7 +16,7 @@
   "paul": 3.2,
   "roemer": 1.0,
   "gasse": 1.2,
-  "dom": 2.6,
+  "dom": 3.5,
   "steg1": 2.5,
   "steg2": 0.6,
   "sum": 3.6,
@@ -57,8 +57,8 @@
    "note": "4 min"
   },
   {
-   "at": "dom:cathedral",
-   "until": "dom:never-0.3",
+   "at": "dom:end",
+   "until": "dom:had+0.1",
    "name": "Kaiserdom",
    "note": "4 min"
   },
@@ -370,7 +370,8 @@
     0.56
    ],
    "exposure": 0.5,
-   "why": "The golden vane. The holes are really there."
+   "why": "The golden vane. The holes are really there.",
+   "sharp": 0
   },
   {
    "id": "s15_in",
@@ -409,7 +410,8 @@
     0.23
    ],
    "exposure": 0.5,
-   "why": "Close: nine holes in the shape of a nine."
+   "why": "Close: nine holes in the shape of a nine.",
+   "sharp": 0
   },
   {
    "id": "s17_free",
@@ -594,7 +596,7 @@
   },
   {
    "id": "s25_waold",
-   "at": "gasse:thirty-0.1",
+   "at": "gasse:fifteen-0.3",
    "kind": "photo",
    "src": "ph_waold.jpg",
    "from": [
@@ -615,7 +617,7 @@
   },
   {
    "id": "s26_wanew",
-   "at": "gasse:lost-1.0",
+   "at": "gasse.end-0.45",
    "kind": "photo",
    "src": "ph_wanew.jpg",
    "from": [
@@ -636,7 +638,7 @@
   },
   {
    "id": "s27_detail",
-   "at": "gasse.end+0.4",
+   "at": "gasse.end+1.6",
    "kind": "photo",
    "src": "ph_wadet.jpg",
    "from": [
@@ -729,14 +731,14 @@
    "kind": "photo",
    "src": "ph_bridge.jpg",
    "from": [
-    0.3,
-    0.45,
-    1
+    0.34,
+    0.34,
+    0.68
    ],
    "to": [
-    0.62,
-    0.45,
-    1
+    0.66,
+    0.34,
+    0.68
    ],
    "exposure": 0.5,
    "why": "Along the iron bridge.",

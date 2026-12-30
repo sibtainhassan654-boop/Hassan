@@ -138,14 +138,14 @@
      "at": "stop3",
      "zoom": 16.8,
      "pitch": 58,
-     "bearing": 70
+     "bearing": -20
     },
     {
      "t": 1,
      "at": "stop4",
      "zoom": 17.3,
      "pitch": 62,
-     "bearing": 90
+     "bearing": -5
     }
    ]
   },
