@@ -70,7 +70,7 @@
    "note": "2 min"
   },
   {
-   "at": "hafen:harbour",
+   "at": "hafen:then",
    "until": "hafen:rise-0.4",
    "name": "Landungsbrücken",
    "note": "13 min"
@@ -665,7 +665,7 @@
   },
   {
    "id": "s29_lane",
-   "at": "kramer:century-0.4",
+   "at": "kramer:step-0.2",
    "kind": "photo",
    "src": "ph_room.jpg",
    "from": [
