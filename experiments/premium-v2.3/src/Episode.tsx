@@ -89,7 +89,7 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
 const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 392}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 5, dur - 5, dur], [0, 1, 1, 0], clamp);
   return <div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
-    <div style={{fontFamily: body, fontWeight: 700, fontSize: 32, letterSpacing: '.2em', color: c.gold}}>{town.toUpperCase()} IN ONE DAY</div>
+    <div style={{display: 'inline-block', padding: '11px 24px 12px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 28, lineHeight: 1, letterSpacing: '.16em', color: c.gold}}>{town.toUpperCase()} IN ONE DAY</div>
     <div style={{fontFamily: serif, fontWeight: 700, fontSize: 118, lineHeight: 1.06, marginTop: 14, color: c.white, letterSpacing: '-.015em', whiteSpace: 'pre-line'}}>{text}</div>
   </div>;
 };
@@ -180,7 +180,7 @@ const Final: React.FC<{e: Edit}> = ({e}) => {
 const End: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3});
   return <AbsoluteFill style={{opacity: a}}>
-    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', fontFamily: serif, fontWeight: 700, color: c.white, textShadow: '0 3px 10px rgba(5,9,17,.9), 0 0 50px rgba(5,9,17,.8)'}}><div style={{fontSize: 112, lineHeight: 1}}>Look twice.</div><div style={{marginTop: 20, fontFamily: body, fontWeight: 700, fontSize: 34, color: c.gold}}>Stationwalk · one town, one day, on foot</div></div>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', fontFamily: serif, fontWeight: 700, color: c.white, textShadow: '0 3px 10px rgba(5,9,17,.9), 0 0 50px rgba(5,9,17,.8)'}}><div style={{fontSize: 112, lineHeight: 1}}>Look twice.</div><div style={{display: 'inline-block', marginTop: 22, padding: '12px 26px 14px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 33, lineHeight: 1, color: c.gold}}>Stationwalk · one town, one day, on foot</div></div>
     <div style={{position: 'absolute', left: 90, right: 120, bottom: safe.bottom + 14, padding: '16px 24px', borderRadius: 13, background: ink, fontFamily: body, fontWeight: 500, fontSize: 27, lineHeight: 1.45, textAlign: 'center', color: c.white}}>{e.end.lines.map((x) => <div key={x}>{x}</div>)}</div>
   </AbsoluteFill>;
 };
