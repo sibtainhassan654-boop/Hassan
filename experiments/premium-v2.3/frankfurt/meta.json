@@ -28,7 +28,7 @@
    "from": "h3_vane",
    "to": "h4_train",
    "text": "NINE SHOTS",
-   "y": 800
+   "y": 905
   }
  ],
  "hud": {
@@ -180,7 +180,7 @@
  ],
  "tags": [
   {
-   "from": "goethe:twelve-0.1",
+   "from": "g1_house+3.35",
    "to": "g2_close",
    "text": "€12 · ABOUT 1 HOUR"
   },
