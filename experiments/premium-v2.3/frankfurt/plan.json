@@ -107,13 +107,13 @@
    "src": "ph_board9.jpg",
    "from": [
     0.5,
-    0.36,
-    0.62
+    0.5,
+    1
    ],
    "to": [
     0.5,
-    0.3,
-    0.5
+    0.42,
+    0.95
    ],
    "exposure": 0.5,
    "why": "The real nameboard."

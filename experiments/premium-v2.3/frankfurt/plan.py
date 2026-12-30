@@ -11,7 +11,7 @@ cl('h1_sky', 0, 'mt2', 0.3, [.55, .47], 'Over the towers from the first frame, b
 ph('h2_town', 'hook:old-0.2', 'new2', [.34, .5, 1], [.56, .5, .92], 'The square everybody believes is old.', ease='linear', **push)
 ph('h3_vane', 'hook:nine-0.2', 'vane', [.52, .2, .46], [.525, .15, .32], 'The golden vane with its nine holes.', sharp=0, **push)
 cl('h4_train', 'hook:it-0.25', 'hbf', .4, .68, 'A red train under the iron roof.', stab=0, zoom=[1.0, 1.05], **push)
-ph('h5_board', 'hook:train-0.15', 'board9', [.5, .36, .62], [.5, .3, .5], 'The real nameboard.')
+ph('h5_board', 'hook:train-0.15', 'board9', [.5, .5, 1], [.5, .42, .95], 'The real nameboard.')
 # leaving
 ph('w1_front', 'way-0.12', 'front', [.5, .5, 1], [.5, .46, .86], 'Out of the great arch.', ease='linear', **fade())
 mp('m_leg1', 'way:longest-0.1', 'The gold line starts at the station.')

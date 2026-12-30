@@ -32,7 +32,7 @@ walker = [dict(frame=0, at=0)]
 for p in plan[1:]:
     l = next((l for l in legs if l['n'] == p['n']), None); f0 = l['from'] if l else p['frame'] - 24
     walker += [dict(frame=max(f0, walker[-1]['frame'] + 1), at=p['n'] - 1), dict(frame=max(p['frame'], walker[-1]['frame'] + 2), at=p['n'])]
-rng = lambda x: {'from': F(x['from']), 'to': F(x['to']), 'text': x['text'], **({'tone': x['tone']} if 'tone' in x else {})}
+rng = lambda x: {'from': F(x['from']), 'to': F(x['to']), 'text': x['text'], **{k: x[k] for k in ('tone', 'y') if k in x}}
 t = M['ticket']
 E = dict(frames=T['frames'], audio='mix.wav', town=M['town'], stops=len(plan) - 1, route=route, points=[s['coord'] for s in stops],
     shots=[{k: v for k, v in dict(id=s['id'], file=f"{'maps' if s['kind'] == 'map' else 'shots'}/{s['id']}.mp4", dur=s['frames'], enter=s.get('enter', 'cut'), len=s.get('len', 8), map=s['kind'] == 'map' or None, **{'from': s['start']}).items() if v is not None} for s in S],

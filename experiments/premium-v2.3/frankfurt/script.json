@@ -103,8 +103,8 @@
   },
   {
    "id": "ticket",
-   "text": "That's your ticket, punched. 4.4 kilometres, 52 minutes on foot, one twelve-euro ticket.",
-   "spoken": "That's your ticket, punched. Four point four kilometres, fifty-two minutes on foot, one twelve-euro ticket.",
+   "text": "That's your ticket, punched. 4.4 kilometres, 52 minutes on foot. And one ticket: twelve euros.",
+   "spoken": "That's your ticket, punched. Four point four kilometres, fifty-two minutes on foot. And one ticket: twelve euros.",
    "gold": [
     "punched"
    ],

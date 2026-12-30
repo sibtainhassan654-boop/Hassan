@@ -27,7 +27,8 @@
   {
    "from": "h3_vane",
    "to": "h4_train",
-   "text": "NINE SHOTS"
+   "text": "NINE SHOTS",
+   "y": 800
   }
  ],
  "hud": {
@@ -202,7 +203,7 @@
   },
   {
    "from": "x5_new+0.2",
-   "to": "d1_tower",
+   "to": "m_leg6",
    "text": "TODAY"
   },
   {

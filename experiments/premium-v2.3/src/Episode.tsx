@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; chips?: string[]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  board: {to: number; line: string; flips: {frame: number; text: string}[]}; words: {from: number; to: number; text: string}[];
+  board: {to: number; line: string; flips: {frame: number; text: string}[]}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -61,7 +61,7 @@ const Board: React.FC<{e: Edit}> = ({e}) => {
       <div style={{height: 16}} />
       <Flaps text={now.text} prev={prev?.text} at={i ? now.frame : -99} size={72} color={c.white} cells={19} />
     </div>
-    <Route e={e} x={90} y={905} w={900} h={330} p={interpolate(f, [-6, b.to - 10], [0, 1], {...clamp, easing: Easing.out(Easing.quad)})} opacity={1 - off} big />
+    <Route e={e} x={90} y={960} w={900} h={330} p={interpolate(f, [-6, b.to - 10], [0, 1], {...clamp, easing: Easing.out(Easing.quad)})} opacity={1 - off} big />
   </>;
 };
 
@@ -85,9 +85,9 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
 };
 
 /** Big single words that answer the voice in the hook. */
-const Word: React.FC<{text: string; dur: number; town: string}> = ({text, dur, town}) => {
+const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 392}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 4], [0.86, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 2, dur - 4, dur], [0, 1, 1, 0], clamp);
-  return <div style={{position: 'absolute', left: 60, right: 60, top: 392, textAlign: 'center', opacity: o, transform: `scale(${a})`}}>
+  return <div style={{position: 'absolute', left: 60, right: 60, top: y, textAlign: 'center', opacity: o, transform: `scale(${a})`}}>
     <div style={{display: 'inline-block', background: c.gold, color: c.navy, fontFamily: sign, fontWeight: 800, fontSize: 50, lineHeight: 1, padding: '9px 20px 11px', borderRadius: 7}}>{town.toUpperCase()} IN ONE DAY</div>
     <div style={{fontFamily: sign, fontWeight: 800, fontSize: 178, lineHeight: 0.94, marginTop: 18, color: c.white, textShadow: '0 4px 10px rgba(5,9,17,.85), 0 0 50px rgba(5,9,17,.8)', textWrap: 'balance'}}>{text}</div>
   </div>;
@@ -187,7 +187,7 @@ export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill styl
   {e.shots.map((s, i) => { const n = e.shots[i + 1], hold = n && n.enter && n.enter !== 'cut' ? (n.len ?? 8) + 1 : 0; return <Sequence key={s.id} from={s.from} durationInFrames={s.dur + hold} premountFor={20}><Picture s={s} /></Sequence>; })}
   <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,19,34,.22) 0, rgba(11,19,34,.05) 620px, rgba(11,19,34,0) 1100px, rgba(11,19,34,.3) 1500px, rgba(11,19,34,.3) 1920px)'}} />
   <Sequence durationInFrames={e.board.to}><Board e={e} /></Sequence>
-  {e.words.map((w) => <Sequence key={w.from} from={w.from} durationInFrames={w.to - w.from}><Word text={w.text} dur={w.to - w.from} town={e.town} /></Sequence>)}
+  {e.words.map((w) => <Sequence key={w.from} from={w.from} durationInFrames={w.to - w.from}><Word text={w.text} dur={w.to - w.from} town={e.town} y={w.y} /></Sequence>)}
   <Ticket e={e} />
   {e.plan.filter((p) => p.card).map((p) => <Sequence key={p.n} from={p.frame} durationInFrames={p.card!} premountFor={20}><Card s={p} /></Sequence>)}
   {e.tags.map((t) => <Sequence key={t.from} from={t.from} durationInFrames={t.to - t.from}><Tag text={t.text} dur={t.to - t.from} tone={t.tone} /></Sequence>)}
