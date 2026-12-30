@@ -12,7 +12,7 @@
   "place": "title and picture; sights recognised"
  },
  "photos": {
-  "ph_board": {
+  "ph_board9": {
    "title": "Panneau Gare Centrale Francfort Main - Francfort-sur-le-Main (DE71) - 2025-11-29 - 3",
    "page": "https://commons.wikimedia.org/wiki/File:Panneau_Gare_Centrale_Francfort_Main_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_3.jpg",
    "by": "Chabe01",
@@ -135,7 +135,7 @@
   "ph_old": {
    "title": "Frankfurt Altstadt-Huehnermarkt-1900",
    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Altstadt-Huehnermarkt-1900.jpg",
-   "by": "Mylius",
+   "by": "unknown photographer",
    "lic": "Public domain",
    "lurl": "",
    "w": 1548,
@@ -315,7 +315,7 @@
   "ph_waold": {
    "title": "Frankfurt Altstadt-Goldene Waage 2",
    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Altstadt-Goldene_Waage_2.jpg",
-   "by": "Unknown author Unknown author",
+   "by": "unknown photographer",
    "lic": "Public domain",
    "lurl": "",
    "w": 2524,

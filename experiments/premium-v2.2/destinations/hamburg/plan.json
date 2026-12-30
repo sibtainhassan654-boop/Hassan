@@ -111,7 +111,7 @@
    "id": "s02_street",
    "at": "hook1:twenty-0.3",
    "kind": "clip",
-   "sec": 1617,
+   "sec": 1622.5,
    "x": 0.5,
    "y": 0.5,
    "zoom": [
@@ -145,8 +145,8 @@
    "id": "s04_river",
    "at": "hook2-0.2",
    "kind": "clip",
-   "sec": 1927,
-   "x": 0.36,
+   "sec": 1934,
+   "x": 0.4,
    "y": 0.5,
    "zoom": [
     1.02,
@@ -217,8 +217,8 @@
    "id": "s08_station",
    "at": "tag-0.2",
    "kind": "clip",
-   "sec": 143.5,
-   "x": 0.62,
+   "sec": 153,
+   "x": 0.66,
    "y": 0.5,
    "zoom": [
     1.02,
@@ -301,7 +301,7 @@
    "id": "s12_gate",
    "at": "chile.end+0.3",
    "kind": "clip",
-   "sec": 1326,
+   "sec": 1331,
    "x": 0.42,
    "y": 0.5,
    "zoom": [
@@ -324,8 +324,8 @@
    "id": "s13_rathaus",
    "at": "rathaus-0.15",
    "kind": "clip",
-   "sec": 2511,
-   "x": 0.56,
+   "sec": 2508,
+   "x": 0.5,
    "y": 0.44,
    "zoom": [
     1.02,
@@ -359,7 +359,7 @@
    "id": "s15_square",
    "at": "rathaus.end+0.35",
    "kind": "clip",
-   "sec": 2621,
+   "sec": 2629,
    "x": 0.45,
    "y": 0.5,
    "zoom": [
@@ -836,19 +836,19 @@
    "id": "s37_ferry",
    "at": "hafen.end+0.3",
    "kind": "photo",
-   "src": "ph_ferry2.jpg",
+   "src": "ph_piers.jpg",
    "from": [
-    0.3,
+    0.16,
     0.5,
     1
    ],
    "to": [
-    0.56,
+    0.62,
     0.5,
     1
    ],
    "exposure": 0.5,
-   "why": "A harbour ferry. Nobody speaks.",
+   "why": "Along the piers, the church tower behind them. Nobody speaks.",
    "ease": "linear",
    "enter": "fade",
    "len": 10
