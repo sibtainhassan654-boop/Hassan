@@ -1,6 +1,6 @@
 # Shot by shot
 
-144.1 s, 41 shots.
+145.0 s, 41 shots.
 
 | Time | Length | Picture | Kind | Camera | Comes in with | Voice at that moment | Why |
 |---|---|---|---|---|---|---|---|
@@ -31,20 +31,20 @@
 | 1:22.0 | 5.3 s | `s21_door` | photo | push in | cut | In winter, they had to move out. The church was getting heating. | Down to the door, where two people look up. |
 | 1:27.4 | 2.9 s | `s22_roemer` | photo | pan right | gold ring opens | And this is the Römer. The town hall, | The square opens: three stepped gables. |
 | 1:30.2 | 4.2 s | `s23_gable` | photo | tilt up | cut | for more than six hundred years. | From the balcony up to the clock. |
-| 1:34.4 | 2.9 s | `s24_square` | photo | push in and pan right | dissolve | Right behind it is the square from the beginning. | The square from the beginning, now on foot. |
-| 1:37.3 | 3.5 s | `s25_waold` | photo | nearly still | dissolve | Thirty-five new houses. Fifteen of them bring back | The Golden Scales house before the war. |
-| 1:40.7 | 2.1 s | `s26_wanew` | photo | nearly still | dissolve | houses that were lost. | The same house today. |
-| 1:42.8 | 2.3 s | `s27_detail` | photo | pan right | cut | (no words) | Carved stone and gold, all of it new. Nobody speaks. |
-| 1:45.1 | 2.4 s | `s28_dom` | photo | tilt up | gold ring opens | At its end stands the cathedral. | At the end of the street: up the red tower. |
-| 1:47.5 | 3.2 s | `s29_nave` | photo | push in | dissolve | It never had a bishop. But for 230 years, | Red vaults. |
-| 1:50.6 | 3.8 s | `s30_elect` | photo | push in | dissolve | emperors were crowned here. | The small chapel in the cathedral where they were elected. |
-| 1:54.4 | 1.6 s | `m_leg7` | map | camera follows the route | push | (no words) | Six more minutes, down to the river. |
-| 1:56.0 | 2.6 s | `s31_bridge` | photo | pan right | gold ring opens | Then the river, and an iron footbridge with | Along the iron bridge. |
-| 1:58.6 | 1.9 s | `s32_homer` | photo | pan right | cut | a line from Homer. | Along the Greek letters above the walkers. |
-| 2:00.5 | 2.7 s | `s33_walk` | photo | push in and pan left | dissolve | Sailing across the wine-dark sea, to | Hundreds of small locks on the railing. |
-| 2:03.2 | 6.2 s | `s34_river` | photo | pan right | dissolve | people of another tongue. | The river, the bridge, the towers of today. Nobody speaks. |
-| 2:09.4 | 10.9 s | `m_all` | map | camera follows the route | push | Seven stops. 4.4 kilometres. About four hours, with visits. Save this walk. And look twice at the old houses. | The whole walk and the numbers on one screen. |
-| 2:20.3 | 3.9 s | `s35_end` | photo | pull back and pan left | dissolve | (no words) | Back to the square. Now you know. |
+| 1:34.4 | 4.6 s | `s24_square` | photo | push in and pan right | dissolve | Right behind it is the square from the beginning. Thirty-five new houses. | The square from the beginning, now on foot. |
+| 1:39.0 | 3.0 s | `s25_waold` | photo | nearly still | dissolve | Fifteen of them bring back houses that were lost. | The Golden Scales house before the war. |
+| 1:42.0 | 2.0 s | `s26_wanew` | photo | nearly still | dissolve | (no words) | The same house today. |
+| 1:44.0 | 2.0 s | `s27_detail` | photo | pan right | cut | (no words) | Carved stone and gold, all of it new. Nobody speaks. |
+| 1:46.0 | 2.4 s | `s28_dom` | photo | tilt up | gold ring opens | At its end stands the cathedral. | At the end of the street: up the red tower. |
+| 1:48.4 | 3.2 s | `s29_nave` | photo | push in | dissolve | It never had a bishop. But for 230 years, | Red vaults. |
+| 1:51.5 | 3.8 s | `s30_elect` | photo | push in | dissolve | emperors were crowned here. | The small chapel in the cathedral where they were elected. |
+| 1:55.3 | 1.6 s | `m_leg7` | map | camera follows the route | push | (no words) | Six more minutes, down to the river. |
+| 1:56.9 | 2.6 s | `s31_bridge` | photo | pan right | gold ring opens | Then the river, and an iron footbridge with | Along the iron bridge. |
+| 1:59.5 | 1.9 s | `s32_homer` | photo | pan right | cut | a line from Homer. | Along the Greek letters above the walkers. |
+| 2:01.4 | 2.7 s | `s33_walk` | photo | push in and pan left | dissolve | Sailing across the wine-dark sea, to | Hundreds of small locks on the railing. |
+| 2:04.1 | 6.2 s | `s34_river` | photo | pan right | dissolve | people of another tongue. | The river, the bridge, the towers of today. Nobody speaks. |
+| 2:10.3 | 10.9 s | `m_all` | map | camera follows the route | push | Seven stops. 4.4 kilometres. About four hours, with visits. Save this walk. And look twice at the old houses. | The whole walk and the numbers on one screen. |
+| 2:21.2 | 3.9 s | `s35_end` | photo | pull back and pan left | dissolve | (no words) | Back to the square. Now you know. |
 
 ## Titles
 
@@ -55,8 +55,8 @@
 | 1:03.0 | Goethe-Haus | 9 min |
 | 1:16.0 | Paulskirche | 4 min |
 | 1:28.6 | Römer | 4 min |
-| 1:46.7 | Kaiserdom | 4 min |
-| 1:56.6 | Eiserner Steg | 6 min |
+| 1:46.5 | Kaiserdom | 4 min |
+| 1:57.5 | Eiserner Steg | 6 min |
 
 ## Sound
 
