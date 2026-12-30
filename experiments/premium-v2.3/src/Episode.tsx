@@ -7,7 +7,7 @@ import {c, H, safe, W} from './theme';
 export interface Cue {from: number; to: number; words: {text: string; gold?: boolean; from: number}[]}
 export interface Shot {id: string; file: string; from: number; dur: number; enter?: 'cut' | 'fade' | 'ring' | 'push' | 'whip'; len?: number; map?: boolean}
 /** what the ticket shows from this frame on */
-export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; chips?: string[]; card?: number; file?: string}
+export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
   board: {to: number; line: string; flips: {frame: number; text: string}[]}; words: {from: number; to: number; text: string; y?: number}[];
@@ -20,6 +20,7 @@ const last = (a: {frame: number}[], f: number) => a.reduce((k, x, i) => (f >= x.
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const out3 = Easing.out(Easing.cubic), io = Easing.bezier(0.6, 0, 0.2, 1);
 const sign = '"Barlow Condensed", "Arial Narrow", sans-serif', body = '"Inter Variable", sans-serif';
+const serif = '"Playfair Display Variable", Georgia, serif';
 const ink = 'rgba(11,19,34,.9)';
 
 const Picture: React.FC<{s: Shot}> = ({s}) => {
@@ -54,14 +55,14 @@ const Board: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), b = e.board, i = Math.max(0, last(b.flips, f)), now = b.flips[i], prev = b.flips[i - 1];
   const off = interpolate(f, [b.to - 7, b.to], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
   return <>
-    <div style={{position: 'absolute', left: 50, right: 50, top: 372, padding: '26px 14px 24px', background: ink, borderRadius: 14, boxShadow: '0 18px 60px rgba(5,9,17,.55)', borderTop: `7px solid ${c.gold}`, transform: `translateY(${-off * 900}px)`}}>
-      <Flaps text={e.town.toUpperCase()} at={-99} size={178} color={c.white} cells={e.town.length} />
-      <div style={{height: 14}} />
-      <Flaps text={b.line} at={-99} size={132} color={c.gold} cells={b.line.length} />
+    <div style={{position: 'absolute', left: 130, right: 130, top: 330, padding: '30px 14px 28px', background: ink, borderRadius: 18, boxShadow: '0 18px 60px rgba(5,9,17,.5)', border: '2px solid rgba(244,193,93,.55)', transform: `translateY(${-off * 900}px)`}}>
+      <Flaps text={e.town.toUpperCase()} at={-99} size={138} color={c.white} cells={e.town.length} />
+      <div style={{height: 18}} />
+      <Flaps text={b.line} at={-99} size={74} color={c.gold} cells={b.line.length} />
       <div style={{height: 16}} />
-      <Flaps text={now.text} prev={prev?.text} at={i ? now.frame : -99} size={72} color={c.white} cells={19} />
+      <Flaps text={now.text} prev={prev?.text} at={i ? now.frame : -99} size={46} color={c.white} cells={19} />
     </div>
-    <Route e={e} x={90} y={960} w={900} h={330} p={interpolate(f, [-6, b.to - 10], [0, 1], {...clamp, easing: Easing.out(Easing.quad)})} opacity={1 - off} big />
+    <Route e={e} x={90} y={820} w={900} h={330} p={interpolate(f, [-6, b.to - 10], [0, 1], {...clamp, easing: Easing.out(Easing.quad)})} opacity={1 - off} big />
   </>;
 };
 
@@ -86,10 +87,10 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
 
 /** Big single words that answer the voice in the hook. */
 const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 392}) => {
-  const f = useCurrentFrame(), a = interpolate(f, [0, 4], [0.86, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 2, dur - 4, dur], [0, 1, 1, 0], clamp);
-  return <div style={{position: 'absolute', left: 60, right: 60, top: y, textAlign: 'center', opacity: o, transform: `scale(${a})`}}>
-    <div style={{display: 'inline-block', background: c.gold, color: c.navy, fontFamily: sign, fontWeight: 800, fontSize: 50, lineHeight: 1, padding: '9px 20px 11px', borderRadius: 7}}>{town.toUpperCase()} IN ONE DAY</div>
-    <div style={{fontFamily: sign, fontWeight: 800, fontSize: 178, lineHeight: 0.94, marginTop: 18, color: c.white, textShadow: '0 4px 10px rgba(5,9,17,.85), 0 0 50px rgba(5,9,17,.8)', textWrap: 'balance'}}>{text}</div>
+  const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 5, dur - 5, dur], [0, 1, 1, 0], clamp);
+  return <div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
+    <div style={{fontFamily: body, fontWeight: 700, fontSize: 32, letterSpacing: '.2em', color: c.gold}}>{town.toUpperCase()} IN ONE DAY</div>
+    <div style={{fontFamily: serif, fontWeight: 700, fontSize: 118, lineHeight: 1.06, marginTop: 14, color: c.white, letterSpacing: '-.015em', whiteSpace: 'pre-line'}}>{text}</div>
   </div>;
 };
 
@@ -98,35 +99,36 @@ const Ticket: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), on = interpolate(f, [e.hud.from, e.hud.from + 10, e.hud.to - 8, e.hud.to], [0, 1, 1, 0], clamp); if (on <= 0) return null;
   const s = e.plan[Math.max(0, last(e.plan, f))], leg = e.legs.find((l) => f >= l.from && f < l.from + l.dur), t = leg ? e.plan[leg.n] : s, since = f - s.frame;
   const back = s.card && !leg ? interpolate(since, [s.card - 6, s.card + 4], [0, 1], {...clamp, easing: out3}) : 1, a = on * back; if (a <= 0) return null;
-  const dot = interpolate(f, e.walker.map((q) => q.frame), e.walker.map((q) => q.at), clamp), punch = s.card && !leg ? interpolate(since - s.card, [0, 4, 10], [1.8, 0.85, 1], clamp) : 1;
-  return <div style={{position: 'absolute', left: 60, top: 226 - (1 - a) * 40, width: W - 120, height: 178, opacity: a, background: ink, borderRadius: 14, boxShadow: '0 8px 34px rgba(5,9,17,.45)', overflow: 'hidden', fontFamily: sign}}>
-    <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: 190, background: c.gold}} /><div style={{position: 'absolute', left: 181, top: 6, bottom: 6, borderLeft: `6px dotted ${c.navy}`}} />
-    <div style={{position: 'absolute', left: 0, width: 180, top: 18, textAlign: 'center', color: c.navy, fontWeight: 800, fontSize: leg ? 104 : t.stay ? 104 : 74, lineHeight: 0.92}}>{leg ? leg.min : t.stay ?? t.time}</div>
-    <div style={{position: 'absolute', left: 0, width: 180, bottom: 18, textAlign: 'center', color: c.navy, fontWeight: 700, fontSize: 36, lineHeight: 1}}>{leg ? 'MIN WALK' : t.stay ? 'MIN HERE' : 'START'}</div>
-    <div style={{position: 'absolute', left: 216, top: 16, fontWeight: 700, fontSize: 36, lineHeight: 1, color: c.gold, whiteSpace: 'nowrap'}}>{leg ? `NEXT · STOP ${leg.n} OF ${e.stops} · ${leg.m} M` : t.n ? `STOP ${t.n} OF ${e.stops} · ${t.time}` : 'THE WALK BEGINS'}</div>
-    <div style={{position: 'absolute', left: 215, top: 54, fontWeight: 800, fontSize: t.name.length > 16 ? 60 : 68, lineHeight: '68px', color: c.white, whiteSpace: 'nowrap'}}>{t.name}</div>
-    <div style={{position: 'absolute', left: 216, bottom: 15, display: 'flex', gap: 18}}>{Array.from({length: e.stops}, (_, k) => { const done = k < s.n; return <div key={k} style={{width: 28, height: 28, borderRadius: 14, boxSizing: 'border-box', transform: k + 1 === s.n ? `scale(${punch})` : undefined, border: `4px solid ${done ? c.gold : 'rgba(245,241,232,.45)'}`, background: done ? c.gold : 'transparent'}} />; })}</div>
-    <Route e={e} x={770} y={24} w={164} h={128} p={1} dot={Math.min(e.stops, dot)} />
+  const dot = interpolate(f, e.walker.map((q) => q.frame), e.walker.map((q) => q.at), clamp);
+  return <div style={{position: 'absolute', left: 60, top: 230 - (1 - a) * 30, width: W - 120, height: 164, opacity: a, background: ink, borderRadius: 22, border: '2px solid rgba(244,193,93,.4)', boxSizing: 'border-box', boxShadow: '0 10px 40px rgba(5,9,17,.4)', overflow: 'hidden', fontFamily: body}}>
+    <div style={{position: 'absolute', left: 0, width: 176, top: 24, textAlign: 'center', color: c.gold, fontWeight: 700, fontSize: leg || t.stay ? 70 : 50, lineHeight: '70px', letterSpacing: '-.03em', fontVariantNumeric: 'tabular-nums'}}>{leg ? leg.min : t.stay ?? t.time}</div>
+    <div style={{position: 'absolute', left: 0, width: 176, top: 98, textAlign: 'center', color: 'rgba(245,241,232,.85)', fontWeight: 500, fontSize: 26, lineHeight: 1}}>{leg ? 'min walk' : t.stay ? 'min here' : 'start'}</div>
+    <div style={{position: 'absolute', left: 176, top: 28, height: 98, width: 2, background: 'rgba(245,241,232,.2)'}} />
+    <div style={{position: 'absolute', left: 206, top: 27, fontWeight: 600, fontSize: 25, lineHeight: 1, letterSpacing: '.1em', color: c.gold, whiteSpace: 'nowrap'}}>{leg ? `NEXT STOP · ${leg.n} OF ${e.stops}` : t.n ? `STOP ${t.n} OF ${e.stops}` : 'THE WALK BEGINS'}</div>
+    <div style={{position: 'absolute', left: 205, top: 60, fontFamily: serif, fontWeight: 700, fontSize: t.name.length > 16 ? 50 : 56, lineHeight: '66px', letterSpacing: '-.01em', color: c.white, whiteSpace: 'nowrap'}}>{t.name}</div>
+    <Route e={e} x={788} y={24} w={138} h={100} p={1} dot={Math.min(e.stops, dot)} />
+    <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 9, display: 'flex', gap: 5}}>{Array.from({length: e.stops}, (_, k) => <div key={k} style={{flex: 1, background: 'rgba(245,241,232,.18)'}}><div style={{height: 9, background: c.gold, width: `${100 * Math.min(1, Math.max(0, dot - k))}%`}} /></div>)}</div>
   </div>;
 };
 
 /** Arrival: the card of the first Stationwalk films. Name, what it is, how long to stay; then the film opens to the full screen. */
-const Card: React.FC<{s: Stop}> = ({s}) => {
-  const f = useCurrentFrame(), D = s.card!, a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3}), b = interpolate(f, [D - 10, D], [0, 1], {...clamp, easing: io}), line = (k: number) => interpolate(f, [5 + k * 3, 12 + k * 3], [0, 1], {...clamp, easing: out3});
-  const row = (k: number): React.CSSProperties => ({opacity: line(k), transform: `translateY(${(1 - line(k)) * 16}px)`});
+const Card: React.FC<{s: Stop; stops: number}> = ({s, stops}) => {
+  const f = useCurrentFrame(), D = s.card!, a = interpolate(f, [0, 11], [0, 1], {...clamp, easing: out3}), b = interpolate(f, [D - 10, D], [0, 1], {...clamp, easing: io}), line = (k: number) => interpolate(f, [4 + k * 3, 14 + k * 3], [0, 1], {...clamp, easing: out3});
+  const row = (k: number): React.CSSProperties => ({opacity: line(k), transform: `translateY(${(1 - line(k)) * 18}px)`});
+  const facts: [string, string][] = [['Arrive', s.time], ['Stay', `${s.stay} min`], ...(s.fact ? [s.fact] : [])];
   return <AbsoluteFill>
-    <AbsoluteFill style={{background: 'rgba(11,19,34,.8)', opacity: a * (1 - b)}} />
-    <div style={{position: 'absolute', left: 60, top: 236, width: 960, height: 992, borderRadius: 26, overflow: 'hidden', background: '#0E182B', border: '3px solid rgba(244,193,93,.75)', boxSizing: 'border-box', boxShadow: '0 24px 80px rgba(5,9,17,.7)', opacity: a * (1 - b), transform: `translateY(${(1 - a) * 90}px) scale(${0.94 + 0.06 * a + 0.12 * b})`}}>
-      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 580, overflow: 'hidden'}}><Img src={staticFile(s.file!)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.01 + 0.0006 * f})`}} /><div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(14,24,43,0) 74%,#0E182B 100%)'}} /></div>
-      <div style={{position: 'absolute', left: 30, top: 30, width: 112, height: 112, borderRadius: 56, background: c.gold, color: c.navy, textAlign: 'center', fontFamily: sign, fontWeight: 800, fontSize: 84, lineHeight: '108px', boxShadow: '0 6px 22px rgba(5,9,17,.5)', transform: `scale(${interpolate(f, [2, 7, 12], [0, 1.15, 1], clamp)})`}}>{s.n}</div>
-      <div style={{position: 'absolute', left: 40, right: 36, top: 552, fontFamily: sign, color: c.white}}>
-        <div style={{...row(0), fontWeight: 700, fontSize: 42, lineHeight: 1.1, color: c.gold, letterSpacing: '.04em', whiteSpace: 'nowrap'}}>{s.kind!.toUpperCase()}</div>
-        <div style={{...row(1), fontWeight: 800, fontSize: 108, lineHeight: 1.04, whiteSpace: 'nowrap'}}>{s.name}</div>
-        <div style={{...row(2), fontFamily: body, fontWeight: 500, fontSize: 40, lineHeight: 1.3, marginTop: 8, height: 108, color: 'rgba(245,241,232,.94)'}}>{s.text}</div>
-        <div style={{...row(3), display: 'flex', gap: 16, marginTop: 22, whiteSpace: 'nowrap'}}>
-          <div style={{background: c.gold, color: c.navy, fontWeight: 800, fontSize: 56, lineHeight: 1, padding: '10px 24px 14px', borderRadius: 40}}>STAY {s.stay} MIN</div>
-          {s.chips!.map((x) => <div key={x} style={{border: `3px solid ${c.gold}`, color: c.gold, fontWeight: 700, fontSize: 50, lineHeight: 1, padding: '10px 22px 13px', borderRadius: 40}}>{x.toUpperCase()}</div>)}
-        </div>
+    <AbsoluteFill style={{background: 'rgba(8,14,26,.78)', opacity: a * (1 - b)}} />
+    <div style={{position: 'absolute', left: 64, top: 230, width: 952, height: 1000, borderRadius: 34, overflow: 'hidden', background: 'linear-gradient(180deg,#13203A 45%,#0C1526 100%)', boxSizing: 'border-box', boxShadow: '0 30px 90px rgba(3,6,12,.75), 0 0 0 2px rgba(244,193,93,.5)', opacity: a * (1 - b), transform: `translateY(${(1 - a) * 70}px) scale(${1 + 0.06 * b})`, fontFamily: body, color: c.white}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 530, overflow: 'hidden'}}><Img src={staticFile(s.file!)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.02 + 0.0005 * f})`}} /><div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(12,21,38,.28) 0,rgba(12,21,38,0) 30%)'}} /></div>
+      <div style={{position: 'absolute', left: 32, top: 32, padding: '12px 24px 13px', borderRadius: 40, background: 'rgba(11,19,34,.88)', fontWeight: 600, fontSize: 29, lineHeight: 1, letterSpacing: '.04em'}}><span style={{color: c.gold, fontWeight: 700}}>Stop {s.n}</span><span style={{opacity: 0.75}}> of {stops}</span></div>
+      <div style={{position: 'absolute', left: 0, top: 527, height: 5, width: `${100 * line(1)}%`, background: c.gold}} />
+      <div style={{position: 'absolute', left: 48, right: 44, top: 566}}>
+        <div style={{...row(0), fontWeight: 600, fontSize: 27, lineHeight: 1, color: c.gold, letterSpacing: '.14em', whiteSpace: 'nowrap'}}>{s.kind!.toUpperCase()}</div>
+        <div style={{...row(1), fontFamily: serif, fontWeight: 700, fontSize: s.name.length > 16 ? 80 : 88, lineHeight: 1.12, letterSpacing: '-.015em', marginTop: 12, whiteSpace: 'nowrap'}}>{s.name}</div>
+        <div style={{...row(2), fontWeight: 400, fontSize: 37, lineHeight: 1.38, marginTop: 12, height: 104, color: 'rgba(245,241,232,.9)', textWrap: 'pretty'}}>{s.text}</div>
+      </div>
+      <div style={{...row(3), position: 'absolute', left: 48, right: 48, bottom: 36, paddingTop: 24, borderTop: '2px solid rgba(245,241,232,.18)', display: 'flex'}}>
+        {facts.map(([k, v], i) => <div key={k} style={{flex: 1, paddingLeft: i ? 30 : 0, borderLeft: i ? '2px solid rgba(245,241,232,.18)' : undefined}}><div style={{fontWeight: 500, fontSize: 26, lineHeight: 1, color: 'rgba(245,241,232,.7)'}}>{k}</div><div style={{fontWeight: 700, fontSize: 46, lineHeight: 1, marginTop: 13, color: i === 1 ? c.gold : c.white, letterSpacing: '-.02em', whiteSpace: 'nowrap'}}>{v}</div></div>)}
       </div>
     </div>
   </AbsoluteFill>;
@@ -134,7 +136,7 @@ const Card: React.FC<{s: Stop}> = ({s}) => {
 
 const Tag: React.FC<{text: string; dur: number; tone?: string}> = ({text, dur, tone}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 5], [0, 1], {...clamp, easing: out3}) * interpolate(f, [dur - 5, dur], [1, 0], clamp);
-  return <div style={{position: 'absolute', left: 60, right: 60, bottom: safe.bottom + 218, textAlign: 'center', opacity: a, transform: `translateY(${(1 - a) * 18}px)`}}><span style={{display: 'inline-block', padding: '10px 24px 13px', borderRadius: 9, background: tone === 'navy' ? ink : c.gold, color: tone === 'navy' ? c.gold : c.navy, fontFamily: sign, fontWeight: 800, fontSize: 62, lineHeight: 1}}>{text}</span></div>;
+  return <div style={{position: 'absolute', left: 60, right: 60, bottom: safe.bottom + 218, textAlign: 'center', opacity: a, transform: `translateY(${(1 - a) * 18}px)`}}><span style={{display: 'inline-block', padding: '11px 28px 13px', borderRadius: 40, background: tone === 'navy' ? ink : c.gold, color: tone === 'navy' ? c.gold : c.navy, fontFamily: body, fontWeight: 700, fontSize: 40, lineHeight: 1.15, letterSpacing: '-.01em'}}>{text}</span></div>;
 };
 
 const Subtitles: React.FC<{cues: Cue[]}> = ({cues}) => {
@@ -153,24 +155,24 @@ const Final: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), t = e.ticket, dur = t.to - t.from, a = interpolate(f, [0, 10], [0, 1], {...clamp, easing: out3}), o = interpolate(f, [dur - 5, dur], [1, 0], clamp);
   return <AbsoluteFill style={{opacity: o}}>
     <AbsoluteFill style={{background: 'rgba(11,19,34,.55)', opacity: a}} />
-    <div style={{position: 'absolute', left: 60, right: 60, top: 226, height: 1196, background: '#0E182B', borderRadius: 20, boxShadow: '0 24px 90px rgba(5,9,17,.7)', transform: `translateY(${(1 - a) * 1300}px) rotate(${(1 - a) * 4}deg)`, overflow: 'hidden', fontFamily: sign}}>
-      <div style={{background: c.gold, color: c.navy, height: 214, padding: '22px 34px', boxSizing: 'border-box'}}>
-        <div style={{fontWeight: 800, fontSize: 116, lineHeight: 0.92}}>{e.town.toUpperCase()}</div><div style={{fontWeight: 800, fontSize: 62, lineHeight: 1}}>{e.board.line} · FROM THE STATION</div>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 226, height: 1196, background: '#0E182B', borderRadius: 20, boxShadow: '0 24px 90px rgba(5,9,17,.7)', transform: `translateY(${(1 - a) * 1300}px) rotate(${(1 - a) * 4}deg)`, overflow: 'hidden', fontFamily: body}}>
+      <div style={{background: c.gold, color: c.navy, height: 206, padding: '26px 40px', boxSizing: 'border-box'}}>
+        <div style={{fontFamily: serif, fontWeight: 800, fontSize: 94, lineHeight: 1, letterSpacing: '-.02em'}}>{e.town}</div><div style={{fontWeight: 600, fontSize: 33, lineHeight: 1, marginTop: 14}}>One day on foot from the station</div>
       </div>
       <Route e={e} x={724} y={26} w={180} h={110} p={1} dark />
-      <div style={{borderTop: `7px dotted ${c.gold}`, margin: '8px 20px 0'}} />
+      <div style={{borderTop: `4px dotted ${c.gold}`, margin: '8px 20px 0'}} />
       <div style={{padding: '14px 34px 0'}}>
         {t.rows.map((r, i) => { const at = 8 + i * 4, p = interpolate(f, [at, at + 3, at + 8], [0, 1.4, 1], clamp); return <div key={i} style={{display: 'flex', alignItems: 'center', height: 83, borderBottom: i < t.rows.length - 1 ? '2px solid rgba(245,241,232,.14)' : undefined}}>
-          <div style={{width: 40, height: 40, borderRadius: 20, background: c.gold, transform: `scale(${p})`, marginRight: 22, textAlign: 'center', fontWeight: 800, fontSize: 32, lineHeight: '39px', color: c.navy}}>{i + 1}</div>
-          <div style={{width: 134, fontWeight: 700, fontSize: 52, color: c.gold, fontVariantNumeric: 'tabular-nums'}}>{r.time}</div>
-          <div style={{flex: 1, fontWeight: 700, fontSize: 54, color: c.white, whiteSpace: 'nowrap'}}>{r.name}</div>
-          <div style={{fontWeight: 600, fontSize: 40, color: 'rgba(245,241,232,.82)', whiteSpace: 'nowrap'}}>{r.note}</div>
+          <div style={{width: 40, height: 40, borderRadius: 20, background: c.gold, transform: `scale(${p})`, marginRight: 22, textAlign: 'center', fontWeight: 700, fontSize: 24, lineHeight: '40px', color: c.navy}}>{i + 1}</div>
+          <div style={{width: 136, fontWeight: 600, fontSize: 38, color: c.gold, fontVariantNumeric: 'tabular-nums'}}>{r.time}</div>
+          <div style={{flex: 1, fontFamily: serif, fontWeight: 700, fontSize: 44, color: c.white, whiteSpace: 'nowrap'}}>{r.name}</div>
+          <div style={{fontWeight: 500, fontSize: 31, color: 'rgba(245,241,232,.82)', whiteSpace: 'nowrap'}}>{r.note}</div>
         </div>; })}
       </div>
-      <div style={{borderTop: `7px dotted ${c.gold}`, margin: '10px 20px 0'}} />
-      <div style={{display: 'flex', justifyContent: 'space-between', padding: '16px 36px 0'}}>{t.totals.map((x) => <div key={x.l}><div style={{fontWeight: 800, fontSize: 78, lineHeight: 1, color: c.gold}}>{x.v}</div><div style={{fontWeight: 600, fontSize: 36, lineHeight: 1.1, color: c.white}}>{x.l}</div></div>)}</div>
+      <div style={{borderTop: `4px dotted ${c.gold}`, margin: '10px 20px 0'}} />
+      <div style={{display: 'flex', justifyContent: 'space-between', padding: '16px 36px 0'}}>{t.totals.map((x) => <div key={x.l}><div style={{fontWeight: 700, fontSize: 58, lineHeight: 1.1, letterSpacing: '-.03em', color: c.gold}}>{x.v}</div><div style={{fontWeight: 500, fontSize: 29, lineHeight: 1.2, color: c.white}}>{x.l}</div></div>)}</div>
       <div style={{padding: '14px 36px 0', fontFamily: body, fontWeight: 500, fontSize: 25, lineHeight: 1.35, color: 'rgba(245,241,232,.8)'}}>{t.small.map((x) => <div key={x}>{x}</div>)}</div>
-      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 92, background: c.gold, color: c.navy, textAlign: 'center', fontWeight: 800, fontSize: 64, lineHeight: '86px'}}>SAVE THIS TICKET</div>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 92, background: c.gold, color: c.navy, textAlign: 'center', fontWeight: 700, fontSize: 42, lineHeight: '90px'}}>Save this ticket</div>
     </div>
   </AbsoluteFill>;
 };
@@ -178,7 +180,7 @@ const Final: React.FC<{e: Edit}> = ({e}) => {
 const End: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3});
   return <AbsoluteFill style={{opacity: a}}>
-    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', fontFamily: sign, fontWeight: 800, color: c.white, textShadow: '0 3px 10px rgba(5,9,17,.9), 0 0 50px rgba(5,9,17,.8)'}}><div style={{fontSize: 118, lineHeight: 0.95}}>LOOK TWICE.</div><div style={{display: 'inline-block', marginTop: 20, padding: '8px 22px 11px', borderRadius: 7, background: c.gold, color: c.navy, fontSize: 52, lineHeight: 1, textShadow: 'none'}}>STATIONWALK · ONE TOWN, ONE DAY, ON FOOT</div></div>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', fontFamily: serif, fontWeight: 700, color: c.white, textShadow: '0 3px 10px rgba(5,9,17,.9), 0 0 50px rgba(5,9,17,.8)'}}><div style={{fontSize: 112, lineHeight: 1}}>Look twice.</div><div style={{marginTop: 20, fontFamily: body, fontWeight: 700, fontSize: 34, color: c.gold}}>Stationwalk · one town, one day, on foot</div></div>
     <div style={{position: 'absolute', left: 90, right: 120, bottom: safe.bottom + 14, padding: '16px 24px', borderRadius: 13, background: ink, fontFamily: body, fontWeight: 500, fontSize: 27, lineHeight: 1.45, textAlign: 'center', color: c.white}}>{e.end.lines.map((x) => <div key={x}>{x}</div>)}</div>
   </AbsoluteFill>;
 };
@@ -189,7 +191,7 @@ export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill styl
   <Sequence durationInFrames={e.board.to}><Board e={e} /></Sequence>
   {e.words.map((w) => <Sequence key={w.from} from={w.from} durationInFrames={w.to - w.from}><Word text={w.text} dur={w.to - w.from} town={e.town} y={w.y} /></Sequence>)}
   <Ticket e={e} />
-  {e.plan.filter((p) => p.card).map((p) => <Sequence key={p.n} from={p.frame} durationInFrames={p.card!} premountFor={20}><Card s={p} /></Sequence>)}
+  {e.plan.filter((p) => p.card).map((p) => <Sequence key={p.n} from={p.frame} durationInFrames={p.card!} premountFor={20}><Card s={p} stops={e.stops} /></Sequence>)}
   {e.tags.map((t) => <Sequence key={t.from} from={t.from} durationInFrames={t.to - t.from}><Tag text={t.text} dur={t.to - t.from} tone={t.tone} /></Sequence>)}
   <Sequence from={e.ticket.from} durationInFrames={e.ticket.to - e.ticket.from}><Final e={e} /></Sequence>
   <Sequence from={e.end.from}><End e={e} /></Sequence>

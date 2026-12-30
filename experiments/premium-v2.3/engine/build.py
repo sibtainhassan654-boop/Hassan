@@ -18,13 +18,13 @@ by = {m['id']: m for m in maps['shots']}; mm = []
 for i, s in enumerate(S):
     if s['kind'] == 'map':
         d = (s['frames'] + handle(i)) / FPS; m = dict(by[s['id']], dur=round(d, 4))
-        if 'walkT' in m and 'focus' in m: m['walkT'] = [m['walkT'][0], (s['frames'] / FPS - .16) / d]
+        if 'walkT' in m and 'focus' in m: m['walkT'] = [.35 / d, (s['frames'] / FPS - .95) / d]  # arrives, then stands still for a moment
         mm.append(m)
 json.dump(dict(shots=mm), open(work + '/maps.json', 'w'), indent=1)
 # the phrases of the subtitles are cut by the V2.2 code (read only)
 src = open(os.path.join(os.path.dirname(__file__), '../../premium-v2.2/engine/build.py')).read(); a = src.index('cues = []'); b = src.index("k = T['marks']"); env = dict(T=T, meta=M, re=re, norm=lambda w: re.sub(r"[^a-z0-9]", '', w.lower()), F=lambda t: round(t * FPS), FPS=FPS); exec(src[a:b], env); cues = env['cues']
 stops = EP['stops']; route = [tuple(c) for l in EP['legs'] for c in l['coords']]; route = [c for i, c in enumerate(route) if not i or c != route[i - 1]]
-plan = [dict(frame=F(p['at']), n=p['n'], time=p['time'], name=p['name'], **({k: p[k] for k in ('kind', 'text', 'stay', 'chips')} if p['n'] else {}), **({'card': round(M['card'] * FPS), 'file': f"cards/{p['n']}.jpg"} if p['n'] else {})) for p in M['stops']]
+plan = [dict(frame=F(p['at']), n=p['n'], time=p['time'], name=p['name'], **({k: p[k] for k in ('kind', 'text', 'stay', 'fact')} if p['n'] else {}), **({'card': round(M['card'] * FPS), 'file': f"cards/{p['n']}.jpg"} if p['n'] else {})) for p in M['stops']]
 for p, q in zip(M['stops'], plan):  # the first shot of a stop lasts longer than the card in front of it
     if p['n'] and next(s['frames'] for s in S if s['id'] == p['at']) < q['card'] + 6: sys.exit(f"{p['at']}: shorter than its card")
 legs = [{'from': F(l['from']), 'dur': F(l['to']) - F(l['from']), 'n': l['n'], 'min': l['min'], 'm': l['m']} for l in M['legs']]

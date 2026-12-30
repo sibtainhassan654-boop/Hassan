@@ -9,15 +9,15 @@
  "tail": 2.7,
  "gaps": {
   "way": 0.3,
-  "oper": 0.35,
-  "turm": 1.0,
-  "goethe": 2.4,
-  "paul": 1.3,
-  "roemer": 2.4,
+  "oper": 2.0,
+  "turm": 3.2,
+  "goethe": 4.6,
+  "paul": 3.5,
+  "roemer": 4.6,
   "gasse": 0.35,
-  "dom": 3.2,
-  "steg": 3.8,
-  "ticket": 2.6,
+  "dom": 5.4,
+  "steg": 6.0,
+  "ticket": 2.9,
   "cta": 0.5
  },
  "shots": [
@@ -170,7 +170,7 @@
   },
   {
    "id": "o2_ruin",
-   "at": "oper+3.3",
+   "at": "oper+3.75",
    "kind": "photo",
    "src": "ph_opera2.jpg",
    "from": [
@@ -648,7 +648,7 @@
   },
   {
    "id": "d2_chapel",
-   "at": "dom+3.3",
+   "at": "dom+3.8",
    "kind": "photo",
    "src": "ph_elect.jpg",
    "from": [
@@ -717,7 +717,7 @@
   },
   {
    "id": "b2_old",
-   "at": "steg+3.3",
+   "at": "steg+3.8",
    "kind": "clip",
    "src": "steg2.webm",
    "t": 22.4,
@@ -735,7 +735,7 @@
   },
   {
    "id": "b3_sky",
-   "at": "steg.end+0.2",
+   "at": "steg.end+0.6",
    "kind": "clip",
    "src": "steg1.webm",
    "t": 2.0,

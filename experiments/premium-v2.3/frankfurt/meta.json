@@ -22,13 +22,13 @@
   {
    "from": "h2_town",
    "to": "h3_vane",
-   "text": "OLD TOWN? OPENED 2018"
+   "text": "Old town?\nOpened in 2018."
   },
   {
    "from": "h3_vane",
    "to": "h4_train",
-   "text": "NINE SHOTS",
-   "y": 905
+   "text": "Nine shots.",
+   "y": 940
   }
  ],
  "hud": {
@@ -50,8 +50,9 @@
    "kind": "Concert hall · 1880",
    "text": "A bombed ruin until the 1970s. Today a concert hall again.",
    "stay": 15,
-   "chips": [
-    "See it from outside"
+   "fact": [
+    "View",
+    "Outside"
    ]
   },
   {
@@ -62,7 +63,8 @@
    "kind": "Medieval city gate",
    "text": "Look for the golden weather vane at the top. It has nine holes.",
    "stay": 15,
-   "chips": [
+   "fact": [
+    "View",
     "Free"
    ]
   },
@@ -74,7 +76,8 @@
    "kind": "Where Goethe was born",
    "text": "Rebuilt after the war, with most of the old furniture inside.",
    "stay": 60,
-   "chips": [
+   "fact": [
+    "Ticket",
     "€12"
    ]
   },
@@ -86,7 +89,10 @@
    "kind": "Birthplace of German democracy",
    "text": "The first freely elected parliament met here in 1848.",
    "stay": 15,
-   "chips": []
+   "fact": [
+    "Key year",
+    "1848"
+   ]
   },
   {
    "at": "r1_square",
@@ -96,9 +102,9 @@
    "kind": "Town hall since 1405",
    "text": "Three stepped gables on the main square. Have lunch around here.",
    "stay": 10,
-   "chips": [
-    "+ lunch",
-    "Photo spot"
+   "fact": [
+    "Nearby",
+    "Lunch"
    ]
   },
   {
@@ -109,8 +115,9 @@
    "kind": "Coronation church",
    "text": "Emperors were crowned here from 1562 to 1792.",
    "stay": 15,
-   "chips": [
-    "Free entry"
+   "fact": [
+    "Entry",
+    "Free"
    ]
   },
   {
@@ -121,9 +128,9 @@
    "kind": "Footbridge over the Main",
    "text": "Old town on one side, skyline on the other.",
    "stay": 15,
-   "chips": [
-    "Free",
-    "Photo spot"
+   "fact": [
+    "Entry",
+    "Free"
    ]
   }
  ],
@@ -180,41 +187,41 @@
  ],
  "tags": [
   {
-   "from": "g1_house+3.35",
+   "from": "g1_house+3.85",
    "to": "g2_close",
-   "text": "€12 · ABOUT 1 HOUR"
+   "text": "€12 · about 1 hour"
   },
   {
    "from": "r2_green",
    "to": "r4_eggs.end",
-   "text": "LUNCH: GREEN SAUCE"
+   "text": "Lunch: green sauce"
   },
   {
    "from": "x1_photo",
    "to": "x2_walk",
-   "text": "THE TOURIST MISTAKE",
+   "text": "The tourist mistake",
    "tone": "navy"
   },
   {
    "from": "x4_old",
    "to": "x5_new",
-   "text": "BEFORE THE WAR",
+   "text": "Before the war",
    "tone": "navy"
   },
   {
    "from": "x5_new+0.2",
    "to": "m_leg6",
-   "text": "TODAY"
+   "text": "Today"
   },
   {
    "from": "d3_nave",
    "to": "m_leg7",
-   "text": "FREE ENTRY"
+   "text": "Free entry"
   },
   {
    "from": "z2_old+0.1",
    "to": "z3_new",
-   "text": "BEFORE THE WAR",
+   "text": "Before the war",
    "tone": "navy"
   }
  ],
@@ -260,11 +267,11 @@
   ],
   "totals": [
    {
-    "v": "4.4 KM",
+    "v": "4.4 km",
     "l": "on foot"
    },
    {
-    "v": "52 MIN",
+    "v": "52 min",
     "l": "of walking"
    },
    {
@@ -291,5 +298,5 @@
   "ticket",
   "cta"
  ],
- "card": 3.2
+ "card": 3.7
 }
