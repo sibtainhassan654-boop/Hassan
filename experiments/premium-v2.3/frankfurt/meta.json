@@ -1,0 +1,294 @@
+{
+ "town": "Frankfurt",
+ "board": {
+  "to": "h2_town",
+  "line": "IN ONE DAY",
+  "flips": [
+   {
+    "at": 0,
+    "text": "7 STOPS ON FOOT"
+   },
+   {
+    "at": 1.15,
+    "text": "52 MIN OF WALKING"
+   },
+   {
+    "at": 2.2,
+    "text": "FROM THE STATION"
+   }
+  ]
+ },
+ "words": [
+  {
+   "from": "h2_town",
+   "to": "h3_vane",
+   "text": "OLD TOWN? OPENED 2018"
+  },
+  {
+   "from": "h3_vane",
+   "to": "h4_train",
+   "text": "NINE SHOTS"
+  }
+ ],
+ "hud": {
+  "from": "way",
+  "to": "ticket-0.3"
+ },
+ "stops": [
+  {
+   "at": "way",
+   "n": 0,
+   "time": "10:00",
+   "name": "Frankfurt Hbf"
+  },
+  {
+   "at": "o1_opera",
+   "n": 1,
+   "time": "10:20",
+   "name": "Old Opera",
+   "kind": "Concert hall · 1880",
+   "text": "A bombed ruin until the 1970s. Today a concert hall again.",
+   "stay": 15,
+   "chips": [
+    "See it from outside"
+   ]
+  },
+  {
+   "at": "t1_tower",
+   "n": 2,
+   "time": "10:45",
+   "name": "Eschenheimer Tower",
+   "kind": "Medieval city gate",
+   "text": "Look for the golden weather vane at the top. It has nine holes.",
+   "stay": 15,
+   "chips": [
+    "Free"
+   ]
+  },
+  {
+   "at": "g1_house",
+   "n": 3,
+   "time": "11:05",
+   "name": "Goethe House",
+   "kind": "Where Goethe was born",
+   "text": "Rebuilt after the war, with most of the old furniture inside.",
+   "stay": 60,
+   "chips": [
+    "€12"
+   ]
+  },
+  {
+   "at": "p1_church",
+   "n": 4,
+   "time": "12:10",
+   "name": "St. Paul's Church",
+   "kind": "Birthplace of German democracy",
+   "text": "The first freely elected parliament met here in 1848.",
+   "stay": 15,
+   "chips": []
+  },
+  {
+   "at": "r1_square",
+   "n": 5,
+   "time": "12:30",
+   "name": "Römer",
+   "kind": "Town hall since 1405",
+   "text": "Three stepped gables on the main square. Have lunch around here.",
+   "stay": 10,
+   "chips": [
+    "+ lunch",
+    "Photo spot"
+   ]
+  },
+  {
+   "at": "d1_tower",
+   "n": 6,
+   "time": "13:45",
+   "name": "Cathedral",
+   "kind": "Coronation church",
+   "text": "Emperors were crowned here from 1562 to 1792.",
+   "stay": 15,
+   "chips": [
+    "Free entry"
+   ]
+  },
+  {
+   "at": "b1_bridge",
+   "n": 7,
+   "time": "14:15",
+   "name": "Iron Footbridge",
+   "kind": "Footbridge over the Main",
+   "text": "Old town on one side, skyline on the other.",
+   "stay": 15,
+   "chips": [
+    "Free",
+    "Photo spot"
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "from": "m_leg1",
+   "to": "o1_opera",
+   "n": 1,
+   "min": 17,
+   "m": 1445
+  },
+  {
+   "from": "m_leg2",
+   "to": "t1_tower",
+   "n": 2,
+   "min": 9,
+   "m": 717
+  },
+  {
+   "from": "m_leg3",
+   "to": "g1_house",
+   "n": 3,
+   "min": 9,
+   "m": 739
+  },
+  {
+   "from": "m_leg4",
+   "to": "p1_church",
+   "n": 4,
+   "min": 4,
+   "m": 302
+  },
+  {
+   "from": "m_leg5",
+   "to": "r1_square",
+   "n": 5,
+   "min": 4,
+   "m": 339
+  },
+  {
+   "from": "m_leg6",
+   "to": "d1_tower",
+   "n": 6,
+   "min": 4,
+   "m": 300
+  },
+  {
+   "from": "m_leg7",
+   "to": "b1_bridge",
+   "n": 7,
+   "min": 6,
+   "m": 517
+  }
+ ],
+ "tags": [
+  {
+   "from": "goethe:twelve-0.1",
+   "to": "g2_close",
+   "text": "€12 · ABOUT 1 HOUR"
+  },
+  {
+   "from": "r2_green",
+   "to": "r4_eggs.end",
+   "text": "LUNCH: GREEN SAUCE"
+  },
+  {
+   "from": "x1_photo",
+   "to": "x2_walk",
+   "text": "THE TOURIST MISTAKE",
+   "tone": "navy"
+  },
+  {
+   "from": "x4_old",
+   "to": "x5_new",
+   "text": "BEFORE THE WAR",
+   "tone": "navy"
+  },
+  {
+   "from": "x5_new+0.2",
+   "to": "d1_tower",
+   "text": "TODAY"
+  },
+  {
+   "from": "d3_nave",
+   "to": "m_leg7",
+   "text": "FREE ENTRY"
+  },
+  {
+   "from": "z2_old+0.1",
+   "to": "z3_new",
+   "text": "BEFORE THE WAR",
+   "tone": "navy"
+  }
+ ],
+ "ticket": {
+  "from": "ticket-0.3",
+  "to": "z2_old",
+  "rows": [
+   {
+    "time": "10:20",
+    "name": "Old Opera",
+    "note": "15 min"
+   },
+   {
+    "time": "10:45",
+    "name": "Eschenheimer Tower",
+    "note": "15 min"
+   },
+   {
+    "time": "11:05",
+    "name": "Goethe House",
+    "note": "60 min · €12"
+   },
+   {
+    "time": "12:10",
+    "name": "St. Paul's Church",
+    "note": "15 min"
+   },
+   {
+    "time": "12:30",
+    "name": "Römer + lunch",
+    "note": "lunch"
+   },
+   {
+    "time": "13:45",
+    "name": "Cathedral",
+    "note": "15 min · free"
+   },
+   {
+    "time": "14:15",
+    "name": "Iron Footbridge",
+    "note": "15 min · free"
+   }
+  ],
+  "totals": [
+   {
+    "v": "4.4 KM",
+    "l": "on foot"
+   },
+   {
+    "v": "52 MIN",
+    "l": "of walking"
+   },
+   {
+    "v": "€32–47",
+    "l": "budget, estimate"
+   }
+  ],
+  "small": [
+   "Goethe House €12 + food €20–35 (estimate). Train not included.",
+   "Checked December 2026. Goethe House closed 24, 25, 31 December."
+  ]
+ },
+ "end": {
+  "from": "cta.end+0.5",
+  "lines": [
+   "Video: Quahadi, Nesnad (CC BY-SA, CC BY)",
+   "Photos: Wikimedia Commons, names in the description",
+   "Map: © OpenStreetMap contributors, OpenMapTiles",
+   "Narrator and music are AI-made"
+  ]
+ },
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
+ "noSubtitles": [
+  "ticket",
+  "cta"
+ ],
+ "card": 3.2
+}

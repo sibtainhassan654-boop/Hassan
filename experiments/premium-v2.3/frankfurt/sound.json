@@ -1,0 +1,393 @@
+{
+ "music": {
+  "file": "music/a.wav",
+  "start": 50,
+  "level": -20.5,
+  "duck": 11.5,
+  "out": 2.4,
+  "in": 0.05,
+  "arc": [
+   [
+    0,
+    3
+   ],
+   [
+    "h2_town",
+    1
+   ],
+   [
+    "way",
+    0
+   ],
+   [
+    "m_leg2",
+    2
+   ],
+   [
+    "goethe",
+    0
+   ],
+   [
+    "g3_quiet",
+    -6
+   ],
+   [
+    "m_leg4",
+    0
+   ],
+   [
+    "r1_square",
+    1
+   ],
+   [
+    "x5_new",
+    1
+   ],
+   [
+    "m_leg7",
+    2
+   ],
+   [
+    "b1_bridge",
+    1
+   ],
+   [
+    "ticket",
+    1
+   ],
+   [
+    "z3_new",
+    3
+   ],
+   [
+    "total",
+    2
+   ]
+  ]
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "steps": [],
+ "beds": [
+  {
+   "file": "fsd/411844.wav",
+   "from": 0,
+   "to": "h2_town+0.2",
+   "level": -36,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 0.05,
+   "out": 0.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "h2_town",
+   "to": "h4_train+0.2",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/323055.wav",
+   "from": "h4_train-0.1",
+   "to": "w1_front+0.8",
+   "level": -28,
+   "eq": "highpass=f=70,lowpass=f=4200",
+   "start": 0.6,
+   "in": 0.25,
+   "out": 1.2
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "w1_front",
+   "to": "g1_house+0.4",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "o1_opera",
+   "to": "m_leg2",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "t1_tower",
+   "to": "m_leg3",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 1,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "m_leg4",
+   "to": "d2_chapel+0.4",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "r1_square",
+   "to": "d1_tower",
+   "level": -42,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 2,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/426216.wav",
+   "from": "d2_chapel-0.1",
+   "to": "m_leg7+0.4",
+   "level": -37,
+   "eq": "highpass=f=140,lowpass=f=2600,aecho=0.8:0.7:110|210|330:0.35|0.25|0.18",
+   "start": 1,
+   "in": 0.4,
+   "out": 1.2
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "b1_bridge-0.2",
+   "to": "z1_air+0.8",
+   "level": -37,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 0.6,
+   "out": 1.2
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "b1_bridge",
+   "to": "total",
+   "level": -41,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 3,
+   "in": 0.6,
+   "out": 1.6
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "z1_air",
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.6,
+   "out": 1.6
+  }
+ ],
+ "sfx": [
+  {
+   "file": "own/flaps2.wav",
+   "at": 1.15,
+   "level": -22
+  },
+  {
+   "file": "own/flaps2.wav",
+   "at": 2.2,
+   "level": -22
+  },
+  {
+   "file": "swish-soft",
+   "at": "h2_town",
+   "level": -24,
+   "sync": 0.1
+  },
+  {
+   "file": "boom-hit-soft",
+   "at": "h3_vane+0.05",
+   "level": -22,
+   "sync": 0.031
+  },
+  {
+   "file": "fsd/140036.wav",
+   "at": "h4_train+0.1",
+   "level": -26,
+   "sync": 0.1,
+   "dur": 2.4,
+   "eq": "highpass=f=220,lowpass=f=5200",
+   "out": 1.2,
+   "in": 0.08
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_leg1+0.3",
+   "level": -23,
+   "sync": 0.438
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "o4_night+0.2",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg2+0.3",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "t3_nine+0.4",
+   "level": -26,
+   "sync": 0.35
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg3+0.4",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg4+0.4",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "swish-soft",
+   "at": "x2_walk+0.1",
+   "level": -24,
+   "sync": 0.1
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "x5_new+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "fsd/337153.wav",
+   "at": "d2_chapel",
+   "level": -26,
+   "sync": 0,
+   "dur": 2.0,
+   "eq": "highpass=f=80,lowpass=f=4200,aecho=0.8:0.6:120|260|430:0.3|0.22|0.15",
+   "out": 0.8,
+   "in": 0.05
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg7+0.4",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "z3_new+0.2",
+   "level": -21,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "o1_opera+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "t1_tower+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "g1_house+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "p1_church+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "r1_square+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "d1_tower+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "b1_bridge+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+0.35",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+0.48",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+0.62",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+0.75",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+0.88",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+1.02",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_air+1.15",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg5+0.4",
+   "level": -27,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg6+0.4",
+   "level": -27,
+   "sync": 0.452
+  }
+ ]
+}

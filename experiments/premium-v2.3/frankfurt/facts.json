@@ -1,0 +1,175 @@
+{
+ "checked": "2026-12-30",
+ "facts": [
+  {
+   "claim": "Seven stops, 4.4 km, 52 min; legs 17, 9, 9, 4, 4, 4, 6 min; about four hours with visits",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/frankfurt-am-main/episode.json",
+     "says": "openrouteservice: 1445, 717, 739, 302, 339, 300, 517 m; 257 min with 60 min in the Goethe House and short stops"
+    }
+   ]
+  },
+  {
+   "claim": "The street between Roemer and cathedral opened in 2018; 35 new houses, 15 of them rebuilt after lost ones",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Neue_Frankfurter_Altstadt",
+     "says": "2012 to 2018; 35 new buildings, 15 'creative' rebuilds of historic houses"
+    },
+    {
+     "url": "https://www.domroemer.de/",
+     "says": "press release: 35 houses, 15 reconstructions, 20 new; street opened May 2018, festival September 2018"
+    }
+   ]
+  },
+  {
+   "claim": "The medieval old town was almost completely destroyed by bombs",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Neue_Frankfurter_Altstadt",
+     "says": "'nahezu komplett zerstoert'; the great raids were in March 1944"
+    }
+   ]
+  },
+  {
+   "claim": "Old Opera: ruin from 1944, rebuilding 1976 to 1981",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "says": "burnt out 22 March 1944, long a ruin, rebuilt 1976 to 1981"
+    }
+   ]
+  },
+  {
+   "claim": "Rudi Arndt, then minister in Hesse, was quoted in 1965: blow it up, I give a million for the dynamite. He later said he never seriously proposed it",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "says": "quoted in the Frankfurter Rundschau; nickname 'Dynamit-Rudi'"
+    }
+   ]
+  },
+  {
+   "claim": "Arndt became mayor in 1971 and put the rebuilding on its way",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Alte_Oper",
+     "says": "'wurde Arndt sein Nachfolger. Er brachte den Wiederaufbau endgueltig auf den Weg'"
+    }
+   ]
+  },
+  {
+   "claim": "Legend of the nine in the weather vane",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Eschenheimer_Turm",
+     "says": "legend: poacher Hans Winkelsee, nine shots, a 9, pardoned; since 1976 a vane with nine holes again, visible from the street"
+    }
+   ]
+  },
+  {
+   "claim": "Goethe was born here in 1749; house destroyed 22 March 1944, 112 years to the day after his death; rebuilt until 1951",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Goethe-Haus",
+     "says": "'22. Maerz 1944, dem 112. Todestag Goethes'"
+    }
+   ]
+  },
+  {
+   "claim": "St. Paul's: first freely elected parliament for all Germany, 18 May 1848; from November 1848 to January 1849 it met elsewhere because heating was installed",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Paulskirche_(Frankfurt_am_Main)",
+     "says": "40 sessions in another church while one of the first central heatings of Germany was built in"
+    }
+   ]
+  },
+  {
+   "claim": "Town hall since 1405",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/R%C3%B6mer_(Frankfurt_am_Main)",
+     "says": "bought by the council on 11 March 1405"
+    }
+   ]
+  },
+  {
+   "claim": "Iron footbridge, begun 1868, opened 1869; Greek line from Homer's Odyssey since 1999",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Eiserner_Steg_(Frankfurt_am_Main)",
+     "says": "Odyssey I, 183: 'Segelnd auf weindunklem Meer hin zu Menschen anderer Sprache'"
+    }
+   ]
+  },
+  {
+   "claim": "Goethe House 12 euros, one ticket for house and Romantic Museum; open daily from 10; closed 24, 25 and 31 December",
+   "status": "confirmed by search results of the museum's own pages; the pages themselves could not be opened from here",
+   "sources": [
+    {
+     "url": "https://frankfurter-goethe-haus.de/",
+     "says": "12 euros regular, open daily 10 to 18, Thursday to 21"
+    }
+   ],
+   "note": "V2.2 says about 10 euros, taken from one hotel guide. That is out of date."
+  },
+  {
+   "claim": "The Goethe House is a rebuild; most of the furniture was moved out before the bombs",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Goethe-Haus",
+     "says": "all but a few pieces had been moved to safety"
+    }
+   ]
+  },
+  {
+   "claim": "Green sauce: seven herbs; served with eggs and potatoes; protected name",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://rp-giessen.hessen.de/",
+     "says": "Frankfurter Gruene Sosse, protected geographical indication, seven herbs"
+    }
+   ]
+  },
+  {
+   "claim": "Emperors were crowned in the cathedral (1562 to 1792)",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Kaiserdom_St._Bartholom%C3%A4us",
+     "says": "coronations from 1562 to 14 July 1792"
+    }
+   ]
+  },
+  {
+   "claim": "Entry to the cathedral is free",
+   "status": "single source (travel guide)",
+   "sources": []
+  },
+  {
+   "claim": "Food 20 to 35 euros; budget 32 to 47 euros = 12 + food",
+   "status": "estimate, called an estimate on the ticket",
+   "sources": []
+  },
+  {
+   "claim": "Times 10:00 to 14:15 are our own day plan (walking time plus usual visits), not train times",
+   "status": "estimate",
+   "sources": []
+  }
+ ]
+}

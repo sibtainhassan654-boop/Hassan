@@ -1,0 +1,123 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Frankfurt in one day. Seven stops, an old town that opened in 2018, and nine shots that, legend says, saved a man's life. And it all starts at the train station.",
+   "spoken": "Frankfurt in one day. Seven stops, an old town that opened in twenty eighteen, and nine shots that, legend says, saved a man's life. And it all starts at the train station.",
+   "gold": [
+    "one day",
+    "opened in 2018",
+    "nine shots",
+    "the train station"
+   ],
+   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, brisk pace, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "way",
+   "text": "No tram, no ticket. The longest walk is seventeen minutes, and you do it first.",
+   "gold": [
+    "seventeen minutes"
+   ],
+   "style": "Speak friendly and practical, like giving a friend a good tip, brisk, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "oper",
+   "text": "Stop one, the Old Opera. Bombs left it a ruin for decades. In 1965, a politician was quoted offering a million for dynamite. Six years later, he was mayor, and helped rebuild it.",
+   "spoken": "Stop one, the Old Opera. Bombs left it a ruin for decades. In nineteen sixty-five, a politician was quoted offering a million for dynamite. Six years later, he was mayor, and helped rebuild it.",
+   "gold": [
+    "the Old Opera",
+    "a million for dynamite",
+    "mayor"
+   ],
+   "style": "Speak amused and lively, enjoying the twist at the end, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "turm",
+   "text": "Nine minutes on, look up. Legend says a condemned poacher shot a nine into that weather vane. Nine shots. He walked free.",
+   "gold": [
+    "look up",
+    "Nine shots",
+    "walked free"
+   ],
+   "style": "Speak like a storyteller, quiet suspense, then relief, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "goethe",
+   "text": "Stop three is the one ticket worth buying. Twelve euros, for an hour inside Goethe's birthplace. The house is a rebuild. Most of the furniture is not. They moved it out before the bombs came.",
+   "spoken": "Stop three is the one ticket worth buying. Twelve euros, for an hour inside Gerta's birthplace. The house is a rebuild. Most of the furniture is not. They moved it out before the bombs came.",
+   "gold": [
+    "Twelve euros",
+    "Goethe's birthplace",
+    "the furniture"
+   ],
+   "style": "Speak warm and practical first, then quiet and fascinated, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "paul",
+   "text": "Four minutes away, St. Paul's Church. In 1848, Germany's first freely elected parliament met here. Then winter came, and they had to move out. The church was getting heating.",
+   "spoken": "Four minutes away, Saint Paul's Church. In eighteen forty-eight, Germany's first freely elected parliament met here. Then winter came, and they had to move out. The church was getting heating.",
+   "gold": [
+    "1848",
+    "heating"
+   ],
+   "style": "Speak impressed first, then dry and amused on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "roemer",
+   "text": "The Römer, town hall for more than six hundred years. And lunch. Ask for green sauce: seven herbs, with eggs and potatoes.",
+   "gold": [
+    "The Römer",
+    "green sauce"
+   ],
+   "style": "Speak happy and hungry, like arriving on a grand square, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "gasse",
+   "text": "Here's the mistake: taking one photo and leaving. Walk behind the square. This old town opened in 2018. Fifteen of these houses bring back ones the war destroyed.",
+   "spoken": "Here's the mistake: taking one photo and leaving. Walk behind the square. This old town opened in twenty eighteen. Fifteen of these houses bring back ones the war destroyed.",
+   "gold": [
+    "the mistake",
+    "opened in 2018",
+    "Fifteen"
+   ],
+   "style": "Speak like a local sharing a secret, curious and warm, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "dom",
+   "text": "At the end, the cathedral. Emperors were crowned here. Walking in is free.",
+   "gold": [
+    "Emperors",
+    "free"
+   ],
+   "style": "Speak impressed and warm, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "steg",
+   "text": "Last stop, the iron footbridge. Old town on one side, skyline on the other.",
+   "gold": [
+    "skyline"
+   ],
+   "style": "Speak relaxed and happy, like stepping into open air, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "ticket",
+   "text": "That's your ticket, punched. 4.4 kilometres, 52 minutes on foot, one twelve-euro ticket.",
+   "spoken": "That's your ticket, punched. Four point four kilometres, fifty-two minutes on foot, one twelve-euro ticket.",
+   "gold": [
+    "punched"
+   ],
+   "style": "Speak satisfied and friendly, like handing over something useful, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "cta",
+   "text": "Save it. And look twice at the old houses.",
+   "gold": [
+    "Save it",
+    "look twice"
+   ],
+   "style": "Speak friendly, with a smile and a wink in the voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}
