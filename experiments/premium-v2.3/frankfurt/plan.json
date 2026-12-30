@@ -3,11 +3,12 @@
  "beds": [],
  "titles": [],
  "marks": {},
- "start": 0.12,
+ "start": 0.5,
  "gap": 0.1,
  "pause": 0.24,
  "tail": 2.7,
  "gaps": {
+  "hook2": 1.4,
   "way": 0.3,
   "oper": 2.0,
   "turm": 3.2,
@@ -22,27 +23,36 @@
  },
  "shots": [
   {
-   "id": "h1_sky",
+   "id": "h1_view",
    "at": 0,
-   "kind": "clip",
-   "src": "mt2.webm",
-   "t": 0.3,
-   "x": [
-    0.55,
-    0.47
+   "kind": "photo",
+   "src": "ph_view.jpg",
+   "from": [
+    0.46,
+    0.5,
+    1
    ],
-   "y": 0.5,
-   "zoom": [
-    1.0,
-    1.04
+   "to": [
+    0.44,
+    0.56,
+    0.8
    ],
    "exposure": 0.5,
-   "stab": 0.8,
-   "why": "Over the towers from the first frame, board in the sky."
+   "why": "Skyline above, the old gables below: the whole promise in one real picture.",
+   "ease": "linear",
+   "parallax": 0.03
+  },
+  {
+   "id": "m_open",
+   "at": "hook:seven-0.2",
+   "kind": "map",
+   "enter": "push",
+   "len": 9,
+   "why": "The camera dives into the map; the gold line walks from the station and lights all seven stops."
   },
   {
    "id": "h2_town",
-   "at": "hook:old-0.2",
+   "at": "hook2-0.2",
    "kind": "photo",
    "src": "ph_new2.jpg",
    "from": [
@@ -63,7 +73,7 @@
   },
   {
    "id": "h3_vane",
-   "at": "hook:nine-0.2",
+   "at": "hook2:nine-0.2",
    "kind": "photo",
    "src": "ph_vane.jpg",
    "from": [
@@ -84,7 +94,7 @@
   },
   {
    "id": "h4_train",
-   "at": "hook:it-0.25",
+   "at": "hook2:it-0.25",
    "kind": "clip",
    "src": "hbf.webm",
    "t": 0.4,
@@ -102,7 +112,7 @@
   },
   {
    "id": "h5_board",
-   "at": "hook:train-0.15",
+   "at": "hook2:train-0.15",
    "kind": "photo",
    "src": "ph_board9.jpg",
    "from": [

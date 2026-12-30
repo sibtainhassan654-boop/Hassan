@@ -1,7 +1,7 @@
 // Stationwalk V2.3, experiment: departure board, gold ticket, mini map, tags, the finished ticket.
 import {Audio, Video} from '@remotion/media';
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, random, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {c, H, safe, W} from './theme';
 
 export interface Cue {from: number; to: number; words: {text: string; gold?: boolean; from: number}[]}
@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  board: {to: number; line: string; flips: {frame: number; text: string}[]}; words: {from: number; to: number; text: string; y?: number}[];
+  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -19,7 +19,7 @@ export interface Edit {
 const last = (a: {frame: number}[], f: number) => a.reduce((k, x, i) => (f >= x.frame ? i : k), -1);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const out3 = Easing.out(Easing.cubic), io = Easing.bezier(0.6, 0, 0.2, 1);
-const sign = '"Barlow Condensed", "Arial Narrow", sans-serif', body = '"Inter Variable", sans-serif';
+const body = '"Inter Variable", sans-serif';
 const serif = '"Playfair Display Variable", Georgia, serif';
 const ink = 'rgba(11,19,34,.9)';
 
@@ -34,36 +34,23 @@ const Picture: React.FC<{s: Shot}> = ({s}) => {
   </>;
 };
 
-/** One line of a split-flap board. Letters that change run through others and stop from left to right. */
-const ABC = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-const Flaps: React.FC<{text: string; prev?: string; at: number; size: number; color: string; cells: number}> = ({text, prev = '', at, size, color, cells}) => {
-  const f = useCurrentFrame() - at, pad = (t: string) => t.padStart(Math.floor((cells + t.length) / 2)).padEnd(cells), T = pad(text), P = pad(prev);
-  return <div style={{display: 'flex', justifyContent: 'center', gap: 4}}>
-    {T.split('').map((x, i) => {
-      const stop = 5 + i * 0.9, turning = f >= 0 && f < stop && x !== P[i], ch = f < 0 ? P[i] : turning ? ABC[Math.floor(random(`${text}${i}${Math.floor(f / 2)}`) * 36)] : x;
-      const q = turning ? (f % 2) / 2 : interpolate(f - stop, [0, 3], [0.35, 0], clamp) * (x !== P[i] && f >= 0 ? 1 : 0);
-      return <div key={i} style={{position: 'relative', width: size * 0.56, height: size * 1.16, background: 'linear-gradient(180deg,#17233a 0 49%,#0b1322 49% 51%,#121d31 51%)', borderRadius: 5, overflow: 'hidden', textAlign: 'center', fontFamily: sign, fontWeight: 800, fontSize: size, lineHeight: `${size * 1.13}px`, color}}>
-        <span style={{display: 'block', transform: `scaleY(${1 - q})`}}>{ch}</span>
-        <div style={{position: 'absolute', left: 0, right: 0, top: '49.4%', height: 2, background: 'rgba(5,9,17,.75)'}} />
-      </div>;
-    })}
-  </div>;
-};
-
-/** The opening: city and promise are complete in frame 0, the third line keeps turning, the real route draws itself below. */
-const Board: React.FC<{e: Edit}> = ({e}) => {
-  const f = useCurrentFrame(), b = e.board, i = Math.max(0, last(b.flips, f)), now = b.flips[i], prev = b.flips[i - 1];
-  const off = interpolate(f, [b.to - 7, b.to], [0, 1], {...clamp, easing: Easing.in(Easing.cubic)});
-  return <>
-    <div style={{position: 'absolute', left: 130, right: 130, top: 330, padding: '30px 14px 28px', background: ink, borderRadius: 18, boxShadow: '0 18px 60px rgba(5,9,17,.5)', border: '2px solid rgba(244,193,93,.55)', transform: `translateY(${-off * 900}px)`}}>
-      <Flaps text={e.town.toUpperCase()} at={-99} size={138} color={c.white} cells={e.town.length} />
-      <div style={{height: 18}} />
-      <Flaps text={b.line} at={-99} size={74} color={c.gold} cells={b.line.length} />
-      <div style={{height: 16}} />
-      <Flaps text={now.text} prev={prev?.text} at={i ? now.frame : -99} size={46} color={c.white} cells={19} />
+/** The opening: the town and the promise stand on the real picture in frame 0; on the map the stops are counted as they light up. */
+const Opening: React.FC<{e: Edit}> = ({e}) => {
+  const f = useCurrentFrame(), o = e.opening, x = interpolate(f, [o.map - 2, o.map + 7], [0, 1], {...clamp, easing: io}), off = interpolate(f, [o.to - 5, o.to], [1, 0], clamp);
+  const n = Math.round(o.dur * 30) - 1, t = (f - o.map) / n, legs = e.stops * Easing.inOut(Easing.quad)(Math.min(1, Math.max(0, (t - o.walk[0]) / (o.walk[1] - o.walk[0])))), k = Math.max(1, Math.min(e.stops, Math.floor(legs + 0.03)));
+  const shade = '0 2px 6px rgba(5,9,17,.55), 0 0 60px rgba(5,9,17,.7)', line = interpolate(f, [0, o.map], [0.12, 1], {...clamp, easing: Easing.out(Easing.quad)});
+  return <AbsoluteFill style={{opacity: off, textAlign: 'center', color: c.white, fontFamily: serif}}>
+    <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(9,16,30,.74) 0,rgba(9,16,30,.46) 520px,rgba(9,16,30,0) 900px)'}} />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 300, opacity: Math.max(0, 1 - 2.4 * x), transform: `translateY(${-40 * x}px)`, textShadow: shade}}>
+      <div style={{fontWeight: 700, fontSize: 190, lineHeight: 1, letterSpacing: '-.022em'}}>{e.town}</div>
+      <div style={{fontStyle: 'italic', fontWeight: 500, fontSize: 92, lineHeight: 1.1, marginTop: 6, color: c.gold}}>{o.small}</div>
+      <svg width={620} height={30} style={{display: 'block', margin: '30px auto 0', overflow: 'visible'}}><path d="M10 15H610" stroke="rgba(245,241,232,.35)" strokeWidth={3} /><path d={`M10 15H${10 + 600 * line}`} stroke={c.gold} strokeWidth={4} />{Array.from({length: e.stops + 1}, (_, i) => <circle key={i} cx={10 + (600 * i) / e.stops} cy={15} r={i ? 8 : 11} fill={i / e.stops <= line ? (i ? c.gold : c.white) : '#3a4660'} />)}</svg>
     </div>
-    <Route e={e} x={90} y={820} w={900} h={330} p={interpolate(f, [-6, b.to - 10], [0, 1], {...clamp, easing: Easing.out(Easing.quad)})} opacity={1 - off} big />
-  </>;
+    <div style={{position: 'absolute', left: 0, right: 0, top: 316, opacity: Math.max(0, 1.7 * x - 0.7), transform: `translateY(${40 * (1 - x)}px)`, textShadow: shade}}>
+      <div style={{fontWeight: 700, fontSize: 168, lineHeight: 1, letterSpacing: '-.02em'}}><span style={{color: c.gold, fontVariantNumeric: 'lining-nums tabular-nums'}}>{k}</span> {k === 1 ? o.count.replace(/s$/, '') : o.count}</div>
+      <div style={{fontFamily: body, fontWeight: 600, fontSize: 44, lineHeight: 1.2, marginTop: 26}}>{o.line}</div>
+    </div>
+  </AbsoluteFill>;
 };
 
 /** The true shape of the walk, north up, from the coordinates of the route. */
@@ -80,7 +67,7 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
   return <svg width={w} height={h} style={{position: 'absolute', left: x, top: y, overflow: 'visible', opacity}}>
     {big ? <path d={d} fill="none" stroke="rgba(11,19,34,.7)" strokeWidth={20} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={total} strokeDashoffset={total * (1 - q)} /> : <path d={d} fill="none" stroke="rgba(245,241,232,.38)" strokeWidth={4} strokeLinejoin="round" />}
     <path d={d} fill="none" stroke={dark ? c.navy : c.gold} strokeWidth={big ? 11 : dark ? 8 : 6} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={total} strokeDashoffset={total * (1 - q)} />
-    {big ? stops.map((z, i) => z.at <= q + 0.004 || i === 0 ? <g key={i}><circle cx={z.a[0]} cy={z.a[1]} r={i ? 27 : 31} fill={i ? c.gold : c.navy} stroke={i ? c.navy : c.gold} strokeWidth={6} /><text x={z.a[0]} y={z.a[1] + 13} textAnchor="middle" fontFamily={sign} fontWeight={800} fontSize={i ? 38 : 30} fill={i ? c.navy : c.gold}>{i || 'Hbf'}</text></g> : null) : null}
+    {big ? stops.map((z, i) => z.at <= q + 0.004 || i === 0 ? <g key={i}><circle cx={z.a[0]} cy={z.a[1]} r={i ? 27 : 31} fill={i ? c.gold : c.navy} stroke={i ? c.navy : c.gold} strokeWidth={6} /><text x={z.a[0]} y={z.a[1] + 13} textAnchor="middle" fontFamily={body} fontWeight={800} fontSize={i ? 38 : 30} fill={i ? c.navy : c.gold}>{i || 'Hbf'}</text></g> : null) : null}
     {dark ? null : <circle cx={head[0]} cy={head[1]} r={big ? 13 : 9} fill={c.white} stroke={c.navy} strokeWidth={3} />}
   </svg>;
 };
@@ -188,7 +175,7 @@ const End: React.FC<{e: Edit}> = ({e}) => {
 export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill style={{backgroundColor: c.navy}}>
   {e.shots.map((s, i) => { const n = e.shots[i + 1], hold = n && n.enter && n.enter !== 'cut' ? (n.len ?? 8) + 1 : 0; return <Sequence key={s.id} from={s.from} durationInFrames={s.dur + hold} premountFor={20}><Picture s={s} /></Sequence>; })}
   <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,19,34,.22) 0, rgba(11,19,34,.05) 620px, rgba(11,19,34,0) 1100px, rgba(11,19,34,.3) 1500px, rgba(11,19,34,.3) 1920px)'}} />
-  <Sequence durationInFrames={e.board.to}><Board e={e} /></Sequence>
+  <Sequence durationInFrames={e.opening.to}><Opening e={e} /></Sequence>
   {e.words.map((w) => <Sequence key={w.from} from={w.from} durationInFrames={w.to - w.from}><Word text={w.text} dur={w.to - w.from} town={e.town} y={w.y} /></Sequence>)}
   <Ticket e={e} />
   {e.plan.filter((p) => p.card).map((p) => <Sequence key={p.n} from={p.frame} durationInFrames={p.card!} premountFor={20}><Card s={p} stops={e.stops} /></Sequence>)}

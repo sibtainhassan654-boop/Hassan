@@ -1,23 +1,5 @@
 {
  "town": "Frankfurt",
- "board": {
-  "to": "h2_town",
-  "line": "IN ONE DAY",
-  "flips": [
-   {
-    "at": 0,
-    "text": "7 STOPS ON FOOT"
-   },
-   {
-    "at": 1.15,
-    "text": "52 MIN OF WALKING"
-   },
-   {
-    "at": 2.2,
-    "text": "FROM THE STATION"
-   }
-  ]
- },
  "words": [
   {
    "from": "h2_town",
@@ -295,8 +277,16 @@
  },
  "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles",
  "noSubtitles": [
+  "hook",
   "ticket",
   "cta"
  ],
- "card": 3.7
+ "card": 3.7,
+ "opening": {
+  "map": "m_open",
+  "to": "h2_town",
+  "small": "in one day",
+  "count": "stops",
+  "line": "4.4 km · 52 minutes on foot"
+ }
 }

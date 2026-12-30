@@ -1,7 +1,7 @@
 {
  "music": {
   "file": "music/a.wav",
-  "start": 20,
+  "start": 18,
   "level": -20.5,
   "duck": 11.5,
   "out": 2.4,
@@ -192,16 +192,6 @@
  ],
  "sfx": [
   {
-   "file": "own/flaps2.wav",
-   "at": 1.15,
-   "level": -22
-  },
-  {
-   "file": "own/flaps2.wav",
-   "at": 2.2,
-   "level": -22
-  },
-  {
    "file": "swish-soft",
    "at": "h2_town",
    "level": -24,
@@ -388,6 +378,18 @@
    "at": "m_leg6+0.4",
    "level": -27,
    "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_open+0.1",
+   "level": -20,
+   "sync": 0.438
+  },
+  {
+   "file": "sting-airy-short",
+   "at": "h2_town-0.6",
+   "level": -23,
+   "sync": 0.35
   }
  ]
 }

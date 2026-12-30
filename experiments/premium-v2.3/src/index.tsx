@@ -1,4 +1,4 @@
-import './fonts';
+import '../../../src/fonts';
 import React from 'react';
 import {Composition, registerRoot} from 'remotion';
 import {Episode, type Edit} from './Episode';

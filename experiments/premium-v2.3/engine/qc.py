@@ -25,7 +25,7 @@ ph = [t for t in json.dumps(E, ensure_ascii=False).split('"') if re.search(r'\bT
 tk = E['ticket']; ok('ticket readable', (tk['to'] - tk['from']) / 30 >= 5.5, f"{(tk['to'] - tk['from']) / 30:.1f} s")
 tg = E['tags']; ok('tags one at a time', all(x['to'] <= y['from'] for x, y in zip(tg, tg[1:])) and all(t['to'] - t['from'] >= 24 for t in tg), f"{len(tg)} tags, shortest {min(t['to'] - t['from'] for t in tg) / 30:.1f} s")
 ok('stops in order', [p['n'] for p in E['plan']] == list(range(E['stops'] + 1)) and all(x['frame'] < y['frame'] for x, y in zip(E['plan'], E['plan'][1:])), f"{E['stops']} stops, {E['plan'][0]['time']} to {E['plan'][-1]['time']}")
-ok('town in frame 0', E['board']['flips'][0]['frame'] == 0 and E['shots'][0]['from'] == 0, E['town'].upper() + ' / ' + E['board']['line'])
+ok('town in frame 0', E['shots'][0]['from'] == 0 and E['opening']['map'] > 30, E['town'] + ' ' + E['opening']['small'])
 kind = {}
 for s in T['shots']: kind[s['kind']] = kind.get(s['kind'], 0) + s['frames'] / T['frames'] * 100
 ok('map share', kind.get('map', 0) <= 27, {'footage %': round(kind.get('clip', 0)), 'photos %': round(kind.get('photo', 0)), 'map %': round(kind.get('map', 0))})

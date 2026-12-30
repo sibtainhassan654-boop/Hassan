@@ -4,10 +4,18 @@
  "lines": [
   {
    "id": "hook",
-   "text": "Frankfurt in one day. Seven stops, an old town that opened in 2018, and nine shots that, legend says, saved a man's life. And it all starts at the train station.",
-   "spoken": "Frankfurt in one day. Seven stops, an old town that opened in twenty eighteen, and nine shots that, legend says, saved a man's life. And it all starts at the train station.",
+   "text": "Frankfurt in one day. Seven stops,",
    "gold": [
-    "one day",
+    "one day"
+   ],
+   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, brisk pace, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "same recording as hook2, cut at the pause"
+  },
+  {
+   "id": "hook2",
+   "text": "an old town that opened in 2018, and nine shots that, legend says, saved a man's life. And it all starts at the train station.",
+   "spoken": "an old town that opened in twenty eighteen, and nine shots that, legend says, saved a man's life. And it all starts at the train station.",
+   "gold": [
     "opened in 2018",
     "nine shots",
     "the train station"

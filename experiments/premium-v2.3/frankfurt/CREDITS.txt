@@ -35,6 +35,6 @@ Eiserner Steg, Frankfurt, South view 20211016 1 – DXR, CC BY-SA 4.0, https://c
 Frankfurter Altstadt mit Skyline 2019 (100MP) – Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Frankfurter_Altstadt_mit_Skyline_2019_(100MP).jpg  (cover)
 
 Map: OpenStreetMap contributors, OpenMapTiles. Routes: openrouteservice.
-Letters: Barlow Condensed and Inter (SIL OFL).
+Letters: Playfair Display and Inter (SIL OFL).
 Narrator: Qwen3-TTS (Ryan). Music: ACE-Step. Both are AI-made.
 Split flaps and ticket punch: made for this film from noise.
