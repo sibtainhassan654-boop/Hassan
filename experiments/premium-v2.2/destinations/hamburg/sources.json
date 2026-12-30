@@ -82,16 +82,6 @@
    "h": 6542,
    "place": "file description and picture"
   },
-  "ph_ferry2": {
-   "title": "Fähre Harburg der HADAG, Hafen Hamburg-9289",
-   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A4hre_Harburg_der_HADAG,_Hafen_Hamburg-9289.jpg",
-   "by": "Raimond Spekking",
-   "lic": "CC BY-SA 4.0",
-   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "w": 6720,
-   "h": 3780,
-   "place": "file description and picture"
-  },
   "ph_fire06": {
    "title": "Hamburg, Hamburg - Brand der Michaeliskirche (2) (Zeno Ansichtskarten)",
    "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Hamburg_-_Brand_der_Michaeliskirche_(2)_(Zeno_Ansichtskarten).jpg",
@@ -212,6 +202,16 @@
    "h": 3622,
    "place": "file description and picture"
   },
+  "ph_piers": {
+   "title": "Hafengeburtstag 2015 Landungsbrücken bei der Einlaufparade",
+   "page": "https://commons.wikimedia.org/wiki/File:Hafengeburtstag_2015_Landungsbr%C3%BCcken_bei_der_Einlaufparade.jpg",
+   "by": "Michael Krahe",
+   "lic": "CC BY-SA 4.0",
+   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 5184,
+   "h": 3456,
+   "place": "file description and picture"
+  },
   "ph_plaza": {
    "title": "Elbphilharmonie - Hamburg 12",
    "page": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_-_Hamburg_12.jpg",
@@ -315,7 +315,7 @@
    "place": "file description and picture"
   }
  },
- "other": "## Sound\n\n**No sound of any video source is in this film.** The pieces were fetched without a sound track (`-an`), the mix refuses video files, and `qc.py` checks every clip.\n\n- Narrator: Ryan, Qwen3-TTS 1.7B CustomVoice (Apache-2.0, commercial use allowed). An AI voice, no real person.\n- Music: made for this film with ACE-Step 1.5 XL turbo (MIT), take \"a\", seed 88, 78 bpm. Nobody else has this recording.\n- Effects: [SFX Kit](https://github.com/wyzowl/sfx-kit) by Wyzowl, CC0.\n- Ambience and sounds of the place: single recordings from Freesound, taken from the FSD50K collection on 2026-12-27 and 2026-12-30. All CC0: commercial use allowed, no credit needed. Changes: cut, filtered, placed.\n\n| Recording | By | Licence | Address | Used for |\n|---|---|---|---|---|\n| Depressurization of the brakes of a train.mp3 | Oscar de Ávila | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/140036/ | place, ambience |\n| Soft Wind Blowing.mp3 | Aeonemi | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/180328/ | place, ambience |\n| Zagreb Desiel Train Accelerating High pitch.WAV | freesoundjon01 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/323055/ | place, ambience |\n| RIVER | SamuelGremaud | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/411844/ | place, ambience |\n| Hamburg ship horns weird | ckater | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/353433/ | place, ambience |\n| 110728_01 (8) seagull.wav | toiletrolltube | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/174894/ | place, ambience |\n| Heavy Rain | maksinkster | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/329760/ | place, ambience |\n\n## Fonts\n\nPlayfair Display and Inter, SIL Open Font License 1.1, commercial use allowed.\n\n## Map\n\n© OpenStreetMap contributors (ODbL), OpenMapTiles, tiles from OpenFreeMap. Route: openrouteservice, unchanged from V1.\n\n## Facts\n\nSee `facts.json`: every claim with source and status.\n\nThe nameboard is one unchanged photo of Hamburg Hbf.\n\nThe walk was filmed in rain in 2019 or before (upload date 2 April 2019). The film makes no statement about how a place looks today. Two old pictures show Hamburg after the fires of 1842 and 1906.\n\n## Commercial use\n\nCC0, CC BY and CC BY-SA all allow commercial use. CC BY and CC BY-SA need the names from `CREDITS.txt` in the post. A creative licence covers the photographer's right only: people in the pictures are small or seen from behind, and that was checked by eye, not by law.\n",
+ "other": "## Sound\n\n**No sound of any video source is in this film.** The pieces were fetched without a sound track (`-an`), the mix refuses video files, and `qc.py` checks every clip.\n\n- Narrator: Ryan, Qwen3-TTS 1.7B CustomVoice (Apache-2.0, commercial use allowed). An AI voice, no real person.\n- Music: made for this film with ACE-Step 1.5 XL turbo (MIT), take \"a\", seed 88, 78 bpm. Nobody else has this recording.\n- Effects: [SFX Kit](https://github.com/wyzowl/sfx-kit) by Wyzowl, CC0.\n- Ambience and sounds of the place: single recordings from Freesound, taken from the FSD50K collection on 2026-12-27 and 2026-12-30. All CC0: commercial use allowed, no credit needed. Changes: cut, filtered, placed.\n\n| Recording | By | Licence | Address | Used for |\n|---|---|---|---|---|\n| Depressurization of the brakes of a train.mp3 | Oscar de Ávila | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/140036/ | place, ambience |\n| Soft Wind Blowing.mp3 | Aeonemi | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/180328/ | place, ambience |\n| Zagreb Desiel Train Accelerating High pitch.WAV | freesoundjon01 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/323055/ | place, ambience |\n| RIVER | SamuelGremaud | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/411844/ | place, ambience |\n| Staten Island Ferry Horn.mp3 | nathanvladimirovich | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/261846/ | place, ambience |\n| 110713_01 seagulls (4).wav | toiletrolltube | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/174884/ | place, ambience |\n| Heavy Rain | maksinkster | [CC0](http://creativecommons.org/publicdomain/zero/1.0/) | https://freesound.org/s/329760/ | place, ambience |\n\n## Fonts\n\nPlayfair Display and Inter, SIL Open Font License 1.1, commercial use allowed.\n\n## Map\n\n© OpenStreetMap contributors (ODbL), OpenMapTiles, tiles from OpenFreeMap. Route: openrouteservice, unchanged from V1.\n\n## Facts\n\nSee `facts.json`: every claim with source and status.\n\nThe nameboard is one unchanged photo of Hamburg Hbf.\n\nThe walk was filmed in rain in 2019 or before (upload date 2 April 2019). The film makes no statement about how a place looks today. Two old pictures show Hamburg after the fires of 1842 and 1906.\n\n## Commercial use\n\nCC0, CC BY and CC BY-SA all allow commercial use. CC BY and CC BY-SA need the names from `CREDITS.txt` in the post. A creative licence covers the photographer's right only: people in the pictures are small or seen from behind, and that was checked by eye, not by law.\n",
  "credits_head": "Footage and photos (cropped, animated, colour graded), all via Wikimedia Commons:",
  "credits_tail": "Map © OpenStreetMap contributors, OpenMapTiles. Ambience: Freesound (CC0). Effects: SFX Kit by Wyzowl (CC0). Music and narrator are AI-made."
 }

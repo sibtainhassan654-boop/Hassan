@@ -102,6 +102,16 @@
    "h": 1920,
    "place": "file description and picture"
   },
+  "ph_locks": {
+   "title": "Eiserner Steg Frankfurt am Main 2018-09-21 02",
+   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg_Frankfurt_am_Main_2018-09-21_02.jpg",
+   "by": "Leonhard Lenz",
+   "lic": "CC0",
+   "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "w": 5184,
+   "h": 3888,
+   "place": "file description and picture"
+  },
   "ph_nave": {
    "title": "Frankfurt Cathedral Vaults",
    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Cathedral_Vaults.JPG",
@@ -290,16 +300,6 @@
    "lurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "w": 2288,
    "h": 4080,
-   "place": "file description and picture"
-  },
-  "ph_walkb": {
-   "title": "Eiserner Steg - Francfort-sur-le-Main (DE71) - 2025-11-29 - 6",
-   "page": "https://commons.wikimedia.org/wiki/File:Eiserner_Steg_-_Francfort-sur-le-Main_(DE71)_-_2025-11-29_-_6.jpg",
-   "by": "Chabe01",
-   "lic": "CC BY-SA 4.0",
-   "lurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "w": 5712,
-   "h": 4284,
    "place": "file description and picture"
   },
   "ph_wanew": {

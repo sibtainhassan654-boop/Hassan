@@ -750,35 +750,36 @@
    "kind": "photo",
    "src": "ph_homer.jpg",
    "from": [
+    0.34,
     0.5,
-    0.56,
-    0.9
+    1
    ],
    "to": [
+    0.64,
     0.5,
-    0.56,
-    0.72
+    1
    ],
    "exposure": 0.5,
-   "why": "Greek letters above the walkers."
+   "why": "Along the Greek letters above the walkers.",
+   "ease": "linear"
   },
   {
    "id": "s33_walk",
    "at": "steg2-0.2",
    "kind": "photo",
-   "src": "ph_walkb.jpg",
+   "src": "ph_locks.jpg",
    "from": [
-    0.56,
+    0.62,
     0.5,
     1
    ],
    "to": [
-    0.58,
     0.42,
-    0.8
+    0.56,
+    0.86
    ],
-   "exposure": 0.48,
-   "why": "Over the wet boards.",
+   "exposure": 0.5,
+   "why": "Hundreds of small locks on the railing.",
    "enter": "fade",
    "len": 10
   },
