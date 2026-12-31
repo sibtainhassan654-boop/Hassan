@@ -1,4 +1,11 @@
-# The Stationwalk cover, locked (version 1, 31 December 2026)
+# Covers in use: `final/` (made by the owner, 31 December 2026)
+
+Every Instagram and TikTok post gets the cover of its town from `final/<slug>.jpg`. YouTube Shorts cannot take one through Buffer.
+A post that already waits: `npx tsx engine/cover.mts <slug> <hashtag> <instagram|tiktok> <film.mp4> --send` (same film, text and time).
+
+---
+
+# Earlier template (not in use): `series/`
 
 One design for every town. **Only the name, the photo and the two numbers change.**
 
