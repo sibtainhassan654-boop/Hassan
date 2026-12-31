@@ -54,5 +54,5 @@ cl('z1_air', 'ticket-0.35', 'mt1', 26.5, [.55, .45], 'High above the walk while 
 ph('z2_old', 'cta:look-0.25', 'waold', [.5, .5, .9], [.5, .5, .88], 'Look twice: old ...', exposure=.46, ease='linear', **fade(8))
 ph('z3_new', 'cta.end+0.15', 'wanew', [.5, .5, .92], [.5, .48, .98], '... and today.', ease='linear', **fade(12))
 gaps = dict(hook2=1.4, way=.3, oper=2.0, turm=3.2, goethe=4.6, paul=3.5, roemer=4.6, gasse=.35, dom=5.4, steg=6.0, ticket=2.9, cta=.5)
-json.dump(dict(sfx=[], beds=[], titles=[], marks={}, start=.75, gap=.1, pause=.24, tail=2.7, gaps=gaps, shots=S), open(os.path.join(os.path.dirname(__file__), 'plan.json'), 'w'), indent=1, ensure_ascii=False)
+json.dump(dict(sfx=[], beds=[], titles=[], marks={}, start=.75, gap=.28, pause=.28, tail=2.7, gaps=gaps, shots=S), open(os.path.join(os.path.dirname(__file__), 'plan.json'), 'w'), indent=1, ensure_ascii=False)
 print(len(S), 'shots')
