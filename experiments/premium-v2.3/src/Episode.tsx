@@ -183,6 +183,6 @@ export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill styl
   <Sequence from={e.ticket.from} durationInFrames={e.ticket.to - e.ticket.from}><Final e={e} /></Sequence>
   <Sequence from={e.end.from}><End e={e} /></Sequence>
   <Subtitles cues={e.cues} />
-  {e.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: 60, right: 60, top: 1316, textAlign: 'center', fontFamily: body, fontWeight: 500, fontSize: 24, color: 'rgba(245,241,232,.85)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{e.mapCredit}</div></Sequence>)}
+  {e.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: 60, right: 60, top: 1550, textAlign: 'center', fontFamily: body, fontWeight: 500, fontSize: 22, color: 'rgba(245,241,232,.72)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{e.mapCredit}</div></Sequence>)}
   {e.audio ? <Audio src={staticFile(e.audio)} /> : null}
 </AbsoluteFill>;
