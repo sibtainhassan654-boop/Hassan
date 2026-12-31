@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label'; label?: string; dive: {at: number; frames: string}}; words: {from: number; to: number; text: string; y?: number}[];
+  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label' | 'credits' | 'glass' | 'route'; label?: string; facts?: [string, string][]; dive: {at: number; frames: string}}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -40,6 +40,17 @@ const TrainFront: React.FC<{size: number; color: string}> = ({size, color}) => <
 /** Under the heading: the journey in one small picture. Complete and readable in frame 0, then it moves. */
 const Journey: React.FC<{e: Edit; f: number}> = ({e, f}) => {
   const o = e.opening, n = e.stops, p = interpolate(f, [2, o.dive.at + 6], [0, 1], {...clamp, easing: Easing.inOut(Easing.quad)});
+  const grow = interpolate(f, [0, 22], [0.45, 1], {...clamp, easing: out3}), glint = interpolate(f, [4, 40], [-55, 115], clamp);
+  if (o.style === 'credits') return <div style={{width: 860, margin: '34px auto 0', fontFamily: body, textShadow: '0 1px 4px rgba(5,9,17,.9), 0 0 26px rgba(5,9,17,.85)'}}>
+    <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 26}}>
+      {[0, 1, 2].map((k) => k === 1 ? <div key={k} style={{fontWeight: 600, fontSize: 40, lineHeight: 1, letterSpacing: '.2em', marginRight: '-.2em', whiteSpace: 'nowrap', color: c.white}}>{(o.label ?? '').toUpperCase()}</div> : <div key={k} style={{flex: 1, height: 3, position: 'relative'}}><div style={{position: 'absolute', height: 3, width: `${100 * grow}%`, [k ? 'left' : 'right']: 0, background: k ? `linear-gradient(90deg,${c.gold},rgba(244,193,93,0))` : `linear-gradient(270deg,${c.gold},rgba(244,193,93,0))`}} /></div>)}
+    </div></div>;
+  if (o.style === 'glass') return <div style={{display: 'flex', justifyContent: 'center', marginTop: 36, textShadow: 'none'}}>
+    <div style={{position: 'relative', overflow: 'hidden', display: 'flex', borderRadius: 30, padding: '24px 8px 25px', background: 'linear-gradient(180deg,rgba(24,38,66,.62),rgba(9,16,30,.74))', backdropFilter: 'blur(16px) saturate(1.3)', boxShadow: 'inset 0 0 0 2px rgba(255,255,255,.2), 0 18px 50px rgba(5,9,17,.45)', fontFamily: body}}>
+      {(o.facts ?? []).map(([v, l], i) => <div key={l} style={{width: 226, borderLeft: i ? '2px solid rgba(255,255,255,.2)' : undefined}}><div style={{fontFamily: serif, fontWeight: 700, fontSize: 70, lineHeight: 1, color: c.gold, fontVariantNumeric: 'lining-nums'}}>{v}</div><div style={{fontWeight: 500, fontSize: 30, lineHeight: 1, marginTop: 13, color: c.white}}>{l}</div></div>)}
+      <div style={{position: 'absolute', top: 0, bottom: 0, width: 300, left: `${glint}%`, transform: 'skewX(-14deg)', background: 'linear-gradient(90deg,rgba(255,244,214,0),rgba(255,244,214,.2),rgba(255,244,214,0))'}} />
+    </div></div>;
+  if (o.style === 'route') return <div style={{position: 'relative', width: 560, height: 230, margin: '26px auto 0', filter: 'drop-shadow(0 0 16px rgba(244,193,93,.75)) drop-shadow(0 3px 5px rgba(5,9,17,.8))'}}><Route e={e} x={0} y={0} w={560} h={230} p={interpolate(f, [0, o.dive.at], [0.3, 1], {...clamp, easing: Easing.inOut(Easing.quad)})} signature /></div>;
   if (o.style === 'label') return <div style={{display: 'flex', justifyContent: 'center', marginTop: 36, textShadow: 'none'}}>
     <div style={{position: 'relative', overflow: 'hidden', display: 'flex', alignItems: 'center', gap: 20, padding: '15px 38px 15px 22px', borderRadius: 60, background: 'rgba(11,19,34,.93)', border: `3px solid ${c.gold}`, fontFamily: body, fontWeight: 600, fontSize: 45, lineHeight: 1, letterSpacing: '-.015em', whiteSpace: 'nowrap'}}>
       <div style={{width: 64, height: 64, borderRadius: 32, background: c.gold, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><TrainFront size={42} color={c.navy} /></div>{o.label}
@@ -90,7 +101,7 @@ const Opening: React.FC<{e: Edit}> = ({e}) => {
 };
 
 /** The true shape of the walk, north up, from the coordinates of the route. */
-const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: number; opacity?: number; big?: boolean; dot?: number; dark?: boolean}> = ({e, x, y, w, h, p, opacity = 1, big, dot, dark}) => {
+const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: number; opacity?: number; big?: boolean; dot?: number; dark?: boolean; signature?: boolean}> = ({e, x, y, w, h, p, opacity = 1, big, dot, dark, signature}) => {
   const all = e.route, k = Math.cos((all[0][1] * Math.PI) / 180), X = all.map((q) => q[0] * k), Y = all.map((q) => -q[1]), x0 = Math.min(...X), y0 = Math.min(...Y), s = Math.min(w / (Math.max(...X) - x0), h / (Math.max(...Y) - y0));
   const ox = (w - s * (Math.max(...X) - x0)) / 2, oy = (h - s * (Math.max(...Y) - y0)) / 2, P = (q: [number, number]) => [ox + (q[0] * k - x0) * s, oy + (-q[1] - y0) * s] as const, pts = all.map(P);
   const len = [0]; for (let i = 1; i < pts.length; i++) len.push(len[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
@@ -102,8 +113,9 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
   const q = dot === undefined ? p : stops[Math.floor(dot)].at + ((stops[Math.min(stops.length - 1, Math.floor(dot) + 1)].at - stops[Math.floor(dot)].at) * (dot % 1));
   return <svg width={w} height={h} style={{position: 'absolute', left: x, top: y, overflow: 'visible', opacity}}>
     {big ? <path d={d} fill="none" stroke="rgba(11,19,34,.7)" strokeWidth={20} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={total} strokeDashoffset={total * (1 - q)} /> : <path d={d} fill="none" stroke="rgba(245,241,232,.38)" strokeWidth={4} strokeLinejoin="round" />}
-    <path d={d} fill="none" stroke={dark ? c.navy : c.gold} strokeWidth={big ? 11 : dark ? 8 : 6} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={total} strokeDashoffset={total * (1 - q)} />
+    <path d={d} fill="none" stroke={dark ? c.navy : c.gold} strokeWidth={big ? 11 : dark ? 8 : signature ? 9 : 6} strokeLinejoin="round" strokeLinecap="round" strokeDasharray={total} strokeDashoffset={total * (1 - q)} />
     {big ? stops.map((z, i) => z.at <= q + 0.004 || i === 0 ? <g key={i}><circle cx={z.a[0]} cy={z.a[1]} r={i ? 27 : 31} fill={i ? c.gold : c.navy} stroke={i ? c.navy : c.gold} strokeWidth={6} /><text x={z.a[0]} y={z.a[1] + 13} textAnchor="middle" fontFamily={body} fontWeight={800} fontSize={i ? 38 : 30} fill={i ? c.navy : c.gold}>{i || 'Hbf'}</text></g> : null) : null}
+    {signature ? stops.map((z, i) => <circle key={i} cx={z.a[0]} cy={z.a[1]} r={i ? 11 : 14} fill={z.at <= q + 0.004 || !i ? (i ? c.gold : c.white) : c.navy} stroke={i ? c.gold : c.navy} strokeWidth={4} />) : null}
     {dark ? null : <circle cx={head[0]} cy={head[1]} r={big ? 13 : 9} fill={c.white} stroke={c.navy} strokeWidth={3} />}
   </svg>;
 };

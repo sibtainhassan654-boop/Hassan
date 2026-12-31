@@ -36,7 +36,7 @@ rng = lambda x: {'from': F(x['from']), 'to': F(x['to']), 'text': x['text'], **{k
 t = M['ticket']
 E = dict(frames=T['frames'], audio='mix.wav', town=M['town'], stops=len(plan) - 1, route=route, points=[s['coord'] for s in stops],
     shots=[{k: v for k, v in dict(id=s['id'], file=f"{'maps' if s['kind'] == 'map' else 'shots'}/{s['id']}.mp4", dur=s['frames'], enter=s.get('enter', 'cut'), len=s.get('len', 8), map=s['kind'] == 'map' or None, **{'from': s['start']}).items() if v is not None} for s in S],
-    cues=cues, noSubtitles=M.get('noSubtitles', []), opening=dict(map=F(M['opening']['map']), to=F(M['opening']['to']), **{k: M['opening'][k] for k in ('small', 'count', 'line', 'style', 'label', 'dive') if k in M['opening']}, walk=next(x['walkT'] for x in mm if x['id'] == M['opening']['map']), dur=next(x['dur'] for x in mm if x['id'] == M['opening']['map'])),
+    cues=cues, noSubtitles=M.get('noSubtitles', []), opening=dict(map=F(M['opening']['map']), to=F(M['opening']['to']), **{k: M['opening'][k] for k in ('small', 'count', 'line', 'style', 'label', 'facts', 'dive') if k in M['opening']}, walk=next(x['walkT'] for x in mm if x['id'] == M['opening']['map']), dur=next(x['dur'] for x in mm if x['id'] == M['opening']['map'])),
     words=[rng(x) for x in M['words']], tags=[rng(x) for x in M['tags']], hud={'from': F(M['hud']['from']), 'to': F(M['hud']['to'])}, plan=plan, legs=legs, walker=walker, mapCredit=M['mapCredit'],
     ticket=dict(t, **{'from': F(t['from']), 'to': F(t['to'])}), end=dict(lines=M['end']['lines'], **{'from': F(M['end']['from'])}))
 json.dump(E, open(work + '/edit.json', 'w'), indent=1, ensure_ascii=False)

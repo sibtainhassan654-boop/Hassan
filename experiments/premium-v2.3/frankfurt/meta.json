@@ -288,11 +288,24 @@
   "small": "in one day",
   "count": "stops",
   "line": "4.4 km · 52 minutes on foot",
-  "style": "train",
-  "label": "7 stops · 52 min on foot",
+  "style": "glass",
   "dive": {
    "at": 44,
    "frames": "dive"
-  }
+  },
+  "facts": [
+   [
+    "7",
+    "stops"
+   ],
+   [
+    "52",
+    "min on foot"
+   ],
+   [
+    "4.4",
+    "kilometres"
+   ]
+  ]
  }
 }
