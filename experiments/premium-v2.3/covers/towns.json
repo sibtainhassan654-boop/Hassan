@@ -1,0 +1,20 @@
+{
+ "note": "One line per town. The design itself is locked in engine/cover.mjs and is the same for every town. h: height of the photo in px, x: which part of the photo stands in the middle (0 left, 1 right), top: where the photo begins.",
+ "towns": [
+  {"slug": "bamberg", "name": "Bamberg", "photo": "cv_bamberg", "h": 1330, "x": 0.6, "top": 590},
+  {"slug": "regensburg", "name": "Regensburg", "photo": "cv_regensburg", "h": 1330, "x": 0.5, "top": 590},
+  {"slug": "nuernberg", "name": "Nuremberg", "photo": "nuernberg/ph_castle", "h": 1620, "x": 0.5, "top": 590},
+  {"slug": "weiden-in-der-oberpfalz", "name": "Weiden", "photo": "cv_weiden3", "h": 1700, "x": 0.47, "top": 400},
+  {"slug": "wuerzburg", "name": "Würzburg", "photo": "wuerzburg/ph_bridge", "h": 1330, "x": 0.36, "top": 590},
+  {"slug": "heidelberg", "name": "Heidelberg", "photo": "heidelberg/ph_bridge", "h": 1330, "x": 0.52, "top": 590},
+  {"slug": "frankfurt-am-main", "name": "Frankfurt", "photo": "frankfurt-am-main/ph_view", "h": 1600, "x": 0.45, "top": 340},
+  {"slug": "hamburg", "name": "Hamburg", "photo": "hamburg/ph_elphi", "h": 1400, "x": 0.47, "top": 560},
+  {"slug": "muenchen", "name": "Munich", "photo": "cv_muenchen", "h": 1360, "x": 0.35, "top": 560},
+  {"slug": "berlin", "name": "Berlin", "photo": "cv_berlin2", "h": 1330, "x": 0.5, "top": 590},
+  {"slug": "leipzig", "name": "Leipzig", "photo": "cv_leipzig", "h": 1420, "x": 0.52, "top": 560},
+  {"slug": "dresden", "name": "Dresden", "photo": "cv_dresden", "h": 1360, "x": 0.5, "top": 570},
+  {"slug": "koeln", "name": "Cologne", "photo": "cv_koeln", "h": 1340, "x": 0.5, "top": 580},
+  {"slug": "mannheim", "name": "Mannheim", "photo": "cv_mannheim", "h": 1360, "x": 0.47, "top": 570},
+  {"slug": "stuttgart", "name": "Stuttgart", "photo": "cv_stuttgart", "h": 1380, "x": 0.5, "top": 540}
+ ]
+}
