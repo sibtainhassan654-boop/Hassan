@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number}; words: {from: number; to: number; text: string; y?: number}[];
+  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label'; label?: string}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -34,17 +34,45 @@ const Picture: React.FC<{s: Shot}> = ({s}) => {
   </>;
 };
 
+/** A small front view of a train; drawn here, not a sign of any railway. */
+const TrainFront: React.FC<{size: number; color: string}> = ({size, color}) => <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" style={{display: 'block'}}><rect x="5" y="2.8" width="14" height="13.4" rx="3.2" /><path d="M5 10h14M9 19.4l-2.2 2.2M15 19.4l2.2 2.2M9 13.1v.01M15 13.1v.01" /></svg>;
+
+/** Under the heading: the journey in one small picture. Complete and readable in frame 0, then it moves. */
+const Journey: React.FC<{e: Edit; f: number}> = ({e, f}) => {
+  const o = e.opening, n = e.stops, p = interpolate(f, [4, o.map - 4], [0, 1], {...clamp, easing: Easing.inOut(Easing.quad)});
+  if (o.style === 'label') return <div style={{display: 'flex', justifyContent: 'center', marginTop: 36, textShadow: 'none'}}>
+    <div style={{position: 'relative', overflow: 'hidden', display: 'flex', alignItems: 'center', gap: 20, padding: '15px 38px 15px 22px', borderRadius: 60, background: 'rgba(11,19,34,.93)', border: `3px solid ${c.gold}`, fontFamily: body, fontWeight: 600, fontSize: 45, lineHeight: 1, letterSpacing: '-.015em', whiteSpace: 'nowrap'}}>
+      <div style={{width: 64, height: 64, borderRadius: 32, background: c.gold, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><TrainFront size={42} color={c.navy} /></div>{o.label}
+      <div style={{position: 'absolute', top: 0, bottom: 0, width: 130, left: `${-30 + 150 * p}%`, background: 'linear-gradient(100deg,rgba(244,193,93,0),rgba(255,240,205,.38),rgba(244,193,93,0))'}} />
+    </div></div>;
+  if (o.style === 'numbers') { const D = 62, gap = 34, W0 = (n + 1) * D + n * gap; return <div style={{position: 'relative', width: W0, height: D, margin: '40px auto 0', textShadow: 'none'}}>
+    <div style={{position: 'absolute', left: D / 2, right: D / 2, top: D / 2 - 4, height: 8, background: '#16233c', boxShadow: '0 0 0 2px rgba(244,193,93,.75)'}} /><div style={{position: 'absolute', left: D / 2, width: (W0 - D) * p, top: D / 2 - 4, height: 8, background: c.gold}} />
+    {Array.from({length: n + 1}, (_, i) => { const on = interpolate(p * n, [i - 0.12, i + 0.12], [0, 1], clamp), lit = i === 0 || on > 0.5, pop = i ? interpolate(p * n, [i - 0.12, i + 0.2, i + 0.75], [1, 1.24, 1], clamp) : 1; return <div key={i} style={{position: 'absolute', left: i * (D + gap), top: 0, width: D, height: D, borderRadius: D, boxSizing: 'border-box', border: `4px solid ${i ? c.gold : c.white}`, background: i === 0 ? c.white : lit ? c.gold : '#0f1a2e', color: lit ? c.navy : c.gold, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: body, fontWeight: 700, fontSize: 32, lineHeight: 1, transform: `scale(${pop})`, boxShadow: '0 4px 16px rgba(5,9,17,.5)'}}>{i ? i : <TrainFront size={36} color={c.navy} />}</div>; })}
+  </div>; }
+  const W0 = 700, T = 128, x = (W0 - T) * (0.02 + 0.98 * p); return <div style={{position: 'relative', width: W0, height: 84, margin: '34px auto 0', textShadow: 'none'}}>
+    <svg width={W0} height={84} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible', filter: 'drop-shadow(0 3px 8px rgba(5,9,17,.75))'}}>
+      {Array.from({length: 36}, (_, i) => <rect key={i} x={6 + i * 19.5} y={66} width={7} height={15} rx={1.5} fill={6 + i * 19.5 < x + T / 2 ? c.gold : c.white} />)}
+      <rect x={0} y={63} width={W0} height={6} rx={3} fill={c.white} /><rect x={0} y={63} width={x + T / 2} height={6} rx={3} fill={c.gold} />
+      <g transform={`translate(${x} ${Math.sin(f * 0.9) * 0.7})`}>
+        <path d="M10 14H88C110 14 124 34 127 50C128 56 124 60 118 60H10C5 60 2 57 2 52V22C2 17 5 14 10 14Z" fill={c.gold} stroke={c.navy} strokeWidth={3} />
+        {[14, 36, 58].map((q) => <rect key={q} x={q} y={24} width={16} height={14} rx={3} fill={c.navy} />)}<path d="M82 24H92C102 24 109 32 112 38H82Z" fill={c.navy} />
+        <rect x={2} y={46} width={124} height={5} fill={c.white} /><circle cx={26} cy={61} r={6} fill={c.navy} stroke={c.gold} strokeWidth={2.5} /><circle cx={96} cy={61} r={6} fill={c.navy} stroke={c.gold} strokeWidth={2.5} />
+      </g>
+    </svg>
+  </div>;
+};
+
 /** The opening: the town and the promise stand on the real picture in frame 0; on the map the stops are counted as they light up. */
 const Opening: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), o = e.opening, x = interpolate(f, [o.map - 2, o.map + 7], [0, 1], {...clamp, easing: io}), off = interpolate(f, [o.to - 5, o.to], [1, 0], clamp);
   const n = Math.round(o.dur * 30) - 1, t = (f - o.map) / n, legs = e.stops * Easing.inOut(Easing.quad)(Math.min(1, Math.max(0, (t - o.walk[0]) / (o.walk[1] - o.walk[0])))), k = Math.max(1, Math.min(e.stops, Math.floor(legs + 0.03)));
-  const shade = '0 2px 6px rgba(5,9,17,.55), 0 0 60px rgba(5,9,17,.7)', line = interpolate(f, [0, o.map], [0.12, 1], {...clamp, easing: Easing.out(Easing.quad)});
+  const shade = '0 2px 6px rgba(5,9,17,.55), 0 0 60px rgba(5,9,17,.7)';
   return <AbsoluteFill style={{opacity: off, textAlign: 'center', color: c.white, fontFamily: serif}}>
     <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(9,16,30,.74) 0,rgba(9,16,30,.46) 520px,rgba(9,16,30,0) 900px)'}} />
     <div style={{position: 'absolute', left: 0, right: 0, top: 300, opacity: Math.max(0, 1 - 2.4 * x), transform: `translateY(${-40 * x}px)`, textShadow: shade}}>
       <div style={{fontWeight: 700, fontSize: 190, lineHeight: 1, letterSpacing: '-.022em'}}>{e.town}</div>
       <div style={{fontStyle: 'italic', fontWeight: 500, fontSize: 92, lineHeight: 1.1, marginTop: 6, color: c.gold}}>{o.small}</div>
-      <svg width={620} height={30} style={{display: 'block', margin: '30px auto 0', overflow: 'visible'}}><path d="M10 15H610" stroke="rgba(245,241,232,.35)" strokeWidth={3} /><path d={`M10 15H${10 + 600 * line}`} stroke={c.gold} strokeWidth={4} />{Array.from({length: e.stops + 1}, (_, i) => <circle key={i} cx={10 + (600 * i) / e.stops} cy={15} r={i ? 8 : 11} fill={i / e.stops <= line ? (i ? c.gold : c.white) : '#3a4660'} />)}</svg>
+      <Journey e={e} f={f} />
     </div>
     <div style={{position: 'absolute', left: 0, right: 0, top: 316, opacity: Math.max(0, 1.7 * x - 0.7), transform: `translateY(${40 * (1 - x)}px)`, textShadow: shade}}>
       <div style={{fontWeight: 700, fontSize: 168, lineHeight: 1, letterSpacing: '-.02em'}}><span style={{color: c.gold, fontVariantNumeric: 'lining-nums tabular-nums'}}>{k}</span> {k === 1 ? o.count.replace(/s$/, '') : o.count}</div>
