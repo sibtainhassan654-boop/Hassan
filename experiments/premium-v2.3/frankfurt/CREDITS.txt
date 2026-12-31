@@ -1,4 +1,4 @@
-Pictures of the V2.3 preview (cropped, graded, moved)
+Pictures of V2.3 (cropped, graded, moved)
 
 MOVING PICTURES
 Quahadi, Main Tower and Eiserner Steg, Frankfurt, 8 August 2022, Wikimedia Commons, CC BY-SA 3.0 (Main Tower) and CC BY-SA 4.0 (Eiserner Steg)
@@ -30,11 +30,11 @@ Eschenheimer Turm und Nextower II – Jörg Braukmann, CC BY-SA 4.0, https://com
 Eschenheimer Turm und Nextower II – Jörg Braukmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eschenheimer_Turm_und_Nextower_II.jpg
 2019-12-31 01-02 Frankfurt 015 Stadthaus am Markt – Allie_Caulfield, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2019-12-31_01-02_Frankfurt_015_Stadthaus_am_Markt.jpg
 Frankfurt Altstadt-Goldene Waage 2 – unknown photographer, Public domain, https://commons.wikimedia.org/wiki/File:Frankfurt_Altstadt-Goldene_Waage_2.jpg
-Frankfurt am Main, Römer -- 2015 -- 6739 – Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_R%C3%B6mer_--_2015_--_6739.jpg  (cover)
-Eiserner Steg, Frankfurt, South view 20211016 1 – DXR, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eiserner_Steg,_Frankfurt,_South_view_20211016_1.jpg  (cover)
-Frankfurter Altstadt mit Skyline 2019 (100MP) – Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Frankfurter_Altstadt_mit_Skyline_2019_(100MP).jpg  (cover)
+Frankfurt am Main, Römer -- 2015 -- 6739 – Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_R%C3%B6mer_--_2015_--_6739.jpg
+Eiserner Steg, Frankfurt, South view 20211016 1 – DXR, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eiserner_Steg,_Frankfurt,_South_view_20211016_1.jpg
+Frankfurter Altstadt mit Skyline 2019 (100MP) – Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Frankfurter_Altstadt_mit_Skyline_2019_(100MP).jpg
 
 Map: OpenStreetMap contributors, OpenMapTiles. Routes: openrouteservice.
 Letters: Playfair Display and Inter (SIL OFL).
 Narrator: Qwen3-TTS (Ryan). Music: ACE-Step. Both are AI-made.
-Split flaps and ticket punch: made for this film from noise.
+Ticket punch: made for this film from noise.
