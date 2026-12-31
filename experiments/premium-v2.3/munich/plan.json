@@ -26,19 +26,19 @@
    "id": "h1_view",
    "at": 0,
    "kind": "photo",
-   "src": "ph_tower.jpg",
+   "src": "ph_domroof.jpg",
    "from": [
-    0.6,
+    0.3,
     0.5,
     1
    ],
    "to": [
-    0.62,
+    0.32,
     0.45,
     0.9
    ],
    "exposure": 0.5,
-   "why": "The two domes and the town hall.",
+   "why": "The two domes over the roofs.",
    "ease": "linear"
   },
   {
@@ -308,20 +308,19 @@
    "id": "d4_roof",
    "at": "dom.end-0.5",
    "kind": "photo",
-   "src": "ph_domroof.jpg",
+   "src": "ph_maria.jpg",
    "from": [
-    0.3,
+    0.5,
     0.5,
     1
    ],
    "to": [
-    0.55,
     0.5,
-    1
+    0.4,
+    0.82
    ],
    "exposure": 0.5,
-   "why": "The cathedral over the roofs.",
-   "ease": "linear",
+   "why": "The golden Mary, the dome behind her.",
    "enter": "fade",
    "len": 8
   },
@@ -752,14 +751,14 @@
    "id": "z1_eve",
    "at": "ticket-0.35",
    "kind": "photo",
-   "src": "ph_domroof.jpg",
+   "src": "ph_tower.jpg",
    "from": [
-    0.62,
+    0.24,
     0.5,
     1
    ],
    "to": [
-    0.34,
+    0.7,
     0.5,
     1
    ],

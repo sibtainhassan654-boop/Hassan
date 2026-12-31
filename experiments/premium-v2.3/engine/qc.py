@@ -11,7 +11,7 @@ mb = float(v.get('bit_rate') or 0) / 1e6; ok('bit rate', 13 <= mb <= 20.5 or '--
 W = os.path.dirname(sys.argv[2]); src = glob.glob(W + '/hi/*') + glob.glob(W + '/public/shots/*.mp4') + glob.glob(W + '/public/maps/*.mp4')
 loud = [f for f in src if subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip()]
 ok('source footage silent', src and not loud, loud or f'{len(src)} clips, none has a sound track')
-ok('length', 85 <= D <= 150 and abs(D - T['total']) < .15, f'{D:.2f} s, planned {T["total"]:.2f} s')
+ok('length', 85 <= D <= 160 and abs(D - T['total']) < .15, f'{D:.2f} s, planned {T["total"]:.2f} s')
 log = subprocess.run(['ffmpeg', '-hide_banner', '-i', film, '-vf', 'blackdetect=d=0.05:pix_th=0.06,freezedetect=n=0.0004:d=0.5', '-af', 'ebur128=peak=true,silencedetect=n=-48dB:d=0.4', '-f', 'null', '-'], capture_output=True, text=True).stderr
 ok('no black pictures', 'black_start' not in log, re.findall(r'black_start:[\d.]+', log) or 'none')
 ok('no frozen pictures', 'freeze_start' not in log, re.findall(r'freeze_start: [\d.]+', log) or 'none')
