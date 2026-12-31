@@ -17,4 +17,5 @@ for (const schedulingType of ['automatic', 'notification']) {
   const j = JSON.parse(await r.text()), x = j.data?.createPost; console.log(schedulingType, JSON.stringify(x ?? j.errors).slice(0, 400));
   if (x?.post) { made = schedulingType; break; }
 }
-await b.remove(oldId); console.log('old post deleted; new post:', made || 'refused by Buffer');
+if (!made) throw new Error('Buffer refused the new post, the old one stays');
+await b.remove(oldId); console.log('old post deleted; new post:', made);
