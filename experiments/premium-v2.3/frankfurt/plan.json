@@ -4,11 +4,16 @@
  "titles": [],
  "marks": {},
  "start": 0.75,
- "gap": 0.1,
- "pause": 0.24,
+ "gap": 0.28,
+ "pause": 0.28,
  "tail": 2.7,
+ "tempo": {
+  "goethe": 1.05,
+  "dom": 1.04,
+  "ticket": 1.08
+ },
  "gaps": {
-  "hook2": 1.4,
+  "hook2": 1.25,
   "way": 0.3,
   "oper": 2.0,
   "turm": 3.2,
