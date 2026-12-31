@@ -1,0 +1,246 @@
+{
+ "checked": "2026-12-30",
+ "note": "Wikipedia articles were opened and the sentences read (Krameramtsstuben could not be opened again today); other pages only through search results.",
+ "facts": [
+  {
+   "claim": "Eight stops, 6.3 km, 75 min; legs 11, 10, 8, 8, 10, 15, 2, 13 min; about four hours with short stops",
+   "where": "titles, map, sum",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/hamburg/episode.json",
+     "says": "openrouteservice: 878, 817, 685, 643, 801, 1225, 164, 1055 m; 250 min with short stops"
+    }
+   ],
+   "numbers": [
+    "8",
+    "6.3",
+    "75",
+    "11",
+    "10",
+    "15",
+    "2",
+    "13",
+    "880",
+    "820",
+    "690",
+    "640",
+    "800",
+    "1200",
+    "160",
+    "1100",
+    "4",
+    "1050"
+   ]
+  },
+  {
+   "claim": "20,000 people had to move for the Speicherstadt; coffee and cocoa were stored there",
+   "where": "hook1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Speicherstadt",
+     "says": "'Etwa 20.000 Menschen wurden zwangsumgesiedelt'; coffee, rubber, palm oil, cocoa"
+    },
+    {
+     "url": "https://marketing.hamburg.de/chronicle-speicherstadt.html",
+     "says": "about 1000 houses, over 20,000 inhabitants, from 1883"
+    }
+   ],
+   "numbers": [
+    "20,000",
+    "1883"
+   ]
+  },
+  {
+   "claim": "Chilehaus: tip like a ship's bow; architect Hoeger wrote that he chose reject clinker, otherwise good enough for pigsties",
+   "where": "chile",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Chilehaus",
+     "says": "Hoeger's own words; the article doubts that all bricks were rejects, so the film says 'boasted'"
+    }
+   ],
+   "numbers": [
+    "1924"
+   ]
+  },
+  {
+   "claim": "City hall: 647 rooms, more than 4000 oak piles",
+   "where": "rathaus",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Hamburger_Rathaus",
+     "says": "'Insgesamt 647 Raeume', 'mehr als 4000 Eichenpfaehlen'"
+    }
+   ],
+   "numbers": [
+    "647",
+    "4000"
+   ]
+  },
+  {
+   "claim": "The Great Fire of May 1842 began in Deichstrasse; last ensemble of old Hamburg town houses",
+   "where": "deich1, deich2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Deichstra%C3%9Fe_(Hamburg)",
+     "says": "'Nach dem Grossen Brand 1842, der in der Deichstrasse begann'; last preserved ensemble"
+    }
+   ],
+   "numbers": [
+    "1842"
+   ]
+  },
+  {
+   "claim": "Largest historic warehouse complex in the world, on oak piles, UNESCO since 2015",
+   "where": "speich2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Speicherstadt",
+     "says": "'der weltgroesste historische Lagerhauskomplex'"
+    },
+    {
+     "url": "https://www.deutschland.de/de/topic/kultur/kuenste-und-architektur/die-hamburger-speicherstadt",
+     "says": "largest connected warehouse complex, on oak piles"
+    }
+   ],
+   "numbers": [
+    "2015"
+   ]
+  },
+  {
+   "claim": "Elbphilharmonie: planned 77 million, cost 866 million; stands on the old Kaispeicher A of 1963",
+   "where": "elphi1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Elbphilharmonie",
+     "says": "'rund 866 Millionen Euro mehr als das Elffache der mit urspruenglich 77 Millionen Euro geplanten Summe'"
+    }
+   ],
+   "numbers": [
+    "77",
+    "866"
+   ]
+  },
+  {
+   "claim": "Plaza 5 euros since 5 October 2026",
+   "where": "elphi2, summary",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/aktuelles/plaza-eintritt-entlastet-kultur-eta-1190728",
+     "says": "city press release: 5 euros, reduced 3"
+    },
+    {
+     "url": "https://de.wikipedia.org/wiki/Elbphilharmonie",
+     "says": "free until October 2026"
+    }
+   ],
+   "numbers": [
+    "5",
+    "3"
+   ]
+  },
+  {
+   "claim": "Krameramtsstuben: 17th century, for widows of the shopkeepers' guild",
+   "where": "kramer",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "public/episodes/hamburg/episode.json",
+     "says": "from Wikipedia: built around 1620 to 1700, homes for widows"
+    },
+    {
+     "url": "https://www.hamburg.de/tourismus/sehenswuerdigkeiten/krameramtsstuben-hamburg-314090",
+     "says": "last closed courtyard of the 17th century"
+    }
+   ],
+   "numbers": [
+    "17"
+   ]
+  },
+  {
+   "claim": "Fire of 3 July 1906: tower watchman Carl Beurle raised the alarm by Morse signals and died",
+   "where": "michel1",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis_(Hamburg)",
+     "says": "'Er konnte sich aber nicht mehr retten'"
+    }
+   ],
+   "numbers": [
+    "1906"
+   ]
+  },
+  {
+   "claim": "Trumpeter plays a chorale in all four directions, weekdays 10 and 21, Sundays 12",
+   "where": "michel2",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Hauptkirche_Sankt_Michaelis_(Hamburg)",
+     "says": "300 year old custom"
+    },
+    {
+     "url": "https://www.hamburg-tourism.de/",
+     "says": "daily chorale at 10 and 21"
+    }
+   ],
+   "numbers": [
+    "21",
+    "12"
+   ]
+  },
+  {
+   "claim": "Landungsbruecken: floating pontoons that follow the tide",
+   "where": "hafen",
+   "status": "confirmed",
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/St._Pauli-Landungsbr%C3%BCcken",
+     "says": "floating pontoons, movable bridges; pontoons even out the tide"
+    }
+   ],
+   "numbers": [
+    "9"
+   ]
+  },
+  {
+   "claim": "Michel tower 8 euros",
+   "where": "summary",
+   "status": "single source",
+   "sources": [
+    {
+     "url": "https://www.hamburg-tourism.de/buchen/tickets/eintritt-michel-turmerlebnis-mit-aussichtsplattform/",
+     "says": "from 8.00 euros"
+    }
+   ],
+   "numbers": [
+    "8",
+    "2026"
+   ]
+  },
+  {
+   "claim": "Food 20 to 35 euros",
+   "where": "summary",
+   "status": "estimate",
+   "sources": [
+    {
+     "url": "public/episodes/hamburg/episode.json",
+     "says": "estimate of the project"
+    }
+   ],
+   "numbers": [
+    "20",
+    "35"
+   ]
+  }
+ ]
+}

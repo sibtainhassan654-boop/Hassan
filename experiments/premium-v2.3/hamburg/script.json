@@ -1,0 +1,129 @@
+{
+ "voice": "ryan",
+ "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Hamburg in one day. Eight stops,",
+   "gold": [
+    "one day"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "hook and hook2 are one recording, cut at the pause"
+  },
+  {
+   "id": "hook2",
+   "text": "a ship that never sails, a street where the great fire began, and a concert hall that cost eleven times the plan. And it all starts at the train station.",
+   "gold": [
+    "a ship",
+    "the great fire",
+    "eleven times",
+    "the train station"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "way",
+   "text": "No tram, no ticket. The first stop is eleven minutes away.",
+   "gold": [
+    "eleven minutes"
+   ],
+   "style": "Speak like a local telling a friend the way, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "chile",
+   "text": "First, the Chile House, a ship that never sails. Its architect boasted that he picked reject bricks. Good enough for pigsties, he said.",
+   "gold": [
+    "the Chile House",
+    "reject bricks"
+   ],
+   "style": "Speak like a local telling a friend a funny story, relaxed and amused, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "rathaus",
+   "text": "The city hall has 647 rooms. And it stands on more than four thousand oak trunks.",
+   "gold": [
+    "647 rooms",
+    "oak trunks"
+   ],
+   "style": "Speak like a local telling a friend something surprising, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "The city hall has six hundred and forty-seven rooms. And it stands on more than four thousand oak trunks."
+  },
+  {
+   "id": "deich",
+   "text": "In May 1842, a fire broke out in this street. It took much of old Hamburg with it. These merchants' houses are the last of their kind.",
+   "gold": [
+    "1842",
+    "the last of their kind"
+   ],
+   "style": "Speak like a local telling a friend a serious story, quiet and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "In May eighteen forty-two, a fire broke out in this street. It took much of old Hamburg with it. These merchants' houses are the last of their kind."
+  },
+  {
+   "id": "speich",
+   "text": "Then a bridge, and there they are, the warehouses. To build them, Hamburg moved twenty thousand people out of their homes. For coffee and cocoa.",
+   "gold": [
+    "twenty thousand people",
+    "coffee and cocoa"
+   ],
+   "style": "Speak like a local telling a friend a story that still surprises them, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "elphi",
+   "text": "At the tip of the harbour, a glass wave on top of an old warehouse. It was planned for 77 million euros. It cost 866. The view from its plaza costs you five.",
+   "gold": [
+    "a glass wave",
+    "866",
+    "five"
+   ],
+   "style": "Speak like a local telling a friend a story, relaxed, with a quiet smile at the end, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "At the tip of the harbour, a glass wave on top of an old warehouse. It was planned for seventy-seven million euros. It cost eight hundred and sixty-six. The view from its plaza costs you five."
+  },
+  {
+   "id": "kramer",
+   "text": "Here's the mistake: walking past this gate. Behind it, you step into the 17th century. Widows of shopkeepers lived in this lane.",
+   "gold": [
+    "the mistake",
+    "17th century"
+   ],
+   "style": "Speak like a local telling a friend a small secret, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "Here's the mistake: walking past this gate. Behind it, you step into the seventeenth century. Widows of shopkeepers lived in this lane."
+  },
+  {
+   "id": "michel",
+   "text": "In 1906, St. Michael's Church caught fire. The watchman in the tower sent the alarm. He did not make it out. Today, a trumpeter plays from up there, in all four directions.",
+   "gold": [
+    "1906",
+    "a trumpeter"
+   ],
+   "style": "Speak like a local telling a friend a serious story, quiet and respectful, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "In nineteen oh six, Saint Michael's Church caught fire. The watchman in the tower sent the alarm. He did not make it out. Today, a trumpeter plays from up there, in all four directions."
+  },
+  {
+   "id": "hafen",
+   "text": "And then, the harbour. These piers float. They rise and fall with the tide.",
+   "gold": [
+    "float"
+   ],
+   "style": "Speak like a local telling a friend about their favourite place, relaxed and happy, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "ticket",
+   "text": "That's your ticket, punched. 6.3 kilometres, 75 minutes on foot. And the view from the plaza: five euros.",
+   "gold": [
+    "punched"
+   ],
+   "style": "Speak like a local telling a friend something useful, relaxed and friendly, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "That's your ticket, punched. Six point three kilometres, seventy-five minutes on foot. And the view from the plaza: five euros."
+  },
+  {
+   "id": "cta",
+   "text": "Save it. And bring a raincoat.",
+   "gold": [
+    "Save it",
+    "a raincoat"
+   ],
+   "style": "Speak like a local telling a friend goodbye, relaxed, with a smile, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}

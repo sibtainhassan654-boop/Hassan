@@ -1,0 +1,814 @@
+{
+ "sfx": [],
+ "beds": [],
+ "titles": [],
+ "marks": {},
+ "start": 0.75,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 2.7,
+ "tempo": {},
+ "gaps": {
+  "hook2": 1.25,
+  "way": 0.3,
+  "karl": 1.6,
+  "dom": 4.0,
+  "rathaus": 5.7,
+  "peter": 5.8,
+  "markt": 5.0,
+  "hof": 5.5,
+  "res": 4.7,
+  "ticket": 2.6,
+  "cta": 0.4
+ },
+ "shots": [
+  {
+   "id": "h1_view",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_tower.jpg",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The two domes and the town hall.",
+   "ease": "linear"
+  },
+  {
+   "id": "m_open",
+   "at": "hook:seven-0.2",
+   "kind": "map",
+   "enter": "cut",
+   "len": 1,
+   "why": "The camera dives into the map; the gold line lights all seven stops."
+  },
+  {
+   "id": "h2_step",
+   "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_step.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "The footprint in the cathedral.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h3_beer",
+   "at": "hook2:beer-0.3",
+   "kind": "photo",
+   "src": "ph_beer.jpg",
+   "from": [
+    0.5,
+    0.7,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "exposure": 0.5,
+   "why": "The beer garden under the maypole.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h4_lion",
+   "at": "hook2:lion-0.35",
+   "kind": "photo",
+   "src": "ph_lionmask.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The lion mask, polished by many hands.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h5_ice",
+   "at": "hook2:it-0.25",
+   "kind": "photo",
+   "src": "ph_ice.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "An ICE in the station of Munich.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h6_board",
+   "at": "hook2:train-0.1",
+   "kind": "photo",
+   "src": "ph_board.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The real nameboard."
+  },
+  {
+   "id": "w1_station",
+   "at": "way-0.12",
+   "kind": "photo",
+   "src": "ph_station.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Out of the station.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg1",
+   "at": "way:first-0.15",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "g1_gate",
+   "at": "karl-0.15",
+   "kind": "photo",
+   "src": "ph_gate.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.82
+   ],
+   "exposure": 0.5,
+   "why": "The gate, straight ahead.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "g2_eve",
+   "at": "karl+3.75",
+   "kind": "photo",
+   "src": "ph_gateeve.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.48,
+   "why": "The gate in the evening.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "g3_arch",
+   "at": "karl:what-0.3",
+   "kind": "photo",
+   "src": "ph_gatesnow.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.74
+   ],
+   "exposure": 0.5,
+   "why": "Through the arch into the old town.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg2",
+   "at": "karl.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Seven minutes to the cathedral."
+  },
+  {
+   "id": "d1_dom",
+   "at": "dom-0.15",
+   "kind": "photo",
+   "src": "ph_dom.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Up the brick tower to the dome.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d2_nave",
+   "at": "dom+3.75",
+   "kind": "photo",
+   "src": "ph_nave.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.72
+   ],
+   "exposure": 0.48,
+   "why": "From the entrance you see pillars and no side window.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d3_step",
+   "at": "dom:stamped-0.4",
+   "kind": "photo",
+   "src": "ph_step2.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.78
+   ],
+   "exposure": 0.5,
+   "why": "The footprint, close.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d4_roof",
+   "at": "dom.end-0.5",
+   "kind": "photo",
+   "src": "ph_domroof.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The cathedral over the roofs.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg3",
+   "at": "dom.end+1.9",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Four minutes to the town hall."
+  },
+  {
+   "id": "r1_hall",
+   "at": "rathaus-0.15",
+   "kind": "photo",
+   "src": "ph_rathaus.jpg",
+   "from": [
+    0.34,
+    0.5,
+    1
+   ],
+   "to": [
+    0.36,
+    0.42,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The town hall over the square.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "r2_glock",
+   "at": "rathaus+3.75",
+   "kind": "photo",
+   "src": "ph_glock.jpg",
+   "from": [
+    0.5,
+    0.56,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.62
+   ],
+   "exposure": 0.5,
+   "why": "The two stages of the figures.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "r3_dance",
+   "at": "rathaus:dancers-0.3",
+   "kind": "photo",
+   "src": "ph_glock2.jpg",
+   "from": [
+    0.5,
+    0.72,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "The dancers, close.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "r4_square",
+   "at": "rathaus.end-0.2",
+   "kind": "photo",
+   "src": "ph_square.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The square from above.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg4",
+   "at": "rathaus.end+2.0",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Three minutes to Old Peter."
+  },
+  {
+   "id": "p1_peter",
+   "at": "peter-0.15",
+   "kind": "photo",
+   "src": "ph_peter.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.66
+   ],
+   "exposure": 0.5,
+   "why": "Old Peter over the market.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "p2_stairs",
+   "at": "peter+3.75",
+   "kind": "photo",
+   "src": "ph_stairs.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.78
+   ],
+   "exposure": 0.46,
+   "why": "The narrow stairs.",
+   "lift": 0.6,
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "p3_view",
+   "at": "peter:all-0.35",
+   "kind": "photo",
+   "src": "ph_city.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.72,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "All of Munich from the platform.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg5",
+   "at": "peter.end+1.3",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Two minutes down to the market."
+  },
+  {
+   "id": "v1_market",
+   "at": "markt-0.15",
+   "kind": "photo",
+   "src": "ph_market2.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The market between the stalls.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "v2_cheese",
+   "at": "markt+3.75",
+   "kind": "photo",
+   "src": "ph_cheese.jpg",
+   "from": [
+    0.36,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "Cheese on a stall.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "v3_garden",
+   "at": "markt:beer-0.4",
+   "kind": "photo",
+   "src": "ph_beer.jpg",
+   "from": [
+    0.5,
+    0.8,
+    0.76
+   ],
+   "to": [
+    0.5,
+    0.56,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The beer garden under the chestnut trees.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "v4_sign",
+   "at": "markt.end-0.1",
+   "kind": "photo",
+   "src": "ph_may2.jpg",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.56,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The guild signs on the maypole.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg6",
+   "at": "markt.end+1.7",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Six minutes to the beer hall."
+  },
+  {
+   "id": "b1_hof",
+   "at": "hof-0.15",
+   "kind": "photo",
+   "src": "ph_hof.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The front of the beer hall.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "b2_old",
+   "at": "hof+3.75",
+   "kind": "photo",
+   "src": "ph_hofold.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.58,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.46,
+   "why": "A postcard of the house, late 19th century.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "b3_in",
+   "at": "hof:until-0.3",
+   "kind": "photo",
+   "src": "ph_hofin.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.48,
+   "why": "Inside, under the painted vault.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg7",
+   "at": "hof.end+0.9",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Six minutes to the palace."
+  },
+  {
+   "id": "q1_court",
+   "at": "res-0.15",
+   "kind": "photo",
+   "src": "ph_court.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "A courtyard of the palace.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "q2_gallery",
+   "at": "res+3.75",
+   "kind": "photo",
+   "src": "ph_gallery.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.5,
+    0.72
+   ],
+   "exposure": 0.5,
+   "why": "The gallery of the ancestors.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "q3_antiq",
+   "at": "res:they-0.3",
+   "kind": "photo",
+   "src": "ph_antiq.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.66
+   ],
+   "exposure": 0.5,
+   "why": "The great hall, built again after the war.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "q4_lion",
+   "at": "res:little-0.4",
+   "kind": "photo",
+   "src": "ph_lion.jpg",
+   "from": [
+    0.5,
+    0.4,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.56,
+    0.6
+   ],
+   "exposure": 0.5,
+   "why": "The lion at the gate and its shield.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "q5_mask",
+   "at": "res:touch-0.3",
+   "kind": "photo",
+   "src": "ph_lionmask.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.58,
+    0.72
+   ],
+   "exposure": 0.5,
+   "why": "The nose is bright from all the hands.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z1_eve",
+   "at": "ticket-0.35",
+   "kind": "photo",
+   "src": "ph_domroof.jpg",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.34,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The roofs while the ticket is read.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "z2_lion",
+   "at": "cta-0.3",
+   "kind": "photo",
+   "src": "ph_lion.jpg",
+   "from": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.34,
+    0.6
+   ],
+   "exposure": 0.5,
+   "why": "The lion again.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z3_city",
+   "at": "cta.end+0.15",
+   "kind": "photo",
+   "src": "ph_city.jpg",
+   "from": [
+    0.66,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The town in the last sun.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 12
+  }
+ ]
+}

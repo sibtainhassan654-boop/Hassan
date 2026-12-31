@@ -1,0 +1,794 @@
+{
+ "sfx": [],
+ "beds": [],
+ "titles": [],
+ "marks": {},
+ "start": 0.75,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 2.7,
+ "tempo": {},
+ "gaps": {
+  "hook2": 1.25,
+  "way": 0.3,
+  "chile": 1.6,
+  "rathaus": 4.0,
+  "deich": 4.2,
+  "speich": 4.0,
+  "elphi": 4.4,
+  "kramer": 4.0,
+  "michel": 3.9,
+  "hafen": 4.0,
+  "ticket": 2.6,
+  "cta": 0.4
+ },
+ "shots": [
+  {
+   "id": "h1_view",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_elphi.jpg",
+   "from": [
+    0.44,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.45,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The glass wave on its brick base.",
+   "ease": "linear"
+  },
+  {
+   "id": "m_open",
+   "at": "hook:eight-0.2",
+   "kind": "map",
+   "enter": "cut",
+   "len": 1,
+   "why": "The camera dives into the map; the gold line lights all eight stops."
+  },
+  {
+   "id": "h2_ship",
+   "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_tip2.jpg",
+   "from": [
+    0.5,
+    0.7,
+    0.62
+   ],
+   "to": [
+    0.5,
+    0.34,
+    0.66
+   ],
+   "exposure": 0.52,
+   "why": "The bow of a ship made of brick.",
+   "lift": 0.6,
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h3_fire",
+   "at": "hook2:street-0.3",
+   "kind": "photo",
+   "src": "ph_fire42.jpg",
+   "from": [
+    0.36,
+    0.5,
+    0.82
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.82
+   ],
+   "exposure": 0.44,
+   "why": "A very early photograph: Hamburg after the fire of 1842.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h4_wave",
+   "at": "hook2:concert-0.3",
+   "kind": "photo",
+   "src": "ph_elphi2.jpg",
+   "from": [
+    0.5,
+    0.66,
+    0.76
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "Where brick meets glass.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h5_ice",
+   "at": "hook2:it-0.25",
+   "kind": "clip",
+   "src": "ice.webm",
+   "t": 5.5,
+   "x": 0.62,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.48,
+   "stab": 0,
+   "why": "An ICE arrives in Hamburg.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h6_board",
+   "at": "hook2:train-0.1",
+   "kind": "photo",
+   "src": "ph_board9.jpg",
+   "from": [
+    0.5,
+    0.52,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "exposure": 0.5,
+   "why": "The real nameboard."
+  },
+  {
+   "id": "w1_station",
+   "at": "way-0.12",
+   "kind": "clip",
+   "src": "station.webm",
+   "t": 15,
+   "x": 0.66,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Outside: the station and its clock tower.",
+   "lift": 0.7,
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg1",
+   "at": "way:first-0.15",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "c1_tip",
+   "at": "chile-0.15",
+   "kind": "photo",
+   "src": "ph_tip.jpg",
+   "from": [
+    0.47,
+    0.5,
+    1
+   ],
+   "to": [
+    0.48,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The bow of the ship, straight ahead.",
+   "parallax": 0.012,
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "c2_brick",
+   "at": "chile+3.75",
+   "kind": "photo",
+   "src": "ph_brick.jpg",
+   "from": [
+    0.3,
+    0.3,
+    0.8
+   ],
+   "to": [
+    0.62,
+    0.4,
+    0.66
+   ],
+   "exposure": 0.48,
+   "why": "The bricks, close: none is like the other.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "c3_gate",
+   "at": "chile:good-0.2",
+   "kind": "clip",
+   "src": "gate.webm",
+   "t": 15,
+   "x": 0.42,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Through the arch of the house.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg2",
+   "at": "chile.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Ten minutes to the city hall."
+  },
+  {
+   "id": "r1_hall",
+   "at": "rathaus-0.15",
+   "kind": "clip",
+   "src": "rathaus.webm",
+   "t": 5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "The tower grows out of the wet square.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "r2_front",
+   "at": "rathaus+3.75",
+   "kind": "clip",
+   "src": "platz.webm",
+   "t": 11,
+   "x": [
+    0.3,
+    0.42
+   ],
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Window after window.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg3",
+   "at": "rathaus.end+0.5",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Eight minutes to an old street."
+  },
+  {
+   "id": "d1_street",
+   "at": "deich-0.15",
+   "kind": "photo",
+   "src": "ph_deich4.jpg",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    1
+   ],
+   "exposure": 0.48,
+   "why": "The street today, cafes and cobbles.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d2_fire",
+   "at": "deich+3.75",
+   "kind": "photo",
+   "src": "ph_fire42.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.74
+   ],
+   "to": [
+    0.36,
+    0.5,
+    0.84
+   ],
+   "exposure": 0.44,
+   "why": "After the fire.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d3_house",
+   "at": "deich:merchants-0.6",
+   "kind": "photo",
+   "src": "ph_deich2.jpg",
+   "from": [
+    0.5,
+    0.66,
+    0.76
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "A merchant house from the water side.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg4",
+   "at": "deich.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Eight minutes and one bridge."
+  },
+  {
+   "id": "s1_frame",
+   "at": "speich-0.15",
+   "kind": "photo",
+   "src": "ph_frame.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.6
+   ],
+   "exposure": 0.5,
+   "why": "Through the iron of the bridge.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "s2_castle",
+   "at": "speich+3.75",
+   "kind": "photo",
+   "src": "ph_wass.jpg",
+   "from": [
+    0.42,
+    0.5,
+    0.94
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The most famous corner, at dusk.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "s3_walk",
+   "at": "speich:twenty-0.3",
+   "kind": "clip",
+   "src": "street.webm",
+   "t": 12.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Between the warehouses in the rain. Here stood the homes.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "s4_fleet",
+   "at": "speich:coffee-0.35",
+   "kind": "photo",
+   "src": "ph_fleet.jpg",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.44,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "A boat between the brick walls, where the sacks were hoisted.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg5",
+   "at": "speich.end+0.6",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Ten minutes to the tip."
+  },
+  {
+   "id": "e1_elphi",
+   "at": "elphi-0.15",
+   "kind": "photo",
+   "src": "ph_elphi.jpg",
+   "from": [
+    0.42,
+    0.5,
+    1
+   ],
+   "to": [
+    0.43,
+    0.45,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The glass wave on its brick base.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "e2_edge",
+   "at": "elphi+3.75",
+   "kind": "photo",
+   "src": "ph_elphi2.jpg",
+   "from": [
+    0.5,
+    0.7,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Up the edge where brick meets glass.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "e3_tube",
+   "at": "elphi:cost-0.3",
+   "kind": "photo",
+   "src": "ph_tube.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.66
+   ],
+   "exposure": 0.46,
+   "why": "The long escalator that carries you up.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "e4_view",
+   "at": "elphi:view-0.35",
+   "kind": "photo",
+   "src": "ph_plaza.jpg",
+   "from": [
+    0.24,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The plaza itself: people look down at the harbour.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg6",
+   "at": "elphi.end+0.3",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Fifteen minutes back into the town."
+  },
+  {
+   "id": "k1_gate",
+   "at": "kramer-0.15",
+   "kind": "photo",
+   "src": "ph_kgate.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.55,
+    0.96
+   ],
+   "exposure": 0.48,
+   "why": "Into the narrow lane.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "k2_lane",
+   "at": "kramer+3.75",
+   "kind": "photo",
+   "src": "ph_room.jpg",
+   "from": [
+    0.45,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "The lane from above, roof against roof.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "k3_room",
+   "at": "kramer:widows-0.3",
+   "kind": "photo",
+   "src": "ph_parlor.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.46,
+   "why": "A room in the small museum of the widows.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg7",
+   "at": "kramer.end+0.3",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Two minutes to the church."
+  },
+  {
+   "id": "t1_church",
+   "at": "michel-0.15",
+   "kind": "photo",
+   "src": "ph_michel3.jpg",
+   "from": [
+    0.56,
+    0.3,
+    0.7
+   ],
+   "to": [
+    0.56,
+    0.36,
+    0.84
+   ],
+   "exposure": 0.44,
+   "why": "The tower of today, quiet.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t2_fire",
+   "at": "michel+3.75",
+   "kind": "photo",
+   "src": "ph_fire06.jpg",
+   "from": [
+    0.52,
+    0.7,
+    0.66
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.6
+   ],
+   "exposure": 0.44,
+   "why": "The burning tower on a postcard of the time. No effect.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t3_quiet",
+   "at": "michel:he-0.3",
+   "kind": "photo",
+   "src": "ph_michel3.jpg",
+   "from": [
+    0.56,
+    0.26,
+    0.5
+   ],
+   "to": [
+    0.56,
+    0.28,
+    0.56
+   ],
+   "exposure": 0.4,
+   "why": "The tower again, almost without colour.",
+   "sat": 0.3,
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t4_tower",
+   "at": "michel:today-0.3",
+   "kind": "photo",
+   "src": "ph_michel.jpg",
+   "from": [
+    0.42,
+    0.36,
+    0.6
+   ],
+   "to": [
+    0.42,
+    0.24,
+    0.42
+   ],
+   "exposure": 0.5,
+   "why": "Up to the windows of the trumpeter.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg8",
+   "at": "michel.end+0.3",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "The last thirteen minutes, down to the water."
+  },
+  {
+   "id": "p1_pier",
+   "at": "hafen-0.15",
+   "kind": "photo",
+   "src": "ph_pier.jpg",
+   "from": [
+    0.2,
+    0.5,
+    1
+   ],
+   "to": [
+    0.42,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The tower of the piers and the cranes behind it.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "p2_piers",
+   "at": "hafen+3.75",
+   "kind": "photo",
+   "src": "ph_piers.jpg",
+   "from": [
+    0.16,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the piers, the church tower behind them.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z1_harb",
+   "at": "ticket-0.35",
+   "kind": "photo",
+   "src": "ph_river.jpg",
+   "from": [
+    0.36,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The harbour while the ticket is read.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "z2_rain",
+   "at": "cta:and-0.3",
+   "kind": "clip",
+   "src": "alster.webm",
+   "t": 11,
+   "x": 0.45,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Rain on the stones.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z3_castle",
+   "at": "cta.end+0.15",
+   "kind": "photo",
+   "src": "ph_wass2.jpg",
+   "from": [
+    0.55,
+    0.42,
+    0.8
+   ],
+   "to": [
+    0.55,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The little water castle.",
+   "enter": "fade",
+   "len": 12
+  }
+ ]
+}

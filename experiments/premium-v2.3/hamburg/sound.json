@@ -1,0 +1,373 @@
+{
+ "music": {
+  "file": "music-new/city.wav",
+  "start": 9,
+  "level": -20.5,
+  "duck": 11,
+  "out": 2.4,
+  "in": 0.05,
+  "arc": [
+   [
+    0,
+    7
+   ],
+   [
+    "m_open",
+    5
+   ],
+   [
+    "h2_ship",
+    3
+   ],
+   [
+    "way",
+    1
+   ],
+   [
+    "m_leg2",
+    2
+   ],
+   [
+    "deich",
+    0
+   ],
+   [
+    "m_leg4",
+    2
+   ],
+   [
+    "speich",
+    2
+   ],
+   [
+    "m_leg5",
+    4
+   ],
+   [
+    "elphi",
+    4
+   ],
+   [
+    "m_leg6",
+    5
+   ],
+   [
+    "michel",
+    0
+   ],
+   [
+    "m_leg8",
+    1
+   ],
+   [
+    "hafen",
+    0
+   ],
+   [
+    "ticket",
+    0
+   ],
+   [
+    "z3_castle",
+    2
+   ],
+   [
+    "total",
+    1
+   ]
+  ]
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "steps": [],
+ "beds": [
+  {
+   "file": "fsd/411844.wav",
+   "from": 0,
+   "to": "h2_ship+0.2",
+   "level": -34,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 0.05,
+   "out": 0.4
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "h2_ship",
+   "to": "h5_ice+0.2",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/323055.wav",
+   "from": "h5_ice-0.1",
+   "to": "w1_station+0.8",
+   "level": -28,
+   "eq": "highpass=f=70,lowpass=f=4200",
+   "start": 0.6,
+   "in": 0.25,
+   "out": 1.2
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "w1_station",
+   "to": "s1_frame+0.4",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/431751.wav",
+   "from": "c1_tip",
+   "to": "r1_hall",
+   "level": -43,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "s1_frame-0.2",
+   "to": "m_leg6+0.6",
+   "level": -38,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 0,
+   "in": 0.6,
+   "out": 1.2
+  },
+  {
+   "file": "fsd/180328.wav",
+   "from": "k1_gate",
+   "to": "m_leg8+0.4",
+   "level": -41,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "start": 0,
+   "in": 0.5,
+   "out": 0.9
+  },
+  {
+   "file": "fsd/411844.wav",
+   "from": "p1_pier-0.2",
+   "to": "total",
+   "level": -35,
+   "eq": "highpass=f=120,lowpass=f=1900",
+   "start": 2,
+   "in": 0.6,
+   "out": 1.6
+  },
+  {
+   "file": "fsd/344968.wav",
+   "from": "p1_pier",
+   "to": "total",
+   "level": -43,
+   "eq": "highpass=f=1200,lowpass=f=7000,aecho=0.8:0.5:70|140:0.22|0.12",
+   "start": 3,
+   "in": 0.6,
+   "out": 1.6
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom-drop-soft",
+   "at": 0.05,
+   "level": -15,
+   "sync": 0
+  },
+  {
+   "file": "riser-2s-soft",
+   "at": "m_open+0.1",
+   "level": -19,
+   "sync": 2.0
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_open+0.05",
+   "level": -17,
+   "sync": 0.438
+  },
+  {
+   "file": "impact-light-soft",
+   "at": "h2_ship-0.5",
+   "level": -17,
+   "sync": 0
+  },
+  {
+   "file": "swish-soft",
+   "at": "h3_fire",
+   "level": -25,
+   "sync": 0.1
+  },
+  {
+   "file": "swish-soft",
+   "at": "h4_wave",
+   "level": -25,
+   "sync": 0.1
+  },
+  {
+   "file": "fsd/140036.wav",
+   "at": "h5_ice+0.1",
+   "level": -26,
+   "sync": 0.1,
+   "dur": 2.4,
+   "eq": "highpass=f=220,lowpass=f=5200",
+   "out": 1.2,
+   "in": 0.08
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "z3_castle+0.2",
+   "level": -22,
+   "sync": 0
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg1+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg2+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg3+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg4+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg5+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg6+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg7+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "m_leg8+0.4",
+   "level": -26,
+   "sync": 0.452
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "c1_tip+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "r1_hall+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "d1_street+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "s1_frame+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "e1_elphi+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "k1_gate+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "t1_church+0.03",
+   "level": -19,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "p1_pier+0.03",
+   "level": -15,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+0.35",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+0.48",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+0.62",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+0.75",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+0.88",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+1.02",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+1.15",
+   "level": -23,
+   "sync": 0
+  },
+  {
+   "file": "own/punch.wav",
+   "at": "z1_harb+1.28",
+   "level": -23,
+   "sync": 0
+  }
+ ]
+}

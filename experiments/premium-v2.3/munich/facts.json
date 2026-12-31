@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-31",
+ "facts": [
+  {
+   "claim": "Seven stops, 3.2 km, 39 min of walking; legs 11, 7, 4, 2, 2, 6, 6 min",
+   "status": "estimate",
+   "source": "openrouteservice, public/episodes/muenchen/episode.json"
+  },
+  {
+   "claim": "Karlstor from around 1300, first named 1302; gunpowder in the next house exploded in 1857; main tower was so damaged that it was taken down",
+   "status": "confirmed",
+   "source": "de.wikipedia.org/wiki/Karlstor_(München); stadtarchiv.muenchen.de ID 659341"
+  },
+  {
+   "claim": "Devil's footprint in the entrance hall: legend, he saw no window from there and stamped with joy",
+   "status": "confirmed as a legend",
+   "source": "de.wikipedia.org/wiki/Teufelstritt; muenchen.de Frauenkirche"
+  },
+  {
+   "claim": "Frauenkirche free, daily 8 to 20",
+   "status": "confirmed",
+   "source": "muenchen.de"
+  },
+  {
+   "claim": "Towers 98.57 m and 98.45 m",
+   "status": "confirmed",
+   "source": "de.wikipedia.org/wiki/Frauenkirche_(München)"
+  },
+  {
+   "claim": "Glockenspiel 11 and 12, March to October also 17; 32 figures; coopers' dance recalls the plague of 1515 to 1517",
+   "status": "confirmed",
+   "source": "de.wikipedia.org/wiki/Neues_Rathaus_(München)"
+  },
+  {
+   "claim": "Old Peter: 306 steps, 5 euros, oldest parish church",
+   "status": "confirmed",
+   "source": "muenchen.de St. Peter"
+  },
+  {
+   "claim": "Viktualienmarkt since 1807, closed Sundays and holidays; beer garden served by the breweries in turn",
+   "status": "confirmed",
+   "source": "de.wikipedia.org/wiki/Viktualienmarkt"
+  },
+  {
+   "claim": "Hofbraeuhaus: the duke's brewery; public service allowed by Ludwig I in 1828",
+   "status": "single source",
+   "source": "de.wikipedia.org/wiki/Hofbräuhaus_am_Platzl"
+  },
+  {
+   "claim": "Residence: seat of the rulers 1508 to 1918; badly destroyed in 1944, rebuilt; shield lions said to bring luck",
+   "status": "confirmed",
+   "source": "de.wikipedia.org/wiki/Münchner_Residenz; residenz-muenchen.de"
+  },
+  {
+   "claim": "Residence museum 10 euros in 2026; closed 1 January, 24, 25 and 31 December; winter 10 to 17",
+   "status": "confirmed",
+   "source": "schloss.bayern.de preise2026.pdf; muenchen.de"
+  },
+  {
+   "claim": "Food 20 to 35 euros",
+   "status": "estimate",
+   "source": "project"
+  }
+ ]
+}

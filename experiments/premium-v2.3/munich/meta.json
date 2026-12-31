@@ -1,0 +1,290 @@
+{
+ "town": "Munich",
+ "episode": "muenchen",
+ "opening": {
+  "map": "m_open",
+  "to": "h2_step",
+  "small": "in one day",
+  "count": "stops",
+  "line": "3.2 km · 39 minutes on foot",
+  "style": "route",
+  "dive": {
+   "at": 44,
+   "frames": "dive"
+  }
+ },
+ "words": [
+  {
+   "from": "h2_step",
+   "to": "h3_beer",
+   "text": "The devil’s\nfootprint."
+  },
+  {
+   "from": "h3_beer",
+   "to": "h4_lion",
+   "text": "The beer keeps\nchanging."
+  },
+  {
+   "from": "h4_lion",
+   "to": "h5_ice",
+   "text": "Touch it\nfor luck."
+  }
+ ],
+ "noSubtitles": [
+  "hook",
+  "ticket",
+  "cta"
+ ],
+ "hud": {
+  "from": "way",
+  "to": "ticket-0.3"
+ },
+ "card": 3.7,
+ "stops": [
+  {
+   "at": "way",
+   "n": 0,
+   "time": "10:00",
+   "name": "München Hbf"
+  },
+  {
+   "at": "g1_gate",
+   "n": 1,
+   "time": "10:15",
+   "name": "Karlstor",
+   "kind": "City gate · around 1300",
+   "text": "Gunpowder blew up next door in 1857. The two small towers stayed.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "d1_dom",
+   "n": 2,
+   "time": "10:35",
+   "name": "Frauenkirche",
+   "kind": "Cathedral · begun in 1468",
+   "text": "Two brick towers with domes, and a footprint near the entrance.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "r1_hall",
+   "n": 3,
+   "time": "10:55",
+   "name": "New Town Hall",
+   "kind": "On Marienplatz",
+   "text": "The figures move at 11 and 12, from March to October also at 17.",
+   "stay": 15,
+   "fact": [
+    "View",
+    "Free"
+   ]
+  },
+  {
+   "at": "p1_peter",
+   "n": 4,
+   "time": "11:15",
+   "name": "St. Peter’s Church",
+   "kind": "Old Peter, the oldest parish church",
+   "text": "306 steps up to the best view of the old town.",
+   "stay": 30,
+   "fact": [
+    "Tower",
+    "€5"
+   ]
+  },
+  {
+   "at": "v1_market",
+   "n": 5,
+   "time": "11:50",
+   "name": "Viktualienmarkt",
+   "kind": "Food market since 1807",
+   "text": "Bread, cheese, a maypole and a beer garden. Closed on Sundays.",
+   "stay": 45,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "b1_hof",
+   "n": 6,
+   "time": "12:45",
+   "name": "Hofbräuhaus",
+   "kind": "Historic beer hall",
+   "text": "Once the brewery of Bavaria’s dukes. Open to the people since 1828.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "q1_court",
+   "n": 7,
+   "time": "13:05",
+   "name": "Munich Residence",
+   "kind": "Palace of the Wittelsbach family",
+   "text": "Seat of Bavaria’s rulers from 1508 to 1918.",
+   "stay": 60,
+   "fact": [
+    "Museum",
+    "€10"
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "from": "m_leg1",
+   "to": "g1_gate",
+   "n": 1,
+   "min": 11,
+   "m": 944
+  },
+  {
+   "from": "m_leg2",
+   "to": "d1_dom",
+   "n": 2,
+   "min": 7,
+   "m": 618
+  },
+  {
+   "from": "m_leg3",
+   "to": "r1_hall",
+   "n": 3,
+   "min": 4,
+   "m": 289
+  },
+  {
+   "from": "m_leg4",
+   "to": "p1_peter",
+   "n": 4,
+   "min": 2,
+   "m": 180
+  },
+  {
+   "from": "m_leg5",
+   "to": "v1_market",
+   "n": 5,
+   "min": 2,
+   "m": 158
+  },
+  {
+   "from": "m_leg6",
+   "to": "b1_hof",
+   "n": 6,
+   "min": 6,
+   "m": 497
+  },
+  {
+   "from": "m_leg7",
+   "to": "q1_court",
+   "n": 7,
+   "min": 6,
+   "m": 526
+  }
+ ],
+ "tags": [
+  {
+   "from": "d4_roof+0.1",
+   "to": "m_leg3",
+   "text": "98 metres high"
+  },
+  {
+   "from": "r4_square+0.1",
+   "to": "m_leg4",
+   "text": "Daily at 11 and 12"
+  },
+  {
+   "from": "p3_view+0.1",
+   "to": "m_leg5",
+   "text": "€5 · 306 steps"
+  },
+  {
+   "from": "v4_sign+0.1",
+   "to": "m_leg6",
+   "text": "Lunch · closed on Sundays"
+  },
+  {
+   "from": "b2_old",
+   "to": "b3_in",
+   "text": "Late 19th century",
+   "tone": "navy"
+  }
+ ],
+ "ticket": {
+  "from": "ticket-0.3",
+  "to": "z2_lion",
+  "rows": [
+   {
+    "time": "10:15",
+    "name": "Karlstor",
+    "note": "15 min · free"
+   },
+   {
+    "time": "10:35",
+    "name": "Frauenkirche",
+    "note": "15 min · free"
+   },
+   {
+    "time": "10:55",
+    "name": "New Town Hall",
+    "note": "15 min · free"
+   },
+   {
+    "time": "11:15",
+    "name": "St. Peter’s Church",
+    "note": "30 min · €5"
+   },
+   {
+    "time": "11:50",
+    "name": "Viktualienmarkt",
+    "note": "45 min · lunch"
+   },
+   {
+    "time": "12:45",
+    "name": "Hofbräuhaus",
+    "note": "15 min · free"
+   },
+   {
+    "time": "13:05",
+    "name": "Munich Residence",
+    "note": "60 min · €10"
+   }
+  ],
+  "totals": [
+   {
+    "v": "3.2 km",
+    "l": "on foot"
+   },
+   {
+    "v": "39 min",
+    "l": "of walking"
+   },
+   {
+    "v": "€35–50",
+    "l": "budget, estimate"
+   }
+  ],
+  "small": [
+   "Tower €5, palace €10, food €20–35 (estimate). Train not included.",
+   "Checked December 2026. Look again before you go."
+  ]
+ },
+ "end": {
+  "from": "cta.end+0.5",
+  "lines": [
+   "Photos: Wikimedia Commons, names in the description",
+   "Map: © OpenStreetMap contributors, OpenMapTiles",
+   "Narrator and music are AI-made"
+  ],
+  "title": "Touch the lion."
+ },
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles"
+}

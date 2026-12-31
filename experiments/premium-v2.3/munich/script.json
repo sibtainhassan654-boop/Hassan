@@ -1,0 +1,119 @@
+{
+ "voice": "ryan",
+ "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Munich in one day. Seven stops,",
+   "gold": [
+    "one day"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "hook and hook2 are one recording, cut at the pause"
+  },
+  {
+   "id": "hook2",
+   "text": "a footprint left by the devil, a beer garden where the beer keeps changing, and a lion you touch for luck. And it all starts at the train station.",
+   "gold": [
+    "the devil",
+    "keeps changing",
+    "a lion",
+    "the train station"
+   ],
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "way",
+   "text": "Leave the trams alone. The first stop is eleven minutes away.",
+   "gold": [
+    "eleven minutes"
+   ],
+   "style": "Speak like a local telling a friend the way, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "karl",
+   "text": "First, a city gate from around 1300. In 1857, gunpowder stored next door blew up, and the main tower was lost. What you see today are the two small ones.",
+   "gold": [
+    "gunpowder",
+    "the two small ones"
+   ],
+   "style": "Speak like a local telling a friend a surprising story, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "First, a city gate from around thirteen hundred. In eighteen fifty-seven, gunpowder stored next door blew up, and the main tower was lost. What you see today are the two small ones."
+  },
+  {
+   "id": "dom",
+   "text": "In the cathedral, look down. They say this footprint belongs to the devil. He stood here, saw not one window, and stamped his foot with joy. One step further, and there they were.",
+   "gold": [
+    "look down",
+    "the devil"
+   ],
+   "style": "Speak like a local telling a friend an old legend, relaxed, with a quiet smile, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "rathaus",
+   "text": "Be at the town hall at eleven. 32 figures move up there. The dancers remember the end of a plague, five hundred years ago.",
+   "gold": [
+    "at eleven",
+    "32 figures"
+   ],
+   "style": "Speak like a local telling a friend a good tip, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "Be at the town hall at eleven. Thirty-two figures move up there. The dancers remember the end of a plague, five hundred years ago."
+  },
+  {
+   "id": "peter",
+   "text": "Most people only look up at Old Peter. Climb it. 306 steps, five euros, and all of Munich at your feet.",
+   "gold": [
+    "Climb it",
+    "306 steps"
+   ],
+   "style": "Speak like a local telling a friend a small secret, relaxed and happy, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "Most people only look up at Old Peter. Climb it. Three hundred and six steps, five euros, and all of Munich at your feet."
+  },
+  {
+   "id": "markt",
+   "text": "Then lunch, at the food market. The city did not want to favour one brewery. So in this beer garden, they take turns.",
+   "gold": [
+    "they take turns"
+   ],
+   "style": "Speak like a local telling a friend a funny story, relaxed and amused, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hof",
+   "text": "This beer hall was the duke's own brewery. Ordinary people had to wait until 1828 to sit down here.",
+   "gold": [
+    "the duke's own",
+    "1828"
+   ],
+   "style": "Speak like a local telling a friend a story, relaxed and amused, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "This beer hall was the duke's own brewery. Ordinary people had to wait until eighteen twenty-eight to sit down here."
+  },
+  {
+   "id": "res",
+   "text": "And at the end, the palace. Bavaria was ruled from here for four hundred years. In 1944, bombs tore it apart. They built it again. And the little lion on the shield? Touch its nose. It brings luck, they say.",
+   "gold": [
+    "four hundred years",
+    "Touch its nose"
+   ],
+   "style": "Speak like a local telling a friend a serious story, quiet and warm, with a smile at the end, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "And at the end, the palace. Bavaria was ruled from here for four hundred years. In nineteen forty-four, bombs tore it apart. They built it again. And the little lion on the shield? Touch its nose. It brings luck, they say."
+  },
+  {
+   "id": "ticket",
+   "text": "That's your ticket, punched. 3.2 kilometres, 39 minutes on foot. The tower, five euros. The palace, ten.",
+   "gold": [
+    "punched"
+   ],
+   "style": "Speak like a local telling a friend something useful, relaxed and friendly, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "That's your ticket, punched. Three point two kilometres, thirty-nine minutes on foot. The tower, five euros. The palace, ten."
+  },
+  {
+   "id": "cta",
+   "text": "Save it. And touch the lion for me.",
+   "gold": [
+    "Save it",
+    "the lion"
+   ],
+   "style": "Speak like a local telling a friend goodbye, relaxed, with a smile, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}

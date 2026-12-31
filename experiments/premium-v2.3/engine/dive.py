@@ -21,7 +21,7 @@ for k in range(1, n):
     if st[k, 4] < 900 and st[k, 1] + st[k, 3] < front.shape[0] * (HZ - .01): front[lb == k] = 0
 A = cv2.resize(cv2.GaussianBlur(front.astype(np.float32), (0, 0), .8), (iw, ih)); A = np.clip((A - .35) / .4, 0, 1)
 # the sky alone: filled behind the towers, longer to the top
-q = cv2.resize(im, (480, 283)); m = cv2.dilate((cv2.resize(rawf, (480, 283), interpolation=cv2.INTER_AREA) > .02).astype(np.uint8), np.ones((9, 9))); hz = int(283 * HZ); s = cv2.inpaint((q[:hz] * 255).astype(np.uint8), m[:hz], 9, cv2.INPAINT_TELEA)
+QH = round(480 * ih / iw); q = cv2.resize(im, (480, QH)); m = cv2.dilate((cv2.resize(rawf, (480, QH), interpolation=cv2.INTER_AREA) > .02).astype(np.uint8), np.ones((9, 9))); hz = int(QH * HZ); s = cv2.inpaint((q[:hz] * 255).astype(np.uint8), m[:hz], 9, cv2.INPAINT_TELEA)
 S = cv2.GaussianBlur(cv2.copyMakeBorder(s, 70, 40, 0, 0, cv2.BORDER_REPLICATE), (0, 0), 5); S = cv2.resize(S, (iw, int(S.shape[0] * iw / 480)), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255; sy0 = -70 * iw / 480
 soft = cv2.GaussianBlur((1 - A)[..., None] * 1, (0, 0), 3); a0 = int(-sy0); hh = int(ih * HZ); w = np.clip(cv2.erode(1 - np.maximum(A, rawf), np.ones((17, 17)))[:hh], 0, 1); w = cv2.GaussianBlur(w, (0, 0), 6)[..., None]; S[a0:a0 + hh] = S[a0:a0 + hh] * (1 - w) + im[:hh] * w
 def grade(x, warm=1.):

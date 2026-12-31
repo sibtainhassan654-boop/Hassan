@@ -1,0 +1,311 @@
+{
+ "town": "Hamburg",
+ "opening": {
+  "map": "m_open",
+  "to": "h2_ship",
+  "small": "in one day",
+  "count": "stops",
+  "line": "6.3 km · 75 minutes on foot",
+  "style": "route",
+  "dive": {
+   "at": 44,
+   "frames": "dive"
+  }
+ },
+ "words": [
+  {
+   "from": "h2_ship",
+   "to": "h3_fire",
+   "text": "A ship that\nnever sails."
+  },
+  {
+   "from": "h3_fire",
+   "to": "h4_wave",
+   "text": "The great fire."
+  },
+  {
+   "from": "h4_wave",
+   "to": "h5_ice",
+   "text": "Eleven times\nthe plan."
+  }
+ ],
+ "noSubtitles": [
+  "hook",
+  "ticket",
+  "cta"
+ ],
+ "hud": {
+  "from": "way",
+  "to": "ticket-0.3"
+ },
+ "card": 3.7,
+ "stops": [
+  {
+   "at": "way",
+   "n": 0,
+   "time": "10:00",
+   "name": "Hamburg Hbf"
+  },
+  {
+   "at": "c1_tip",
+   "n": 1,
+   "time": "10:15",
+   "name": "Chile House",
+   "kind": "Brick Expressionism · 1924",
+   "text": "An office building in the shape of a ship. The bow points east.",
+   "stay": 15,
+   "fact": [
+    "View",
+    "Outside"
+   ]
+  },
+  {
+   "at": "r1_hall",
+   "n": 2,
+   "time": "10:40",
+   "name": "City Hall",
+   "kind": "Hamburg’s parliament and senate",
+   "text": "647 rooms, standing on more than four thousand oak trunks.",
+   "stay": 10,
+   "fact": [
+    "View",
+    "Outside"
+   ]
+  },
+  {
+   "at": "d1_street",
+   "n": 3,
+   "time": "11:00",
+   "name": "Deichstraße",
+   "kind": "Old merchants’ houses",
+   "text": "The great fire of 1842 began here. These houses are the last of their kind.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "s1_frame",
+   "n": 4,
+   "time": "11:25",
+   "name": "Speicherstadt",
+   "kind": "UNESCO World Heritage",
+   "text": "The largest historic warehouse complex in the world.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "e1_elphi",
+   "n": 5,
+   "time": "11:50",
+   "name": "Elbphilharmonie",
+   "kind": "Concert hall · 2017",
+   "text": "A glass wave on an old warehouse. The plaza has the view.",
+   "stay": 30,
+   "fact": [
+    "Plaza",
+    "€5"
+   ]
+  },
+  {
+   "at": "k1_gate",
+   "n": 6,
+   "time": "12:35",
+   "name": "Krameramtsstuben",
+   "kind": "17th-century courtyard",
+   "text": "A narrow lane where the widows of shopkeepers once lived.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "t1_church",
+   "n": 7,
+   "time": "12:55",
+   "name": "St. Michael’s Church",
+   "kind": "The Michel, landmark of the city",
+   "text": "It burned in 1906. A trumpeter still plays from the tower.",
+   "stay": 15,
+   "fact": [
+    "Tower",
+    "€8"
+   ]
+  },
+  {
+   "at": "p1_pier",
+   "n": 8,
+   "time": "13:25",
+   "name": "Landungsbrücken",
+   "kind": "Floating harbour piers",
+   "text": "These piers rise and fall with the tide.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "from": "m_leg1",
+   "to": "c1_tip",
+   "n": 1,
+   "min": 11,
+   "m": 878
+  },
+  {
+   "from": "m_leg2",
+   "to": "r1_hall",
+   "n": 2,
+   "min": 10,
+   "m": 817
+  },
+  {
+   "from": "m_leg3",
+   "to": "d1_street",
+   "n": 3,
+   "min": 8,
+   "m": 685
+  },
+  {
+   "from": "m_leg4",
+   "to": "s1_frame",
+   "n": 4,
+   "min": 8,
+   "m": 643
+  },
+  {
+   "from": "m_leg5",
+   "to": "e1_elphi",
+   "n": 5,
+   "min": 10,
+   "m": 801
+  },
+  {
+   "from": "m_leg6",
+   "to": "k1_gate",
+   "n": 6,
+   "min": 15,
+   "m": 1225
+  },
+  {
+   "from": "m_leg7",
+   "to": "t1_church",
+   "n": 7,
+   "min": 2,
+   "m": 164
+  },
+  {
+   "from": "m_leg8",
+   "to": "p1_pier",
+   "n": 8,
+   "min": 13,
+   "m": 1055
+  }
+ ],
+ "tags": [
+  {
+   "from": "d2_fire",
+   "to": "d3_house",
+   "text": "After the fire, 1842",
+   "tone": "navy"
+  },
+  {
+   "from": "e4_view+0.1",
+   "to": "m_leg6",
+   "text": "€5 · the plaza"
+  },
+  {
+   "from": "t2_fire",
+   "to": "t3_quiet",
+   "text": "July 1906",
+   "tone": "navy"
+  },
+  {
+   "from": "p2_piers+0.1",
+   "to": "z1_harb",
+   "text": "Free · smell the harbour"
+  }
+ ],
+ "ticket": {
+  "from": "ticket-0.3",
+  "to": "z2_rain",
+  "rows": [
+   {
+    "time": "10:15",
+    "name": "Chile House",
+    "note": "15 min"
+   },
+   {
+    "time": "10:40",
+    "name": "City Hall",
+    "note": "10 min"
+   },
+   {
+    "time": "11:00",
+    "name": "Deichstraße",
+    "note": "15 min · free"
+   },
+   {
+    "time": "11:25",
+    "name": "Speicherstadt",
+    "note": "15 min · free"
+   },
+   {
+    "time": "11:50",
+    "name": "Elbphilharmonie",
+    "note": "30 min · €5"
+   },
+   {
+    "time": "12:35",
+    "name": "Krameramtsstuben",
+    "note": "15 min · free"
+   },
+   {
+    "time": "12:55",
+    "name": "St. Michael’s Church",
+    "note": "tower €8"
+   },
+   {
+    "time": "13:25",
+    "name": "Landungsbrücken",
+    "note": "15 min · free"
+   }
+  ],
+  "totals": [
+   {
+    "v": "6.3 km",
+    "l": "on foot"
+   },
+   {
+    "v": "75 min",
+    "l": "of walking"
+   },
+   {
+    "v": "€25–40",
+    "l": "budget, estimate"
+   }
+  ],
+  "small": [
+   "Plaza €5 + food €20–35 (estimate). Michel tower €8 and train not included.",
+   "Checked December 2026. Look again before you go."
+  ]
+ },
+ "end": {
+  "from": "cta.end+0.5",
+  "lines": [
+   "Video: POPtravel (CC BY 3.0), NutzerAusBerlin (CC0)",
+   "Photos: Wikimedia Commons, names in the description",
+   "Map: © OpenStreetMap contributors, OpenMapTiles",
+   "Narrator and music are AI-made"
+  ],
+  "title": "Bring a raincoat."
+ },
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles"
+}
