@@ -221,11 +221,11 @@
    ],
    "y": 0.5,
    "zoom": [
-    1.06,
-    1.1
+    1.16,
+    1.18
    ],
    "exposure": 0.49,
-   "stab": 1.0,
+   "stab": 2.4,
    "why": "This white door is the real entrance to the student prison.",
    "enter": "fade",
    "len": 8
