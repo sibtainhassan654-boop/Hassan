@@ -34,7 +34,7 @@ ph('p1_church', 'paul:st-0.2', 'paul', [.56, .62, .86], [.58, .42, .86], 'The ro
 ph('p2_door', 'paul:then-0.2', 'paul2', [.5, .44, .8], [.5, .62, .7], 'Down to the door they had to leave by.', exposure=.48)
 mp('m_leg5', 'paul.end+0.25', 'Four minutes to the big square.')
 ph('r1_square', 'roemer-0.25', 'roemer', [.2, .5, 1], [.44, .5, 1], 'The square opens.', ease='linear', enter='fade', len=8)
-ph('r2_green', 'roemer:lunch-0.2', 'greenr', [.5, .5, .98], [.5, .54, .84], 'The whole plate from above (picture turned).', **push)
+ph('r2_green', 'roemer:lunch+0.1', 'greenr', [.5, .5, .98], [.5, .54, .84], 'The whole plate from above (picture turned).', **push)
 ph('r3_herbs', 'roemer:seven-0.2', 'herbsr', [.5, .5, 1], [.5, .48, .88], 'The seven herbs.')
 ph('r4_eggs', 'roemer:eggs-0.25', 'green2', [.36, .5, 1], [.44, .5, .92], 'Close: eggs and potatoes.')
 ph('x1_photo', 'gasse-0.2', 'roemer3', [.5, .5, 1], [.5, .48, .94], 'The picture everybody takes.', **push)
