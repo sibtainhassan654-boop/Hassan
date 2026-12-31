@@ -86,7 +86,7 @@ const Opening: React.FC<{e: Edit}> = ({e}) => {
       <Img src={staticFile(`${v.frames}/sky_${num}.jpg`)} style={full} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(6,14,32,.86) 0,rgba(8,20,46,.66) 420px,rgba(12,30,62,.2) 800px,rgba(12,30,62,0) 1000px)'}} />
       <AbsoluteFill style={{background: `radial-gradient(900px 420px at ${20 + 26 * slow}% 1010px,rgba(255,196,110,.62),rgba(255,176,84,.2) 55%,rgba(255,176,84,0) 100%)`}} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 296, opacity: interpolate(dive, [0.45, 0.8], [1, 0], clamp), transform: `translateY(${-14 * slow - 260 * dive ** 2}px) scale(${1 + 0.035 * slow + 0.9 * dive ** 2})`, fontWeight: 700, fontSize: 204, lineHeight: 1, letterSpacing: `${-0.012 - 0.01 * slow}em`, textShadow: '0 6px 40px rgba(5,9,17,.55)'}}>{e.town}</div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 296, opacity: interpolate(dive, [0.45, 0.8], [1, 0], clamp), transform: `translateY(${-14 * slow - 260 * dive ** 2}px) scale(${1 + 0.035 * slow + 0.9 * dive ** 2})`, fontWeight: 700, fontSize: e.town.length > 9 ? 178 : 204, lineHeight: e.town.length > 9 ? '204px' : 1, letterSpacing: `${-0.012 - 0.01 * slow}em`, textShadow: '0 6px 40px rgba(5,9,17,.55)'}}>{e.town}</div>
       <Img src={staticFile(`${v.frames}/front_${num}.webp`)} style={full} />
       <AbsoluteFill style={{background: `radial-gradient(1000px 900px at ${18 + 26 * slow}% 820px,rgba(255,190,105,.24),rgba(255,176,84,0) 100%)`, mixBlendMode: 'screen'}} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(9,16,30,0) 1150px,rgba(9,16,30,.62) 1920px)'}} />
@@ -123,10 +123,10 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
 /** Big single words that answer the voice in the hook. */
 const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 392}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 5, dur - 5, dur], [0, 1, 1, 0], clamp);
-  return <div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
+  return <><AbsoluteFill style={{opacity: o, background: `linear-gradient(180deg,rgba(9,16,30,${y > 600 ? 0 : 0.72}) 0,rgba(9,16,30,${y > 600 ? 0 : 0.62}) 640px,rgba(9,16,30,0) 980px)`}} /><div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
     <div style={{display: 'inline-block', padding: '11px 24px 12px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 28, lineHeight: 1, letterSpacing: '.16em', color: c.gold}}>{town.toUpperCase()} IN ONE DAY</div>
     <div style={{fontFamily: serif, fontWeight: 700, fontSize: 118, lineHeight: 1.06, marginTop: 14, color: c.white, letterSpacing: '-.015em', whiteSpace: 'pre-line'}}>{text}</div>
-  </div>;
+  </div></>;
 };
 
 /** The strip at the top: where we are, how long to stay, how far we have come. On the way it names the next stop. */

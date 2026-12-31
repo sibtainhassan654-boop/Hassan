@@ -55,21 +55,20 @@
   {
    "id": "h2_castle",
    "at": "hook2-0.2",
-   "kind": "clip",
-   "src": "ruin.webm",
-   "t": 5.6,
-   "x": [
-    0.6,
-    0.54
+   "kind": "photo",
+   "src": "ph_pano.jpg",
+   "from": [
+    0.41,
+    0.43,
+    0.56
    ],
-   "y": 0.5,
-   "zoom": [
-    1.06,
-    1.1
+   "to": [
+    0.41,
+    0.41,
+    0.46
    ],
-   "exposure": 0.49,
-   "stab": 1.0,
-   "why": "Out of the dark stairs, and the castle stands there.",
+   "exposure": 0.54,
+   "why": "The castle above the town.",
    "enter": "push",
    "len": 6
   },
@@ -493,20 +492,19 @@
    "id": "b2_pano",
    "at": "bridge+3.75",
    "kind": "photo",
-   "src": "ph_pano.jpg",
+   "src": "ph_bridge.jpg",
    "from": [
-    0.36,
     0.5,
-    1
+    0.5,
+    0.96
    ],
    "to": [
-    0.52,
-    0.5,
-    1
+    0.56,
+    0.47,
+    0.82
    ],
    "exposure": 0.5,
-   "why": "The bridge and the castle above it.",
-   "ease": "linear",
+   "why": "The arches over the water.",
    "enter": "fade",
    "len": 8
   },
@@ -787,19 +785,19 @@
    "id": "z3_hand",
    "at": "cta.end+0.1",
    "kind": "photo",
-   "src": "ph_monkey2.jpg",
+   "src": "ph_pano.jpg",
    "from": [
-    0.36,
-    0.6,
-    0.6
+    0.46,
+    0.5,
+    1
    ],
    "to": [
-    0.33,
-    0.66,
-    0.46
+    0.4,
+    0.5,
+    1
    ],
    "exposure": 0.5,
-   "why": "His hand is waiting.",
+   "why": "Bridge, church and castle in one picture.",
    "ease": "linear",
    "enter": "fade",
    "len": 12
