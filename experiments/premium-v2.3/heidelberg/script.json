@@ -8,7 +8,8 @@
    "gold": [
     "one day"
    ],
-   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, brisk pace, with small natural pauses and changing pace, like thinking aloud, never like reading."
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "hook and hook2 are one recording (voice A), cut at the pause"
   },
   {
    "id": "hook2",
@@ -18,33 +19,35 @@
     "a monkey",
     "the train station"
    ],
-   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, a smile on the monkey, with small natural pauses and changing pace, like thinking aloud, never like reading."
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
   },
   {
    "id": "way",
-   "text": "No tram, no ticket. The old town is half an hour on foot. After that, everything is close.",
+   "text": "No tram, no ticket. The old town is half an hour away.",
    "gold": [
     "half an hour"
    ],
-   "style": "Speak friendly and practical, like giving a friend a good tip, brisk, with small natural pauses and changing pace, like thinking aloud, never like reading."
+   "style": "Speak like a local telling a friend the way, relaxed and warm, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "way and peter are one recording, cut at the pause"
   },
   {
    "id": "peter",
-   "text": "Stop one, St. Peter's, the oldest church in the old town.",
+   "text": "St. Peter's, its oldest church, is the first to greet you.",
+   "spoken": "Saint Peter's, its oldest church, is the first to greet you.",
    "gold": [
     "St. Peter's"
    ],
-   "style": "Speak relaxed and warm, like a local pointing at a building, with small natural pauses and changing pace, like thinking aloud, never like reading.",
-   "spoken": "Stop one, Saint Peter's, the oldest church in the old town."
+   "style": "Speak like a local telling a friend the way, relaxed and warm, with small natural pauses and changing pace, like thinking aloud, never like reading."
   },
   {
    "id": "karzer1",
-   "text": "Stop two. The university had its own prison. Students were locked up here for days. And they painted every wall.",
+   "text": "Around the corner, the university had its own prison. Students were locked up here for days. And they painted every wall.",
    "gold": [
     "its own prison",
     "every wall"
    ],
-   "style": "Speak amused and curious, like sharing gossip about a serious place, with small natural pauses and changing pace, like thinking aloud, never like reading."
+   "style": "Speak amused and curious, like sharing gossip about a serious place, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
   },
   {
    "id": "karzer2",

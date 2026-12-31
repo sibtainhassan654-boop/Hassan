@@ -8,8 +8,8 @@
    "gold": [
     "one day"
    ],
-   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, brisk pace, with small natural pauses and changing pace, like thinking aloud, never like reading.",
-   "note": "same recording as hook2, cut at the pause"
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "hook and hook2 are one recording, cut at the pause"
   },
   {
    "id": "hook2",
@@ -20,7 +20,8 @@
     "nine shots",
     "the train station"
    ],
-   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, brisk pace, with small natural pauses and changing pace, like thinking aloud, never like reading."
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "hook and hook2 are one recording, cut at the pause"
   },
   {
    "id": "way",
@@ -32,8 +33,8 @@
   },
   {
    "id": "oper",
-   "text": "Stop one, the Old Opera. Bombs left it a ruin for decades. In 1965, a politician was quoted offering a million for dynamite. Six years later, he was mayor, and helped rebuild it.",
-   "spoken": "Stop one, the Old Opera. Bombs left it a ruin for decades. In nineteen sixty-five, a politician was quoted offering a million for dynamite. Six years later, he was mayor, and helped rebuild it.",
+   "text": "First, the Old Opera. Bombs left it a ruin for decades. In 1965, a politician was quoted offering a million for dynamite. Six years later, he was mayor, and helped rebuild it.",
+   "spoken": "First, the Old Opera. Bombs left it a ruin for decades. In nineteen sixty-five, a politician was quoted offering a million for dynamite. Six years later, he was mayor, and helped rebuild it.",
    "gold": [
     "the Old Opera",
     "a million for dynamite",
