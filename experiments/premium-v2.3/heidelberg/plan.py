@@ -49,6 +49,6 @@ cl('a6_view', 'price-0.25', 'view', 3384.2, [.24, .4], 'The whole walk lies down
 ph('z1_air', 'ticket-0.35', 'air', [.42, .5, 1], [.5, .5, .9], 'High above the walk while the ticket is read.', ease='linear', **fade(10))
 ph('z2_face', 'cta:and-0.25', 'monkey', [.42, .4, .5], [.42, .38, .4], 'Back to him, very close.', **fade())
 ph('z3_hand', 'cta.end+0.1', 'monkey2', [.36, .6, .6], [.33, .66, .46], 'His hand is waiting.', ease='linear', **fade(12))
-gaps = dict(hook2=1.4, way=.3, peter=2.2, karzer1=5.3, karzer2=.3, ritter=4.6, church=4.5, bridge=4.6, monkey=1.0, climb=.8, castle1=2.6, castle2=.4, price=.7, ticket=1.6, cta=.5)
+gaps = dict(hook2=1.4, way=.3, peter=2.2, karzer1=5.3, karzer2=.3, ritter=4.6, church=4.5, bridge=4.6, monkey=2.4, climb=.8, castle1=2.6, castle2=.4, price=.7, ticket=1.6, cta=.5)
 json.dump(dict(sfx=[], beds=[], titles=[], marks={}, start=.75, gap=.1, pause=.24, tail=2.7, gaps=gaps, shots=S), open(os.path.join(os.path.dirname(__file__), 'plan.json'), 'w'), indent=1, ensure_ascii=False)
 print(len(S), 'shots')
