@@ -50,7 +50,7 @@ ph('p2_piers', 'hafen+3.75', 'piers', [.16, .5, 1], [.5, .5, 1], 'Along the pier
 ph('z1_harb', 'ticket-0.35', 'river', [.36, .5, 1], [.52, .5, 1], 'The harbour while the ticket is read.', ease='linear', **fade(10))
 cl('z2_rain', 'cta:and-0.3', 'alster', 2629, .45, 'Rain on the stones.', **fade())
 ph('z3_castle', 'cta.end+0.15', 'wass2', [.55, .42, .8], [.55, .5, 1], 'The little water castle.', **fade(12))
-gaps = dict(hook2=1.25, way=.3, chile=1.85, rathaus=4.5, deich=4.7, speich=4.55, elphi=4.9, kramer=4.55, michel=4.5, hafen=4.5, ticket=2.6, cta=.4)
+gaps = dict(hook2=1.25, way=.3, chile=1.85, rathaus=4.5, deich=4.7, speich=4.55, elphi=4.9, kramer=4.55, michel=4.5, hafen=4.5, ticket=1.6, cta=.4)
 tempo = {}
 json.dump(dict(sfx=[], beds=[], titles=[], marks={}, start=.75, gap=.28, pause=.28, tail=2.7, tempo=tempo, gaps=gaps, shots=S), open(os.path.join(os.path.dirname(__file__), 'plan.json'), 'w'), indent=1, ensure_ascii=False)
 print(len(S), 'shots')

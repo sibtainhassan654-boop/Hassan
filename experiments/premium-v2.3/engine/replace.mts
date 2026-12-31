@@ -9,7 +9,7 @@ import type {Platform} from '../../../pipeline/social/types';
 const [town, platform, ...rest] = process.argv.slice(2) as [string, Platform, ...string[]], root = resolve(import.meta.dirname, '..');
 process.env.BUFFER_API_KEY ??= 'proxy-injected';
 const post = JSON.parse(readFileSync(`${root}/${town}/post.json`, 'utf8')), mine = post.platforms[platform], tag = mine.text.match(/#\w+/)[0].toLowerCase();
-const file = `${root}/.work/posts/${town}-${platform}.mp4`, T = JSON.parse(readFileSync(`${root}/.work/timing.json`, 'utf8'));
+const file = `${root}/.work/posts/${town}-${platform}.mp4`, T = JSON.parse(readFileSync(`${root}/.work/${town === "frankfurt" ? "" : town + "/"}timing.json`, 'utf8'));
 const gql = async (query: string, variables = {}) => {
   const r = await fetch('https://api.buffer.com', {method: 'POST', headers: {Authorization: `Bearer ${process.env.BUFFER_API_KEY}`, 'Content-Type': 'application/json'}, body: JSON.stringify({query, variables}), signal: AbortSignal.timeout(90000)});
   const j = JSON.parse(await r.text()); if (j.errors) throw new Error(JSON.stringify(j.errors).slice(0, 600)); return j.data;
