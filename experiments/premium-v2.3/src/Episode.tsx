@@ -123,15 +123,15 @@ const Card: React.FC<{s: Stop; stops: number}> = ({s, stops}) => {
 
 const Tag: React.FC<{text: string; dur: number; tone?: string}> = ({text, dur, tone}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 5], [0, 1], {...clamp, easing: out3}) * interpolate(f, [dur - 5, dur], [1, 0], clamp);
-  return <div style={{position: 'absolute', left: 60, right: 60, bottom: safe.bottom + 218, textAlign: 'center', opacity: a, transform: `translateY(${(1 - a) * 18}px)`}}><span style={{display: 'inline-block', padding: '11px 28px 13px', borderRadius: 40, background: tone === 'navy' ? ink : c.gold, color: tone === 'navy' ? c.gold : c.navy, fontFamily: body, fontWeight: 700, fontSize: 40, lineHeight: 1.15, letterSpacing: '-.01em'}}>{text}</span></div>;
+  return <div style={{position: 'absolute', left: 60, right: 60, bottom: 576, textAlign: 'center', opacity: a, transform: `translateY(${(1 - a) * 18}px)`}}><span style={{display: 'inline-block', padding: '11px 28px 13px', borderRadius: 40, background: tone === 'navy' ? ink : c.gold, color: tone === 'navy' ? c.gold : c.navy, fontFamily: body, fontWeight: 700, fontSize: 40, lineHeight: 1.15, letterSpacing: '-.01em'}}>{text}</span></div>;
 };
 
 const Subtitles: React.FC<{cues: Cue[]}> = ({cues}) => {
   const f = useCurrentFrame(), q = cues.find((x) => f >= x.from && f < x.to); if (!q) return null;
   const a = interpolate(f, [q.from, q.from + 3], [0, 1], clamp), t = q.words.map((w) => w.text), size = (k: number) => Math.max(t.slice(0, k).join(' ').length, t.slice(k).join(' ').length);
-  const br = t.join(' ').length > 31 ? t.reduce((b, _, k) => (k && size(k) < size(b) ? k : b), 1) : -1;  // two lines of similar length
-  return <div style={{position: 'absolute', left: 70, right: 120, bottom: safe.bottom + 22, height: 170, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: a}}>
-    <div style={{padding: '9px 24px 13px', borderRadius: 13, background: 'rgba(11,19,34,.74)', textAlign: 'center', whiteSpace: 'nowrap', fontFamily: body, fontWeight: 700, fontSize: 56, lineHeight: 1.2, letterSpacing: '-0.015em', color: c.white}}>
+  const br = t.join(' ').length > 26 ? t.reduce((b, _, k) => (k && size(k) < size(b) ? k : b), 1) : -1;  // two lines of similar length
+  return <div style={{position: 'absolute', left: 0, right: 0, bottom: 392, height: 170, display: 'flex', alignItems: 'flex-end', justifyContent: 'center', opacity: a}}>
+    <div style={{padding: '12px 30px 15px', borderRadius: 20, background: 'rgba(11,19,34,.8)', textAlign: 'center', whiteSpace: 'nowrap', fontFamily: body, fontWeight: 600, fontSize: 52, lineHeight: 1.26, letterSpacing: '-0.012em', color: c.white}}>
       {q.words.map((w, i) => <React.Fragment key={i}>{i === br ? <br /> : i ? ' ' : ''}<span style={{color: w.gold ? c.gold : undefined, opacity: f >= w.from - 2 ? 1 : 0.72}}>{w.text}</span></React.Fragment>)}
     </div>
   </div>;
@@ -183,6 +183,6 @@ export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill styl
   <Sequence from={e.ticket.from} durationInFrames={e.ticket.to - e.ticket.from}><Final e={e} /></Sequence>
   <Sequence from={e.end.from}><End e={e} /></Sequence>
   <Subtitles cues={e.cues} />
-  {e.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: 60, right: 60, top: H - safe.bottom + 8, textAlign: 'center', fontFamily: body, fontWeight: 500, fontSize: 24, color: 'rgba(245,241,232,.85)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{e.mapCredit}</div></Sequence>)}
+  {e.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: 60, right: 60, top: 1316, textAlign: 'center', fontFamily: body, fontWeight: 500, fontSize: 24, color: 'rgba(245,241,232,.85)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{e.mapCredit}</div></Sequence>)}
   {e.audio ? <Audio src={staticFile(e.audio)} /> : null}
 </AbsoluteFill>;
