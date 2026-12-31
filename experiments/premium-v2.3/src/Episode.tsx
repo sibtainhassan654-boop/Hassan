@@ -176,11 +176,11 @@ const Tag: React.FC<{text: string; dur: number; tone?: string}> = ({text, dur, t
 
 const Subtitles: React.FC<{cues: Cue[]}> = ({cues}) => {
   const f = useCurrentFrame(), q = cues.find((x) => f >= x.from && f < x.to); if (!q) return null;
-  const a = interpolate(f, [q.from, q.from + 3], [0, 1], clamp), t = q.words.map((w) => w.text), size = (k: number) => Math.max(t.slice(0, k).join(' ').length, t.slice(k).join(' ').length);
+  const a = interpolate(f, [q.from, q.from + 5], [0, 1], {...clamp, easing: out3}) * interpolate(f, [q.to - 3, q.to], [1, 0], clamp), t = q.words.map((w) => w.text), size = (k: number) => Math.max(t.slice(0, k).join(' ').length, t.slice(k).join(' ').length);
   const br = t.join(' ').length > 26 ? t.reduce((b, _, k) => (k && size(k) < size(b) ? k : b), 1) : -1;  // two lines of similar length
   return <div style={{position: 'absolute', left: 0, right: 0, bottom: 392, height: 170, display: 'flex', alignItems: 'flex-end', justifyContent: 'center', opacity: a}}>
-    <div style={{padding: '12px 30px 15px', borderRadius: 20, background: 'rgba(11,19,34,.8)', textAlign: 'center', whiteSpace: 'nowrap', fontFamily: body, fontWeight: 600, fontSize: 52, lineHeight: 1.26, letterSpacing: '-0.012em', color: c.white}}>
-      {q.words.map((w, i) => <React.Fragment key={i}>{i === br ? <br /> : i ? ' ' : ''}<span style={{color: w.gold ? c.gold : undefined, opacity: f >= w.from - 2 ? 1 : 0.72}}>{w.text}</span></React.Fragment>)}
+    <div style={{textAlign: 'center', whiteSpace: 'nowrap', fontFamily: body, fontWeight: 650, fontSize: 56, lineHeight: 1.24, letterSpacing: '-0.012em', color: c.white, transform: `translateY(${(1 - a) * 8}px)`, textShadow: '0 2px 3px rgba(8,14,26,.95), 0 0 10px rgba(8,14,26,.75), 0 0 34px rgba(8,14,26,.9), 0 0 60px rgba(8,14,26,.55)'}}>
+      {q.words.map((w, i) => <React.Fragment key={i}>{i === br ? <br /> : i ? ' ' : ''}<span style={{color: w.gold ? c.gold : undefined}}>{w.text}</span></React.Fragment>)}
     </div>
   </div>;
 };
@@ -231,6 +231,6 @@ export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill styl
   <Sequence from={e.ticket.from} durationInFrames={e.ticket.to - e.ticket.from}><Final e={e} /></Sequence>
   <Sequence from={e.end.from}><End e={e} /></Sequence>
   <Subtitles cues={e.cues} />
-  {e.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: 60, right: 60, top: 1550, textAlign: 'center', fontFamily: body, fontWeight: 500, fontSize: 22, color: 'rgba(245,241,232,.72)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{e.mapCredit}</div></Sequence>)}
+  {e.shots.filter((x) => x.map).map((x) => <Sequence key={x.id} from={x.from} durationInFrames={x.dur}><div style={{position: 'absolute', left: 60, right: 60, top: 1664, textAlign: 'center', fontFamily: body, fontWeight: 500, fontSize: 22, color: 'rgba(245,241,232,.72)', textShadow: '0 1px 6px rgba(11,19,34,.9)'}}>{e.mapCredit}</div></Sequence>)}
   {e.audio ? <Audio src={staticFile(e.audio)} /> : null}
 </AbsoluteFill>;
