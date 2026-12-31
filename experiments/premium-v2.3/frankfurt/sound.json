@@ -1,19 +1,23 @@
 {
  "music": {
-  "file": "music/a.wav",
-  "start": 17.7,
+  "file": "music-new/deep.wav",
+  "start": 10,
   "level": -20.5,
-  "duck": 11.5,
+  "duck": 11,
   "out": 2.4,
   "in": 0.05,
   "arc": [
    [
     0,
-    3
+    5
+   ],
+   [
+    "m_open",
+    4
    ],
    [
     "h2_town",
-    1
+    2
    ],
    [
     "way",
@@ -29,11 +33,11 @@
    ],
    [
     "g3_quiet",
-    -6
+    -4
    ],
    [
     "m_leg4",
-    0
+    1
    ],
    [
     "r1_square",
