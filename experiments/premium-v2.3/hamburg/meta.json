@@ -8,8 +8,9 @@
   "line": "6.3 km · 75 minutes on foot",
   "style": "route",
   "dive": {
-   "at": 44,
-   "frames": "dive"
+   "at": 50,
+   "frames": "dive",
+   "veil": 0.74
   }
  },
  "words": [
@@ -293,7 +294,7 @@
    }
   ],
   "small": [
-   "Plaza €5 + food €20–35 (estimate). Michel tower €8 and train not included.",
+   "Plaza €5 + food €20–35 (estimate). Michel tower and train extra.",
    "Checked December 2026. Look again before you go."
   ]
  },

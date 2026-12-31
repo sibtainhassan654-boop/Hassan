@@ -133,7 +133,7 @@
    "id": "h6_board",
    "at": "hook2:train-0.1",
    "kind": "photo",
-   "src": "ph_board.jpg",
+   "src": "ph_board9.jpg",
    "from": [
     0.5,
     0.5,
@@ -142,10 +142,10 @@
    "to": [
     0.5,
     0.5,
-    0.94
+    0.96
    ],
    "exposure": 0.5,
-   "why": "The real nameboard."
+   "why": "The real nameboard; the picture is made longer above and below with its own colours."
   },
   {
    "id": "w1_station",
@@ -290,14 +290,14 @@
    "kind": "photo",
    "src": "ph_step2.jpg",
    "from": [
+    0.62,
     0.5,
-    0.5,
-    1
+    0.84
    ],
    "to": [
-    0.5,
-    0.5,
-    0.78
+    0.6,
+    0.48,
+    0.6
    ],
    "exposure": 0.5,
    "why": "The footprint, close.",

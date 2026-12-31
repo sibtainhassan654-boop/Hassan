@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label' | 'credits' | 'glass' | 'route'; label?: string; facts?: [string, string][]; dive: {at: number; frames: string}}; words: {from: number; to: number; text: string; y?: number}[];
+  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label' | 'credits' | 'glass' | 'route'; label?: string; facts?: [string, string][]; dive: {at: number; frames: string; veil?: number}}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -90,6 +90,7 @@ const Opening: React.FC<{e: Edit}> = ({e}) => {
       <Img src={staticFile(`${v.frames}/front_${num}.webp`)} style={full} />
       <AbsoluteFill style={{background: `radial-gradient(1000px 900px at ${18 + 26 * slow}% 820px,rgba(255,190,105,.24),rgba(255,176,84,0) 100%)`, mixBlendMode: 'screen'}} />
       <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(9,16,30,0) 1150px,rgba(9,16,30,.62) 1920px)'}} />
+      {v.veil ? <AbsoluteFill style={{opacity: interpolate(dive, [0, 0.35], [1, 0], clamp), background: `radial-gradient(600px 280px at 50% 745px,rgba(5,11,26,${v.veil}) 0,rgba(5,11,26,${v.veil * 0.82}) 45%,rgba(5,11,26,0) 100%)`}} /> : null}
       <div style={{position: 'absolute', left: 0, right: 0, top: 508, opacity: interpolate(dive, [0, 0.3], [1, 0], clamp), textShadow: '0 2px 10px rgba(5,9,17,.8), 0 0 40px rgba(5,9,17,.7)'}}><div style={{fontStyle: 'italic', fontWeight: 500, fontSize: 88, lineHeight: 1.1, color: c.gold}}>{o.small}</div><Journey e={e} f={f} /></div>
     </AbsoluteFill> : null}
     <AbsoluteFill style={{opacity: 1 - gone, background: 'linear-gradient(180deg,rgba(9,16,30,.8) 0,rgba(9,16,30,.5) 520px,rgba(9,16,30,0) 900px)'}} />
@@ -197,7 +198,7 @@ const Final: React.FC<{e: Edit}> = ({e}) => {
       <Route e={e} x={724} y={26} w={180} h={110} p={1} dark />
       <div style={{borderTop: `4px dotted ${c.gold}`, margin: '8px 20px 0'}} />
       <div style={{padding: '14px 34px 0'}}>
-        {t.rows.map((r, i) => { const at = 8 + i * 4, p = interpolate(f, [at, at + 3, at + 8], [0, 1.4, 1], clamp); return <div key={i} style={{display: 'flex', alignItems: 'center', height: 83, borderBottom: i < t.rows.length - 1 ? '2px solid rgba(245,241,232,.14)' : undefined}}>
+        {t.rows.map((r, i) => { const at = 8 + i * 4, p = interpolate(f, [at, at + 3, at + 8], [0, 1.4, 1], clamp); return <div key={i} style={{display: 'flex', alignItems: 'center', height: Math.min(83, Math.floor(584 / t.rows.length)), borderBottom: i < t.rows.length - 1 ? '2px solid rgba(245,241,232,.14)' : undefined}}>
           <div style={{width: 40, height: 40, borderRadius: 20, background: c.gold, transform: `scale(${p})`, marginRight: 22, textAlign: 'center', fontWeight: 700, fontSize: 24, lineHeight: '40px', color: c.navy}}>{i + 1}</div>
           <div style={{width: 136, fontWeight: 600, fontSize: 38, color: c.gold, fontVariantNumeric: 'tabular-nums'}}>{r.time}</div>
           <div style={{flex: 1, fontFamily: serif, fontWeight: 700, fontSize: 44, color: c.white, whiteSpace: 'nowrap'}}>{r.name}</div>
