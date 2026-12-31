@@ -1,0 +1,158 @@
+{
+ "voice": "ryan",
+ "style": "Speak like a warm, curious local telling a friend a good story, natural and conversational.",
+ "lines": [
+  {
+   "id": "hook",
+   "text": "Heidelberg in one day. Six stops,",
+   "gold": [
+    "one day"
+   ],
+   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, brisk pace, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "hook2",
+   "text": "one castle, a prison just for students, and a monkey who promises you will come back. And it all starts at the train station.",
+   "gold": [
+    "a prison",
+    "a monkey",
+    "the train station"
+   ],
+   "style": "Speak like a travel documentary narrator with a great story to tell, energetic, intrigued, a smile on the monkey, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "way",
+   "text": "No tram, no ticket. The old town is half an hour on foot. After that, everything is close.",
+   "gold": [
+    "half an hour"
+   ],
+   "style": "Speak friendly and practical, like giving a friend a good tip, brisk, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "peter",
+   "text": "Stop one, St. Peter's, the oldest church in the old town.",
+   "gold": [
+    "St. Peter's"
+   ],
+   "style": "Speak relaxed and warm, like a local pointing at a building, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "Stop one, Saint Peter's, the oldest church in the old town."
+  },
+  {
+   "id": "karzer1",
+   "text": "Stop two. The university had its own prison. Students were locked up here for days. And they painted every wall.",
+   "gold": [
+    "its own prison",
+    "every wall"
+   ],
+   "style": "Speak amused and curious, like sharing gossip about a serious place, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "karzer2",
+   "text": "One of them wrote: second to seventh of July, 1901. Innocent, of course.",
+   "spoken": "One of them wrote, second to seventh of July, nineteen oh one. Innocent, of course.",
+   "gold": [
+    "1901",
+    "Innocent, of course"
+   ],
+   "style": "Speak dry and amused, a short pause before the last three words, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "ritter",
+   "text": "This is the House of the Knight, from 1592. A century later, the whole town burned. It is the only town house that survived.",
+   "spoken": "This is the House of the Knight, from fifteen ninety-two. A century later, the whole town burned. It is the only town house that survived.",
+   "gold": [
+    "1592",
+    "survived"
+   ],
+   "style": "Speak calm and fascinated, slowing down on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "church",
+   "text": "Right across the square stands a church with a secret. For more than two hundred years, a wall ran through the middle. Protestants on one side, Catholics on the other.",
+   "gold": [
+    "a wall",
+    "two hundred years"
+   ],
+   "style": "Speak quiet and intrigued, like telling a secret inside a church, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "bridge",
+   "text": "Step through the gate. And there it is, the Old Bridge.",
+   "gold": [
+    "the Old Bridge"
+   ],
+   "style": "Speak with warm wonder and rising joy, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "monkey",
+   "text": "And here he is. Touch his mirror, they say, and you will be rich. Touch his fingers, and you will come back to Heidelberg.",
+   "gold": [
+    "his mirror",
+    "his fingers",
+    "come back"
+   ],
+   "style": "Speak playful and warm, with a smile, like passing on a superstition you half believe, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "climb",
+   "text": "Here's the mistake: turning back now. Thirteen minutes uphill, and you stand at the castle.",
+   "gold": [
+    "the mistake",
+    "Thirteen minutes"
+   ],
+   "style": "Speak like a local sharing a secret, curious and warm, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "castle1",
+   "text": "French troops blew the castle up in 1693. In 1764 the prince wanted to move back in. Then lightning struck. Twice.",
+   "spoken": "French troops blew the castle up in sixteen ninety-three. In seventeen sixty-four the prince wanted to move back in. Then lightning struck. Twice.",
+   "gold": [
+    "1693",
+    "1764",
+    "Twice"
+   ],
+   "style": "Speak like a storyteller, warm and dramatic but calm, a clear pause before the last word, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "castle2",
+   "text": "After that, they gave up. And the ruin became famous around the world.",
+   "gold": [
+    "the ruin"
+   ],
+   "style": "Speak calm, with quiet admiration, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "reuse": "V2.2"
+  },
+  {
+   "id": "price",
+   "text": "Twelve euros, and the ride back down is included.",
+   "gold": [
+    "Twelve euros"
+   ],
+   "style": "Speak friendly and practical, like giving a friend a good tip, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  },
+  {
+   "id": "ticket",
+   "text": "That's your ticket, punched. 4.5 kilometres, 54 minutes on foot. And two tickets: nineteen euros fifty.",
+   "gold": [
+    "punched"
+   ],
+   "style": "Speak satisfied and friendly, like handing over something useful, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "spoken": "That's your ticket, punched. Four and a half kilometres, fifty-four minutes on foot. And two tickets: nineteen euros fifty."
+  },
+  {
+   "id": "cta",
+   "text": "Save it. And do not forget his fingers.",
+   "gold": [
+    "Save it",
+    "his fingers"
+   ],
+   "style": "Speak friendly, with a smile and a wink in the voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
+  }
+ ]
+}

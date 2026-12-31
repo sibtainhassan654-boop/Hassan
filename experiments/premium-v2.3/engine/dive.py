@@ -1,31 +1,34 @@
 """The opening as a real camera move through one photo: sky, towers and roofs are separate layers.
-python engine/dive.py <photo> <depth.npy> <out dir> <frames> <dive at> <focus x> <focus y>
+python engine/dive.py <opening.json> <raw dir> <out dir> [frame,frame]
+opening.json: photo, frames, dive (frame), focus [x, y], middle (what stands at 1010 px: [x, y] of the photo), scale (height of the photo in px), sky (blue or depth), horizon
 Writes sky_###.jpg and front_###.webp (with transparency); the title stands between them in Remotion. Nothing is added to the picture, only moved and graded."""
-import os, sys
+import json, os, sys
 import cv2, numpy as np
 from PIL import Image
 from concurrent.futures import ThreadPoolExecutor
-src, dep, out, N, dive, fx, fy = sys.argv[1], sys.argv[2], sys.argv[3], *map(float, sys.argv[4:8]); N, dive = int(N), int(dive)
+O = json.load(open(sys.argv[1])); src = f"{sys.argv[2]}/{O['photo']}.jpg"; dep = f"{sys.argv[2]}/depth/{O['photo']}.npy"; out = sys.argv[3]; N, dive = O['frames'], O['dive']; fx, fy = O['focus']; HZ = O.get('horizon', .47)
 W, H = 1080, 1920; os.makedirs(out, exist_ok=True); cv2.setNumThreads(1)
-im = cv2.imread(src).astype(np.float32) / 255; ih, iw = im.shape[:2]; D = cv2.GaussianBlur(cv2.resize(np.load(dep), (iw, ih)), (0, 0), 9)
+im = cv2.imread(src).astype(np.float32) / 255; ih, iw = im.shape[:2]; D0 = np.load(dep); D = cv2.GaussianBlur(cv2.resize(D0, (iw, ih)), (0, 0), 9)
 # sky mask: connected to the upper edge, smooth and blue; the edge follows the picture
 small = cv2.resize(im, None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA); u8 = (small * 255).astype(np.uint8); hsv = cv2.cvtColor(u8, cv2.COLOR_BGR2HSV)
 col = cv2.GaussianBlur(small, (0, 0), 25); like = ((small[..., 0] > small[..., 2] + .06) & (hsv[..., 2] > 85)).astype(np.uint8)
-edge = cv2.morphologyEx(cv2.cvtColor(u8, cv2.COLOR_BGR2GRAY), cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)); like[edge > 26] = 0; like[int(like.shape[0] * .47):] = 0
+edge = cv2.morphologyEx(cv2.cvtColor(u8, cv2.COLOR_BGR2GRAY), cv2.MORPH_GRADIENT, np.ones((3, 3), np.uint8)); like[edge > 26] = 0; like[int(like.shape[0] * HZ):] = 0
+if O.get('sky') == 'depth':  # clouds: far away and brighter than hills and stone
+    ds = cv2.resize(D0, (small.shape[1], small.shape[0])); lum = cv2.cvtColor(u8, cv2.COLOR_BGR2GRAY); like = ((ds < O.get('far', .06)) & ((lum > O.get('light', 172)) | (small[..., 0] > small[..., 2] + .16))).astype(np.uint8); like[int(like.shape[0] * HZ):] = 0
 _, lab = cv2.connectedComponents(like, connectivity=4); top = np.unique(lab[2]); top = top[top > 0]; big = max(top, key=lambda k: (lab == k).sum()); sky = np.isin(lab, [k for k in top if (lab == k).sum() > 4000] or [big]).astype(np.uint8)
-sky = cv2.morphologyEx(sky, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)); front = 1 - sky; n, lb, st, _ = cv2.connectedComponentsWithStats(front)
+sky = cv2.morphologyEx(sky, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)); front = 1 - sky; rawf = cv2.resize(cv2.dilate(front, np.ones((5, 5), np.uint8)).astype(np.float32), (iw, ih)); rawf[int(ih * HZ):] = 1; n, lb, st, _ = cv2.connectedComponentsWithStats(front)
 for k in range(1, n):
-    if st[k, 4] < 900 and st[k, 1] + st[k, 3] < front.shape[0] * .46: front[lb == k] = 0
+    if st[k, 4] < 900 and st[k, 1] + st[k, 3] < front.shape[0] * (HZ - .01): front[lb == k] = 0
 A = cv2.resize(cv2.GaussianBlur(front.astype(np.float32), (0, 0), .8), (iw, ih)); A = np.clip((A - .35) / .4, 0, 1)
 # the sky alone: filled behind the towers, longer to the top
-q = cv2.resize(im, (480, 283)); m = cv2.dilate((cv2.resize(A, (480, 283)) > .03).astype(np.uint8), np.ones((9, 9))); hz = int(283 * .47); s = cv2.inpaint((q[:hz] * 255).astype(np.uint8), m[:hz], 9, cv2.INPAINT_TELEA)
+q = cv2.resize(im, (480, 283)); m = cv2.dilate((cv2.resize(rawf, (480, 283), interpolation=cv2.INTER_AREA) > .02).astype(np.uint8), np.ones((9, 9))); hz = int(283 * HZ); s = cv2.inpaint((q[:hz] * 255).astype(np.uint8), m[:hz], 9, cv2.INPAINT_TELEA)
 S = cv2.GaussianBlur(cv2.copyMakeBorder(s, 70, 40, 0, 0, cv2.BORDER_REPLICATE), (0, 0), 5); S = cv2.resize(S, (iw, int(S.shape[0] * iw / 480)), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255; sy0 = -70 * iw / 480
-soft = cv2.GaussianBlur((1 - A)[..., None] * 1, (0, 0), 3); a0 = int(-sy0); hh = int(ih * .47); w = np.clip(cv2.erode(1 - A, np.ones((25, 25)))[:hh], 0, 1); w = cv2.GaussianBlur(w, (0, 0), 6)[..., None]; S[a0:a0 + hh] = S[a0:a0 + hh] * (1 - w) + im[:hh] * w
+soft = cv2.GaussianBlur((1 - A)[..., None] * 1, (0, 0), 3); a0 = int(-sy0); hh = int(ih * HZ); w = np.clip(cv2.erode(1 - np.maximum(A, rawf), np.ones((17, 17)))[:hh], 0, 1); w = cv2.GaussianBlur(w, (0, 0), 6)[..., None]; S[a0:a0 + hh] = S[a0:a0 + hh] * (1 - w) + im[:hh] * w
 def grade(x, warm=1.):
     y = x @ np.array([.0722, .7152, .2126], np.float32); x = np.clip((x - .5) * 1.13 + .5 - .015, 0, 1); t = np.clip((y - .35) / .5, 0, 1)[..., None]
     return np.clip(x * (1 + t * np.array([-.13, .02, .11], np.float32) * warm + (1 - t) * np.array([.07, .0, -.07], np.float32)), 0, 1)
 im = grade(im); S = grade(S, .5) * np.array([1., .93, .86], np.float32); P = np.dstack([im * A[..., None], A])
-base = 1800 / ih; cx0, cy0 = .44 * iw, ih - (1920 - 1010) / base  # what stands at the middle of the picture (y 1010)
+base = O.get('scale', 1800) / ih; cx0, cy0 = O['middle'][0] * iw, (O['middle'][1] * ih if len(O['middle']) > 1 else ih - (1920 - 1010) / base)  # what stands at the middle of the picture (y 1010)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); io = lambda t: t * t * (3 - 2 * t)
 def cam(f):
     a = f / dive; z = 1 + .075 * min(1, a) + .02 * max(0, a - 1); rise = 95 * min(1.3, a) ** 1.1; d = min(1.12, max(0, (f - dive) / (N - dive))); return z * np.exp(1.45 * d ** 2.1), rise, io(min(1, d * 1.15)), d
@@ -44,5 +47,5 @@ def one(f):
     if n == 1: rgb = rgb + .35 * (rgb - cv2.GaussianBlur(rgb, (0, 0), 1.5))
     Image.fromarray((np.clip(np.dstack([(rgb * v)[..., ::-1], al]), 0, 1) * 255).astype(np.uint8), 'RGBA').save(f'{out}/front_{f:03d}.webp', quality=92, method=2)
     cv2.imwrite(f'{out}/sky_{f:03d}.jpg', (np.clip(B * v, 0, 1) * 255).astype(np.uint8), [1, 94])
-F = [int(x) for x in sys.argv[8].split(',')] if len(sys.argv) > 8 else range(N + 8)
+F = [int(x) for x in sys.argv[4].split(',')] if len(sys.argv) > 4 else range(N + 8)
 with ThreadPoolExecutor(4) as ex: list(ex.map(one, F))

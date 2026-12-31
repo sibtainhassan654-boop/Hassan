@@ -1,0 +1,260 @@
+{
+ "town": "Heidelberg",
+ "opening": {
+  "map": "m_open",
+  "to": "h2_castle",
+  "small": "in one day",
+  "count": "stops",
+  "line": "4.5 km · 54 minutes on foot",
+  "style": "route",
+  "dive": {
+   "at": 44,
+   "frames": "dive"
+  }
+ },
+ "words": [
+  {
+   "from": "h2_castle",
+   "to": "h3_cell",
+   "text": "One castle."
+  },
+  {
+   "from": "h3_cell",
+   "to": "h4_monkey",
+   "text": "A prison\nfor students."
+  },
+  {
+   "from": "h4_monkey",
+   "to": "h5_train",
+   "text": "And him."
+  }
+ ],
+ "noSubtitles": [
+  "hook",
+  "ticket",
+  "cta"
+ ],
+ "hud": {
+  "from": "way",
+  "to": "ticket-0.3"
+ },
+ "card": 3.7,
+ "stops": [
+  {
+   "at": "way",
+   "n": 0,
+   "time": "10:00",
+   "name": "Heidelberg Hbf"
+  },
+  {
+   "at": "p1_peter",
+   "n": 1,
+   "time": "10:30",
+   "name": "St. Peter's Church",
+   "kind": "Oldest church in the old town",
+   "text": "The first church you meet on the way from the station.",
+   "stay": 15,
+   "fact": [
+    "View",
+    "Outside"
+   ]
+  },
+  {
+   "at": "k1_door",
+   "n": 2,
+   "time": "10:50",
+   "name": "Student Prison",
+   "kind": "Former university prison",
+   "text": "Students were locked up here for days. They painted every wall.",
+   "stay": 60,
+   "fact": [
+    "Ticket",
+    "€7.50"
+   ]
+  },
+  {
+   "at": "r1_ritter",
+   "n": 3,
+   "time": "11:55",
+   "name": "Knight's House",
+   "kind": "Built in 1592",
+   "text": "The only town house that survived the great fire of 1693.",
+   "stay": 15,
+   "fact": [
+    "View",
+    "Outside"
+   ]
+  },
+  {
+   "at": "c1_church",
+   "n": 4,
+   "time": "12:10",
+   "name": "Holy Spirit Church",
+   "kind": "Gothic church on the market square",
+   "text": "A wall ran through the middle for more than two hundred years.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "b1_gate",
+   "n": 5,
+   "time": "13:15",
+   "name": "Old Bridge",
+   "kind": "Sandstone bridge · 1788",
+   "text": "Look for the bronze monkey next to the gate.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "a1_tower",
+   "n": 6,
+   "time": "13:45",
+   "name": "Heidelberg Castle",
+   "kind": "The famous ruin",
+   "text": "Blown up in 1693, struck by lightning in 1764, never rebuilt.",
+   "stay": 60,
+   "fact": [
+    "Ticket",
+    "€12"
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "from": "m_leg1",
+   "to": "p1_peter",
+   "n": 1,
+   "min": 30,
+   "m": 2533
+  },
+  {
+   "from": "m_leg2",
+   "to": "k1_door",
+   "n": 2,
+   "min": 4,
+   "m": 320
+  },
+  {
+   "from": "m_leg3",
+   "to": "r1_ritter",
+   "n": 3,
+   "min": 3,
+   "m": 216
+  },
+  {
+   "from": "m_leg4",
+   "to": "c1_church",
+   "n": 4,
+   "min": 1,
+   "m": 98
+  },
+  {
+   "from": "m_leg5",
+   "to": "b1_gate",
+   "n": 5,
+   "min": 3,
+   "m": 250
+  },
+  {
+   "from": "m_leg6",
+   "to": "a1_tower",
+   "n": 6,
+   "min": 13,
+   "m": 1089
+  }
+ ],
+ "tags": [
+  {
+   "from": "k2_bed",
+   "to": "k4_words",
+   "text": "€7.50 with the museum"
+  },
+  {
+   "from": "c3_nave",
+   "to": "m_leg5",
+   "text": "Free entry"
+  },
+  {
+   "from": "u1_up",
+   "to": "m_leg6",
+   "text": "The tourist mistake",
+   "tone": "navy"
+  },
+  {
+   "from": "a6_view+0.1",
+   "to": "z1_air",
+   "text": "€12 with the funicular"
+  }
+ ],
+ "ticket": {
+  "from": "ticket-0.3",
+  "to": "z2_face",
+  "rows": [
+   {
+    "time": "10:30",
+    "name": "St. Peter's Church",
+    "note": "15 min"
+   },
+   {
+    "time": "10:50",
+    "name": "Student Prison",
+    "note": "60 min · €7.50"
+   },
+   {
+    "time": "11:55",
+    "name": "Knight's House",
+    "note": "15 min"
+   },
+   {
+    "time": "12:10",
+    "name": "Holy Spirit Church",
+    "note": "15 min · free"
+   },
+   {
+    "time": "13:15",
+    "name": "Old Bridge",
+    "note": "15 min · free"
+   },
+   {
+    "time": "13:45",
+    "name": "Heidelberg Castle",
+    "note": "60 min · €12"
+   }
+  ],
+  "totals": [
+   {
+    "v": "4.5 km",
+    "l": "on foot"
+   },
+   {
+    "v": "54 min",
+    "l": "of walking"
+   },
+   {
+    "v": "€40–55",
+    "l": "budget, estimate"
+   }
+  ],
+  "small": [
+   "Tickets €19.50 + food €20–35 (estimate). Train not included.",
+   "Prices for 2027, checked December 2026. Look again before you go."
+  ]
+ },
+ "end": {
+  "from": "cta.end+0.5",
+  "lines": [
+   "Video: POPtravel (CC BY 3.0)",
+   "Photos: Wikimedia Commons, names in the description",
+   "Map: © OpenStreetMap contributors, OpenMapTiles",
+   "Narrator and music are AI-made"
+  ],
+  "title": "See you there."
+ },
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles"
+}

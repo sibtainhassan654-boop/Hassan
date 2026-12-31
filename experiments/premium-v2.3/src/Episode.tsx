@@ -14,7 +14,7 @@ export interface Edit {
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
-  end: {from: number; lines: string[]};
+  end: {from: number; lines: string[]; title?: string};
 }
 const last = (a: {frame: number}[], f: number) => a.reduce((k, x, i) => (f >= x.frame ? i : k), -1);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -215,7 +215,7 @@ const Final: React.FC<{e: Edit}> = ({e}) => {
 const End: React.FC<{e: Edit}> = ({e}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3});
   return <AbsoluteFill style={{opacity: a}}>
-    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', fontFamily: serif, fontWeight: 700, color: c.white, textShadow: '0 3px 10px rgba(5,9,17,.9), 0 0 50px rgba(5,9,17,.8)'}}><div style={{fontSize: 112, lineHeight: 1}}>Look twice.</div><div style={{display: 'inline-block', marginTop: 22, padding: '12px 26px 14px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 33, lineHeight: 1, color: c.gold}}>Stationwalk · one town, one day, on foot</div></div>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 300, textAlign: 'center', fontFamily: serif, fontWeight: 700, color: c.white, textShadow: '0 3px 10px rgba(5,9,17,.9), 0 0 50px rgba(5,9,17,.8)'}}><div style={{fontSize: 112, lineHeight: 1}}>{e.end.title ?? 'Look twice.'}</div><div style={{display: 'inline-block', marginTop: 22, padding: '12px 26px 14px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 33, lineHeight: 1, color: c.gold}}>Stationwalk · one town, one day, on foot</div></div>
     <div style={{position: 'absolute', left: 90, right: 120, bottom: safe.bottom + 14, padding: '16px 24px', borderRadius: 13, background: ink, fontFamily: body, fontWeight: 500, fontSize: 27, lineHeight: 1.45, textAlign: 'center', color: c.white}}>{e.end.lines.map((x) => <div key={x}>{x}</div>)}</div>
   </AbsoluteFill>;
 };
