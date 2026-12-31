@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label'; label?: string}; words: {from: number; to: number; text: string; y?: number}[];
+  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label'; label?: string; dive: {at: number; frames: string}}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -39,7 +39,7 @@ const TrainFront: React.FC<{size: number; color: string}> = ({size, color}) => <
 
 /** Under the heading: the journey in one small picture. Complete and readable in frame 0, then it moves. */
 const Journey: React.FC<{e: Edit; f: number}> = ({e, f}) => {
-  const o = e.opening, n = e.stops, p = interpolate(f, [4, o.map - 4], [0, 1], {...clamp, easing: Easing.inOut(Easing.quad)});
+  const o = e.opening, n = e.stops, p = interpolate(f, [2, o.dive.at + 6], [0, 1], {...clamp, easing: Easing.inOut(Easing.quad)});
   if (o.style === 'label') return <div style={{display: 'flex', justifyContent: 'center', marginTop: 36, textShadow: 'none'}}>
     <div style={{position: 'relative', overflow: 'hidden', display: 'flex', alignItems: 'center', gap: 20, padding: '15px 38px 15px 22px', borderRadius: 60, background: 'rgba(11,19,34,.93)', border: `3px solid ${c.gold}`, fontFamily: body, fontWeight: 600, fontSize: 45, lineHeight: 1, letterSpacing: '-.015em', whiteSpace: 'nowrap'}}>
       <div style={{width: 64, height: 64, borderRadius: 32, background: c.gold, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><TrainFront size={42} color={c.navy} /></div>{o.label}
@@ -64,17 +64,25 @@ const Journey: React.FC<{e: Edit; f: number}> = ({e, f}) => {
 
 /** The opening: the town and the promise stand on the real picture in frame 0; on the map the stops are counted as they light up. */
 const Opening: React.FC<{e: Edit}> = ({e}) => {
-  const f = useCurrentFrame(), o = e.opening, x = interpolate(f, [o.map - 2, o.map + 7], [0, 1], {...clamp, easing: io}), off = interpolate(f, [o.to - 5, o.to], [1, 0], clamp);
+  const f = useCurrentFrame(), o = e.opening, off = interpolate(f, [o.to - 5, o.to], [1, 0], clamp);
   const n = Math.round(o.dur * 30) - 1, t = (f - o.map) / n, legs = e.stops * Easing.inOut(Easing.quad)(Math.min(1, Math.max(0, (t - o.walk[0]) / (o.walk[1] - o.walk[0])))), k = Math.max(1, Math.min(e.stops, Math.floor(legs + 0.03)));
   const shade = '0 2px 6px rgba(5,9,17,.55), 0 0 60px rgba(5,9,17,.7)';
+  // three layers: sky, the name of the town, then towers and roofs in front of it
+  const v = o.dive, num = String(Math.min(f, o.map + 7)).padStart(3, '0'), dive = interpolate(f, [v.at, o.map + 6], [0, 1], clamp), gone = interpolate(f, [o.map, o.map + 6], [1, 0], clamp), slow = interpolate(f, [0, v.at], [0, 1], clamp);
+  const full: React.CSSProperties = {position: 'absolute', left: 0, top: 0, width: W, height: H};
   return <AbsoluteFill style={{opacity: off, textAlign: 'center', color: c.white, fontFamily: serif}}>
-    <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(9,16,30,.74) 0,rgba(9,16,30,.46) 520px,rgba(9,16,30,0) 900px)'}} />
-    <div style={{position: 'absolute', left: 0, right: 0, top: 300, opacity: Math.max(0, 1 - 2.4 * x), transform: `translateY(${-40 * x}px)`, textShadow: shade}}>
-      <div style={{fontWeight: 700, fontSize: 190, lineHeight: 1, letterSpacing: '-.022em'}}>{e.town}</div>
-      <div style={{fontStyle: 'italic', fontWeight: 500, fontSize: 92, lineHeight: 1.1, marginTop: 6, color: c.gold}}>{o.small}</div>
-      <Journey e={e} f={f} />
-    </div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 316, opacity: Math.max(0, 1.7 * x - 0.7), transform: `translateY(${40 * (1 - x)}px)`, textShadow: shade}}>
+    {gone > 0 ? <AbsoluteFill style={{opacity: gone, transform: `scale(${1 + 0.25 * (1 - gone)})`, overflow: 'hidden'}}>
+      <Img src={staticFile(`${v.frames}/sky_${num}.jpg`)} style={full} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(6,14,32,.86) 0,rgba(8,20,46,.66) 420px,rgba(12,30,62,.2) 800px,rgba(12,30,62,0) 1000px)'}} />
+      <AbsoluteFill style={{background: `radial-gradient(900px 420px at ${20 + 26 * slow}% 1010px,rgba(255,196,110,.62),rgba(255,176,84,.2) 55%,rgba(255,176,84,0) 100%)`}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 296, opacity: interpolate(dive, [0.45, 0.8], [1, 0], clamp), transform: `translateY(${-14 * slow - 260 * dive ** 2}px) scale(${1 + 0.035 * slow + 0.9 * dive ** 2})`, fontWeight: 700, fontSize: 204, lineHeight: 1, letterSpacing: `${-0.012 - 0.01 * slow}em`, textShadow: '0 6px 40px rgba(5,9,17,.55)'}}>{e.town}</div>
+      <Img src={staticFile(`${v.frames}/front_${num}.webp`)} style={full} />
+      <AbsoluteFill style={{background: `radial-gradient(1000px 900px at ${18 + 26 * slow}% 820px,rgba(255,190,105,.24),rgba(255,176,84,0) 100%)`, mixBlendMode: 'screen'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(9,16,30,0) 1150px,rgba(9,16,30,.62) 1920px)'}} />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 508, opacity: interpolate(dive, [0, 0.3], [1, 0], clamp), textShadow: '0 2px 10px rgba(5,9,17,.8), 0 0 40px rgba(5,9,17,.7)'}}><div style={{fontStyle: 'italic', fontWeight: 500, fontSize: 88, lineHeight: 1.1, color: c.gold}}>{o.small}</div><Journey e={e} f={f} /></div>
+    </AbsoluteFill> : null}
+    <AbsoluteFill style={{opacity: 1 - gone, background: 'linear-gradient(180deg,rgba(9,16,30,.8) 0,rgba(9,16,30,.5) 520px,rgba(9,16,30,0) 900px)'}} />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 316, opacity: interpolate(f, [o.map + 5, o.map + 12], [0, 1], clamp), transform: `translateY(${40 * (1 - interpolate(f, [o.map + 5, o.map + 14], [0, 1], {...clamp, easing: out3}))}px)`, textShadow: shade}}>
       <div style={{fontWeight: 700, fontSize: 168, lineHeight: 1, letterSpacing: '-.02em'}}><span style={{color: c.gold, fontVariantNumeric: 'lining-nums tabular-nums'}}>{k}</span> {k === 1 ? o.count.replace(/s$/, '') : o.count}</div>
       <div style={{fontFamily: body, fontWeight: 600, fontSize: 44, lineHeight: 1.2, marginTop: 26}}>{o.line}</div>
     </div>

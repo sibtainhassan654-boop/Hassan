@@ -1,7 +1,7 @@
 {
  "music": {
   "file": "music/a.wav",
-  "start": 18,
+  "start": 17.7,
   "level": -20.5,
   "duck": 11.5,
   "out": 2.4,
@@ -380,15 +380,33 @@
    "sync": 0.452
   },
   {
-   "file": "whoosh-slow-medium",
+   "file": "boom-drop-soft",
+   "at": 0.05,
+   "level": -15,
+   "sync": 0
+  },
+  {
+   "file": "riser-2s-soft",
    "at": "m_open+0.1",
-   "level": -20,
+   "level": -19,
+   "sync": 2.0
+  },
+  {
+   "file": "whoosh-slow-medium",
+   "at": "m_open+0.05",
+   "level": -17,
    "sync": 0.438
   },
   {
+   "file": "impact-light-soft",
+   "at": "h2_town-0.5",
+   "level": -17,
+   "sync": 0
+  },
+  {
    "file": "sting-airy-short",
-   "at": "h2_town-0.6",
-   "level": -23,
+   "at": "h2_town-0.5",
+   "level": -22,
    "sync": 0.35
   }
  ]

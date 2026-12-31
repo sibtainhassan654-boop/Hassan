@@ -3,7 +3,7 @@
  "beds": [],
  "titles": [],
  "marks": {},
- "start": 0.5,
+ "start": 0.75,
  "gap": 0.1,
  "pause": 0.24,
  "tail": 2.7,
@@ -46,8 +46,8 @@
    "id": "m_open",
    "at": "hook:seven-0.2",
    "kind": "map",
-   "enter": "push",
-   "len": 9,
+   "enter": "cut",
+   "len": 1,
    "why": "The camera dives into the map; the gold line walks from the station and lights all seven stops."
   },
   {
