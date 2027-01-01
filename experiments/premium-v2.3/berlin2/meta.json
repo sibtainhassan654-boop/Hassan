@@ -11,7 +11,7 @@
   "line": "7.7 km · 93 minutes on foot",
   "style": "route",
   "dive": {
-   "at": 73,
+   "at": 89,
    "frames": "dive",
    "veil": 0.7
   }
@@ -19,7 +19,7 @@
  "words": [
   {
    "from": "s0_kiss",
-   "to": "s0b_wall",
+   "to": "h1_view",
    "text": "This kiss really\nhappened."
   },
   {

@@ -4,10 +4,9 @@
  "lines": [
   {
    "id": "story",
-   "text": "This kiss really happened. Today, it is painted on the Berlin Wall.",
+   "text": "This kiss really happened.",
    "gold": [
-    "really happened",
-    "the Berlin Wall"
+    "really happened"
    ],
    "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
    "note": "story, hook and hook2 are one recording, cut at the pauses"

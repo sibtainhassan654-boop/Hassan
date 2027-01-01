@@ -166,12 +166,6 @@
    "sync": 0
   },
   {
-   "file": "swish-soft",
-   "at": "s0b_wall",
-   "level": -24,
-   "sync": 0.1
-  },
-  {
    "file": "impact-light-soft",
    "at": "h1_view",
    "level": -14,
