@@ -3,7 +3,7 @@
   "file": "score.wav",
   "start": 0,
   "level": -20,
-  "duck": 8,
+  "duck": 11,
   "out": 0.1,
   "arc": [
    [
@@ -16,27 +16,39 @@
    ],
    [
     "d1_shoe",
-    3
+    2
    ],
    [
     "d2_cafe",
-    4
+    2
    ],
    [
     "w_map",
-    1
+    -1
    ],
    [
     "f1_air",
-    4
+    -1.5
+   ],
+   [
+    "f3_walk",
+    -4
    ],
    [
     "g1_canal",
-    6
+    -5
+   ],
+   [
+    33.3,
+    -3
+   ],
+   [
+    33.9,
+    4
    ],
    [
     "total",
-    6
+    4
    ]
   ],
   "in": 0.05
@@ -96,7 +108,7 @@
   {
    "file": "fsd/422756.wav",
    "at": "a3_walk",
-   "level": -15,
+   "level": -11,
    "sync": 0.0
   },
   {
@@ -137,7 +149,7 @@
   {
    "file": "fsd/426216.wav",
    "at": "b2_princes+0.12",
-   "level": -15,
+   "level": -10,
    "dur": 5.0,
    "out": 2.5,
    "in": 0.01
@@ -170,7 +182,7 @@
   {
    "file": "fsd/422756.wav",
    "at": "d1_shoe",
-   "level": -7
+   "level": -3
   },
   {
    "file": "fsd/422762.wav",

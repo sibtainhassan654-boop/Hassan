@@ -5,7 +5,7 @@ import librosa, numpy as np, soundfile as sf
 from transformers import pipeline
 W = sys.argv[1]; P = json.load(open(os.path.join(os.path.dirname(__file__), 'plan.json'))); SR = 48000
 asr = pipeline('automatic-speech-recognition', 'openai/whisper-base.en'); norm = lambda t: ''.join(c for c in t.lower() if c.isalnum()); os.makedirs(W + '/phrases', exist_ok=True)
-out = np.zeros(int(P['total'] * SR), np.float32); lines = []
+out = np.zeros(int(P['total'] * SR), np.float32); lines = []; loud = lambda z: np.sqrt((z[abs(z) > .1 * abs(z).max()] ** 2).mean())
 for rec in ('ta', 'tb'):
     y, sr = librosa.load(f'{W}/rec/{rec}.wav', sr=SR); w = asr(librosa.resample(y, orig_sr=SR, target_sr=16000), return_timestamps='word')['chunks']; L = [l for l in P['voice'] if l['rec'] == rec]; i = 0; cuts = [0]; h = int(.01 * SR)
     e = np.array([np.sqrt(np.mean(y[k:k + h] ** 2)) for k in range(0, len(y) - h, h)]); q = e < .06 * np.quantile(e, .95)
@@ -19,6 +19,6 @@ for rec in ('ta', 'tb'):
     cuts.append(len(y))
     for l, a, b in zip(L, cuts, cuts[1:]):
         z, t = librosa.effects.trim(y[a:b], top_db=34, hop_length=128, frame_length=512); z = np.concatenate([z, np.zeros(int(.05 * SR), np.float32)]); z[:240] *= np.linspace(0, 1, 240); z[-3600:] *= np.linspace(1, 0, 3600)
-        s = int(l['at'] * SR); out[s:s + len(z)] += z[:len(out) - s]; end = l['at'] + len(z) / SR; sf.write(f"{W}/phrases/{l['id']}.wav", z, SR); lines.append(dict(id=l['id'], text=l['text'], start=l['at'], end=round(end, 3), words=[dict(w=l['text'], a=l['at'], b=end)])); print(l['id'], l['at'], '-', round(end, 2), l['text'])
+        z *= np.clip(.075 / loud(z), .7, 1.5); s = int(l['at'] * SR); out[s:s + len(z)] += z[:len(out) - s]; end = l['at'] + len(z) / SR; sf.write(f"{W}/phrases/{l['id']}.wav", z, SR); lines.append(dict(id=l['id'], text=l['text'], start=l['at'], end=round(end, 3), words=[dict(w=l['text'], a=l['at'], b=end)])); print(l['id'], l['at'], '-', round(end, 2), l['text'])
 for a, b in zip(lines, lines[1:]): assert a['end'] + .02 < b['start'], ('too close', a['id'], b['id'], a['end'], b['start'])
 sf.write(W + '/voice.wav', out, SR); json.dump(lines, open(W + '/phrases.json', 'w'), indent=1, ensure_ascii=False)
