@@ -12,7 +12,7 @@ if (!existsSync(cover) || !existsSync(film)) throw new Error('cover or film is m
 process.env.BUFFER_API_KEY ??= 'proxy-injected';
 const gql = async (query: string, variables: object) => { const r = await fetch('https://api.buffer.com', {method: 'POST', headers: {Authorization: `Bearer ${process.env.BUFFER_API_KEY}`, 'Content-Type': 'application/json'}, body: JSON.stringify({query, variables}), signal: AbortSignal.timeout(90000)}); const j = JSON.parse(await r.text()); if (j.errors) throw new Error(JSON.stringify(j.errors).slice(0, 500)); return j.data; };
 const b = bufferFromEnv(), channel = (await b.channels()).channels.find((c) => c.platform === platform)!;
-const mine = (await b.posts([channel.id])).filter((p) => p.status === 'scheduled' && (p.text.toLowerCase().match(/#[\p{L}\p{N}_]+/gu) ?? []).includes('#' + tag));
+const mine = (await b.posts([channel.id])).filter((p) => p.status === 'scheduled' && (p.text.toLowerCase().match(/#[\p{L}\p{N}_]+/gu) ?? ([] as string[])).includes('#' + tag));
 if (mine.length !== 1) throw new Error(`expected one waiting ${tag} post on ${platform}, found ${mine.length}`);
 const o = mine[0]; if (Date.parse(o.dueAt!) < Date.now() + 15 * 6e4) throw new Error('due too soon, nothing changed');
 const now = (await gql('query($i: PostId!) { post(input: {id: $i}) { assets { ... on VideoAsset { video { durationMs } } } metadata { ... on InstagramPostMetadata { isAiGenerated } ... on TiktokPostMetadata { isAiGenerated } } } }', {i: o.id})).post;

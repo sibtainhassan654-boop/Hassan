@@ -1,1 +1,1 @@
-{"extends": "../../tsconfig.json", "compilerOptions": {"noEmit": true}, "include": ["src", "engine/*.ts"]}
+{"extends":"../../tsconfig.json","include":["src","engine/*.ts","engine/*.mts"],"compilerOptions":{"noEmit":true}}

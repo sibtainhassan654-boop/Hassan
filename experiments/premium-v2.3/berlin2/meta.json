@@ -1,0 +1,327 @@
+{
+ "town": "Berlin",
+ "pill": "BERLIN IN ONE DAY · PART 2",
+ "episode": "berlin2",
+ "opening": {
+  "from": "h1_view",
+  "map": "m_open",
+  "to": "h2_nefer",
+  "small": "in one day, part 2",
+  "count": "stops",
+  "line": "7.7 km · 93 minutes on foot",
+  "style": "route",
+  "dive": {
+   "at": 65,
+   "frames": "dive",
+   "veil": 0.7
+  }
+ },
+ "words": [
+  {
+   "from": "s0_kiss",
+   "to": "s0b_wall",
+   "text": "This kiss really\nhappened."
+  },
+  {
+   "from": "h2_nefer",
+   "to": "h3_ball",
+   "text": "A queen with\none eye."
+  },
+  {
+   "from": "h3_ball",
+   "to": "h4_syn",
+   "text": "A cross nobody\nwanted."
+  },
+  {
+   "from": "h4_syn",
+   "to": "h5_ice",
+   "text": "He stopped\na fire."
+  }
+ ],
+ "noSubtitles": [
+  "hook",
+  "ticket",
+  "cta"
+ ],
+ "hud": {
+  "from": "way",
+  "to": "ticket-0.3"
+ },
+ "card": 3.7,
+ "stops": [
+  {
+   "at": "way",
+   "n": 0,
+   "time": "10:00",
+   "name": "Warschauer Str."
+  },
+  {
+   "at": "o1_ober",
+   "n": 1,
+   "time": "10:10",
+   "name": "Oberbaum Bridge",
+   "kind": "Old border between East and West",
+   "text": "Named after a tree trunk with nails that closed the river at night.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "e1_wall",
+   "n": 2,
+   "time": "10:35",
+   "name": "East Side Gallery",
+   "kind": "The Wall, painted in 1990",
+   "text": "1.3 kilometres of pictures by more than a hundred artists.",
+   "stay": 45,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "t1_tower",
+   "n": 3,
+   "time": "12:00",
+   "name": "TV Tower",
+   "kind": "Tallest structure in Germany · 1969",
+   "text": "Look at the ball on a sunny day. You may see a cross.",
+   "stay": 15,
+   "fact": [
+    "Height",
+    "368 m"
+   ]
+  },
+  {
+   "at": "n1_niko",
+   "n": 4,
+   "time": "12:25",
+   "name": "Nikolai Quarter",
+   "kind": "The oldest corner of Berlin",
+   "text": "Destroyed in the war, built again for the city’s birthday in 1987.",
+   "stay": 45,
+   "fact": [
+    "Nearby",
+    "Lunch"
+   ]
+  },
+  {
+   "at": "d1_dom",
+   "n": 5,
+   "time": "13:20",
+   "name": "Berlin Cathedral",
+   "kind": "Protestant cathedral · 1905",
+   "text": "270 steps to the dome. The royal family lies in the crypt.",
+   "stay": 60,
+   "fact": [
+    "Ticket",
+    "€15"
+   ]
+  },
+  {
+   "at": "m1_mus",
+   "n": 6,
+   "time": "14:25",
+   "name": "Museum Island",
+   "kind": "Neues Museum · UNESCO",
+   "text": "The bust of Nefertiti, found in 1912. Her left eye is missing.",
+   "stay": 75,
+   "fact": [
+    "Ticket",
+    "€14"
+   ]
+  },
+  {
+   "at": "k1_hof",
+   "n": 7,
+   "time": "15:50",
+   "name": "Hackesche Höfe",
+   "kind": "Eight courtyards · 1906",
+   "text": "Art Nouveau tiles in the first yard, quiet green in the last.",
+   "stay": 20,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "y1_syn",
+   "n": 8,
+   "time": "16:20",
+   "name": "New Synagogue",
+   "kind": "Opened in 1866",
+   "text": "In 1938 a police officer, Wilhelm Krützfeld, stopped the fire.",
+   "stay": 15,
+   "fact": [
+    "View",
+    "Free"
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "from": "m_leg1",
+   "to": "o1_ober",
+   "n": 1,
+   "min": 6,
+   "m": 534
+  },
+  {
+   "from": "m_leg2",
+   "to": "e1_wall",
+   "n": 2,
+   "min": 7,
+   "m": 573
+  },
+  {
+   "from": "m_leg3",
+   "to": "t1_tower",
+   "n": 3,
+   "min": 39,
+   "m": 3251
+  },
+  {
+   "from": "m_leg4",
+   "to": "n1_niko",
+   "n": 4,
+   "min": 7,
+   "m": 609
+  },
+  {
+   "from": "m_leg5",
+   "to": "d1_dom",
+   "n": 5,
+   "min": 10,
+   "m": 837
+  },
+  {
+   "from": "m_leg6",
+   "to": "m1_mus",
+   "n": 6,
+   "min": 4,
+   "m": 330
+  },
+  {
+   "from": "m_leg7",
+   "to": "k1_hof",
+   "n": 7,
+   "min": 10,
+   "m": 844
+  },
+  {
+   "from": "m_leg8",
+   "to": "y1_syn",
+   "n": 8,
+   "min": 9,
+   "m": 761
+  }
+ ],
+ "tags": [
+  {
+   "from": "e3_kiss",
+   "to": "m_leg3",
+   "text": "The kiss of 1979",
+   "tone": "navy"
+  },
+  {
+   "from": "t3_ball",
+   "to": "m_leg4",
+   "text": "The Pope’s revenge",
+   "tone": "navy"
+  },
+  {
+   "from": "n3_plate",
+   "to": "m_leg5",
+   "text": "Concrete slabs, 1980s",
+   "tone": "navy"
+  },
+  {
+   "from": "d3_crypt",
+   "to": "m_leg6",
+   "text": "€15 · dome and crypt"
+  },
+  {
+   "from": "m2_nefer+0.1",
+   "to": "m_leg7",
+   "text": "€14 · Neues Museum"
+  }
+ ],
+ "ticket": {
+  "from": "ticket-0.3",
+  "to": "z2_end",
+  "sub": "Part 2 · one day on foot from the station",
+  "rows": [
+   {
+    "time": "10:10",
+    "name": "Oberbaum Bridge",
+    "note": "free"
+   },
+   {
+    "time": "10:35",
+    "name": "East Side Gallery",
+    "note": "free"
+   },
+   {
+    "time": "12:00",
+    "name": "TV Tower",
+    "note": "view"
+   },
+   {
+    "time": "12:25",
+    "name": "Nikolai Quarter",
+    "note": "lunch"
+   },
+   {
+    "time": "13:20",
+    "name": "Berlin Cathedral",
+    "note": "60 min · €15"
+   },
+   {
+    "time": "14:25",
+    "name": "Museum Island",
+    "note": "75 min · €14"
+   },
+   {
+    "time": "15:50",
+    "name": "Hackesche Höfe",
+    "note": "free"
+   },
+   {
+    "time": "16:20",
+    "name": "New Synagogue",
+    "note": "view"
+   }
+  ],
+  "totals": [
+   {
+    "v": "7.7 km",
+    "l": "on foot"
+   },
+   {
+    "v": "93 min",
+    "l": "of walking"
+   },
+   {
+    "v": "€49–64",
+    "l": "budget, estimate"
+   }
+  ],
+  "small": [
+   "Cathedral €15, museum €14, food €20–35 (estimate).",
+   "Checked January 2027. Look again before you go."
+  ]
+ },
+ "end": {
+  "from": "cta.end+0.5",
+  "lines": [
+   "Video: POPtravel (CC BY 3.0)",
+   "Photos: Wikimedia Commons, names in the description",
+   "Map: © OpenStreetMap contributors, OpenMapTiles",
+   "Narrator and music are AI-made"
+  ],
+  "title": "Wait for the sun."
+ },
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles"
+}

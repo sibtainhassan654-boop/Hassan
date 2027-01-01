@@ -1,0 +1,135 @@
+{
+ "voice": "ryan",
+ "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
+ "lines": [
+  {
+   "id": "story",
+   "text": "Napoleon stole these horses, and took them to Paris.",
+   "gold": [
+    "stole these horses"
+   ],
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
+   "note": "story, hook and hook2 are one recording, cut at the pauses"
+  },
+  {
+   "id": "hook",
+   "text": "This is Berlin in one day, part one. Eight stops,",
+   "gold": [
+    "one day"
+   ],
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+  },
+  {
+   "id": "hook2",
+   "text": "a library without books, and a car that was lower than the border. And it all starts at the train station.",
+   "gold": [
+    "without books",
+    "lower than the border",
+    "the train station"
+   ],
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+  },
+  {
+   "id": "way",
+   "text": "Out of the station, over the river. The first stop is thirteen minutes away.",
+   "gold": [
+    "thirteen minutes"
+   ],
+   "style": "Speak like a local telling a friend the way, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  },
+  {
+   "id": "reich",
+   "text": "First, the Reichstag. In 1945, Soviet soldiers wrote their names on its walls. You can still see them today. The glass dome is free, but you have to sign up.",
+   "gold": [
+    "wrote their names",
+    "free"
+   ],
+   "style": "Speak like a local telling a friend a surprising story, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "First, the Rikes-tahg. In nineteen forty-five, Soviet soldiers wrote their names on its walls. You can still see them today. The glass dome is free, but you have to sign up."
+  },
+  {
+   "id": "gate",
+   "text": "Here are the stolen horses. Napoleon packed them in boxes in 1806. Eight years later, Prussian soldiers found them in Paris, and brought them home.",
+   "gold": [
+    "the stolen horses",
+    "1806"
+   ],
+   "style": "Speak like a local telling a friend a good story, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "Here are the stolen horses. Napoleon packed them in boxes in eighteen oh six. Eight years later, Prussian soldiers found them in Paris, and brought them home."
+  },
+  {
+   "id": "holo",
+   "text": "Then it gets quiet. 2,711 blocks, for the murdered Jews of Europe. Walk in alone. The ground sinks, and the city disappears.",
+   "gold": [
+    "2,711"
+   ],
+   "style": "Speak like a local telling a friend something serious, quiet and respectful, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "Then it gets quiet. Two thousand seven hundred and eleven blocks, for the murdered Jews of Europe. Walk in alone. The ground sinks, and the city disappears."
+  },
+  {
+   "id": "pots",
+   "text": "In 1924, this square was so busy that it got a traffic tower. Then the Wall cut through it, and only grass was left. Almost everything here is new.",
+   "gold": [
+    "a traffic tower",
+    "the Wall"
+   ],
+   "style": "Speak like a local telling a friend a surprising story, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "In nineteen twenty-four, this square was so busy that it got a traffic tower. Then the Wall cut through it, and only grass was left. Almost everything here is new."
+  },
+  {
+   "id": "topo",
+   "text": "Here stood the headquarters of the Gestapo. Today it is a museum, and it is free. Outside stands a real piece of the Wall.",
+   "gold": [
+    "free",
+    "a real piece"
+   ],
+   "style": "Speak like a local telling a friend a serious story, quiet and clear, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  },
+  {
+   "id": "check",
+   "text": "Checkpoint Charlie. In 1963, a man took the windscreen off a tiny sports car, and drove under the barrier, with his fiancée and her mother inside.",
+   "gold": [
+    "a tiny sports car",
+    "under the barrier"
+   ],
+   "style": "Speak like a local telling a friend an exciting true story, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "Checkpoint Charlie. In nineteen sixty-three, a man took the windscreen off a tiny sports car, and drove under the barrier, with his fiancée and her mother inside."
+  },
+  {
+   "id": "gend",
+   "text": "Two towers, face to face. Everybody calls them cathedrals, but they never were. The name comes from the French word for dome.",
+   "gold": [
+    "they never were"
+   ],
+   "style": "Speak like a local telling a friend a small secret, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  },
+  {
+   "id": "bebel",
+   "text": "And at the end, look down. Under this glass is a library with empty shelves. Room for twenty thousand books. In May 1933, the Nazis burned them here.",
+   "gold": [
+    "look down",
+    "empty shelves"
+   ],
+   "style": "Speak like a local telling a friend a serious story, quiet and respectful, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "And at the end, look down. Under this glass is a library with empty shelves. Room for twenty thousand books. In May nineteen thirty-three, the Nazis burned them here."
+  },
+  {
+   "id": "ticket",
+   "text": "That's your ticket, punched. 5.5 kilometres, 66 minutes on foot. All eight stops are free.",
+   "gold": [
+    "punched"
+   ],
+   "style": "Speak like a local telling a friend something useful, relaxed and friendly, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "That's your ticket, punched. Five point five kilometres, sixty-six minutes on foot. All eight stops are free."
+  },
+  {
+   "id": "cta",
+   "text": "Save it. Part two starts at the Wall.",
+   "gold": [
+    "Save it",
+    "Part two"
+   ],
+   "style": "Speak like a local telling a friend goodbye, relaxed, with a smile, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  }
+ ]
+}

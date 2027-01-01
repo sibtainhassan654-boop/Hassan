@@ -10,7 +10,7 @@ const exe = ['/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shel
 const t0 = Date.now(), inputProps = {edit: JSON.parse(readFileSync(editFile, 'utf8'))};
 const serveUrl = await bundle({entryPoint: join(resolve(import.meta.dirname, '..'), 'src/index.tsx'), publicDir: resolve(pub), symlinkPublicDir: true} as never);
 const common = {serveUrl, browserExecutable: exe, timeoutInMilliseconds: 120000, chromiumOptions: {gl: 'swangle' as const, enableMultiProcessOnLinux: true}};
-const composition = await selectComposition({...common, id: 'StationwalkV23', inputProps});
+const composition = await selectComposition({...common, id: opt('--id') ?? 'StationwalkV23', inputProps});
 if (opt('--still')) {
   mkdirSync(opt('--to')!, {recursive: true});
   for (const s of opt('--still')!.split(',')) await renderStill({...common, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(Number(s) * 30)), output: join(opt('--to')!, `${String(Math.round(Number(s) * 100)).padStart(5, '0')}.jpg`), imageFormat: 'jpeg', jpegQuality: 88, scale: Number(opt('--scale') ?? 0.5)});

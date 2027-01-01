@@ -1,0 +1,836 @@
+{
+ "sfx": [],
+ "beds": [],
+ "titles": [],
+ "marks": {},
+ "start": 0.6,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 2.7,
+ "tempo": {},
+ "gaps": {
+  "hook": 0.35,
+  "hook2": 1.25,
+  "way": 0.3,
+  "ober": 1.9,
+  "esg": 4.55,
+  "tower": 4.55,
+  "niko": 4.55,
+  "dom": 4.55,
+  "mus": 4.55,
+  "hack": 4.55,
+  "syn": 5.1,
+  "ticket": 2.0,
+  "cta": 0.4
+ },
+ "shots": [
+  {
+   "id": "s0_kiss",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_kiss.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The painted kiss, close.",
+   "ease": "linear"
+  },
+  {
+   "id": "s0b_wall",
+   "at": "story:today-0.25",
+   "kind": "photo",
+   "src": "ph_berlinw.jpg",
+   "from": [
+    0.36,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.96
+   ],
+   "exposure": 0.5,
+   "why": "The painted Wall.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h1_view",
+   "at": "hook-0.3",
+   "kind": "photo",
+   "src": "ph_skyline.jpg",
+   "from": [
+    0.6,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.45,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The town at sunrise; the camera flight lies over it.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "m_open",
+   "at": "hook:eight-0.2",
+   "kind": "map",
+   "enter": "cut",
+   "len": 1,
+   "why": "The camera dives into the map; the gold line lights all eight stops."
+  },
+  {
+   "id": "h2_nefer",
+   "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_nefer.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.72
+   ],
+   "exposure": 0.5,
+   "why": "Nefertiti, from the front.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h3_ball",
+   "at": "hook2:cross-0.35",
+   "kind": "photo",
+   "src": "ph_ball.jpg",
+   "from": [
+    0.47,
+    0.42,
+    0.9
+   ],
+   "to": [
+    0.47,
+    0.42,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "The ball of the tower in the light.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h4_syn",
+   "at": "hook2:policeman-0.35",
+   "kind": "photo",
+   "src": "ph_syndome.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "exposure": 0.5,
+   "why": "The golden dome.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h5_ice",
+   "at": "hook2:it-0.25",
+   "kind": "photo",
+   "src": "ph_sbahn.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "A red and yellow train of the S-Bahn.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h6_board",
+   "at": "hook2:train-0.1",
+   "kind": "photo",
+   "src": "ph_warsch.jpg",
+   "from": [
+    0.46,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The real station sign."
+  },
+  {
+   "id": "w1_ubahn",
+   "at": "way-0.12",
+   "kind": "photo",
+   "src": "ph_ubahn.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The underground comes up, the bridge behind it.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg1",
+   "at": "way:first-0.15",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "o1_ober",
+   "at": "ober-0.15",
+   "kind": "photo",
+   "src": "ph_ober2.jpg",
+   "from": [
+    0.5,
+    0.56,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.82
+   ],
+   "exposure": 0.5,
+   "why": "The two towers of the bridge.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "o2_arc",
+   "at": "ober+3.75",
+   "kind": "photo",
+   "src": "ph_arcade.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.62
+   ],
+   "exposure": 0.5,
+   "why": "Through the arches, on foot.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "o3_river",
+   "at": "ober:later-0.3",
+   "kind": "photo",
+   "src": "ph_ober.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The bridge over the river that was the border.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg2",
+   "at": "ober.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Seven minutes to the Wall."
+  },
+  {
+   "id": "e1_wall",
+   "at": "esg-0.15",
+   "kind": "photo",
+   "src": "ph_mural.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Along the painted Wall.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "e2_wall",
+   "at": "esg+3.75",
+   "kind": "photo",
+   "src": "ph_berlinw.jpg",
+   "from": [
+    0.62,
+    0.5,
+    0.96
+   ],
+   "to": [
+    0.36,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Another picture on the Wall.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "e3_kiss",
+   "at": "esg:here-0.3",
+   "kind": "photo",
+   "src": "ph_kiss.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "The kiss.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg3",
+   "at": "esg.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Thirty-nine minutes, the longest leg of the day."
+  },
+  {
+   "id": "t1_tower",
+   "at": "tower-0.15",
+   "kind": "photo",
+   "src": "ph_tvclock.jpg",
+   "from": [
+    0.5,
+    0.62,
+    0.6
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.56
+   ],
+   "exposure": 0.5,
+   "why": "The tower behind the world clock.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t2_up",
+   "at": "tower+3.75",
+   "kind": "photo",
+   "src": "ph_tv.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.4
+   ],
+   "to": [
+    0.5,
+    0.3,
+    0.36
+   ],
+   "exposure": 0.5,
+   "why": "Up the tower.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t3_ball",
+   "at": "tower:sunny-0.35",
+   "kind": "photo",
+   "src": "ph_ball.jpg",
+   "from": [
+    0.47,
+    0.42,
+    0.96
+   ],
+   "to": [
+    0.47,
+    0.42,
+    0.66
+   ],
+   "exposure": 0.5,
+   "why": "The ball with its steel tiles in the sun.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t4_cross",
+   "at": "tower:berliners-0.3",
+   "kind": "photo",
+   "src": "ph_crosses.jpg",
+   "from": [
+    0.62,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The ball and the cross of the cathedral in one view.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg4",
+   "at": "tower.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Seven minutes to the oldest corner."
+  },
+  {
+   "id": "n1_niko",
+   "at": "niko-0.15",
+   "kind": "photo",
+   "src": "ph_niko.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The quarter from the river.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "n2_walk",
+   "at": "niko+3.75",
+   "kind": "clip",
+   "src": "nikolai.webm",
+   "t": 14,
+   "x": 0.3,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Along the arcade in the rain.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "n3_plate",
+   "at": "niko:partly-0.4",
+   "kind": "photo",
+   "src": "ph_plate.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.88
+   ],
+   "exposure": 0.5,
+   "why": "Concrete slabs with old shapes.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg5",
+   "at": "niko.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Ten minutes to the cathedral."
+  },
+  {
+   "id": "d1_dom",
+   "at": "dom-0.15",
+   "kind": "photo",
+   "src": "ph_cath.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The cathedral from the garden.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d2_up",
+   "at": "dom+3.75",
+   "kind": "photo",
+   "src": "ph_tvclouds.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The view from the walk around the dome.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "d3_crypt",
+   "at": "dom:under-0.35",
+   "kind": "photo",
+   "src": "ph_crypt.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "exposure": 0.46,
+   "why": "The crypt.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg6",
+   "at": "dom.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Four minutes to the museums."
+  },
+  {
+   "id": "m1_mus",
+   "at": "mus-0.15",
+   "kind": "photo",
+   "src": "ph_museum2.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.52,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The new entrance of the island.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m2_nefer",
+   "at": "mus+3.75",
+   "kind": "photo",
+   "src": "ph_neferp.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Nefertiti from the side.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m3_eye",
+   "at": "mus:her-0.3",
+   "kind": "photo",
+   "src": "ph_nefer.jpg",
+   "from": [
+    0.5,
+    0.46,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.5
+   ],
+   "exposure": 0.5,
+   "why": "Her face from the front; one eye is missing.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg7",
+   "at": "mus.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Ten minutes to the courtyards."
+  },
+  {
+   "id": "k1_hof",
+   "at": "hack-0.15",
+   "kind": "photo",
+   "src": "ph_hof.jpg",
+   "from": [
+    0.5,
+    0.56,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The first yard with its blue tiles.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "k2_green",
+   "at": "hack+3.75",
+   "kind": "photo",
+   "src": "ph_hofgreen.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.56,
+    0.5,
+    0.92
+   ],
+   "exposure": 0.5,
+   "why": "A green yard further in.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "k3_night",
+   "at": "hack:just-0.3",
+   "kind": "photo",
+   "src": "ph_hofnight.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The yards in the evening.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg8",
+   "at": "hack.end+0.9",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Nine minutes to the last stop."
+  },
+  {
+   "id": "y1_syn",
+   "at": "syn-0.15",
+   "kind": "photo",
+   "src": "ph_syn.jpg",
+   "from": [
+    0.5,
+    0.58,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.42,
+    0.82
+   ],
+   "exposure": 0.5,
+   "why": "The front of the synagogue.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "y2_quiet",
+   "at": "syn+3.75",
+   "kind": "photo",
+   "src": "ph_syntree.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.84
+   ],
+   "exposure": 0.38,
+   "why": "The dome, quiet, almost without colour.",
+   "sat": 0.2,
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "y3_dome",
+   "at": "syn:fire+1.9",
+   "kind": "photo",
+   "src": "ph_syndome.jpg",
+   "from": [
+    0.5,
+    0.56,
+    0.96
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The golden dome today.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z1_tick",
+   "at": "ticket-0.35",
+   "kind": "photo",
+   "src": "ph_skyline.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The town at sunrise while the ticket is read.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "z2_end",
+   "at": "cta-0.3",
+   "kind": "photo",
+   "src": "ph_tv.jpg",
+   "from": [
+    0.5,
+    0.36,
+    0.44
+   ],
+   "to": [
+    0.5,
+    0.32,
+    0.36
+   ],
+   "exposure": 0.5,
+   "why": "The tower again, in blue sky.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z3_spree",
+   "at": "cta.end+0.15",
+   "kind": "clip",
+   "src": "spree.webm",
+   "t": 11,
+   "x": 0.4,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "A boat on the river.",
+   "enter": "fade",
+   "len": 12
+  }
+ ]
+}

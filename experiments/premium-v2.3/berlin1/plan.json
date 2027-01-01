@@ -1,0 +1,818 @@
+{
+ "sfx": [],
+ "beds": [],
+ "titles": [],
+ "marks": {},
+ "start": 0.6,
+ "gap": 0.28,
+ "pause": 0.28,
+ "tail": 2.7,
+ "tempo": {},
+ "gaps": {
+  "hook": 0.35,
+  "hook2": 1.25,
+  "way": 0.3,
+  "reich": 1.9,
+  "gate": 4.55,
+  "holo": 4.55,
+  "pots": 5.3,
+  "topo": 4.55,
+  "check": 4.55,
+  "gend": 4.55,
+  "bebel": 4.55,
+  "ticket": 2.0,
+  "cta": 0.4
+ },
+ "shots": [
+  {
+   "id": "s0_quad",
+   "at": 0,
+   "kind": "photo",
+   "src": "ph_quad.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The four horses, close.",
+   "ease": "linear"
+  },
+  {
+   "id": "s0b_paint",
+   "at": "story:and-0.25",
+   "kind": "photo",
+   "src": "ph_paint.jpg",
+   "from": [
+    0.42,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "Napoleon rides into Berlin through the gate, painted by Meynier.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h1_view",
+   "at": "hook-0.3",
+   "kind": "photo",
+   "src": "ph_gateblue.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.45,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The gate; the camera flight lies over it.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "m_open",
+   "at": "hook:eight-0.2",
+   "kind": "map",
+   "enter": "cut",
+   "len": 1,
+   "why": "The camera dives into the map; the gold line lights all eight stops."
+  },
+  {
+   "id": "h2_lib",
+   "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_libnight.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The empty shelves under the glass, at night.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h3_car",
+   "at": "hook2:car-0.35",
+   "kind": "photo",
+   "src": "ph_sprite.jpg",
+   "from": [
+    0.46,
+    0.56,
+    0.9
+   ],
+   "to": [
+    0.52,
+    0.56,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The same model of car as in the escape of 1963.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h5_ice",
+   "at": "hook2:it-0.25",
+   "kind": "photo",
+   "src": "ph_ice.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.92
+   ],
+   "exposure": 0.5,
+   "why": "An ICE in Berlin main station.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h6_board",
+   "at": "hook2:train-0.1",
+   "kind": "photo",
+   "src": "ph_sign9.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.96
+   ],
+   "exposure": 0.5,
+   "why": "The real nameboard; made longer above and below with its own colours."
+  },
+  {
+   "id": "w1_hbf",
+   "at": "way-0.12",
+   "kind": "photo",
+   "src": "ph_hbf.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.54,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "Out of the glass station.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg1",
+   "at": "way:first-0.15",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Station marker, then the gold line starts to walk."
+  },
+  {
+   "id": "r1_reich",
+   "at": "reich-0.15",
+   "kind": "clip",
+   "src": "reichstag.webm",
+   "t": 12.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Walking along the front in the rain.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "r2_names",
+   "at": "reich+3.75",
+   "kind": "photo",
+   "src": "ph_names.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "The names on the wall.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "r3_dome",
+   "at": "reich:glass-0.3",
+   "kind": "photo",
+   "src": "ph_dome.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.46,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "Inside the glass dome.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg2",
+   "at": "reich.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Three minutes to the gate."
+  },
+  {
+   "id": "g1_gate",
+   "at": "gate-0.15",
+   "kind": "clip",
+   "src": "gate.webm",
+   "t": 40,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Across the wet square to the gate.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "g2_paint",
+   "at": "gate+3.75",
+   "kind": "photo",
+   "src": "ph_paint.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.46,
+    0.36,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "Napoleon in front of the gate.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "g3_gate",
+   "at": "gate:found-0.3",
+   "kind": "photo",
+   "src": "ph_quad.jpg",
+   "from": [
+    0.5,
+    0.46,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The horses, back in their place.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg3",
+   "at": "gate.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Five minutes to the memorial."
+  },
+  {
+   "id": "o1_mem",
+   "at": "holo-0.15",
+   "kind": "clip",
+   "src": "memorial.webm",
+   "t": 5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "The field of stones from the edge.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "o2_walk",
+   "at": "holo+3.75",
+   "kind": "clip",
+   "src": "memorial.webm",
+   "t": 55,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Between the blocks, at walking pace.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "o3_deep",
+   "at": "holo:ground-0.3",
+   "kind": "clip",
+   "src": "memorial.webm",
+   "t": 79,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Deeper; only a strip of sky is left.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg4",
+   "at": "holo.end+1.1",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Ten minutes to the square."
+  },
+  {
+   "id": "p1_pots",
+   "at": "pots-0.15",
+   "kind": "photo",
+   "src": "ph_pots.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.48,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The towers of today.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "p2_turm",
+   "at": "pots+3.75",
+   "kind": "photo",
+   "src": "ph_turm20.jpg",
+   "from": [
+    0.56,
+    0.5,
+    1
+   ],
+   "to": [
+    0.66,
+    0.5,
+    0.8
+   ],
+   "exposure": 0.46,
+   "why": "The traffic tower among buses.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "p3_wall",
+   "at": "pots:then-0.3",
+   "kind": "photo",
+   "src": "ph_wall75.jpg",
+   "from": [
+    0.3,
+    0.5,
+    1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    1
+   ],
+   "exposure": 0.46,
+   "why": "The same place in 1975: wall and grass.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "p4_now",
+   "at": "pots:almost-0.3",
+   "kind": "clip",
+   "src": "potsdam.webm",
+   "t": 17.5,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "The same place today.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg5",
+   "at": "pots.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Thirteen minutes along the line of the Wall."
+  },
+  {
+   "id": "t1_topo",
+   "at": "topo-0.15",
+   "kind": "clip",
+   "src": "topo.webm",
+   "t": 0.5,
+   "x": 0.42,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "The museum ground with the Wall above it.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t2_ruins",
+   "at": "topo+3.75",
+   "kind": "clip",
+   "src": "ruins.webm",
+   "t": 20.5,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "The cellars of the old headquarters.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "t3_wall",
+   "at": "topo:outside-0.3",
+   "kind": "photo",
+   "src": "ph_wall.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.4,
+    0.5,
+    0.86
+   ],
+   "exposure": 0.5,
+   "why": "The Wall, close.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg6",
+   "at": "topo.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Seven minutes to the crossing."
+  },
+  {
+   "id": "c1_char",
+   "at": "check-0.15",
+   "kind": "clip",
+   "src": "charlie.webm",
+   "t": 12,
+   "x": 0.55,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "Friedrichstrasse in the evening rain.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "c2_car",
+   "at": "check+3.75",
+   "kind": "photo",
+   "src": "ph_sprite2.jpg",
+   "from": [
+    0.4,
+    0.55,
+    0.9
+   ],
+   "to": [
+    0.56,
+    0.55,
+    0.8
+   ],
+   "exposure": 0.5,
+   "why": "The same model of car.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "c3_booth",
+   "at": "check:drove-0.3",
+   "kind": "clip",
+   "src": "charlie.webm",
+   "t": 64,
+   "x": 0.5,
+   "y": 0.5,
+   "zoom": [
+    1.06,
+    1.1
+   ],
+   "exposure": 0.5,
+   "stab": 0,
+   "why": "The booth and its sandbags.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg7",
+   "at": "check.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Ten minutes to the square."
+  },
+  {
+   "id": "n1_gend",
+   "at": "gend-0.15",
+   "kind": "photo",
+   "src": "ph_gendeve.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.92
+   ],
+   "exposure": 0.5,
+   "why": "The square in the evening.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "n2_french",
+   "at": "gend+3.75",
+   "kind": "photo",
+   "src": "ph_french.jpg",
+   "from": [
+    0.5,
+    0.6,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.36,
+    0.7
+   ],
+   "exposure": 0.5,
+   "why": "Up the French tower.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "n3_above",
+   "at": "gend:name-0.3",
+   "kind": "photo",
+   "src": "ph_gend.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The square from above.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "m_leg8",
+   "at": "gend.end+0.35",
+   "kind": "map",
+   "enter": "push",
+   "len": 6,
+   "why": "Five minutes to the last stop."
+  },
+  {
+   "id": "b1_lib",
+   "at": "bebel-0.15",
+   "kind": "photo",
+   "src": "ph_lib.jpg",
+   "from": [
+    0.5,
+    0.4,
+    0.8
+   ],
+   "to": [
+    0.5,
+    0.62,
+    0.76
+   ],
+   "exposure": 0.5,
+   "why": "From the church down to the glass in the ground.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "b2_shelves",
+   "at": "bebel+3.75",
+   "kind": "photo",
+   "src": "ph_libnight.jpg",
+   "from": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "to": [
+    0.5,
+    0.52,
+    0.66
+   ],
+   "exposure": 0.5,
+   "why": "Empty white shelves.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "b3_burn",
+   "at": "bebel:may-0.35",
+   "kind": "photo",
+   "src": "ph_burn.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.42,
+   "why": "The night of 10 May 1933 on this square. No effect.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "b4_far",
+   "at": "bebel.end-0.1",
+   "kind": "photo",
+   "src": "ph_libfar.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.56,
+    0.9
+   ],
+   "exposure": 0.46,
+   "why": "A white light in the dark square.",
+   "enter": "fade",
+   "len": 12
+  },
+  {
+   "id": "z1_tick",
+   "at": "ticket-0.35",
+   "kind": "photo",
+   "src": "ph_potsn.jpg",
+   "from": [
+    0.34,
+    0.5,
+    1
+   ],
+   "to": [
+    0.62,
+    0.5,
+    1
+   ],
+   "exposure": 0.5,
+   "why": "The evening while the ticket is read.",
+   "ease": "linear",
+   "enter": "fade",
+   "len": 10
+  },
+  {
+   "id": "z2_end",
+   "at": "cta-0.3",
+   "kind": "photo",
+   "src": "ph_wallst.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.92
+   ],
+   "exposure": 0.5,
+   "why": "The Wall along the street.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "z3_next",
+   "at": "cta.end+0.15",
+   "kind": "photo",
+   "src": "ph_berlinw.jpg",
+   "from": [
+    0.4,
+    0.5,
+    1
+   ],
+   "to": [
+    0.55,
+    0.5,
+    0.94
+   ],
+   "exposure": 0.5,
+   "why": "The painted Wall: the start of part two.",
+   "enter": "fade",
+   "len": 12
+  }
+ ]
+}

@@ -10,7 +10,7 @@ export interface Shot {id: string; file: string; from: number; dur: number; ente
 export interface Stop {frame: number; n: number; time: string; name: string; kind?: string; text?: string; stay?: number; fact?: [string, string]; card?: number; file?: string}
 export interface Edit {
   frames: number; audio: string; shots: Shot[]; cues: Cue[]; town: string; stops: number; route: [number, number][]; points: [number, number][];
-  opening: {map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label' | 'credits' | 'glass' | 'route'; label?: string; facts?: [string, string][]; dive: {at: number; frames: string; veil?: number}}; words: {from: number; to: number; text: string; y?: number}[];
+  pill?: string; opening: {from?: number; map: number; to: number; small: string; count: string; line: string; walk: [number, number]; dur: number; style?: 'train' | 'numbers' | 'label' | 'credits' | 'glass' | 'route'; label?: string; facts?: [string, string][]; dive: {at: number; frames: string; veil?: number}}; words: {from: number; to: number; text: string; y?: number}[];
   hud: {from: number; to: number}; plan: Stop[]; legs: {from: number; dur: number; n: number; min: number; m: number}[]; walker: {frame: number; at: number}[];
   tags: {from: number; to: number; text: string; tone?: 'gold' | 'navy'}[]; mapCredit: string;
   ticket: {from: number; to: number; rows: {time: string; name: string; note: string}[]; totals: {v: string; l: string}[]; small: string[]};
@@ -122,10 +122,10 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
 };
 
 /** Big single words that answer the voice in the hook. */
-const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 138}) => {
+const Word: React.FC<{text: string; dur: number; town: string; y?: number; pill?: string}> = ({text, dur, town, y = 138, pill}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 5, dur - 5, dur], [0, 1, 1, 0], clamp);
   return <><AbsoluteFill style={{opacity: o, background: `linear-gradient(180deg,rgba(9,16,30,${y > 600 ? 0 : 0.74}) 0,rgba(9,16,30,${y > 600 ? 0 : 0.6}) 360px,rgba(9,16,30,0) 690px)`}} /><div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
-    <div style={{display: 'inline-block', padding: '11px 24px 12px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 28, lineHeight: 1, letterSpacing: '.16em', color: c.gold}}>{town.toUpperCase()} IN ONE DAY</div>
+    <div style={{display: 'inline-block', padding: '11px 24px 12px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 28, lineHeight: 1, letterSpacing: '.16em', color: c.gold}}>{pill ?? `${town.toUpperCase()} IN ONE DAY`}</div>
     <div style={{fontFamily: serif, fontWeight: 700, fontSize: 118, lineHeight: 1.06, marginTop: 14, color: c.white, letterSpacing: '-.015em', whiteSpace: 'pre-line'}}>{text}</div>
   </div></>;
 };
@@ -193,7 +193,7 @@ const Final: React.FC<{e: Edit}> = ({e}) => {
     <AbsoluteFill style={{background: 'rgba(11,19,34,.55)', opacity: a}} />
     <div style={{position: 'absolute', left: 60, right: 60, top: 226, height: 1196, background: '#0E182B', borderRadius: 20, boxShadow: '0 24px 90px rgba(5,9,17,.7)', transform: `translateY(${(1 - a) * 1300}px) rotate(${(1 - a) * 4}deg)`, overflow: 'hidden', fontFamily: body}}>
       <div style={{background: c.gold, color: c.navy, height: 206, padding: '26px 40px', boxSizing: 'border-box'}}>
-        <div style={{fontFamily: serif, fontWeight: 800, fontSize: 94, lineHeight: 1, letterSpacing: '-.02em'}}>{e.town}</div><div style={{fontWeight: 600, fontSize: 33, lineHeight: 1, marginTop: 14}}>One day on foot from the station</div>
+        <div style={{fontFamily: serif, fontWeight: 800, fontSize: 94, lineHeight: 1, letterSpacing: '-.02em'}}>{e.town}</div><div style={{fontWeight: 600, fontSize: 33, lineHeight: 1, marginTop: 14}}>{(t as {sub?: string}).sub ?? 'One day on foot from the station'}</div>
       </div>
       <Route e={e} x={724} y={26} w={180} h={110} p={1} dark />
       <div style={{borderTop: `4px dotted ${c.gold}`, margin: '8px 20px 0'}} />
@@ -224,8 +224,8 @@ const End: React.FC<{e: Edit}> = ({e}) => {
 export const Episode: React.FC<{edit: Edit}> = ({edit: e}) => <AbsoluteFill style={{backgroundColor: c.navy}}>
   {e.shots.map((s, i) => { const n = e.shots[i + 1], hold = n && n.enter && n.enter !== 'cut' ? (n.len ?? 8) + 1 : 0; return <Sequence key={s.id} from={s.from} durationInFrames={s.dur + hold} premountFor={20}><Picture s={s} /></Sequence>; })}
   <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,19,34,.22) 0, rgba(11,19,34,.05) 620px, rgba(11,19,34,0) 1100px, rgba(11,19,34,.3) 1500px, rgba(11,19,34,.3) 1920px)'}} />
-  <Sequence durationInFrames={e.opening.to}><Opening e={e} /></Sequence>
-  {e.words.map((w) => <Sequence key={w.from} from={w.from} durationInFrames={w.to - w.from}><Word text={w.text} dur={w.to - w.from} town={e.town} y={w.y} /></Sequence>)}
+  <Sequence from={e.opening.from ?? 0} durationInFrames={e.opening.to}><Opening e={e} /></Sequence>
+  {e.words.map((w) => <Sequence key={w.from} from={w.from} durationInFrames={w.to - w.from}><Word text={w.text} dur={w.to - w.from} town={e.town} y={w.y} pill={e.pill} /></Sequence>)}
   <Ticket e={e} />
   {e.plan.filter((p) => p.card).map((p) => <Sequence key={p.n} from={p.frame} durationInFrames={p.card!} premountFor={20}><Card s={p} stops={e.stops} /></Sequence>)}
   {e.tags.map((t) => <Sequence key={t.from} from={t.from} durationInFrames={t.to - t.from}><Tag text={t.text} dur={t.to - t.from} tone={t.tone} /></Sequence>)}

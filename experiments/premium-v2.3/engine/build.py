@@ -34,13 +34,13 @@ for p in plan[1:]:
     walker += [dict(frame=max(f0, walker[-1]['frame'] + 1), at=p['n'] - 1), dict(frame=max(p['frame'], walker[-1]['frame'] + 2), at=p['n'])]
 rng = lambda x: {'from': F(x['from']), 'to': F(x['to']), 'text': x['text'], **{k: x[k] for k in ('tone', 'y') if k in x}}
 t = M['ticket']
-E = dict(frames=T['frames'], audio='mix.wav', town=M['town'], stops=len(plan) - 1, route=route, points=[s['coord'] for s in stops],
+E = dict(frames=T['frames'], audio='mix.wav', town=M['town'], **({'pill': M['pill']} if 'pill' in M else {}), stops=len(plan) - 1, route=route, points=[s['coord'] for s in stops],
     shots=[{k: v for k, v in dict(id=s['id'], file=f"{'maps' if s['kind'] == 'map' else 'shots'}/{s['id']}.mp4", dur=s['frames'], enter=s.get('enter', 'cut'), len=s.get('len', 8), map=s['kind'] == 'map' or None, **{'from': s['start']}).items() if v is not None} for s in S],
-    cues=cues, noSubtitles=M.get('noSubtitles', []), opening=dict(map=F(M['opening']['map']), to=F(M['opening']['to']), **{k: M['opening'][k] for k in ('small', 'count', 'line', 'style', 'label', 'facts', 'dive') if k in M['opening']}, walk=next(x['walkT'] for x in mm if x['id'] == M['opening']['map']), dur=next(x['dur'] for x in mm if x['id'] == M['opening']['map'])),
+    cues=cues, noSubtitles=M.get('noSubtitles', []), opening=dict(**({'from': F(M['opening']['from'])} if 'from' in M['opening'] else {}), map=F(M['opening']['map']) - F(M['opening'].get('from', 0)), to=F(M['opening']['to']) - F(M['opening'].get('from', 0)), **{k: M['opening'][k] for k in ('small', 'count', 'line', 'style', 'label', 'facts', 'dive') if k in M['opening']}, walk=next(x['walkT'] for x in mm if x['id'] == M['opening']['map']), dur=next(x['dur'] for x in mm if x['id'] == M['opening']['map'])),
     words=[rng(x) for x in M['words']], tags=[rng(x) for x in M['tags']], hud={'from': F(M['hud']['from']), 'to': F(M['hud']['to'])}, plan=plan, legs=legs, walker=walker, mapCredit=M['mapCredit'],
     ticket=dict(t, **{'from': F(t['from']), 'to': F(t['to'])}), end=dict(lines=M['end']['lines'], **({'title': M['end']['title']} if 'title' in M['end'] else {}), **{'from': F(M['end']['from'])}))
 op = os.path.join(os.path.dirname(os.path.abspath(sys.argv[3])), 'opening.json')
-if os.path.exists(op) and json.load(open(op))['frames'] < F(M['opening']['map']) + 1: sys.exit(f"opening.json: the flight needs {F(M['opening']['map']) + 1} frames or more")
+if os.path.exists(op) and json.load(open(op))['frames'] < E['opening']['map'] + 1: sys.exit(f"opening.json: the flight needs {E['opening']['map'] + 1} frames or more")
 json.dump(E, open(work + '/edit.json', 'w'), indent=1, ensure_ascii=False)
 kind = {}
 for s in S: kind[s['kind']] = kind.get(s['kind'], 0) + s['frames']

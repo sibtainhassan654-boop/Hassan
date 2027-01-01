@@ -1,0 +1,15 @@
+{
+ "voice": "ryan",
+ "lines": [
+  {
+   "id": "ta",
+   "text": "Every day at noon, this church wakes up. Germany is full of stories like this: a ship that never sails, a devil's footprint, a prison just for students. And you can walk to every one of them.",
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+  },
+  {
+   "id": "tb",
+   "text": "One town, one day, on foot from the station. We show you every stop on the map, how long it takes, and what it costs. This is Stationwalk. Get off the train, and start walking.",
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+  }
+ ]
+}

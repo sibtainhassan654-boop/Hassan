@@ -1,0 +1,335 @@
+{
+ "town": "Berlin",
+ "pill": "BERLIN IN ONE DAY · PART 1",
+ "episode": "berlin1",
+ "opening": {
+  "from": "h1_view",
+  "map": "m_open",
+  "to": "h2_lib",
+  "small": "in one day, part 1",
+  "count": "stops",
+  "line": "5.5 km · 66 minutes on foot",
+  "style": "route",
+  "dive": {
+   "at": 65,
+   "frames": "dive",
+   "veil": 0.7
+  }
+ },
+ "words": [
+  {
+   "from": "s0_quad",
+   "to": "s0b_paint",
+   "text": "Napoleon stole\nthese horses."
+  },
+  {
+   "from": "h2_lib",
+   "to": "h3_car",
+   "text": "A library\nwithout books."
+  },
+  {
+   "from": "h3_car",
+   "to": "h5_ice",
+   "text": "Lower than\nthe border."
+  }
+ ],
+ "noSubtitles": [
+  "hook",
+  "ticket",
+  "cta"
+ ],
+ "hud": {
+  "from": "way",
+  "to": "ticket-0.3"
+ },
+ "card": 3.7,
+ "stops": [
+  {
+   "at": "way",
+   "n": 0,
+   "time": "10:00",
+   "name": "Berlin Hbf"
+  },
+  {
+   "at": "r1_reich",
+   "n": 1,
+   "time": "10:15",
+   "name": "Reichstag",
+   "kind": "Seat of the German parliament",
+   "text": "Soviet soldiers signed the walls in 1945. The glass dome is free, with registration.",
+   "stay": 20,
+   "fact": [
+    "Dome",
+    "Free"
+   ]
+  },
+  {
+   "at": "g1_gate",
+   "n": 2,
+   "time": "10:40",
+   "name": "Brandenburg Gate",
+   "kind": "City gate · 1793",
+   "text": "Napoleon took the horses to Paris in 1806. They came home in 1814.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "o1_mem",
+   "n": 3,
+   "time": "11:00",
+   "name": "Holocaust Memorial",
+   "kind": "Memorial · 2005",
+   "text": "2,711 blocks of concrete for the murdered Jews of Europe.",
+   "stay": 25,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "p1_pots",
+   "n": 4,
+   "time": "11:35",
+   "name": "Potsdamer Platz",
+   "kind": "Once cut in two by the Wall",
+   "text": "A traffic tower in 1924, no man’s land after 1961, new towers today.",
+   "stay": 45,
+   "fact": [
+    "Nearby",
+    "Lunch"
+   ]
+  },
+  {
+   "at": "t1_topo",
+   "n": 5,
+   "time": "12:35",
+   "name": "Topography of Terror",
+   "kind": "Museum · former Gestapo headquarters",
+   "text": "The exhibition is free. A piece of the Wall stands right next to it.",
+   "stay": 45,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "c1_char",
+   "n": 6,
+   "time": "13:30",
+   "name": "Checkpoint Charlie",
+   "kind": "Border crossing until 1990",
+   "text": "In 1963 a man drove under the barrier in a sports car.",
+   "stay": 10,
+   "fact": [
+    "View",
+    "Free"
+   ]
+  },
+  {
+   "at": "n1_gend",
+   "n": 7,
+   "time": "13:50",
+   "name": "Gendarmenmarkt",
+   "kind": "Square with two towers",
+   "text": "They are called cathedrals, from the French word for dome.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  },
+  {
+   "at": "b1_lib",
+   "n": 8,
+   "time": "14:10",
+   "name": "Bebelplatz",
+   "kind": "Book burning memorial · 1995",
+   "text": "Look through the glass in the ground: shelves for 20,000 books, all empty.",
+   "stay": 15,
+   "fact": [
+    "Entry",
+    "Free"
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "from": "m_leg1",
+   "to": "r1_reich",
+   "n": 1,
+   "min": 13,
+   "m": 1067
+  },
+  {
+   "from": "m_leg2",
+   "to": "g1_gate",
+   "n": 2,
+   "min": 3,
+   "m": 286
+  },
+  {
+   "from": "m_leg3",
+   "to": "o1_mem",
+   "n": 3,
+   "min": 5,
+   "m": 396
+  },
+  {
+   "from": "m_leg4",
+   "to": "p1_pots",
+   "n": 4,
+   "min": 10,
+   "m": 837
+  },
+  {
+   "from": "m_leg5",
+   "to": "t1_topo",
+   "n": 5,
+   "min": 13,
+   "m": 1065
+  },
+  {
+   "from": "m_leg6",
+   "to": "c1_char",
+   "n": 6,
+   "min": 7,
+   "m": 582
+  },
+  {
+   "from": "m_leg7",
+   "to": "n1_gend",
+   "n": 7,
+   "min": 10,
+   "m": 866
+  },
+  {
+   "from": "m_leg8",
+   "to": "b1_lib",
+   "n": 8,
+   "min": 5,
+   "m": 422
+  }
+ ],
+ "tags": [
+  {
+   "from": "r2_names",
+   "to": "r3_dome",
+   "text": "Written in 1945",
+   "tone": "navy"
+  },
+  {
+   "from": "r3_dome+0.1",
+   "to": "m_leg2",
+   "text": "Free · sign up first"
+  },
+  {
+   "from": "g2_paint",
+   "to": "g3_gate",
+   "text": "Napoleon in Berlin, 1806",
+   "tone": "navy"
+  },
+  {
+   "from": "p2_turm",
+   "to": "p3_wall",
+   "text": "The 1920s",
+   "tone": "navy"
+  },
+  {
+   "from": "p3_wall",
+   "to": "p4_now",
+   "text": "1975",
+   "tone": "navy"
+  },
+  {
+   "from": "c2_car",
+   "to": "c3_booth",
+   "text": "The same model of car",
+   "tone": "navy"
+  },
+  {
+   "from": "b3_burn",
+   "to": "b4_far",
+   "text": "10 May 1933",
+   "tone": "navy"
+  }
+ ],
+ "ticket": {
+  "from": "ticket-0.3",
+  "to": "z2_end",
+  "sub": "Part 1 · one day on foot from the station",
+  "rows": [
+   {
+    "time": "10:15",
+    "name": "Reichstag",
+    "note": "dome free"
+   },
+   {
+    "time": "10:40",
+    "name": "Brandenburg Gate",
+    "note": "free"
+   },
+   {
+    "time": "11:00",
+    "name": "Holocaust Memorial",
+    "note": "free"
+   },
+   {
+    "time": "11:35",
+    "name": "Potsdamer Platz",
+    "note": "lunch"
+   },
+   {
+    "time": "12:35",
+    "name": "Topography of Terror",
+    "note": "45 min · free"
+   },
+   {
+    "time": "13:30",
+    "name": "Checkpoint Charlie",
+    "note": "free"
+   },
+   {
+    "time": "13:50",
+    "name": "Gendarmenmarkt",
+    "note": "free"
+   },
+   {
+    "time": "14:10",
+    "name": "Bebelplatz",
+    "note": "free"
+   }
+  ],
+  "totals": [
+   {
+    "v": "5.5 km",
+    "l": "on foot"
+   },
+   {
+    "v": "66 min",
+    "l": "of walking"
+   },
+   {
+    "v": "€20–35",
+    "l": "budget, estimate"
+   }
+  ],
+  "small": [
+   "All stops free. Food €20–35 (estimate). Train not included.",
+   "Checked January 2027. Sign up for the Reichstag dome in advance."
+  ]
+ },
+ "end": {
+  "from": "cta.end+0.5",
+  "lines": [
+   "Video: POPtravel (CC BY 3.0)",
+   "Photos: Wikimedia Commons, names in the description",
+   "Map: © OpenStreetMap contributors, OpenMapTiles",
+   "Narrator and music are AI-made"
+  ],
+  "title": "To be continued."
+ },
+ "mapCredit": "Map © OpenStreetMap contributors, OpenMapTiles"
+}

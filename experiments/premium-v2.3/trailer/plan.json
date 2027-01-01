@@ -1,0 +1,114 @@
+{
+ "sfx": [],
+ "beds": [],
+ "titles": [],
+ "marks": {},
+ "start": 1.0,
+ "gap": 0.28,
+ "pause": 0.45,
+ "tail": 4.6,
+ "tempo": {},
+ "gaps": {
+  "tb": 0.75
+ },
+ "shots": [
+  {
+   "id": "a1_clock",
+   "at": 0,
+   "kind": "photo",
+   "src": "x",
+   "why": "The clock at noon, really running."
+  },
+  {
+   "id": "a2_princes",
+   "at": "ta:this-0.15",
+   "kind": "photo",
+   "src": "x",
+   "why": "The princes walk around their emperor."
+  },
+  {
+   "id": "b1_air",
+   "at": "ta:germany-0.25",
+   "kind": "photo",
+   "src": "x",
+   "why": "A whole old town from above."
+  },
+  {
+   "id": "c1_ship",
+   "at": "ta:ship-0.3",
+   "kind": "photo",
+   "src": "x",
+   "why": "Hamburg, the Chile House."
+  },
+  {
+   "id": "c2_step",
+   "at": "ta:devil-0.3",
+   "kind": "photo",
+   "src": "x",
+   "why": "Munich, the footprint."
+  },
+  {
+   "id": "c3_heads",
+   "at": "ta:prison-0.3",
+   "kind": "photo",
+   "src": "x",
+   "why": "Heidelberg, the student prison."
+  },
+  {
+   "id": "d1_ruin",
+   "at": "ta:and-0.25",
+   "kind": "photo",
+   "src": "x",
+   "why": "Two people walk up to the castle."
+  },
+  {
+   "id": "d2_lane",
+   "at": "ta:walk+0.25",
+   "kind": "photo",
+   "src": "x",
+   "why": "A quiet lane."
+  },
+  {
+   "id": "d3_stein",
+   "at": "ta:one-0.05",
+   "kind": "photo",
+   "src": "x",
+   "why": "A full lane."
+  },
+  {
+   "id": "e1_town",
+   "at": "tb-0.3",
+   "kind": "photo",
+   "src": "x",
+   "why": "One town: Munich."
+  },
+  {
+   "id": "e2_day",
+   "at": "tb:day-0.4",
+   "kind": "photo",
+   "src": "x",
+   "why": "One day: Regensburg in the evening sun."
+  },
+  {
+   "id": "e4_front",
+   "at": "tb:foot-0.35",
+   "kind": "photo",
+   "src": "x",
+   "why": "The station, Nuremberg."
+  },
+  {
+   "id": "p_panels",
+   "at": "tb:show-0.45",
+   "kind": "photo",
+   "src": "x",
+   "why": "Three pieces of a real film: map, stop, ticket."
+  },
+  {
+   "id": "f1_wass",
+   "at": "tb:this-0.3",
+   "kind": "photo",
+   "src": "x",
+   "why": "Name of the channel over the water castle."
+  }
+ ]
+}

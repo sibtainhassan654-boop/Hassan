@@ -1,0 +1,136 @@
+{
+ "voice": "ryan",
+ "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
+ "lines": [
+  {
+   "id": "story",
+   "text": "This kiss really happened. Today, it is painted on the Berlin Wall.",
+   "gold": [
+    "really happened",
+    "the Berlin Wall"
+   ],
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
+   "note": "story, hook and hook2 are one recording, cut at the pauses"
+  },
+  {
+   "id": "hook",
+   "text": "This is Berlin in one day, part two. Eight stops,",
+   "gold": [
+    "one day"
+   ],
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+  },
+  {
+   "id": "hook2",
+   "text": "a queen with one eye, a cross nobody wanted, and a policeman who stopped a fire. And it all starts at the train station.",
+   "gold": [
+    "a queen",
+    "a cross",
+    "a policeman",
+    "the train station"
+   ],
+   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+  },
+  {
+   "id": "way",
+   "text": "Today, we start in the east. The first stop is six minutes away.",
+   "gold": [
+    "six minutes"
+   ],
+   "style": "Speak like a local telling a friend the way, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  },
+  {
+   "id": "ober",
+   "text": "This bridge is named after a tree trunk full of nails. At night, it closed the river to smugglers. Later, this was the border.",
+   "gold": [
+    "full of nails"
+   ],
+   "style": "Speak like a local telling a friend a surprising story, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  },
+  {
+   "id": "esg",
+   "text": "Then, the Wall. 1.3 kilometres of it, painted by more than a hundred artists in 1990. And here is the kiss: the leaders of the Soviet Union and East Germany, in 1979.",
+   "gold": [
+    "1.3 kilometres",
+    "the kiss"
+   ],
+   "style": "Speak like a local telling a friend about a favourite place, relaxed and happy, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "Then, the Wall. One point three kilometres of it, painted by more than a hundred artists in nineteen ninety. And here is the kiss: the leaders of the Soviet Union and East Germany, in nineteen seventy-nine."
+  },
+  {
+   "id": "tower",
+   "text": "Now the long walk, always towards the tower. 368 metres, the tallest in Germany. On sunny days, the light draws a cross on it. Berliners call it the Pope's revenge.",
+   "gold": [
+    "368 metres",
+    "a cross",
+    "the Pope's revenge"
+   ],
+   "style": "Speak like a local telling a friend a funny story, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "Now the long walk, always towards the tower. Three hundred and sixty-eight metres, the tallest in Germany. On sunny days, the light draws a cross on it. Berliners call it the Pope's revenge."
+  },
+  {
+   "id": "niko",
+   "text": "The oldest corner of Berlin is younger than it looks. The war destroyed it. Most of it was built again in the 1980s, partly from concrete slabs.",
+   "gold": [
+    "younger than it looks",
+    "concrete slabs"
+   ],
+   "style": "Speak like a local telling a friend a small secret, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "The oldest corner of Berlin is younger than it looks. The war destroyed it. Most of it was built again in the nineteen eighties, partly from concrete slabs."
+  },
+  {
+   "id": "dom",
+   "text": "In the cathedral, climb up to the dome. 270 steps. And under the floor lie almost a hundred members of the royal family.",
+   "gold": [
+    "270 steps"
+   ],
+   "style": "Speak like a local telling a friend a good tip, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "In the cathedral, climb up to the dome. Two hundred and seventy steps. And under the floor lie almost a hundred members of the royal family."
+  },
+  {
+   "id": "mus",
+   "text": "On Museum Island, visit one face. Nefertiti is more than three thousand years old. Her left eye is missing, and nobody knows why.",
+   "gold": [
+    "one face",
+    "Her left eye"
+   ],
+   "style": "Speak like a local telling a friend a mystery, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  },
+  {
+   "id": "hack",
+   "text": "Then, walk through this door. Eight courtyards, one after the other, opened in 1906. Just keep walking.",
+   "gold": [
+    "Eight courtyards"
+   ],
+   "style": "Speak like a local telling a friend a small secret, relaxed and happy, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "Then, walk through this door. Eight courtyards, one after the other, opened in nineteen oh six. Just keep walking."
+  },
+  {
+   "id": "syn",
+   "text": "At the end, the New Synagogue. In November 1938, Nazis set it on fire. Officers from the local police station stepped in, and the fire was put out.",
+   "gold": [
+    "stepped in"
+   ],
+   "style": "Speak like a local telling a friend a serious story, quiet and respectful, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "At the end, the New Synagogue. In November nineteen thirty-eight, Nazis set it on fire. Officers from the local police station stepped in, and the fire was put out."
+  },
+  {
+   "id": "ticket",
+   "text": "That's your ticket, punched. 7.7 kilometres, 93 minutes on foot. The cathedral, fifteen euros. The museum, fourteen.",
+   "gold": [
+    "punched"
+   ],
+   "style": "Speak like a local telling a friend something useful, relaxed and friendly, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "spoken": "That's your ticket, punched. Seven point seven kilometres, ninety-three minutes on foot. The cathedral, fifteen euros. The museum, fourteen."
+  },
+  {
+   "id": "cta",
+   "text": "Save it. And wait for the sun.",
+   "gold": [
+    "Save it",
+    "the sun"
+   ],
+   "style": "Speak like a local telling a friend goodbye, relaxed, with a smile, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+  }
+ ]
+}

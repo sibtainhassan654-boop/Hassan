@@ -1,0 +1,130 @@
+{
+ "music": {
+  "file": "music-new/munich.wav",
+  "start": 52,
+  "level": -20.5,
+  "duck": 13,
+  "in": 0.1,
+  "out": 3.0,
+  "arc": [
+   [
+    0,
+    5
+   ],
+   [
+    "a2_princes",
+    2
+   ],
+   [
+    "b1_air",
+    1
+   ],
+   [
+    "c1_ship",
+    1
+   ],
+   [
+    "d1_ruin",
+    2
+   ],
+   [
+    "e1_town",
+    4
+   ],
+   [
+    "p_panels",
+    2
+   ],
+   [
+    "f1_wass",
+    4
+   ],
+   [
+    "total",
+    5
+   ]
+  ]
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "steps": [],
+ "beds": [
+  {
+   "file": "fsd/180328.wav",
+   "from": 0,
+   "to": "total",
+   "level": -42,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "in": 0.3,
+   "out": 2
+  }
+ ],
+ "sfx": [
+  {
+   "file": "boom-drop-soft",
+   "at": 0.05,
+   "level": -14
+  },
+  {
+   "file": "whoosh-slow-soft",
+   "at": "b1_air",
+   "level": -24,
+   "sync": 0.452
+  },
+  {
+   "file": "swish-soft",
+   "at": "c1_ship",
+   "level": -24,
+   "sync": 0.1
+  },
+  {
+   "file": "swish-soft",
+   "at": "c2_step",
+   "level": -24,
+   "sync": 0.1
+  },
+  {
+   "file": "swish-soft",
+   "at": "c3_heads",
+   "level": -24,
+   "sync": 0.1
+  },
+  {
+   "file": "riser-2s-soft",
+   "at": "e1_town",
+   "level": -19,
+   "sync": 2.0
+  },
+  {
+   "file": "impact-light-soft",
+   "at": "e1_town",
+   "level": -15
+  },
+  {
+   "file": "impact-light-soft",
+   "at": "e2_day",
+   "level": -16
+  },
+  {
+   "file": "riser-2s-soft",
+   "at": "f1_wass",
+   "level": -18,
+   "sync": 2.0
+  },
+  {
+   "file": "boom-drop-soft",
+   "at": "f1_wass+0.25",
+   "level": -13
+  },
+  {
+   "file": "sting-minimal-short",
+   "at": "total-3.6",
+   "level": -21
+  },
+  {
+   "file": "impact-light-soft",
+   "at": "e4_front",
+   "level": -16
+  }
+ ]
+}

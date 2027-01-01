@@ -1,6 +1,6 @@
 # One V2.3 film of a town. bash engine/town.sh <town> timing|cards|dive|picture|maps|sound|film|check|post
 # <town>/ holds the texts and plans, .work/<town>/ everything temporary. Tools of V2.2 are only called, never changed.
-set -e; cd "$(dirname "$0")/.."; T=$1; V=../premium-v2.2/engine; W=.work/$T; P=.work/env/bin/python; Q=../../tools/qwen3-tts/.venv/bin/python; EP=../../public/episodes/$(python3 -c "import json;print(json.load(open('$T/meta.json')).get('episode','$T'))")/episode.json; OUT=out/$T-v2.3.mp4
+set -e; cd "$(dirname "$0")/.."; T=$1; V=../premium-v2.2/engine; W=.work/$T; P=.work/env/bin/python; Q=../../tools/qwen3-tts/.venv/bin/python; EP=../../public/episodes/$(python3 -c "import json;print(json.load(open('$T/meta.json')).get('episode','$T'))")/episode.json; [ -f $T/episode.json ] && EP=$T/episode.json; OUT=out/$T-v2.3.mp4
 case $2 in
   timing) python3 $T/plan.py; $Q $V/timing.py $T/script.json $T/plan.json $W/voice $W; python3 engine/build.py $W/timing.json $T/maps.json $T/meta.json $EP $W ;;
   cards) bash $T/cards.sh ;;
