@@ -12,3 +12,10 @@ Every new town is made like this film. Change the design only when the owner ask
 | Music | deep and slow: cello, felt piano, strings, about 72 bpm, no plucked or bell sounds |
 | End | gold ticket with times, distance, budget |
 | Cover | the owner's own, `covers/final/` |
+
+## Learned with Hamburg and Munich (1 January 2027)
+
+- Compare every take with the approved narrator (`engine/match.py`), then write down its sounds (`premium-v2.2/engine/audio/phonemes.py`). A normal recogniser missed "Noonuck" for Munich and "build" for built. Always check the first word of the film.
+- The name of the town must be readable in frame 0: towers may cover the lower edge of the letters, never whole letters. Over a busy building the route needs `opening.dive.veil` (about 0.7).
+- The flight needs as many frames as the hook is long; `build.py` stops if there are too few.
+- Every map 4.3 s. Eight stops fit on the ticket if the small text stays on one line.

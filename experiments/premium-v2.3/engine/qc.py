@@ -32,7 +32,7 @@ ok('map share', kind.get('map', 0) <= 27, {'footage %': round(kind.get('clip', 0
 for f in glob.glob(W + '/*.pins.json'):
     p = json.load(open(f)); l, t, r_, b = p['box']; out = [q[0] for q in p['pins'] if q[1] < l - 4 or q[2] < t - 4 or q[3] > r_ + 4 or q[4] > b + 4]; ok('all stops in the free area', not out, f"station and {len(p['pins']) - 1} stops, text ends above {t} px" if not out else f'outside: {out}')
 if os.path.exists(W + '/quality.json'):
-    q = json.load(open(W + '/quality.json')); cl = [x for x in q if x['kind'] == 'clip']; ok('calm camera', sum(x['shake'] > 2.4 for x in cl) <= 2, f"median {np.median([x['shake'] for x in cl]):.2f} px, highest {max((x['shake'], x['id']) for x in cl)}"); ok('no picture twice', not [x for x in q if x['twin'][1] > .97], 'only first and last picture are alike, on purpose' if any(x['twin'][1] > .955 for x in q) else 'none')
+    q = json.load(open(W + '/quality.json')); cl = [x for x in q if x['kind'] == 'clip']; ok('calm camera', sum(x['shake'] > 2.4 for x in cl) <= 2, f"median {np.median([x['shake'] for x in cl]):.2f} px, highest {max((x['shake'], x['id']) for x in cl)}" if cl else 'no walking footage'); ok('no picture twice', not [x for x in q if x['twin'][1] > .97], 'only first and last picture are alike, on purpose' if any(x['twin'][1] > .955 for x in q) else 'none')
 if os.path.exists(W + '/stem_steps.wav'):
     import soundfile as sf
     st, vo = (np.abs(sf.read(f'{W}/stem_{k}.wav', dtype='float32')[0]).max() for k in ('steps', 'voice')); d = 20 * np.log10(vo / max(st, 1e-9)); ok('footsteps behind the voice', 7 < d < 18 or (st == 0 and not os.path.exists(W + '/steps.wav')), f'{d:.1f} dB under it at their loudest' if st else 'no walking footage, so no footsteps')
