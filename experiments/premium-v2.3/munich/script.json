@@ -61,13 +61,13 @@
   },
   {
    "id": "peter",
-   "text": "Most people only look up at Old Peter. Climb it. 306 steps, five euros, and all of Munich at your feet.",
+   "text": "Most people only look up at Old Peter. Climb the tower. 306 steps, five euros, and all of Munich at your feet.",
    "gold": [
-    "Climb it",
+    "Climb the tower",
     "306 steps"
    ],
    "style": "Speak like a local telling a friend a small secret, relaxed and happy, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
-   "spoken": "Most people only look up at Old Peter. Climb it. Three hundred and six steps, five euros, and all of Munich at your feet."
+   "spoken": "Most people only look up at Old Peter. Climb the tower! Three hundred and six steps, five euros, and all of Munich at your feet."
   },
   {
    "id": "markt",
