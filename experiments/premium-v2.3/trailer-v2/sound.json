@@ -1,0 +1,221 @@
+{
+ "music": {
+  "file": "score.wav",
+  "start": 0,
+  "level": -20,
+  "duck": 8,
+  "out": 0.1,
+  "arc": [
+   [
+    0,
+    2
+   ],
+   [
+    "c1_ship",
+    2
+   ],
+   [
+    "d1_shoe",
+    3
+   ],
+   [
+    "d2_cafe",
+    4
+   ],
+   [
+    "w_map",
+    1
+   ],
+   [
+    "f1_air",
+    4
+   ],
+   [
+    "g1_canal",
+    6
+   ],
+   [
+    "total",
+    6
+   ]
+  ],
+  "in": 0.05
+ },
+ "bedDuck": 2.5,
+ "stepDuck": 2.5,
+ "steps": [],
+ "beds": [
+  {
+   "file": "fsd/323055.wav",
+   "start": 2,
+   "to": "a3_walk",
+   "level": -37,
+   "eq": "highpass=f=120,lowpass=f=2600",
+   "out": 0.8,
+   "from": 0,
+   "in": 0.25
+  },
+  {
+   "file": "fsd/180328.wav",
+   "to": "total",
+   "level": -45,
+   "eq": "highpass=f=100,lowpass=f=1500",
+   "out": 2,
+   "from": 0,
+   "in": 0.3
+  },
+  {
+   "file": "fsd/344968.wav",
+   "to": "f1_air",
+   "level": -40,
+   "eq": "highpass=f=900,lowpass=f=8000",
+   "out": 1.2,
+   "from": "d1_shoe",
+   "in": 0.3
+  },
+  {
+   "file": "fsd/411844.wav",
+   "to": "total",
+   "level": -40,
+   "eq": "highpass=f=150,lowpass=f=3500",
+   "out": 1.5,
+   "from": "f3_walk",
+   "in": 1.2
+  }
+ ],
+ "sfx": [
+  {
+   "file": "fsd/140036.wav",
+   "at": 0.02,
+   "level": -17,
+   "eq": "highpass=f=160,lowpass=f=6500",
+   "dur": 3.0,
+   "in": 0.05,
+   "out": 1.4
+  },
+  {
+   "file": "fsd/422756.wav",
+   "at": "a3_walk",
+   "level": -15,
+   "sync": 0.0
+  },
+  {
+   "file": "fsd/422762.wav",
+   "at": "a3_walk+0.62",
+   "level": -20
+  },
+  {
+   "file": "fsd/422756.wav",
+   "at": "a3_walk+1.22",
+   "level": -22
+  },
+  {
+   "file": "clock/tick.wav",
+   "at": "b1_face",
+   "level": -22
+  },
+  {
+   "file": "clock/tock.wav",
+   "at": "b1_face+0.5",
+   "level": -22
+  },
+  {
+   "file": "clock/tick.wav",
+   "at": "b1_face+1.0",
+   "level": -22
+  },
+  {
+   "file": "clock/tock.wav",
+   "at": "b1_face+1.5",
+   "level": -22
+  },
+  {
+   "file": "clock/gear.wav",
+   "at": "b2_princes",
+   "level": -16
+  },
+  {
+   "file": "fsd/426216.wav",
+   "at": "b2_princes+0.12",
+   "level": -15,
+   "dur": 5.0,
+   "out": 2.5,
+   "in": 0.01
+  },
+  {
+   "file": "clock/tock.wav",
+   "at": "b2_princes+0.6",
+   "level": -27
+  },
+  {
+   "file": "clock/tick.wav",
+   "at": "b2_princes+1.1",
+   "level": -27
+  },
+  {
+   "file": "clock/tock.wav",
+   "at": "b2_princes+1.6",
+   "level": -27
+  },
+  {
+   "file": "clock/tick.wav",
+   "at": "b2_princes+2.1",
+   "level": -27
+  },
+  {
+   "file": "clock/tock.wav",
+   "at": "b2_princes+2.6",
+   "level": -27
+  },
+  {
+   "file": "fsd/422756.wav",
+   "at": "d1_shoe",
+   "level": -7
+  },
+  {
+   "file": "fsd/422762.wav",
+   "at": "d1_shoe+0.76",
+   "level": -15
+  },
+  {
+   "file": "fsd/422756.wav",
+   "at": "d1_shoe+1.5",
+   "level": -18
+  },
+  {
+   "file": "impact-light-soft",
+   "at": "d1_shoe",
+   "level": -20
+  },
+  {
+   "file": "clock/tick.wav",
+   "at": "w_map+0.5",
+   "level": -27
+  },
+  {
+   "file": "clock/gear.wav",
+   "at": "w_map+2.45",
+   "level": -24
+  },
+  {
+   "file": "fsd/422756.wav",
+   "at": "f1_air",
+   "level": -22
+  },
+  {
+   "file": "fsd/422762.wav",
+   "at": "f2_gold",
+   "level": -21
+  },
+  {
+   "file": "fsd/422756.wav",
+   "at": "f3_walk",
+   "level": -20
+  },
+  {
+   "file": "boom-drop-soft",
+   "at": "g1_canal+0.1",
+   "level": -20
+  }
+ ]
+}

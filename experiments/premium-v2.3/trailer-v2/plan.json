@@ -1,0 +1,17 @@
+{
+ "total": 33.0,
+ "voice": [
+  {"id": "v1", "rec": "ta", "at": 1.75, "text": "What's waiting outside the station?"},
+  {"id": "v2", "rec": "ta", "at": 5.0, "text": "In Nuremberg, a church wakes up at noon."},
+  {"id": "v3a", "rec": "ta", "at": 9.4, "text": "A ship that never sails."},
+  {"id": "v3b", "rec": "ta", "at": 11.5, "text": "A prison for students."},
+  {"id": "v3c", "rec": "ta", "at": 13.5, "text": "And a footprint they say belongs to the devil."},
+  {"id": "v4", "rec": "tb", "at": 20.0, "text": "We map every stop, how long it takes, and what it costs."},
+  {"id": "v5a", "rec": "tb", "at": 25.5, "text": "One town."},
+  {"id": "v5b", "rec": "tb", "at": 26.6, "text": "One day."},
+  {"id": "v5c", "rec": "tb", "at": 27.8, "text": "On foot from the station."},
+  {"id": "v6", "rec": "tb", "at": 30.3, "text": "Stationwalk."}
+ ],
+ "cuts": [["a1_train", 0], ["a2_arch", 1.55], ["a3_walk", 2.9], ["b1_face", 4.4], ["b2_princes", 6.2], ["c1_ship", 9.2], ["c2_heads", 11.35], ["c3_step", 13.35], ["d1_shoe", 16.3], ["d2_cafe", 17.9], ["e1_town", 19.6], ["w_map", 20.6], ["f1_air", 25.35], ["f2_gold", 26.5], ["f3_walk", 27.7], ["g1_canal", 29.9]],
+ "places": {"b1_face": ["Nuremberg", "b2_princes"], "c1_ship": ["Hamburg", "c1_ship"], "c2_heads": ["Heidelberg", "c2_heads"], "c3_step": ["Munich", "c3_step"]}
+}

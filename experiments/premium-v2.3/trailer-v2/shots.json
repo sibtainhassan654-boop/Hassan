@@ -1,0 +1,17 @@
+{"shots": [
+{"id": "a1_train", "kind": "clip", "src": "hbf.webm", "t": 0.5, "dur": 2.6, "x": 0.45, "y": 0.5, "zoom": [1.02, 1.05], "stab": 0, "exposure": 0.42},
+{"id": "a2_arch", "kind": "photo", "src": "n_front.jpg", "from": [0.5, 0.5, 0.92], "to": [0.5, 0.56, 0.74], "dur": 2.2, "exposure": 0.48},
+{"id": "a3_walk", "kind": "clip", "src": "r_couple2.webm", "t": 7.6, "dur": 2.2, "x": 0.5, "y": 0.74, "zoom": [1.9, 1.96], "stab": 0.4, "exposure": 0.46, "sharp": 0.5},
+{"id": "b1_face", "kind": "clip", "src": "clock.webm", "t": 84, "dur": 3.0, "x": 0.52, "y": 0.24, "zoom": [2.0, 2.12], "stab": 0, "exposure": 0.48, "sharp": 0.6},
+{"id": "b2_princes", "kind": "clip", "src": "clock.webm", "t": 88, "dur": 4.2, "x": 0.5, "y": 0.79, "zoom": [2.1, 2.3], "stab": 0, "exposure": 0.48, "sharp": 0.9},
+{"id": "c1_ship", "kind": "photo", "src": "h_tip.jpg", "from": [0.5, 0.6, 0.95], "to": [0.5, 0.38, 0.7], "dur": 3.0, "exposure": 0.48},
+{"id": "c2_heads", "kind": "photo", "src": "d_heads.jpg", "from": [0.42, 0.5, 0.9], "to": [0.56, 0.52, 0.8], "dur": 3.0, "exposure": 0.48},
+{"id": "c3_step", "kind": "photo", "src": "m_step.jpg", "from": [0.5, 0.5, 0.6], "to": [0.5, 0.5, 0.44], "dur": 4.0, "exposure": 0.48, "ease": "linear"},
+{"id": "d1_shoe", "kind": "clip", "src": "ruin.webm", "t": 8.30, "dur": 2.6, "x": 0.545, "y": 0.79, "zoom": [2.35, 2.35], "stab": 0.3, "exposure": 0.46, "sharp": 0.6},
+{"id": "d2_cafe", "kind": "clip", "src": "steingasse.webm", "t": 15.4, "dur": 3.0, "x": 0.5, "y": 0.5, "zoom": [1.05, 1.1], "stab": 0.5, "exposure": 0.48},
+{"id": "e1_town", "kind": "photo", "src": "m_tower.jpg", "from": [0.5, 0.5, 1], "to": [0.5, 0.44, 0.88], "dur": 2.2, "exposure": 0.48},
+{"id": "f1_air", "kind": "photo", "src": "d_air.jpg", "from": [0.5, 0.5, 1], "to": [0.47, 0.47, 0.88], "dur": 2.6, "exposure": 0.48},
+{"id": "f2_gold", "kind": "photo", "src": "r_gold.jpg", "from": [0.5, 0.5, 1], "to": [0.55, 0.46, 0.86], "dur": 2.6, "exposure": 0.48},
+{"id": "f3_walk", "kind": "clip", "src": "r_glow.webm", "t": 1.6, "dur": 3.0, "x": 0.5, "y": 0.55, "zoom": [1.1, 1.14], "stab": 0.5, "exposure": 0.46},
+{"id": "g1_canal", "kind": "photo", "src": "h_wass.jpg", "from": [0.5, 0.5, 1], "to": [0.5, 0.47, 0.88], "dur": 8, "exposure": 0.42, "ease": "linear"}
+]}
