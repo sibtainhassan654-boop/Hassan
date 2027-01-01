@@ -20,4 +20,6 @@ Every new town is made like this film. Change the design only when the owner ask
 - The flight needs as many frames as the hook is long; `build.py` stops if there are too few.
 - Every map 4.3 s. Eight stops fit on the ticket if the small text stays on one line.
 - Headings over the first pictures stand at the very top (138 px, just below the app's own buttons), never on the thing the picture is about. Subtitles stand lower (326 px from the bottom), still above the app's text. Asked for by the owner on 1 January 2027.
-- The first words must sound wide awake. Never "quiet" or "thinking aloud" in the style of the opening. Check with `engine/awake.py`: the first phrase higher and louder than the rest.
+- Hook, the owner's rule of 1 January 2027: within 3 seconds everybody must know which town the film is about. Frame 0 shows the big name and the small route, the first spoken word is the name ("Berlin in one day, part one."). A story never comes before the name; it is the first teaser after the map. Same order as Hamburg and Frankfurt.
+- The lines are spoken in the Hamburg style, word for word ("in a low calm voice, ... like thinking aloud, never like reading"). "Awake and clear, in his normal deep voice" made Berlin sound like a machine.
+- The first words must still not sound tired: take the liveliest of the takes, check with `engine/awake.py`: the first phrase higher and louder than the rest.
