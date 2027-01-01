@@ -14,17 +14,17 @@ const Shot: React.FC<{id: string; fade: number; dim?: number}> = ({id, fade, dim
 /** a small label, so the towns read as different episodes */
 const Place: React.FC<{text: string; dur: number}> = ({text, dur}) => {
   const f = useCurrentFrame(), a = interpolate(f, [3, 11], [0, 1], {...clamp, easing: out3}) * interpolate(f, [dur - 5, dur - 1], [1, 0], clamp);
-  return <div style={{position: 'absolute', left: 96, top: 84, display: 'flex', alignItems: 'center', gap: 20, opacity: a}}><div style={{width: 46 * a, height: 4, background: c.gold, boxShadow: shade}} /><div style={{fontFamily: font.display, fontWeight: 600, fontSize: 50, color: c.white, textShadow: shade}}>{text}</div></div>;
+  return <><AbsoluteFill style={{opacity: a, background: 'radial-gradient(900px 430px at 9% 9%,rgba(5,11,26,.6) 0,rgba(5,11,26,.34) 48%,rgba(5,11,26,0) 100%)'}} /><div style={{position: 'absolute', left: 96, top: 84, display: 'flex', alignItems: 'center', gap: 20, opacity: a}}><div style={{width: 46 * a, height: 4, background: c.gold, boxShadow: shade}} /><div style={{fontFamily: font.display, fontWeight: 600, fontSize: 50, color: c.white, textShadow: shade}}>{text}</div></div></>;
 };
 const Detail: React.FC<{d: Trailer2Edit['detail']}> = ({d}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 11], [0, 1], {...clamp, easing: out3});
   return <div style={{position: 'absolute', right: 110, top: 218, width: 620, opacity: a, transform: `translateX(${(1 - a) * 46}px)`, background: 'rgba(9,17,34,.93)', borderRadius: 26, borderTop: `5px solid ${c.gold}`, padding: '40px 50px 44px', boxShadow: '0 30px 90px rgba(0,0,0,.5)', boxSizing: 'border-box'}}>
     <div style={{fontFamily: font.body, fontWeight: 650, fontSize: 32, color: c.gold}}>{d.stop}</div>
     <div style={{fontFamily: font.display, fontWeight: 700, fontSize: 96, lineHeight: 1.12, color: c.white, marginBottom: 20}}>{d.name}</div>
-    {d.rows.map(([k, v], i) => { const b = interpolate(f, [9 + i * 7, 19 + i * 7], [0, 1], {...clamp, easing: out3}); return <div key={k} style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', opacity: b, borderTop: '2px solid rgba(245,241,232,.14)', padding: '17px 0 15px', fontFamily: font.body}}><span style={{fontWeight: 500, fontSize: 38, color: 'rgba(245,241,232,.78)'}}>{k}</span><span style={{fontWeight: 700, fontSize: 50, color: i ? c.white : c.gold}}>{v}</span></div>; })}
+    {d.rows.map(([k, v], i) => { const b = interpolate(f, [9 + i * 7, 19 + i * 7], [0, 1], {...clamp, easing: out3}); return <div key={k} style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', opacity: b, borderTop: '2px solid rgba(245,241,232,.14)', padding: '17px 0 15px', fontFamily: font.body, whiteSpace: 'nowrap'}}><span style={{fontWeight: 500, fontSize: 38, color: 'rgba(245,241,232,.78)'}}>{k}</span><span style={{fontWeight: 700, fontSize: 50, color: i ? c.white : c.gold}}>{v}</span></div>; })}
   </div>;
 };
-/** The gold line: first the real route of one episode, beat by beat, and then the line under the name. */
+/** The gold line: the real route of one episode draws itself and becomes the line under the name. */
 const Line: React.FC<{l: Trailer2Edit['line']; logo: number}> = ({l, logo}) => {
   const f = useCurrentFrame() + l.from, p = interpolate(f, l.beats.map((b) => b.f), l.beats.map((b) => b.p), {...clamp, easing: soft}), m = interpolate(f, l.flat, [0, 1], {...clamp, easing: soft}), n = l.route.length;
   const x0 = 430, x1 = 1490, y0 = 668, P = l.route.map(([x, y], i) => [x * (1 - m) + (x0 + ((x1 - x0) * i) / (n - 1)) * m, y * (1 - m) + y0 * m] as const), k = Math.max(0, p * (n - 1)), i = Math.min(n - 2, Math.floor(k)), t = k - i;

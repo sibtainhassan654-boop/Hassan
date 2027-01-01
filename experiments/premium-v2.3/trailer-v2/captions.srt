@@ -1,0 +1,39 @@
+1
+00:00:01,550 --> 00:00:04,342
+What's waiting outside the station?
+
+2
+00:00:04,500 --> 00:00:08,484
+In Nuremberg, a church wakes up at noon.
+
+3
+00:00:08,550 --> 00:00:11,060
+A ship that never sails.
+
+4
+00:00:11,100 --> 00:00:13,010
+A prison for students.
+
+5
+00:00:13,050 --> 00:00:17,261
+And a footprint they say belongs to the devil.
+
+6
+00:00:20,100 --> 00:00:25,860
+We map every stop, how long it takes, and what it costs.
+
+7
+00:00:25,900 --> 00:00:27,360
+One town.
+
+8
+00:00:27,400 --> 00:00:29,120
+One day.
+
+9
+00:00:29,160 --> 00:00:32,110
+On foot from the station.
+
+10
+00:00:32,150 --> 00:00:33,841
+Stationwalk.
