@@ -95,19 +95,19 @@
    "id": "h2_lib",
    "at": "hook2-0.2",
    "kind": "photo",
-   "src": "ph_libnight.jpg",
+   "src": "ph_lib.jpg",
    "from": [
     0.5,
-    0.5,
-    1
+    0.56,
+    0.88
    ],
    "to": [
     0.5,
-    0.5,
-    0.84
+    0.68,
+    0.64
    ],
    "exposure": 0.5,
-   "why": "The empty shelves under the glass, at night.",
+   "why": "Down to the glass in the ground.",
    "enter": "push",
    "len": 6
   },
@@ -239,19 +239,19 @@
    "id": "r3_dome",
    "at": "reich:glass-0.3",
    "kind": "photo",
-   "src": "ph_dome.jpg",
+   "src": "ph_sky.jpg",
    "from": [
-    0.5,
+    0.34,
     0.5,
     1
    ],
    "to": [
+    0.6,
     0.5,
-    0.46,
-    0.8
+    1
    ],
    "exposure": 0.5,
-   "why": "Inside the glass dome.",
+   "why": "Inside the glass dome, up to the open sky.",
    "enter": "fade",
    "len": 8
   },
@@ -720,13 +720,13 @@
    "src": "ph_libfar.jpg",
    "from": [
     0.5,
-    0.5,
-    1
+    0.57,
+    0.86
    ],
    "to": [
     0.5,
-    0.56,
-    0.86
+    0.61,
+    0.78
    ],
    "exposure": 0.46,
    "why": "A white light in the dark square. No historical photo: it shows Nazi symbols.",

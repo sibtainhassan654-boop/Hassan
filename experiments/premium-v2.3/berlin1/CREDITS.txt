@@ -2,7 +2,6 @@ Video (cut, without sound, colour graded): "Walking in BERLIN - Germany - Long T
 Photos (cropped, animated, colour graded), all via Wikimedia Commons:
 - "East side gallery, Berlin Wall (Ank Kumar, Infosys Limited) 07", Ank Kumar, CC BY-SA 4.0
 - "Checkpoint Charlie, 2024 (02)", Bahnfrend, CC BY-SA 4.0
-- "Reichstag Dome, Berlin (Ank Kumar) 04", Ank Kumar, CC BY-SA 4.0
 - "Französischer Dom, Gendarmenmarkt, Berlin (Blaue Stunde)", Ansgar Koreng, CC BY 3.0 de
 - "Berlin-Brandenburger Tor-10-2016-gje", Gerd Eichmann, CC BY-SA 4.0
 - "Berlin Brandenburger Tor BW 1", Berthold Werner, CC BY-SA 3.0
@@ -21,6 +20,7 @@ Photos (cropped, animated, colour graded), all via Wikimedia Commons:
 - "Quadriga auf Brandenburger Tor in Berlin", Mark König, CC BY-SA 4.0
 - "Reichstag building Berlin view from west before sunset", Jürgen Matern, CC BY-SA 3.0
 - "Bahnhofsschild Berlin Hbf 150522", Clic, CC BY-SA 4.0
+- "Reichstag Dome, Berlin (Ank Kumar) 01", Ank Kumar, CC BY-SA 4.0
 - "1963 Austin Healey Sprite MK II", Carolyn Williams, CC BY 2.0
 - "1961 Austin Healey Sprite Mk II (12081052564)", Sicnag, CC BY 2.0
 - "Topographie des Terrors Berliner Mauer Berlin Germany - panoramio", Hiroki Ogawa, CC BY 3.0
