@@ -1,7 +1,7 @@
 """The shot plan of Berlin, part 2. First the kiss on the Wall, then the name of the town."""
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../engine'))
 from plankit import *
-ph('s0_kiss', 0, 'kiss', [.5, .5, 1], [.5, .46, .84], 'The painted kiss, close.', ease='linear')
+ph('s0_kiss', 0, 'kiss', [.59, .5, 1], [.64, .46, .84], 'The painted kiss, close.', ease='linear')
 ph('h1_view', 'hook-0.3', 'cath', [.5, .5, 1], [.5, .45, .9], 'The cathedral; the camera flight lies over it.', **push)
 S.append(dict(id='m_open', at='hook:eight-0.2', kind='map', enter='cut', len=1, why='The camera dives into the map; the gold line lights all eight stops.'))
 ph('h2_nefer', 'hook2-0.2', 'nefer', [.5, .5, .96], [.5, .42, .72], 'Nefertiti, from the front.', **push)
@@ -17,7 +17,7 @@ ph('o3_river', 'ober:later-0.3', 'ober', [.3, .5, 1], [.5, .5, 1], 'The bridge o
 mp('m_leg2', 'ober.end+0.35', 'Seven minutes to the Wall.')
 ph('e1_wall', 'esg-0.15', 'mural', [.3, .5, 1], [.6, .5, 1], 'Along the painted Wall.', ease='linear', **fade())
 ph('e2_wall', 'esg+3.75', 'berlinw', [.62, .5, .96], [.36, .5, 1], 'Another picture on the Wall.', **fade())
-ph('e3_kiss', 'esg:here-0.3', 'kiss', [.5, .5, 1], [.5, .44, .76], 'The kiss.', **fade())
+ph('e3_kiss', 'esg:here-0.3', 'kiss', [.36, .5, 1], [.64, .46, .84], 'From one face to both: the kiss.', **fade())
 mp('m_leg3', 'esg.end+0.35', 'Thirty-nine minutes, the longest leg of the day.')
 ph('t1_tower', 'tower-0.15', 'tvclock', [.5, .62, .6], [.5, .4, .56], 'The tower behind the world clock.', **fade())
 ph('t2_up', 'tower+3.75', 'tv', [.5, .6, .4], [.5, .3, .36], 'Up the tower.', **fade())
