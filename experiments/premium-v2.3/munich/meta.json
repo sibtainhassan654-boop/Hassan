@@ -10,7 +10,8 @@
   "style": "route",
   "dive": {
    "at": 65,
-   "frames": "dive"
+   "frames": "dive",
+   "veil": 0.7
   }
  },
  "words": [

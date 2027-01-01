@@ -37,7 +37,7 @@ def layer(f):
     dd = np.full((H, W), .5, np.float32)
     for _ in range(2):  # near things grow faster than far ones
         k = base * (1 + (z - 1) * (.5 + 1.0 * dd)); r = rise * (1 - g) * (.62 + .75 * dd); mx, my = cx + X / k, cy + (Y + r - rise * .0) / k; dd = cv2.remap(D, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
-    F = cv2.remap(P, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_CUBIC if d < .2 else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
+    F = cv2.remap(P, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_CUBIC if d < .2 else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101) * (my >= 0)[..., None]  # above the photo there is only sky
     ks = base * (1 + (z - 1) * .28); sx, syy = cx0 + 1.1 * f + (cx - cx0) * .3 + X / ks, cy0 + (cy - cy0) * .3 + (Y + rise * .18) / ks; B = cv2.remap(S, sx.astype(np.float32), (syy - sy0).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
     return F, B
 def one(f):
