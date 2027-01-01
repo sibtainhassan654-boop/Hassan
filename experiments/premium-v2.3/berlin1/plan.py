@@ -1,12 +1,11 @@
-"""The shot plan of Berlin, part 1. First the strangest story, then the name of the town."""
+"""The shot plan of Berlin, part 1. The name of the town and the small route stand on the first picture, as in Hamburg."""
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../engine'))
 from plankit import *
-ph('s0_quad', 0, 'quad', [.5, .5, 1], [.5, .44, .84], 'The four horses, close.', ease='linear')
-ph('s0b_paint', 'story:and-0.25', 'paint', [.42, .5, .9], [.5, .5, 1], 'Napoleon rides into Berlin through the gate, painted by Meynier.', **push)
-ph('h1_view', 'hook-0.3', 'gateblue', [.5, .5, 1], [.5, .45, .9], 'The gate; the camera flight lies over it.', **push)
+ph('h1_view', 0, 'gateblue', [.5, .5, 1], [.5, .45, .9], 'The gate; the camera flight lies over it.', ease='linear')
 S.append(dict(id='m_open', at='hook:eight-0.2', kind='map', enter='cut', len=1, why='The camera dives into the map; the gold line lights all eight stops.'))
-ph('h2_lib', 'hook2-0.2', 'lib', [.5, .56, .88], [.5, .68, .64], 'Down to the glass in the ground.', **push)
-ph('h3_car', 'hook2:car-0.35', 'sprite', [.46, .56, .9], [.52, .56, .8], 'The same model of car as in the escape of 1963.', **push)
+ph('h2_quad', 'hook2-0.2', 'quad', [.5, .5, 1], [.5, .44, .84], 'The four horses, close.', **push)
+ph('h3_lib', 'hook2:library-0.35', 'lib', [.5, .56, .88], [.5, .68, .64], 'Down to the glass in the ground.', **push)
+ph('h4_car', 'hook2:car-0.35', 'sprite', [.46, .56, .9], [.52, .56, .8], 'The same model of car as in the escape of 1963.', **push)
 ph('h5_ice', 'hook2:it-0.25', 'ice', [.4, .5, 1], [.5, .5, .92], 'An ICE in Berlin main station.', **push)
 ph('h6_board', 'hook2:train-0.1', 'sign9', [.5, .5, 1], [.5, .5, .96], 'The real nameboard; made longer above and below with its own colours.')
 ph('w1_hbf', 'way-0.12', 'hbf', [.4, .5, 1], [.54, .5, .94], 'Out of the glass station.', **fade())
@@ -46,4 +45,4 @@ ph('b3_far', 'bebel:may-0.35', 'libfar', [.5, .57, .86], [.5, .61, .78], 'A whit
 ph('z1_tick', 'ticket-0.35', 'potsn', [.34, .5, 1], [.62, .5, 1], 'The evening while the ticket is read.', ease='linear', **fade(10))
 ph('z2_end', 'cta-0.3', 'wallst', [.4, .5, 1], [.5, .5, .92], 'The Wall along the street.', **fade())
 ph('z3_next', 'cta.end+0.15', 'berlinw', [.4, .5, 1], [.55, .5, .94], 'The painted Wall: the start of part two.', **fade(12))
-save(__file__, dict(hook=.35, hook2=1.25, way=.3, reich=1.9, gate=4.55, holo=4.55, pots=5.3, topo=4.55, check=4.55, gend=4.55, bebel=4.55, ticket=2.0, cta=.4))
+save(__file__, dict(hook2=1.25, way=.3, reich=1.9, gate=4.55, holo=4.55, pots=5.3, topo=4.55, check=4.55, gend=4.55, bebel=4.55, ticket=2.0, cta=.4), start=.75)

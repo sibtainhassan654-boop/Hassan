@@ -1,11 +1,10 @@
-"""The shot plan of Berlin, part 2. First the kiss on the Wall, then the name of the town."""
+"""The shot plan of Berlin, part 2. The name of the town and the small route stand on the first picture, as in Hamburg."""
 import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '../engine'))
 from plankit import *
-ph('s0_kiss', 0, 'kiss', [.59, .5, 1], [.64, .46, .84], 'The painted kiss, close.', ease='linear')
-ph('h1_view', 'hook-0.3', 'cath', [.5, .5, 1], [.5, .45, .9], 'The cathedral; the camera flight lies over it.', **push)
+ph('h1_view', 0, 'cath', [.5, .5, 1], [.5, .45, .9], 'The cathedral; the camera flight lies over it.', ease='linear')
 S.append(dict(id='m_open', at='hook:eight-0.2', kind='map', enter='cut', len=1, why='The camera dives into the map; the gold line lights all eight stops.'))
-ph('h2_nefer', 'hook2-0.2', 'nefer', [.5, .5, .96], [.5, .42, .72], 'Nefertiti, from the front.', **push)
-ph('h3_ball', 'hook2:cross-0.35', 'ball', [.47, .42, .9], [.47, .42, .7], 'The ball of the tower in the light.', **push)
+ph('h2_kiss', 'hook2-0.2', 'kiss', [.59, .5, 1], [.64, .46, .84], 'The painted kiss, close.', **push)
+ph('h3_nefer', 'hook2:queen-0.35', 'nefer', [.5, .5, .96], [.5, .42, .72], 'Nefertiti, from the front.', **push)
 ph('h4_syn', 'hook2:policeman-0.35', 'syndome', [.5, .6, .9], [.5, .5, .96], 'The golden dome.', **push)
 ph('h5_ice', 'hook2:it-0.25', 'sbahn', [.5, .5, 1], [.6, .5, .94], 'A red and yellow train of the S-Bahn.', **push)
 ph('h6_board', 'hook2:train-0.1', 'warsch', [.46, .5, 1], [.5, .46, .84], 'The real station sign.')
@@ -46,4 +45,4 @@ ph('y3_dome', 'syn:fire+1.9', 'syndome', [.5, .56, .96], [.5, .48, .8], 'The gol
 ph('z1_tick', 'ticket-0.35', 'skyline', [.3, .5, 1], [.66, .5, 1], 'The town at sunrise while the ticket is read.', ease='linear', **fade(10))
 ph('z2_end', 'cta-0.3', 'tv', [.5, .36, .44], [.5, .32, .36], 'The tower again, in blue sky.', **fade())
 cl('z3_spree', 'cta.end+0.15', 'spree', 11, .4, 'A boat on the river.', **fade(12))
-save(__file__, dict(hook=.35, hook2=1.25, way=.3, ober=1.9, esg=4.55, tower=4.55, niko=4.55, dom=4.55, mus=4.55, hack=4.55, syn=5.1, ticket=2.0, cta=.4))
+save(__file__, dict(hook2=1.25, way=.3, ober=1.9, esg=4.55, tower=4.55, niko=4.55, dom=4.55, mus=4.55, hack=4.55, syn=5.1, ticket=2.0, cta=.4), start=.75)

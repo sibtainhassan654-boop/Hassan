@@ -12,15 +12,11 @@
     7
    ],
    [
-    "h1_view",
-    7
-   ],
-   [
     "m_open",
     5
    ],
    [
-    "h2_nefer",
+    "h2_kiss",
     3
    ],
    [
@@ -166,12 +162,6 @@
    "sync": 0
   },
   {
-   "file": "impact-light-soft",
-   "at": "h1_view",
-   "level": -14,
-   "sync": 0
-  },
-  {
    "file": "riser-2s-soft",
    "at": "m_open+0.1",
    "level": -19,
@@ -185,13 +175,19 @@
   },
   {
    "file": "impact-light-soft",
-   "at": "h2_nefer-0.5",
+   "at": "h2_kiss-0.5",
    "level": -17,
    "sync": 0
   },
   {
    "file": "swish-soft",
-   "at": "h3_ball",
+   "at": "h3_nefer",
+   "level": -25,
+   "sync": 0.1
+  },
+  {
+   "file": "swish-soft",
+   "at": "h4_syn",
    "level": -25,
    "sync": 0.1
   },

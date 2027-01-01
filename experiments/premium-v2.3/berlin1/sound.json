@@ -12,15 +12,11 @@
     7
    ],
    [
-    "h1_view",
-    7
-   ],
-   [
     "m_open",
     5
    ],
    [
-    "h2_lib",
+    "h2_quad",
     3
    ],
    [
@@ -156,18 +152,6 @@
    "sync": 0
   },
   {
-   "file": "swish-soft",
-   "at": "s0b_paint",
-   "level": -24,
-   "sync": 0.1
-  },
-  {
-   "file": "impact-light-soft",
-   "at": "h1_view",
-   "level": -14,
-   "sync": 0
-  },
-  {
    "file": "riser-2s-soft",
    "at": "m_open+0.1",
    "level": -19,
@@ -181,13 +165,19 @@
   },
   {
    "file": "impact-light-soft",
-   "at": "h2_lib-0.5",
+   "at": "h2_quad-0.5",
    "level": -17,
    "sync": 0
   },
   {
    "file": "swish-soft",
-   "at": "h3_car",
+   "at": "h3_lib",
+   "level": -25,
+   "sync": 0.1
+  },
+  {
+   "file": "swish-soft",
+   "at": "h4_car",
    "level": -25,
    "sync": 0.1
   },

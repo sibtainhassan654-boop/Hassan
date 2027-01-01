@@ -1,34 +1,26 @@
 {
  "voice": "ryan",
- "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
+ "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
  "lines": [
   {
-   "id": "story",
-   "text": "This kiss really happened.",
-   "gold": [
-    "really happened"
-   ],
-   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting.",
-   "note": "story, hook and hook2 are one recording, cut at the pauses"
-  },
-  {
    "id": "hook",
-   "text": "This is Berlin in one day, part two. Eight stops,",
+   "text": "Berlin in one day, part two. Eight stops,",
    "gold": [
     "one day"
    ],
-   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading.",
+   "note": "hook and hook2 are one recording, cut at the pause"
   },
   {
    "id": "hook2",
-   "text": "a queen with one eye, a cross nobody wanted, and a policeman who stopped a fire. And it all starts at the train station.",
+   "text": "a kiss that really happened, a queen with one eye, and a policeman who stopped a fire. And it all starts at the train station.",
    "gold": [
+    "really happened",
     "a queen",
-    "a cross",
     "a policeman",
     "the train station"
    ],
-   "style": "Speak like an experienced travel narrator who is wide awake and looking forward to the day: a firm, clear and bright first word, warm and confident, a smile in the voice, in his normal deep voice, lively melody, small natural pauses, never sleepy, never shouting."
+   "style": "Speak like an experienced travel documentary narrator, intriguing and warm, with a quiet smile on the last sentence, with small natural pauses and changing pace, like thinking aloud, never like reading."
   },
   {
    "id": "way",
@@ -36,7 +28,7 @@
    "gold": [
     "six minutes"
    ],
-   "style": "Speak like a local telling a friend the way, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+   "style": "Speak like a local telling a friend the way, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
   },
   {
    "id": "ober",
@@ -44,7 +36,7 @@
    "gold": [
     "full of nails"
    ],
-   "style": "Speak like a local telling a friend a surprising story, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+   "style": "Speak like a local telling a friend a surprising story, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
   },
   {
    "id": "esg",
@@ -53,7 +45,7 @@
     "1.3 kilometres",
     "the kiss"
    ],
-   "style": "Speak like a local telling a friend about a favourite place, relaxed and happy, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend about a favourite place, relaxed and happy, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "Then, the Wall. One point three kilometres of it, painted by more than a hundred artists in nineteen ninety. And here is the kiss: the leaders of the Soviet Union and East Germany, in nineteen seventy-nine."
   },
   {
@@ -64,7 +56,7 @@
     "a cross",
     "the Pope's revenge"
    ],
-   "style": "Speak like a local telling a friend a funny story, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend a funny story, relaxed and amused, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "Now the long walk, always towards the tower. Three hundred and sixty-eight metres, the tallest in Germany. On sunny days, the light draws a cross on it. Berliners call it the Pope's revenge."
   },
   {
@@ -74,7 +66,7 @@
     "younger than it looks",
     "concrete slabs"
    ],
-   "style": "Speak like a local telling a friend a small secret, relaxed and amused, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend a small secret, relaxed and amused, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "The oldest corner of Berlin is younger than it looks. The war destroyed it. Most of it was built again in the nineteen eighties, partly from concrete slabs."
   },
   {
@@ -83,7 +75,7 @@
    "gold": [
     "270 steps"
    ],
-   "style": "Speak like a local telling a friend a good tip, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend a good tip, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "In the cathedral, climb up to the dome. Two hundred and seventy steps. And under the floor lie almost a hundred members of the royal family."
   },
   {
@@ -93,7 +85,7 @@
     "one face",
     "Her left eye"
    ],
-   "style": "Speak like a local telling a friend a mystery, relaxed and warm, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+   "style": "Speak like a local telling a friend a mystery, relaxed and warm, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
   },
   {
    "id": "hack",
@@ -101,7 +93,7 @@
    "gold": [
     "Eight courtyards"
    ],
-   "style": "Speak like a local telling a friend a small secret, relaxed and happy, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend a small secret, relaxed and happy, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "Then, walk through this door. Eight courtyards, one after the other, opened in nineteen oh six. Just keep walking."
   },
   {
@@ -110,7 +102,7 @@
    "gold": [
     "stepped in"
    ],
-   "style": "Speak like a local telling a friend a serious story, quiet and respectful, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend a serious story, quiet and respectful, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "At the end, the New Synagogue. In November nineteen thirty-eight, Nazis set it on fire. Officers from the local police station stepped in, and the fire was put out."
   },
   {
@@ -119,7 +111,7 @@
    "gold": [
     "punched"
    ],
-   "style": "Speak like a local telling a friend something useful, relaxed and friendly, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading.",
+   "style": "Speak like a local telling a friend something useful, relaxed and friendly, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading.",
    "spoken": "That's your ticket, punched. Seven point seven kilometres, ninety-three minutes on foot. The cathedral, fifteen euros. The museum, fourteen."
   },
   {
@@ -129,7 +121,7 @@
     "Save it",
     "the sun"
    ],
-   "style": "Speak like a local telling a friend goodbye, relaxed, with a smile, awake and clear, in his normal deep voice, with small natural pauses and changing pace, never sleepy, never like reading."
+   "style": "Speak like a local telling a friend goodbye, relaxed, with a smile, in a low calm voice, with small natural pauses and changing pace, like thinking aloud, never like reading."
   }
  ]
 }

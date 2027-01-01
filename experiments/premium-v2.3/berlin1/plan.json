@@ -3,13 +3,12 @@
  "beds": [],
  "titles": [],
  "marks": {},
- "start": 0.6,
+ "start": 0.75,
  "gap": 0.28,
  "pause": 0.28,
  "tail": 2.7,
  "tempo": {},
  "gaps": {
-  "hook": 0.35,
   "hook2": 1.25,
   "way": 0.3,
   "reich": 1.9,
@@ -25,47 +24,8 @@
  },
  "shots": [
   {
-   "id": "s0_quad",
-   "at": 0,
-   "kind": "photo",
-   "src": "ph_quad.jpg",
-   "from": [
-    0.5,
-    0.5,
-    1
-   ],
-   "to": [
-    0.5,
-    0.44,
-    0.84
-   ],
-   "exposure": 0.5,
-   "why": "The four horses, close.",
-   "ease": "linear"
-  },
-  {
-   "id": "s0b_paint",
-   "at": "story:and-0.25",
-   "kind": "photo",
-   "src": "ph_paint.jpg",
-   "from": [
-    0.42,
-    0.5,
-    0.9
-   ],
-   "to": [
-    0.5,
-    0.5,
-    1
-   ],
-   "exposure": 0.5,
-   "why": "Napoleon rides into Berlin through the gate, painted by Meynier.",
-   "enter": "push",
-   "len": 6
-  },
-  {
    "id": "h1_view",
-   "at": "hook-0.3",
+   "at": 0,
    "kind": "photo",
    "src": "ph_gateblue.jpg",
    "from": [
@@ -80,8 +40,7 @@
    ],
    "exposure": 0.5,
    "why": "The gate; the camera flight lies over it.",
-   "enter": "push",
-   "len": 6
+   "ease": "linear"
   },
   {
    "id": "m_open",
@@ -92,8 +51,28 @@
    "why": "The camera dives into the map; the gold line lights all eight stops."
   },
   {
-   "id": "h2_lib",
+   "id": "h2_quad",
    "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_quad.jpg",
+   "from": [
+    0.5,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.44,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The four horses, close.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h3_lib",
+   "at": "hook2:library-0.35",
    "kind": "photo",
    "src": "ph_lib.jpg",
    "from": [
@@ -112,7 +91,7 @@
    "len": 6
   },
   {
-   "id": "h3_car",
+   "id": "h4_car",
    "at": "hook2:car-0.35",
    "kind": "photo",
    "src": "ph_sprite.jpg",

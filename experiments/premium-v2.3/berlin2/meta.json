@@ -3,9 +3,8 @@
  "pill": "BERLIN IN ONE DAY · PART 2",
  "episode": "berlin2",
  "opening": {
-  "from": "h1_view",
   "map": "m_open",
-  "to": "h2_nefer",
+  "to": "h2_kiss",
   "small": "in one day, part 2",
   "count": "stops",
   "line": "7.7 km · 93 minutes on foot",
@@ -18,19 +17,14 @@
  },
  "words": [
   {
-   "from": "s0_kiss",
-   "to": "h1_view",
-   "text": "This kiss really\nhappened."
+   "from": "h2_kiss",
+   "to": "h3_nefer",
+   "text": "A kiss that\nreally happened."
   },
   {
-   "from": "h2_nefer",
-   "to": "h3_ball",
-   "text": "A queen with\none eye."
-  },
-  {
-   "from": "h3_ball",
+   "from": "h3_nefer",
    "to": "h4_syn",
-   "text": "A cross nobody\nwanted."
+   "text": "A queen with\none eye."
   },
   {
    "from": "h4_syn",

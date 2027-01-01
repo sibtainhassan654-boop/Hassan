@@ -3,13 +3,12 @@
  "beds": [],
  "titles": [],
  "marks": {},
- "start": 0.6,
+ "start": 0.75,
  "gap": 0.28,
  "pause": 0.28,
  "tail": 2.7,
  "tempo": {},
  "gaps": {
-  "hook": 0.35,
   "hook2": 1.25,
   "way": 0.3,
   "ober": 1.9,
@@ -25,27 +24,8 @@
  },
  "shots": [
   {
-   "id": "s0_kiss",
-   "at": 0,
-   "kind": "photo",
-   "src": "ph_kiss.jpg",
-   "from": [
-    0.59,
-    0.5,
-    1
-   ],
-   "to": [
-    0.64,
-    0.46,
-    0.84
-   ],
-   "exposure": 0.5,
-   "why": "The painted kiss, close.",
-   "ease": "linear"
-  },
-  {
    "id": "h1_view",
-   "at": "hook-0.3",
+   "at": 0,
    "kind": "photo",
    "src": "ph_cath.jpg",
    "from": [
@@ -60,8 +40,7 @@
    ],
    "exposure": 0.5,
    "why": "The cathedral; the camera flight lies over it.",
-   "enter": "push",
-   "len": 6
+   "ease": "linear"
   },
   {
    "id": "m_open",
@@ -72,8 +51,28 @@
    "why": "The camera dives into the map; the gold line lights all eight stops."
   },
   {
-   "id": "h2_nefer",
+   "id": "h2_kiss",
    "at": "hook2-0.2",
+   "kind": "photo",
+   "src": "ph_kiss.jpg",
+   "from": [
+    0.59,
+    0.5,
+    1
+   ],
+   "to": [
+    0.64,
+    0.46,
+    0.84
+   ],
+   "exposure": 0.5,
+   "why": "The painted kiss, close.",
+   "enter": "push",
+   "len": 6
+  },
+  {
+   "id": "h3_nefer",
+   "at": "hook2:queen-0.35",
    "kind": "photo",
    "src": "ph_nefer.jpg",
    "from": [
@@ -88,26 +87,6 @@
    ],
    "exposure": 0.5,
    "why": "Nefertiti, from the front.",
-   "enter": "push",
-   "len": 6
-  },
-  {
-   "id": "h3_ball",
-   "at": "hook2:cross-0.35",
-   "kind": "photo",
-   "src": "ph_ball.jpg",
-   "from": [
-    0.47,
-    0.42,
-    0.9
-   ],
-   "to": [
-    0.47,
-    0.42,
-    0.7
-   ],
-   "exposure": 0.5,
-   "why": "The ball of the tower in the light.",
    "enter": "push",
    "len": 6
   },

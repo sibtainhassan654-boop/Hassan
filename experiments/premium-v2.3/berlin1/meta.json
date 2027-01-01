@@ -3,9 +3,8 @@
  "pill": "BERLIN IN ONE DAY · PART 1",
  "episode": "berlin1",
  "opening": {
-  "from": "h1_view",
   "map": "m_open",
-  "to": "h2_lib",
+  "to": "h2_quad",
   "small": "in one day, part 1",
   "count": "stops",
   "line": "5.5 km · 66 minutes on foot",
@@ -18,17 +17,17 @@
  },
  "words": [
   {
-   "from": "s0_quad",
-   "to": "s0b_paint",
-   "text": "Napoleon stole\nthese horses."
+   "from": "h2_quad",
+   "to": "h3_lib",
+   "text": "Horses stolen\nby Napoleon."
   },
   {
-   "from": "h2_lib",
-   "to": "h3_car",
+   "from": "h3_lib",
+   "to": "h4_car",
    "text": "A library\nwithout books."
   },
   {
-   "from": "h3_car",
+   "from": "h4_car",
    "to": "h5_ice",
    "text": "Lower than\nthe border."
   }
