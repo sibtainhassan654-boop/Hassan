@@ -1,7 +1,7 @@
 {
  "music": {
   "file": "music-new/munich.wav",
-  "start": 8,
+  "start": 0.3,
   "level": -20.5,
   "duck": 11,
   "out": 2.4,

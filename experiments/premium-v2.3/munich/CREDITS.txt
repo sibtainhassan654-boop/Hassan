@@ -31,4 +31,6 @@ Photos (cropped, animated, colour graded), all via Wikimedia Commons:
 - "Teufelstritt Cathedral Munich", Jebulon, CC0
 - "Teufelsschritt Frauenkirche", Aleister Crowley, Public domain
 - "Marienplatz (8274896184)", Nicolas Vollmer from Munich [Allemagne], CC BY 2.0
+- "Mariensäule, München", Till Niermann, CC BY 3.0
+- "Karlsplatz, Múnich, Alemania1", Diego Delso, CC BY-SA 3.0
 Map © OpenStreetMap contributors, OpenMapTiles. Ambience: Freesound (CC0). Effects: SFX Kit by Wyzowl (CC0). Music and narrator are AI-made.

@@ -11,14 +11,14 @@
  "gaps": {
   "hook2": 1.25,
   "way": 0.3,
-  "karl": 1.6,
-  "dom": 4.0,
-  "rathaus": 5.7,
-  "peter": 5.8,
-  "markt": 5.0,
+  "karl": 1.9,
+  "dom": 4.55,
+  "rathaus": 5.4,
+  "peter": 5.6,
+  "markt": 5.1,
   "hof": 5.5,
   "res": 4.7,
-  "ticket": 2.6,
+  "ticket": 1.6,
   "cta": 0.4
  },
  "shots": [
@@ -217,6 +217,26 @@
    "len": 8
   },
   {
+   "id": "g2b_stach",
+   "at": "karl:and-0.25",
+   "kind": "photo",
+   "src": "ph_stach.jpg",
+   "from": [
+    0.34,
+    0.5,
+    1
+   ],
+   "to": [
+    0.5,
+    0.5,
+    0.9
+   ],
+   "exposure": 0.5,
+   "why": "The square in front of the gate; only the small towers are left.",
+   "enter": "fade",
+   "len": 8
+  },
+  {
    "id": "g3_arch",
    "at": "karl:what-0.3",
    "kind": "photo",
@@ -306,7 +326,7 @@
   },
   {
    "id": "d4_roof",
-   "at": "dom.end-0.5",
+   "at": "dom.end-1.0",
    "kind": "photo",
    "src": "ph_maria.jpg",
    "from": [
@@ -326,7 +346,7 @@
   },
   {
    "id": "m_leg3",
-   "at": "dom.end+1.9",
+   "at": "dom.end+1.2",
    "kind": "map",
    "enter": "push",
    "len": 6,
@@ -374,7 +394,7 @@
   },
   {
    "id": "r3_dance",
-   "at": "rathaus:dancers-0.3",
+   "at": "rathaus:end-0.3",
    "kind": "photo",
    "src": "ph_glock2.jpg",
    "from": [
@@ -394,7 +414,7 @@
   },
   {
    "id": "r4_square",
-   "at": "rathaus.end-0.2",
+   "at": "rathaus.end-0.6",
    "kind": "photo",
    "src": "ph_square.jpg",
    "from": [
@@ -415,7 +435,7 @@
   },
   {
    "id": "m_leg4",
-   "at": "rathaus.end+2.0",
+   "at": "rathaus.end+1.4",
    "kind": "map",
    "enter": "push",
    "len": 6,
@@ -485,7 +505,7 @@
   },
   {
    "id": "m_leg5",
-   "at": "peter.end+1.3",
+   "at": "peter.end+0.9",
    "kind": "map",
    "enter": "push",
    "len": 6,
@@ -553,7 +573,7 @@
   },
   {
    "id": "v4_sign",
-   "at": "markt.end-0.1",
+   "at": "markt.end-0.7",
    "kind": "photo",
    "src": "ph_may2.jpg",
    "from": [
@@ -573,7 +593,7 @@
   },
   {
    "id": "m_leg6",
-   "at": "markt.end+1.7",
+   "at": "markt.end+1.3",
    "kind": "map",
    "enter": "push",
    "len": 6,
@@ -621,7 +641,7 @@
   },
   {
    "id": "b3_in",
-   "at": "hof:until-0.3",
+   "at": "hof:sit-0.3",
    "kind": "photo",
    "src": "ph_hofin.jpg",
    "from": [
@@ -641,7 +661,7 @@
   },
   {
    "id": "m_leg7",
-   "at": "hof.end+0.9",
+   "at": "hof.end+0.5",
    "kind": "map",
    "enter": "push",
    "len": 6,
@@ -688,8 +708,8 @@
    "len": 8
   },
   {
-   "id": "q3_antiq",
-   "at": "res:they-0.3",
+   "id": "q2b_grey",
+   "at": "res:bombs-0.35",
    "kind": "photo",
    "src": "ph_antiq.jpg",
    "from": [
@@ -699,8 +719,29 @@
    ],
    "to": [
     0.5,
+    0.51,
+    0.86
+   ],
+   "exposure": 0.36,
+   "why": "The great hall without colour: it was destroyed in 1944.",
+   "sat": 0.08,
+   "enter": "fade",
+   "len": 8
+  },
+  {
+   "id": "q3_antiq",
+   "at": "res:they-0.3",
+   "kind": "photo",
+   "src": "ph_antiq.jpg",
+   "from": [
+    0.5,
+    0.51,
+    0.86
+   ],
+   "to": [
+    0.5,
     0.52,
-    0.66
+    0.7
    ],
    "exposure": 0.5,
    "why": "The great hall, built again after the war.",
