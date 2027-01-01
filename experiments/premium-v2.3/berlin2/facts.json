@@ -1,0 +1,60 @@
+{
+ "checked": "2027-01-01",
+ "facts": [
+  {
+   "claim": "Eight stops, 7.7 km, 93 min of walking",
+   "status": "estimate",
+   "source": "openrouteservice, berlin2/maps.json"
+  },
+  {
+   "claim": "Bridge named after a tree trunk with metal spikes that closed the river at night against smuggling; later border",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Oberbaum_Bridge"
+  },
+  {
+   "claim": "1.3 km of Wall, 118 artists, 1990",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/East_Side_Gallery"
+  },
+  {
+   "claim": "Kiss of Brezhnev and Honecker 7 October 1979, painted 1990, painted anew 2009",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/My_God,_Help_Me_to_Survive_This_Deadly_Love"
+  },
+  {
+   "claim": "TV Tower 368 m, tallest structure in Germany; cross of light called the Pope's revenge",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "Nikolai Quarter destroyed in the war, rebuilt by 1987, partly with concrete slabs",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Nikolaiviertel"
+  },
+  {
+   "claim": "Cathedral 15 euros since March 2026, 270 steps, almost a hundred Hohenzollern in the crypt",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "Nefertiti more than 3,000 years old, left eye missing; Neues Museum 14 euros",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "Hackesche Hoefe: eight yards, 1906",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "New Synagogue opened 1866; in November 1938 police under Wilhelm Kruetzfeld stopped the arson",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "Food 20 to 35 euros",
+   "status": "estimate",
+   "source": "project"
+  }
+ ]
+}

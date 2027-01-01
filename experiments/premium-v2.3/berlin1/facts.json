@@ -1,0 +1,55 @@
+{
+ "checked": "2027-01-01",
+ "facts": [
+  {
+   "claim": "Eight stops, 5.5 km, 66 min of walking",
+   "status": "estimate",
+   "source": "openrouteservice, berlin1/maps.json"
+  },
+  {
+   "claim": "Soviet soldiers left graffiti in 1945, still visible; dome open with registration",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Reichstag_building"
+  },
+  {
+   "claim": "Quadriga taken to Paris in 1806, back in 1814",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "2,711 blocks, opened 2005",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Memorial_to_the_Murdered_Jews_of_Europe"
+  },
+  {
+   "claim": "Traffic light tower 1924",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Potsdamer_Platz"
+  },
+  {
+   "claim": "Gestapo headquarters stood here; piece of the outer Wall next to it",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Topography_of_Terror"
+  },
+  {
+   "claim": "Escape under the barrier without windscreen",
+   "status": "confirmed again 1 January 2027; the year is 1963 in most sources, History.com says 1962",
+   "source": "en.wikipedia.org/wiki/Checkpoint_Charlie"
+  },
+  {
+   "claim": "The towers are called Dom from the word for dome, they were never cathedrals",
+   "status": "confirmed again 1 January 2027",
+   "source": "en.wikipedia.org/wiki/Gendarmenmarkt"
+  },
+  {
+   "claim": "Book burning May 1933; empty shelves for 20,000 books; memorial 1995",
+   "status": "web search on 1 January 2027, not read a second time",
+   "source": "web search"
+  },
+  {
+   "claim": "Food 20 to 35 euros",
+   "status": "estimate",
+   "source": "project"
+  }
+ ]
+}
