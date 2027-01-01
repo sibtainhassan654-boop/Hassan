@@ -30,12 +30,12 @@
    "kind": "photo",
    "src": "ph_kiss.jpg",
    "from": [
-    0.5,
+    0.59,
     0.5,
     1
    ],
    "to": [
-    0.5,
+    0.64,
     0.46,
     0.84
    ],
@@ -292,14 +292,14 @@
    "kind": "photo",
    "src": "ph_berlinw.jpg",
    "from": [
-    0.62,
     0.5,
-    0.96
-   ],
-   "to": [
-    0.36,
     0.5,
     1
+   ],
+   "to": [
+    0.6,
+    0.5,
+    0.98
    ],
    "exposure": 0.5,
    "why": "Another picture on the Wall.",
@@ -312,17 +312,17 @@
    "kind": "photo",
    "src": "ph_kiss.jpg",
    "from": [
-    0.5,
+    0.36,
     0.5,
     1
    ],
    "to": [
-    0.5,
-    0.44,
-    0.76
+    0.64,
+    0.46,
+    0.84
    ],
    "exposure": 0.5,
-   "why": "The kiss.",
+   "why": "From one face to both: the kiss.",
    "enter": "fade",
    "len": 8
   },
@@ -400,17 +400,17 @@
    "kind": "photo",
    "src": "ph_crosses.jpg",
    "from": [
-    0.62,
+    0.68,
     0.5,
     1
    ],
    "to": [
-    0.4,
+    0.74,
     0.5,
-    1
+    0.94
    ],
    "exposure": 0.5,
-   "why": "The ball and the cross of the cathedral in one view.",
+   "why": "The whole ball over the statues, against the clouds.",
    "enter": "fade",
    "len": 8
   },
@@ -582,14 +582,14 @@
    "kind": "photo",
    "src": "ph_neferp.jpg",
    "from": [
-    0.5,
+    0.6,
     0.5,
     0.96
    ],
    "to": [
-    0.5,
-    0.42,
-    0.8
+    0.62,
+    0.44,
+    0.84
    ],
    "exposure": 0.5,
    "why": "Nefertiti from the side.",
