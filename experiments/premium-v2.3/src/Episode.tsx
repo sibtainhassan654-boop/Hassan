@@ -122,9 +122,9 @@ const Route: React.FC<{e: Edit; x: number; y: number; w: number; h: number; p: n
 };
 
 /** Big single words that answer the voice in the hook. */
-const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 392}) => {
+const Word: React.FC<{text: string; dur: number; town: string; y?: number}> = ({text, dur, town, y = 138}) => {
   const f = useCurrentFrame(), a = interpolate(f, [0, 8], [0, 1], {...clamp, easing: out3}), o = interpolate(f, [0, 5, dur - 5, dur], [0, 1, 1, 0], clamp);
-  return <><AbsoluteFill style={{opacity: o, background: `linear-gradient(180deg,rgba(9,16,30,${y > 600 ? 0 : 0.72}) 0,rgba(9,16,30,${y > 600 ? 0 : 0.62}) 640px,rgba(9,16,30,0) 980px)`}} /><div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
+  return <><AbsoluteFill style={{opacity: o, background: `linear-gradient(180deg,rgba(9,16,30,${y > 600 ? 0 : 0.74}) 0,rgba(9,16,30,${y > 600 ? 0 : 0.6}) 360px,rgba(9,16,30,0) 690px)`}} /><div style={{position: 'absolute', left: 80, right: 80, top: y, textAlign: 'center', opacity: o, transform: `translateY(${(1 - a) * 22}px)`, textShadow: '0 2px 8px rgba(5,9,17,.9), 0 0 44px rgba(5,9,17,.85)'}}>
     <div style={{display: 'inline-block', padding: '11px 24px 12px', borderRadius: 40, background: 'rgba(11,19,34,.82)', textShadow: 'none', fontFamily: body, fontWeight: 600, fontSize: 28, lineHeight: 1, letterSpacing: '.16em', color: c.gold}}>{town.toUpperCase()} IN ONE DAY</div>
     <div style={{fontFamily: serif, fontWeight: 700, fontSize: 118, lineHeight: 1.06, marginTop: 14, color: c.white, letterSpacing: '-.015em', whiteSpace: 'pre-line'}}>{text}</div>
   </div></>;
@@ -179,7 +179,7 @@ const Subtitles: React.FC<{cues: Cue[]}> = ({cues}) => {
   const f = useCurrentFrame(), q = cues.find((x) => f >= x.from && f < x.to); if (!q) return null;
   const a = interpolate(f, [q.from, q.from + 5], [0, 1], {...clamp, easing: out3}) * interpolate(f, [q.to - 3, q.to], [1, 0], clamp), t = q.words.map((w) => w.text), size = (k: number) => Math.max(t.slice(0, k).join(' ').length, t.slice(k).join(' ').length);
   const br = t.join(' ').length > 26 ? t.reduce((b, _, k) => (k && size(k) < size(b) ? k : b), 1) : -1;  // two lines of similar length
-  return <div style={{position: 'absolute', left: 0, right: 0, bottom: 392, height: 170, display: 'flex', alignItems: 'flex-end', justifyContent: 'center', opacity: a}}>
+  return <div style={{position: 'absolute', left: 0, right: 0, bottom: 326, height: 170, display: 'flex', alignItems: 'flex-end', justifyContent: 'center', opacity: a}}>
     <div style={{textAlign: 'center', whiteSpace: 'nowrap', fontFamily: body, fontWeight: 650, fontSize: 56, lineHeight: 1.24, letterSpacing: '-0.012em', color: c.white, transform: `translateY(${(1 - a) * 8}px)`, textShadow: '0 2px 3px rgba(8,14,26,.95), 0 0 10px rgba(8,14,26,.75), 0 0 34px rgba(8,14,26,.9), 0 0 60px rgba(8,14,26,.55)'}}>
       {q.words.map((w, i) => <React.Fragment key={i}>{i === br ? <br /> : i ? ' ' : ''}<span style={{color: w.gold ? c.gold : undefined}}>{w.text}</span></React.Fragment>)}
     </div>

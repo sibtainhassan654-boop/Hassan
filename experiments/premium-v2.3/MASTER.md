@@ -19,3 +19,5 @@ Every new town is made like this film. Change the design only when the owner ask
 - The name of the town must be readable in frame 0: towers may cover the lower edge of the letters, never whole letters. Over a busy building the route needs `opening.dive.veil` (about 0.7).
 - The flight needs as many frames as the hook is long; `build.py` stops if there are too few.
 - Every map 4.3 s. Eight stops fit on the ticket if the small text stays on one line.
+- Headings over the first pictures stand at the very top (138 px, just below the app's own buttons), never on the thing the picture is about. Subtitles stand lower (326 px from the bottom), still above the app's text. Asked for by the owner on 1 January 2027.
+- The first words must sound wide awake. Never "quiet" or "thinking aloud" in the style of the opening. Check with `engine/awake.py`: the first phrase higher and louder than the rest.
