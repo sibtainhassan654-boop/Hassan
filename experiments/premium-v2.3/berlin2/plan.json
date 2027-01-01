@@ -67,19 +67,19 @@
    "id": "h1_view",
    "at": "hook-0.3",
    "kind": "photo",
-   "src": "ph_skyline.jpg",
+   "src": "ph_cath.jpg",
    "from": [
-    0.6,
+    0.5,
     0.5,
     1
    ],
    "to": [
-    0.62,
+    0.5,
     0.45,
     0.9
    ],
    "exposure": 0.5,
-   "why": "The town at sunrise; the camera flight lies over it.",
+   "why": "The cathedral; the camera flight lies over it.",
    "enter": "push",
    "len": 6
   },

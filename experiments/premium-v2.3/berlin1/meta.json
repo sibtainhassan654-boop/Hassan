@@ -11,7 +11,7 @@
   "line": "5.5 km · 66 minutes on foot",
   "style": "route",
   "dive": {
-   "at": 65,
+   "at": 73,
    "frames": "dive",
    "veil": 0.7
   }
@@ -120,7 +120,7 @@
    "n": 6,
    "time": "13:30",
    "name": "Checkpoint Charlie",
-   "kind": "Border crossing until 1990",
+   "kind": "Border crossing of the Cold War",
    "text": "In 1963 a man drove under the barrier in a sports car.",
    "stay": 10,
    "fact": [
@@ -247,12 +247,6 @@
    "from": "c2_car",
    "to": "c3_booth",
    "text": "The same model of car",
-   "tone": "navy"
-  },
-  {
-   "from": "b3_burn",
-   "to": "b4_far",
-   "text": "10 May 1933",
    "tone": "navy"
   }
  ],

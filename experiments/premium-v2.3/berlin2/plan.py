@@ -3,7 +3,7 @@ import os, sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(
 from plankit import *
 ph('s0_kiss', 0, 'kiss', [.5, .5, 1], [.5, .46, .84], 'The painted kiss, close.', ease='linear')
 ph('s0b_wall', 'story:today-0.25', 'berlinw', [.36, .5, 1], [.6, .5, .96], 'The painted Wall.', **push)
-ph('h1_view', 'hook-0.3', 'skyline', [.6, .5, 1], [.62, .45, .9], 'The town at sunrise; the camera flight lies over it.', **push)
+ph('h1_view', 'hook-0.3', 'cath', [.5, .5, 1], [.5, .45, .9], 'The cathedral; the camera flight lies over it.', **push)
 S.append(dict(id='m_open', at='hook:eight-0.2', kind='map', enter='cut', len=1, why='The camera dives into the map; the gold line lights all eight stops.'))
 ph('h2_nefer', 'hook2-0.2', 'nefer', [.5, .5, .96], [.5, .42, .72], 'Nefertiti, from the front.', **push)
 ph('h3_ball', 'hook2:cross-0.35', 'ball', [.47, .42, .9], [.47, .42, .7], 'The ball of the tower in the light.', **push)

@@ -11,7 +11,7 @@
   "line": "7.7 km · 93 minutes on foot",
   "style": "route",
   "dive": {
-   "at": 65,
+   "at": 73,
    "frames": "dive",
    "veil": 0.7
   }
@@ -152,7 +152,7 @@
    "time": "16:20",
    "name": "New Synagogue",
    "kind": "Opened in 1866",
-   "text": "In 1938 a police officer, Wilhelm Krützfeld, stopped the fire.",
+   "text": "In 1938, police officers under Wilhelm Krützfeld stopped the fire.",
    "stay": 15,
    "fact": [
     "View",
@@ -219,6 +219,12 @@
   }
  ],
  "tags": [
+  {
+   "from": "h6_board",
+   "to": "w1_ubahn",
+   "text": "The old station sign",
+   "tone": "navy"
+  },
   {
    "from": "e3_kiss",
    "to": "m_leg3",
