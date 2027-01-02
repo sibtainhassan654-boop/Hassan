@@ -1,0 +1,1 @@
+{"shots": [{"id": "w_all", "dur": 2.3, "walk": [0, 7], "walkT": [0.06, 0.86], "pins": [0,1,2,3,4,5,6,7], "fit": {"box": [260, 250, 1660, 860], "pitch": 44, "bearings": [-30, 30]}, "cams": [{"t": 0, "at": "stop1", "zoom": 16.3, "pitch": 62, "bearing": -40}, {"t": 1, "at": "fit", "zoom": 0, "pitch": 0, "bearing": 0}]}]}

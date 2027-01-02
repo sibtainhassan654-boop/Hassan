@@ -1,0 +1,83 @@
+{
+ "total": 54.0,
+ "voice": [
+  {
+   "id": "a",
+   "rec": "t1",
+   "at": 1.6,
+   "text": "You get off the train."
+  },
+  {
+   "id": "b",
+   "rec": "t1",
+   "at": 4.35,
+   "text": "And you walk right past it."
+  },
+  {
+   "id": "m",
+   "rec": "t2",
+   "at": 7.75,
+   "text": "A devil's footprint."
+  },
+  {
+   "id": "h",
+   "rec": "t2",
+   "at": 10.75,
+   "text": "A prison for students."
+  },
+  {
+   "id": "s",
+   "rec": "t2",
+   "at": 13.75,
+   "text": "A ship that never sails."
+  },
+  {
+   "id": "l",
+   "rec": "t2",
+   "at": 16.75,
+   "text": "A library without books."
+  },
+  {
+   "id": "e",
+   "rec": "t3",
+   "at": 19.8,
+   "text": "Every town in Germany has a secret."
+  },
+  {
+   "id": "w",
+   "rec": "t3",
+   "at": 23.9,
+   "text": "You just have to walk."
+  },
+  {
+   "id": "o1",
+   "rec": "t4",
+   "at": 30.075,
+   "text": "One town."
+  },
+  {
+   "id": "o2",
+   "rec": "t4",
+   "at": 31.075,
+   "text": "One day."
+  },
+  {
+   "id": "o3",
+   "rec": "t4",
+   "at": 32.075,
+   "text": "On foot from the station."
+  },
+  {
+   "id": "n",
+   "rec": "t4",
+   "at": 46.3,
+   "text": "Stationwalk."
+  },
+  {
+   "id": "g",
+   "rec": "t5",
+   "at": 51.25,
+   "text": "And bring good shoes."
+  }
+ ]
+}
