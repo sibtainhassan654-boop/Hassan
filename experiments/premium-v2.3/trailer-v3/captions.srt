@@ -1,51 +1,51 @@
 1
-00:00:01,600 --> 00:00:03,929
-You get off the train.
+00:00:01,600 --> 00:00:03,299
+You get off the train,
 
 2
-00:00:04,350 --> 00:00:07,343
-And you walk right past it.
+00:00:04,350 --> 00:00:06,943
+and you walk right past it.
 
 3
-00:00:08,100 --> 00:00:10,159
+00:00:08,100 --> 00:00:10,034
 A devil's footprint.
 
 4
-00:00:11,100 --> 00:00:13,386
+00:00:11,100 --> 00:00:13,647
 A prison for students.
 
 5
-00:00:14,100 --> 00:00:17,018
+00:00:14,100 --> 00:00:16,599
 A ship that never sails.
 
 6
-00:00:17,100 --> 00:00:19,743
-A library without books.
+00:00:17,100 --> 00:00:19,751
+And a library without books.
 
 7
-00:00:19,800 --> 00:00:23,580
+00:00:19,900 --> 00:00:22,879
 Every town in Germany has a secret.
 
 8
-00:00:23,620 --> 00:00:25,674
+00:00:23,650 --> 00:00:25,611
 You just have to walk.
 
 9
-00:00:30,075 --> 00:00:31,035
-One town.
+00:00:30,050 --> 00:00:31,010
+One town,
 
 10
-00:00:31,075 --> 00:00:32,014
-One day.
+00:00:31,050 --> 00:00:32,010
+one day,
 
 11
-00:00:32,075 --> 00:00:34,045
-On foot from the station.
+00:00:32,050 --> 00:00:33,803
+on foot from the station.
 
 12
-00:00:46,250 --> 00:00:47,621
-Stationwalk.
+00:00:46,200 --> 00:00:47,987
+This is Stationwalk.
 
 13
-00:00:51,250 --> 00:00:53,900
-And bring good shoes.
+00:00:51,300 --> 00:00:53,900
+Oh, and bring good shoes.

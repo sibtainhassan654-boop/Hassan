@@ -1,12 +1,12 @@
 """Cuts the two chosen recordings at their pauses and sets every phrase at its place. Nothing is sped up.
-python trailer-v3/voice.py <work>   reads rec/t1.wav to rec/t5.wav -> phrases.json, voice.wav, and the same voice in phrases/"""
+python trailer-v3/voice.py <work>   reads the recordings named in words.json -> phrases.json, voice.wav, and the same voice in phrases/"""
 import json, os, sys
 import librosa, numpy as np, soundfile as sf
 from transformers import pipeline
 W = sys.argv[1]; P = json.load(open(os.path.join(os.path.dirname(__file__), 'words.json'))); SR = 48000
 asr = pipeline('automatic-speech-recognition', 'openai/whisper-base.en'); norm = lambda t: ''.join(c for c in t.lower() if c.isalnum()); os.makedirs(W + '/phrases', exist_ok=True)
 out = np.zeros(int(P['total'] * SR), np.float32); lines = []; loud = lambda z: np.sqrt((z[abs(z) > .1 * abs(z).max()] ** 2).mean())
-for rec in ('t1', 't2', 't3', 't4', 't5', 't6'):
+for rec in dict.fromkeys(l['rec'] for l in P['voice']):
     y, sr = librosa.load(f'{W}/rec/{rec}.wav', sr=SR); w = asr(librosa.resample(y, orig_sr=SR, target_sr=16000), return_timestamps='word')['chunks']; L = [l for l in P['voice'] if l['rec'] == rec]; i = 0; cuts = [0]; h = int(.01 * SR)
     e = np.array([np.sqrt(np.mean(y[k:k + h] ** 2)) for k in range(0, len(y) - h, h)]); q = e < .06 * np.quantile(e, .95)
     for a, b in zip(L, L[1:]):  # the longest silence close to the first word of the next phrase
