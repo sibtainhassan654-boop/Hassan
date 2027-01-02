@@ -46,7 +46,7 @@
   {
    "id": "w",
    "rec": "t3",
-   "at": 23.9,
+   "at": 23.62,
    "text": "You just have to walk."
   },
   {
@@ -65,12 +65,13 @@
    "id": "o3",
    "rec": "t4",
    "at": 32.075,
-   "text": "On foot from the station."
+   "text": "On foot from the station.",
+   "max": 1.62
   },
   {
    "id": "n",
-   "rec": "t4",
-   "at": 46.3,
+   "rec": "t6",
+   "at": 46.25,
    "text": "Stationwalk."
   },
   {

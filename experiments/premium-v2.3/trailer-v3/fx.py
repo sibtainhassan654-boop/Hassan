@@ -35,16 +35,16 @@ def pose(s, t, T):
     k, o = s.get('in', ''), s.get('out', ''); e = np.exp(-max(t, 0) * 11); g = np.exp(-max(t, 0) * 17)
     if k == 'punch': h *= 1 - .30 * e
     if k == 'pull': h *= 1 + .0; z += .9 * e; h *= 1 - .18 * e
-    if k == 'left': cx += .95 * h * g
-    if k == 'right': cx -= .95 * h * g
-    if k == 'up': cy += .7 * h * g
-    if k == 'down': cy -= .7 * h * g
+    if k == 'left': cx += .42 * h * g
+    if k == 'right': cx -= .42 * h * g
+    if k == 'up': cy += .34 * h * g
+    if k == 'down': cy -= .34 * h * g
     if k == 'spin': r += 9 * g; h *= 1 - .25 * g
     v = min(1, max(0, (t - (T - .15)) / .15)) ** 2
     if o == 'zoom': h *= 1 - .55 * v
-    if o == 'left': cx += .8 * h * v
-    if o == 'right': cx -= .8 * h * v
-    if o == 'up': cy += .6 * h * v
+    if o == 'left': cx += .3 * h * v; h *= 1 - .3 * v
+    if o == 'right': cx -= .3 * h * v; h *= 1 - .3 * v
+    if o == 'up': cy += .25 * h * v; h *= 1 - .3 * v
     sh = s.get('shake', 0)
     if sh: q = sh * np.exp(-max(t, 0) * 6.5); cx += .016 * q * np.sin(t * 61 + 1); cy += .020 * q * np.sin(t * 73); r += .55 * q * np.sin(t * 47 + 2)
     return bx, by, h, r, px, z, cx - bx, cy - by
@@ -83,7 +83,7 @@ def levels(s, im, D, T):
     for _ in range(12): gm *= np.log(m) / np.log(max(1e-3, (y ** gm).mean())) if (y ** gm).mean() < .999 else 1
     return lo, g, float(np.clip(gm, .55, 2.6))
 def make(s):
-    T = s['len'] * BEAT; n = round(T * FPS); im, D = load(s, T); G = levels(s, im, D, T); out = f"{WORK}/fx/{s['id']}.mp4"; key = json.dumps(s, sort_keys=True) + str(CODE)
+    T = s['len'] * BEAT; key = json.dumps(s, sort_keys=True) + str(CODE); n = round(T * FPS); im, D = load(s, T); ih, iw = im.shape[1:3] if im.ndim == 4 else im.shape[:2]; hm = .97 * min(1.0, iw / ih * H / W); big = max(s['a'][2], s['b'][2]); k = min(1, hm / big); s['a'] = [*s['a'][:2], s['a'][2] * k]; s['b'] = [*s['b'][:2], s['b'][2] * k]; G = levels(s, im, D, T); out = f"{WORK}/fx/{s['id']}.mp4"
     st = [q.split(':') for q in A[A.index('--still') + 1].split(',')] if '--still' in A else None
     if st:
         for a, u in st:

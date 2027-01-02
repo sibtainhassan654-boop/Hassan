@@ -11,17 +11,17 @@ s('m2', 18.5, .5, ph(M, 'lionmask'), [.5, .45, .8], [.5, .45, .7], 'night', **{'
 s('h1', 21, 3.5, ph(D, 'bed'), [.5, .42, .42], [.5, .34, .36], 'dark', spot=[.5, .45, .08, .66], shake=.7, flash=.35, gain=1.25)
 s('h2', 24.5, .5, ph(D, 'face'), [.5, .6, .5], [.5, .6, .42], 'night', **{'in': 'punch'}); s('h3', 25, .5, ph(D, 'cell'), [.5, .4, .45], [.5, .36, .4], 'night'); s('h4', 25.5, 1, ph(D, 'heads'), [.45, .5, .8], [.55, .5, .66], 'dark', out='zoom', gain=1.2)
 s('s1', 27, 3.5, ph(HH, 'tip'), [.5, .62, .6], [.5, .42, .5], 'dark', spot=[.5, .5, .08, .7], shake=.7, flash=.35, gain=1.2)
-s('s2', 30.5, .5, ph(HH, 'night'), [.5, .5, .8], [.5, .5, .7], 'night', **{'in': 'punch'}); s('s3', 31, .5, ph(HH, 'kondor'), [.5, .5, .55], [.5, .45, .5], 'night'); s('s4', 31.5, 1, ph(HH, 'tip2'), [.5, .5, .36], [.5, .3, .3], 'dark', out='zoom', gain=1.25)
+s('s2', 30.5, .5, ph(HH, 'night'), [.5, .5, .8], [.5, .5, .7], 'night', **{'in': 'punch'}); s('s3', 31, .5, ph(HH, 'kgate'), [.5, .55, .5], [.5, .5, .4], 'night'); s('s4', 31.5, 1, ph(HH, 'tip2'), [.5, .5, .36], [.5, .3, .3], 'dark', out='zoom', gain=1.25)
 s('b1', 33, 3.5, ph(B, 'libfar'), [.5, .62, .62], [.5, .68, .46], 'dark', shake=.7, flash=.3, gain=1.25, fade=[.1, 0])
 s('b2', 36.5, .5, ph(B, 'lib'), [.5, .62, .36], [.5, .66, .32], 'night', **{'in': 'punch'}); s('b3', 37, 1.5, ph(B, 'libnight'), [.5, .5, .85], [.5, .5, .58], 'dark', out='zoom', gain=1.3)
 # every town has one
-s('c1', 39, 3, ph(M, 'city'), [.46, .5, .82], [.52, .47, .7], 'gold', gain=.74, fade=[.5, 0], par=[-1, 1]); s('c2', 42, 2, ph(FR, 'aerial'), [.55, .5, .8], [.5, .48, .62], 'cold', gain=.8); s('c3', 44, 1, ph(D, 'air'), [.5, .5, .8], [.5, .5, .66], 'cold', gain=.85); s('c4', 45, 1, ph(N, 'roofs'), [.5, .5, .8], [.5, .5, .64], 'cold', gain=.9); s('c5', 46, 1, ph(B, 'skyline'), [.5, .5, .8], [.6, .48, .55], 'gold', out='zoom')
+s('c1', 39, 3, ph(M, 'city'), [.46, .5, .82], [.52, .47, .7], 'gold', gain=.74, fade=[.5, 0], par=[-1, 1]); s('c2', 42, 2, ph(N, 'view'), [.6, .5, .8], [.7, .46, .56], 'cold', gain=.8); s('c3', 44, 1, ph(D, 'air'), [.5, .5, .8], [.5, .5, .66], 'cold', gain=.85); s('c4', 45, 1, ph(N, 'roofs'), [.5, .5, .8], [.5, .5, .64], 'cold', gain=.9); s('c5', 46, 1, ph(B, 'skyline'), [.5, .5, .8], [.6, .48, .55], 'gold', out='zoom')
 # silence, and three steps
 s('d1', 51, 3, 'ruin.webm', [.545, .79, .40], [.52, .8, .34], 'dark', t=8.30, speed=[1.04, 1.04], gain=1.35)
 # 3. the music opens
-s('e1', 54, 1, ph(M, 'ice2'), [.45, .52, .66], [.4, .52, .74], flash=1.0, shake=1.2, **{'in': 'pull'}); s('e2', 55, 1, ph(WU, 'ice2'), [.42, .5, .66], [.5, .5, .78], 'gold', **{'in': 'left'}, out='left'); s('e3', 56, 1, ph(N, 'front'), [.5, .42, .66], [.5, .44, .55], shake=.6, **{'in': 'punch'}); s('e4', 57, 1, ph(FR, 'front'), [.5, .4, .6], [.5, .42, .7], 'gold', out='zoom')
-s('e5', 58, 2, ph(B, 'gateblue'), [.5, .4, .46], [.5, .46, .74], 'epic', shake=.8, e='out', roll=[-1.2, .4], **{'in': 'pull'})
-s('f1', 60, 1, ph(M, 'domroof'), [.5, .42, .8], [.48, .4, .68], 'gold', shake=.8, flash=.25, **{'in': 'punch'}); s('f2', 61, 1, ph(D, 'pano'), [.45, .5, .8], [.52, .5, .7], 'gold', out='up')
+s('e1', 54, 1, ph(M, 'ice2'), [.45, .52, .66], [.4, .52, .74], flash=1.0, shake=1.2, **{'in': 'pull'}); s('e2', 55, 1, ph(B, 'hall'), [.42, .5, .6], [.52, .5, .8], 'gold', **{'in': 'left'}, out='left'); s('e3', 56, 1, ph(N, 'front'), [.5, .42, .6], [.5, .45, .42], shake=.6, **{'in': 'punch'}); s('e4', 57, 1, ph(FR, 'front'), [.5, .36, .42], [.5, .42, .6], 'gold', out='zoom')
+s('e5', 58, 2, ph(B, 'gateblue'), [.5, .36, .36], [.5, .46, .61], 'epic', shake=.8, e='out', roll=[-1.2, .4], **{'in': 'pull'})
+s('f1', 60, 1, ph(M, 'domroof'), [.5, .42, .8], [.44, .38, .6], 'gold', shake=.8, flash=.25, **{'in': 'punch'}); s('f2', 61, 1, ph(D, 'pano'), [.42, .5, .8], [.56, .5, .62], 'gold', out='up')
 s('f3', 62, 2, 'r_gold', [.5, .5, .78], [.56, .44, .58], 'gold', shake=.8, flash=.25, **{'in': 'up'}, out='zoom')
 s('f4', 64, 2, 'steingasse.webm', [.5, .6, .62], [.5, .58, .7], t=15.3, speed=[2.6, .9], shake=.8, flash=.25, **{'in': 'punch'})
 s('g1', 66, 4, 'w_all.mp4', [.5, .5, .74], [.5, .5, .70], 'map', t=0, speed=[1, 1], flash=.2, out='zoom')
