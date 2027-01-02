@@ -48,8 +48,9 @@ for q in C['score']:  # a piece of the score: from its second a (a strong beat o
     x, sr = librosa.load(W + '/' + q['file'], sr=SR, mono=False); x = x.T; k = q.get('tempo', 1)
     if abs(k - 1) > .002: x = np.stack([librosa.effects.time_stretch(x[:, c], rate=k) for c in (0, 1)], 1)
     x = x[int(q['a'] * SR):int((q['a'] + (q['to'] - q['at']) * B) * SR)]; x = x / np.sqrt((x ** 2).mean()) * db(q['g']); i, o = int(q.get('in', .01) * SR), int(q.get('out', .05) * SR); x[:i] *= np.linspace(0, 1, i)[:, None]; x[-o:] *= np.linspace(1, 0, o)[:, None]; t = np.linspace(0, 1, len(x)); x *= np.interp(t, *zip(*q.get('arc', [[0, 1], [1, 1]])))[:, None]; i = int(q['at'] * B * SR); bus['score'][i:i + len(x)] += x[:N - i]
-v, sr = sf.read(W + '/voice.wav'); v = flt(v, 70, k='high'); v = v + .35 * flt(v, 90, 190); v = v + .18 * flt(v, 3000, 7000); e = np.sqrt(fftconvolve(v ** 2, np.ones(1200) / 1200, 'same') + 1e-9); v = v * np.minimum(1, (.07 / np.maximum(e, 1e-4)) ** .45); v = norm(v); bus['voice'][:len(v)] += wet(v, ROOM, .10)[:N][:len(v)] if len(v) <= N else 0
-bus['voice'] += .11 * fftconvolve(bus['voice'], HALL, axes=0)[:N]; z = bus['voice']; bus['voice'] = z / np.sqrt((z[abs(z).max(1) > .02] ** 2).mean()) * db(C['voice'])
+v, sr = sf.read(W + '/voice.wav'); v = flt(v, 65, k='high'); v = v + .10 * flt(v, 3000, 7000)  # the voice stays as it was spoken: no added bass, hardly any levelling, a little room
+e = np.sqrt(fftconvolve(v ** 2, np.ones(4800) / 4800, 'same') + 1e-9); v = norm(v * np.minimum(1, (.09 / np.maximum(e, 1e-4)) ** .22)); bus['voice'][:len(v)] += wet(v, ROOM, .07)[:min(N, len(v))]
+bus['voice'] += .05 * fftconvolve(bus['voice'], HALL, axes=0)[:N]; z = bus['voice']; bus['voice'] = z / np.sqrt((z[abs(z).max(1) > .02] ** 2).mean()) * db(C['voice'])
 L = json.load(open(W + '/phrases.json')); s = np.zeros(N)
 for l in L: s[int((l['start'] - .06) * SR):int((l['end'] + .10) * SR)] = 1
 k = int(.09 * SR); s = np.clip(fftconvolve(s, np.ones(k) / k, 'same'), 0, 1)[:, None]

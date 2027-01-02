@@ -18,8 +18,8 @@ for rec in ('t1', 't2', 't3', 't4', 't5', 't6'):
         assert best[0] >= 6, (a['text'], best); cuts.append((best[1] + best[0] // 2) * h); i = j
     cuts.append(len(y))
     for l, a, b in zip(L, cuts, cuts[1:]):
-        z, t = librosa.effects.trim(y[a:b], top_db=l.get('db', 28), hop_length=128, frame_length=512); z = z[:int(l.get('max', 99) * SR)]; z = np.concatenate([z, np.zeros(int(.05 * SR), np.float32)]); z[:240] *= np.linspace(0, 1, 240); z[-3600:] *= np.linspace(1, 0, 3600)
-        z *= np.clip(.075 / loud(z), .7, 2.0); s = int(l['at'] * SR); out[s:s + len(z)] += z[:len(out) - s]; end = l['at'] + len(z) / SR; sf.write(f"{W}/phrases/{l['id']}.wav", z, SR); lines.append(dict(id=l['id'], text=l['text'], start=l['at'], end=round(end, 3), words=[dict(w=l['text'], a=l['at'], b=end)])); print(l['id'], l['at'], '-', round(end, 2), l['text'])
+        z, t = librosa.effects.trim(y[a:b], top_db=l.get('db', 38), hop_length=128, frame_length=512); z = z[:int(l.get('max', 99) * SR)]; z = np.concatenate([z, np.zeros(int(.05 * SR), np.float32)]); z[:240] *= np.linspace(0, 1, 240); z[-3600:] *= np.linspace(1, 0, 3600)
+        z *= np.clip(.075 / loud(z), .8, 1.3); s = int(l['at'] * SR); out[s:s + len(z)] += z[:len(out) - s]; end = l['at'] + len(z) / SR; sf.write(f"{W}/phrases/{l['id']}.wav", z, SR); lines.append(dict(id=l['id'], text=l['text'], start=l['at'], end=round(end, 3), words=[dict(w=l['text'], a=l['at'], b=end)])); print(l['id'], l['at'], '-', round(end, 2), l['text'])
 for a, b in zip(lines, lines[1:]):
     if a['end'] + .02 >= b['start']: print('TOO CLOSE', a['id'], b['id'], a['end'], b['start'])
 sf.write(W + '/voice.wav', out, SR); json.dump(lines, open(W + '/phrases.json', 'w'), indent=1, ensure_ascii=False)
