@@ -13,7 +13,7 @@ const common = {serveUrl, browserExecutable: exe, timeoutInMilliseconds: 120000,
 const composition = await selectComposition({...common, id: opt('--id') ?? 'StationwalkV23', inputProps});
 if (opt('--still')) {
   mkdirSync(opt('--to')!, {recursive: true});
-  for (const s of opt('--still')!.split(',')) await renderStill({...common, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(Number(s) * 30)), output: join(opt('--to')!, `${String(Math.round(Number(s) * 100)).padStart(5, '0')}.jpg`), imageFormat: 'jpeg', jpegQuality: 88, scale: Number(opt('--scale') ?? 0.5)});
+  for (const s of opt('--still')!.split(',')) await renderStill({...common, composition, inputProps, frame: Math.min(composition.durationInFrames - 1, Math.round(Number(s) * composition.fps)), output: join(opt('--to')!, `${String(Math.round(Number(s) * 100)).padStart(5, '0')}.jpg`), imageFormat: 'jpeg', jpegQuality: 88, scale: Number(opt('--scale') ?? 0.5)});
 } else {
   mkdirSync(dirname(out), {recursive: true}); let last = 0;
   await renderMedia({...common, composition, inputProps, codec: 'h264', videoBitrate: opt('--rate') ?? '14M', x264Preset: 'medium', pixelFormat: 'yuv420p', colorSpace: 'bt709', audioCodec: 'aac', audioBitrate: '256k', sampleRate: 48000, outputLocation: out, concurrency: Number(opt('--jobs') ?? 3), imageFormat: 'jpeg', jpegQuality: 94, scale: Number(opt('--scale') ?? 1),
